@@ -1,5 +1,5 @@
-# Local preview only; GitHub Pages builds the site itself on push.
-#   bundle install && bundle exec jekyll serve
+# Vercel runs `bundle install` and `bundle exec jekyll build` on every push.
+# Local preview: bundle install && bundle exec jekyll serve
 source "https://rubygems.org"
-gem "github-pages", group: :jekyll_plugins
+gem "jekyll", "~> 4.4"
 gem "webrick"
