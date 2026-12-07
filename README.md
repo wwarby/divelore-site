@@ -1,7 +1,7 @@
-# Nudi website
+# Divelore website
 
-The website for Nudi, the dive log for iPhone, Apple Watch, iPad and Android, live at
-[nudi.wwarby.com](https://nudi.wwarby.com). For now it's a single "coming soon" page in the
+The website for Divelore, the dive log for iPhone, Apple Watch, iPad and Android, live at
+[divelore.wwarby.com](https://divelore.wwarby.com). For now it's a single "coming soon" page in the
 app's Sunlit Shallows style.
 
 It's a plain Jekyll site that GitHub Pages builds on every push to `main`, the same setup as
@@ -29,7 +29,7 @@ App Store and Play badges) following the rainbow-yatzy-site and puttsy-site layo
 ## Hosting
 
 GitHub Pages serves the `main` branch at the custom domain in `CNAME`. DNS for wwarby.com is on
-Cloudflare: `nudi` is a CNAME to `wwarby.github.io`, DNS only (not proxied), so GitHub can issue
+Cloudflare: `divelore` is a CNAME to `wwarby.github.io`, DNS only (not proxied), so GitHub can issue
 the HTTPS certificate.
 
 ## Credits

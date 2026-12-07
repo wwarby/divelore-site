@@ -1,4 +1,4 @@
-/* Nudi: "Sunlit Shallows". Bright, sunlit water that deepens toward the seabed. */
+/* Divelore: "Sunlit Shallows". Bright, sunlit water that deepens toward the seabed. */
 
 @font-face {
   font-family: "Plus Jakarta Sans";
@@ -108,7 +108,7 @@ body {
 }
 .hero__inner { max-width: 640px; display: flex; flex-direction: column; align-items: center; }
 
-.nudi {
+.mascot {
   width: min(260px, 62vw); height: auto;
   margin-bottom: 8px;
   filter: drop-shadow(0 14px 22px rgba(0, 60, 110, .22));
@@ -121,7 +121,7 @@ body {
 
 .wordmark {
   margin: 0;
-  font-size: clamp(88px, 20vw, 168px);
+  font-size: clamp(64px, 17vw, 140px);
   line-height: .9;
   font-weight: 800;
   letter-spacing: -.055em;
