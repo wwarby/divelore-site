@@ -1,12 +1,12 @@
 # Divelore website
 
 The website for Divelore, the dive log for iPhone, Apple Watch, iPad and Android, live at
-[divelore.wwarby.com](https://divelore.wwarby.com). For now it's a single "coming soon" page in the
+[divelore.app](https://divelore.app). For now it's a single "coming soon" page in the
 app's Sunlit Shallows style.
 
-It's a plain Jekyll site that GitHub Pages builds on every push to `main`, the same setup as
-[rainbow-yatzy.wwarby.com](https://github.com/wwarby/rainbow-yatzy-site) and
-[puttsy.wwarby.com](https://github.com/wwarby/puttsy-site). There are no build tools to install:
+It's a plain Jekyll site that Vercel builds on every push to `main` (pull requests get preview
+deployments). The page layout follows [rainbow-yatzy-site](https://github.com/wwarby/rainbow-yatzy-site)
+and [puttsy-site](https://github.com/wwarby/puttsy-site). There are no build tools to install:
 edit, commit, push.
 
 ```
@@ -28,9 +28,17 @@ App Store and Play badges) following the rainbow-yatzy-site and puttsy-site layo
 
 ## Hosting
 
-GitHub Pages serves the `main` branch at the custom domain in `CNAME`. DNS for wwarby.com is on
-Cloudflare: `divelore` is a CNAME to `wwarby.github.io`, DNS only (not proxied), so GitHub can issue
-the HTTPS certificate.
+Vercel project `divelore-site` (team william-warby-s-projects), linked to this repo. Vercel detects
+Jekyll from `vercel.json`, runs `bundle install` and `bundle exec jekyll build`, and serves `_site/`.
+
+| Domain | What it does |
+| --- | --- |
+| `divelore.app` | The site. Registered through Vercel, which also runs its DNS. |
+| `www.divelore.app` | 308 redirect to `divelore.app` |
+| `divelore.wwarby.com` | 308 redirect to `divelore.app` (CNAME on Cloudflare to Vercel, DNS only) |
+
+`divelore.app` is the marketing site. If Divelore gets a web app, it goes on its own subdomain
+(`app.divelore.app`) as a separate Vercel project, so the two deploy independently.
 
 ## Credits
 
