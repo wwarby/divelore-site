@@ -12,6 +12,7 @@ app:
 
 exclude:
   - README.md
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock
   - scripts
