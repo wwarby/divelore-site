@@ -1,11 +1,11 @@
-# Nudi website, served by GitHub Pages at nudi.wwarby.com.
+# Divelore website, served by GitHub Pages at divelore.wwarby.com.
 # GitHub Pages builds this with Jekyll on every push to main. Local preview:
 #   bundle install && bundle exec jekyll serve
 
-url: https://nudi.wwarby.com
+url: https://divelore.wwarby.com
 
 app:
-  name: Nudi
+  name: Divelore
   tagline: The dive log built around the sea life you meet.
   developer: William Warby
   launched: 2026
