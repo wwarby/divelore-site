@@ -6,7 +6,7 @@ app's Sunlit Shallows style.
 
 It's a plain Jekyll site that GitHub Pages builds on every push to `main`, the same setup as
 [rainbow-yatzy.wwarby.com](https://github.com/wwarby/rainbow-yatzy-site) and
-[puttsy.wwarby.com](https://github.com/wwarby/puttsy-site). There are no build tools to install:
+[sunnyputt.wwarby.com](https://github.com/wwarby/sunnyputt-site). There are no build tools to install:
 edit, commit, push.
 
 ```
@@ -24,7 +24,7 @@ bundle install && bundle exec jekyll serve      # optional local preview at http
 | Icons | `favicon.svg` (source), `favicon.png`, `apple-touch-icon.png` (rendered by `scripts/render-icons.js`) |
 
 When the app gets closer to launch, this grows into the full site (i18n, privacy, support form,
-App Store and Play badges) following the rainbow-yatzy-site and puttsy-site layout.
+App Store and Play badges) following the rainbow-yatzy-site and sunnyputt-site layout.
 
 ## Hosting
 
