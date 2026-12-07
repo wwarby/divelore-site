@@ -1,8 +1,8 @@
 # Divelore website
 
 The website for Divelore, the dive log for iPhone, Apple Watch, iPad and Android, live at
-[divelore.app](https://divelore.app). For now it's a single "coming soon" page in the
-app's Sunlit Shallows style.
+[divelore.app](https://divelore.app): a home page with real app screenshots, pricing, a press kit,
+privacy and support, in the app's Sunlit Shallows style.
 
 It's a plain Jekyll site that Vercel builds on every push to `main` (pull requests get preview
 deployments). The page layout follows [rainbow-yatzy-site](https://github.com/wwarby/rainbow-yatzy-site)
@@ -18,10 +18,13 @@ bundle install && bundle exec jekyll serve      # optional local preview at http
 | What | Where |
 | --- | --- |
 | Product name, tagline, developer | `_config.yml` |
-| Coming soon page | `index.html` |
+| Home page (features, pricing) | `index.html` |
+| Press kit | `press.html` |
+| App screenshots | `assets/screens/` (from the app's `fastlane/screenshots/en-US` via `scripts/import-screens.py`) |
+| Social card | `assets/og.png` (`node scripts/render-og.js`) |
 | Head, background art, footer | `_layouts/base.html` |
 | Styles | `assets/css/site.css` |
-| Icons | `favicon.svg` (source), `favicon.png`, `apple-touch-icon.png` (rendered by `scripts/render-icons.js`) |
+| Icons | `favicon.svg` (the app icon), `favicon.png`, `apple-touch-icon.png`, `assets/icon-256.png` (rendered by `scripts/render-icons.js`); `assets/icon-1024.png` from the app repo |
 
 When the app gets closer to launch, this grows into the full site (i18n, privacy, support form,
 App Store and Play badges) following the rainbow-yatzy-site and puttsy-site layout.

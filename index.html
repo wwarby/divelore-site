@@ -1,38 +1,149 @@
 ---
 layout: base
-title: Divelore · A dive log, coming soon
-description: Divelore is a dive log for iPhone, Apple Watch, iPad and Android, built around the sea life you meet. Coming soon.
+title: Divelore · The dive log built around the sea life you meet
+description: Divelore is a dive log for iPhone, Apple Watch, iPad and Android. Log every dive, name what you saw from 9,000 species with photos, or just describe it. Coming soon.
 ---
-<main id="main" class="hero">
-  <div class="hero__inner">
-    <svg class="mascot" viewBox="0 0 244 130" role="img" aria-label="A cartoon nudibranch, a small sea slug with frilly orange gills">
-      <!-- rhinophores -->
-      <path d="M62 50 Q56 26 48 16" stroke="#0B2545" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <path d="M78 46 Q78 22 74 10" stroke="#0B2545" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <circle cx="47" cy="14" r="7" fill="#FFD23F" stroke="#0B2545" stroke-width="4"/>
-      <circle cx="74" cy="9" r="7" fill="#FFD23F" stroke="#0B2545" stroke-width="4"/>
-      <!-- gill plume -->
-      <path d="M170 56 Q160 24 176 14 Q182 32 188 12 Q200 18 196 34 Q210 24 214 40 Q206 52 196 60 Z" fill="#FF8A3D" stroke="#0B2545" stroke-width="4" stroke-linejoin="round"/>
-      <!-- tail -->
-      <path d="M196 100 Q222 102 236 118 Q212 122 190 110 Z" fill="#7B5CFF" stroke="#0B2545" stroke-width="4" stroke-linejoin="round"/>
-      <!-- body -->
-      <path d="M14 96 Q24 58 76 54 Q120 48 170 54 Q222 60 222 98 Q218 112 202 110 Q184 118 164 110 Q142 120 120 110 Q98 120 76 110 Q54 118 36 108 Q14 112 14 96 Z" fill="#7B5CFF" stroke="#0B2545" stroke-width="4" stroke-linejoin="round"/>
-      <!-- mantle rim -->
-      <path d="M26 98 Q40 104 56 100 Q72 106 90 101 Q108 107 126 101 Q144 107 162 101 Q180 107 196 101 Q206 103 214 98" stroke="#FFD23F" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <!-- spots -->
-      <circle cx="70" cy="76" r="6" fill="#FFD23F"/>
-      <circle cx="98" cy="70" r="5" fill="#FFFFFF"/>
-      <circle cx="122" cy="80" r="6" fill="#FFD23F"/>
-      <circle cx="148" cy="70" r="5" fill="#FFFFFF"/>
-      <circle cx="176" cy="80" r="6" fill="#FFD23F"/>
-      <circle cx="46" cy="84" r="4" fill="#FFFFFF"/>
-      <circle cx="200" cy="86" r="4" fill="#FFFFFF"/>
-      <!-- eye-ish highlight -->
-      <path d="M40 74 Q52 62 70 60" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity=".55"/>
-    </svg>
+<main id="main" class="home">
 
-    <h1 class="wordmark">Divelore</h1>
-    <p class="tagline">{{ site.app.tagline }}</p>
-    <p class="soon"><span class="soon__dot" aria-hidden="true"></span>Coming soon to iPhone, Apple&nbsp;Watch, iPad and Android</p>
-  </div>
+  <section class="intro">
+    <div class="intro__text">
+      <img class="intro__icon" src="/assets/icon-256.png" width="96" height="96" alt="">
+      <h1 class="wordmark wordmark--sm">Divelore</h1>
+      <p class="tagline">{{ site.app.tagline }}</p>
+      <p class="soon"><span class="soon__dot" aria-hidden="true"></span>Coming soon to iPhone, Apple&nbsp;Watch, iPad and Android</p>
+    </div>
+    <figure class="phone phone--hero">
+      {% include screen.html name="logbook" alt="The Divelore logbook: 24 dives, nearly 20 hours underwater, each dive with its site, depth and time" eager=true %}
+    </figure>
+  </section>
+
+  <section class="feature">
+    <figure class="phone">
+      {% include screen.html name="dive" alt="A dive page for a manta ray night dive in Kona, with its depth profile and the sea life seen" %}
+    </figure>
+    <div class="feature__text">
+      <p class="eyebrow">Log</p>
+      <h2>Every dive, as simple or as deep as you like</h2>
+      <p>Log a dive in seconds with the basics, or record everything a paper logbook has: tank and pressures, exposure suit, weights, conditions, buddy, stops and a rating. Each dive gets its own page with its depth profile.</p>
+    </div>
+  </section>
+
+  <section class="feature feature--flip">
+    <figure class="phone">
+      {% include screen.html name="sealife" alt="Searching sea life for turtle shows green, hawksbill and olive ridley sea turtles with photos" %}
+    </figure>
+    <div class="feature__text">
+      <p class="eyebrow">Sea life</p>
+      <h2>Name what you saw, from 9,000 species</h2>
+      <p>Fish, turtles, rays, sharks, nudibranchs, corals and more, each with a photo and its common names in your language. Divelore suggests what's usually seen where you dived, so the right one is near the top.</p>
+      <p>Your life list grows with every dive.</p>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure class="phone">
+      {% include screen.html name="describe" alt="Describing a fish as yellow with blue stripes brings up the bluestriped snapper" %}
+    </figure>
+    <div class="feature__text">
+      <p class="eyebrow">Describe it <span class="plus">Plus</span></p>
+      <h2>Can't name it? Describe it.</h2>
+      <p>Type what you remember, like "yellow fish with blue stripes" or "tiny purple slug with orange frills", and Claude picks the likely species from those found where you dived.</p>
+      <p>Your description is used only to answer you. It isn't stored or used to train anything.</p>
+    </div>
+  </section>
+
+  <section class="feature feature--flip">
+    <figure class="phone">
+      {% include screen.html name="map" alt="A satellite map of the Red Sea replaying a dive trip from the Thistlegorm wreck to Shark and Yolanda Reef" %}
+    </figure>
+    <div class="feature__text">
+      <p class="eyebrow">Map</p>
+      <h2>Every site you've dived, and the journey between them</h2>
+      <p>See your dives on a map, then watch your diving life replay trip by trip, across oceans and the date line.</p>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure class="phone">
+      {% include screen.html name="stats" alt="Stats showing 19 hours 54 minutes underwater, dives by year, depth bands and milestones" %}
+    </figure>
+    <div class="feature__text">
+      <p class="eyebrow">Stats</p>
+      <h2>Hours underwater, deepest dives and milestones</h2>
+      <p>Your totals at a glance, plus trends by year, depth bands, air use and the milestones along the way.</p>
+    </div>
+  </section>
+
+  <section class="cards" aria-label="More in Divelore">
+    <article class="card">
+      <h3>Dive computers and Apple Watch</h3>
+      <p>Download dives over Bluetooth from Shearwater, Suunto, Mares, Oceanic, Cressi and many more, or bring in the dives your Apple Watch Ultra recorded.</p>
+    </article>
+    <article class="card">
+      <h3>Bring your log with you</h3>
+      <p>Import from other apps with UDDF and Subsurface files, and export your whole log as UDDF or CSV whenever you like.</p>
+    </article>
+    <article class="card">
+      <h3>Photos</h3>
+      <p>Add photos to each dive and browse them all in one gallery.</p>
+    </article>
+    <article class="card">
+      <h3>Dive tools</h3>
+      <p>A buddy check, a packing list you can make your own, and the hand signals divers use.</p>
+    </article>
+    <article class="card">
+      <h3>What others saw here</h3>
+      <p>See what other divers reported near a site. Sightings are shared anonymously: a rough area, a month and the species, nothing else.</p>
+    </article>
+    <article class="card">
+      <h3>Private by design</h3>
+      <p>No ads and no tracking. Location is used only when you ask Divelore to mark a dive site.</p>
+    </article>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <h2>Logging is free, forever</h2>
+    <div class="pricing__plans">
+      <article class="plan">
+        <h3>Free</h3>
+        <ul>
+          <li>Unlimited dives with every field</li>
+          <li>The sea life library and your life list</li>
+          <li>The dive map and basic stats</li>
+          <li>Up to 5 photos per dive</li>
+          <li>Import and export</li>
+          <li>Buddy check, packing list and hand signals</li>
+        </ul>
+      </article>
+      <article class="plan plan--plus">
+        <h3>Divelore Plus</h3>
+        <p class="plan__price">£24.99 a year or £3.99 a month<br><span>2 weeks free, shareable with your family</span></p>
+        <ul>
+          <li>Describe it: name sea life from a description</li>
+          <li>What other divers saw near your site</li>
+          <li>Journey replay on the map</li>
+          <li>Trends by year, depth bands and air use</li>
+          <li>Unlimited photos on every dive</li>
+          <li>Dive computer and Apple Watch import</li>
+        </ul>
+      </article>
+    </div>
+    <p class="pricing__note">Prices vary by country. No ads, no weekly plans, nothing hidden. Cancel any time in your App Store or Google Play account.</p>
+  </section>
+
 </main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Divelore",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "iOS, watchOS, iPadOS, Android",
+  "description": "{{ page.description }}",
+  "url": "{{ site.url }}/",
+  "image": "{{ site.url }}/assets/icon-256.png",
+  "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" }
+}
+</script>

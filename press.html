@@ -1,0 +1,40 @@
+---
+layout: base
+title: Press kit · Divelore
+description: Facts, descriptions, the app icon and screenshots of Divelore, the dive log built around the sea life you meet.
+---
+<main id="main" class="doc">
+  <article class="doc__inner">
+    <p class="doc__back"><a href="/">Divelore</a></p>
+    <h1>Press kit</h1>
+    <p class="doc__lede">Everything you need to write about Divelore. Use any of it freely.</p>
+
+    <h2>Facts</h2>
+    <dl class="facts">
+      <dt>Name</dt><dd>Divelore</dd>
+      <dt>Developer</dt><dd>{{ site.app.developer }}, United Kingdom</dd>
+      <dt>Platforms</dt><dd>iPhone, Apple Watch and iPad; Android</dd>
+      <dt>Release</dt><dd>Coming soon</dd>
+      <dt>Price</dt><dd>Free, with optional Divelore Plus at £24.99 a year or £3.99 a month</dd>
+      <dt>Website</dt><dd><a href="{{ site.url }}/">divelore.app</a></dd>
+      <dt>Contact</dt><dd><a href="mailto:divelore@wwarby.com?subject=Divelore%20press">divelore@wwarby.com</a></dd>
+    </dl>
+
+    <h2>In one line</h2>
+    <p>Divelore is the dive log built around the sea life you meet.</p>
+
+    <h2>In a paragraph</h2>
+    <p>Divelore is a dive log for iPhone, Apple Watch, iPad and Android. Divers log each dive in seconds or in full detail, download dives from Bluetooth dive computers and Apple Watch Ultra, and name what they saw from a library of 9,000 species with photos. When a diver can't name something, they can describe it, and Claude picks the likely species from those found at that site. Divelore has no ads and no tracking, and logging is free forever.</p>
+
+    <h2>App icon</h2>
+    <p><a href="/assets/icon-1024.png" download><img src="/assets/icon-256.png" width="128" height="128" alt="The Divelore icon: an open logbook with a yellow fish swimming out" style="border-radius:28px"></a><br><a href="/assets/icon-1024.png" download>Download the 1024 px icon</a></p>
+
+    <h2>Screenshots</h2>
+    <div class="press-shots">
+      {% assign shots = "logbook,dive,sealife,describe,map,stats,buddy-check,plus" | split: "," %}
+      {% for shot in shots %}
+      <a href="/assets/screens/{{ shot }}-1200.webp"><img src="/assets/screens/{{ shot }}-600.webp" width="600" height="1304" loading="lazy" alt="Divelore screenshot: {{ shot | replace: '-', ' ' }}"></a>
+      {% endfor %}
+    </div>
+  </article>
+</main>

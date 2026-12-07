@@ -1,0 +1,6 @@
+{%- comment -%} A phone screenshot from assets/screens (scripts/import-screens.py). Params: name, alt, eager. {%- endcomment -%}
+<img src="/assets/screens/{{ include.name }}-600.webp"
+     srcset="/assets/screens/{{ include.name }}-600.webp 600w, /assets/screens/{{ include.name }}-1200.webp 1200w"
+     sizes="(max-width: 700px) 72vw, 300px"
+     width="600" height="1304" alt="{{ include.alt }}"
+     {% if include.eager %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}>
