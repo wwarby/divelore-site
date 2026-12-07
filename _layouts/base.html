@@ -1,0 +1,50 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow{% endif %}">
+  <meta name="author" content="{{ site.app.developer }}">
+  <meta name="theme-color" content="#9BF1F2">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.app.name }}">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:url" content="{{ site.url }}/">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <div class="sea" aria-hidden="true">
+    <div class="sea__rays"><i></i><i></i><i></i><i></i><i></i></div>
+    <svg class="sea__surface" viewBox="0 0 1440 220" preserveAspectRatio="none">
+      <path d="M-20 40 Q180 0 360 46 T720 40 T1080 36 T1460 30" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+      <path d="M-20 100 Q160 70 330 104 T680 92 T1050 100 T1460 92" stroke="#fff" stroke-width="2" fill="none" opacity=".45"/>
+      <path d="M-20 170 Q200 140 400 174 T820 162 T1200 172 T1460 160" stroke="#fff" stroke-width="1.5" fill="none" opacity=".3"/>
+    </svg>
+    <div class="sea__bubbles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <svg class="sea__floor" viewBox="0 0 1440 200" preserveAspectRatio="none">
+      <path d="M0 150 Q120 120 240 140 T480 132 T720 146 T960 128 T1200 142 T1440 130 V200 H0 Z" fill="#06244F"/>
+      <path d="M150 150 Q140 100 160 70 M160 112 Q182 96 186 74 M150 124 Q126 110 124 90" stroke="#0E3A73" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M1180 146 Q1170 90 1196 52 M1188 104 Q1214 90 1222 66 M1178 118 Q1150 104 1146 80" stroke="#0E3A73" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M560 140 q8 -40 0 -80 M580 140 q-10 -30 4 -64" stroke="#0E3A73" stroke-width="8" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+{{ content }}
+
+  <footer class="footer">
+    <p>&copy; {{ site.app.launched }} {{ site.app.developer }}</p>
+  </footer>
+</body>
+</html>
