@@ -185,8 +185,21 @@ body {
   color: rgba(230, 245, 255, .8);
 }
 .footer p { margin: 0; }
+.footer a { color: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; }
   .sea__bubbles { display: none; }
 }
+
+/* Text pages: privacy, support. */
+.doc { position: relative; z-index: 1; padding: 64px 20px 160px; display: flex; justify-content: center; }
+.doc__inner { max-width: 720px; width: 100%; background: rgba(255,255,255,.82); border-radius: 28px; padding: clamp(24px, 5vw, 48px); color: var(--ink); line-height: 1.6; box-shadow: 0 10px 30px rgba(0,60,110,.12); }
+.doc__inner h1 { font-size: clamp(36px, 7vw, 52px); margin: 0 0 12px; letter-spacing: -.02em; }
+.doc__inner h2 { font-size: 22px; margin: 32px 0 8px; }
+.doc__inner h3 { font-size: 18px; margin: 20px 0 4px; }
+.doc__inner p { margin: 0 0 12px; }
+.doc__inner a { color: #0B4F96; }
+.doc__lede { font-size: 19px; }
+.doc__updated, .doc__back { font-size: 15px; color: var(--ink-soft); }
+.doc .btn { color: #fff; text-decoration: none; }
