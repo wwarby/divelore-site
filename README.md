@@ -37,6 +37,10 @@ Jekyll from `vercel.json`, runs `bundle install` and `bundle exec jekyll build`,
 | `www.divelore.app` | 308 redirect to `divelore.app` |
 | `divelore.wwarby.com` | 308 redirect to `divelore.app` (CNAME on Cloudflare to Vercel, DNS only) |
 
+Web Analytics and Speed Insights are on (cookieless, so no cookie banner). The deployment retention
+policy is 1 day for every type, and old deployments are deleted after each release, so only the live
+build is kept (see `CLAUDE.md`).
+
 `divelore.app` is the marketing site. If Divelore gets a web app, it goes on its own subdomain
 (`app.divelore.app`) as a separate Vercel project, so the two deploy independently.
 
