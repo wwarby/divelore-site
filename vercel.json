@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "jekyll",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "buildCommand": "JEKYLL_ENV=$([ \"$VERCEL_ENV\" = production ] && echo production || echo development) bundle exec jekyll build"
 }

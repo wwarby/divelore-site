@@ -10,6 +10,11 @@ app:
   developer: William Warby
   launched: 2026
 
+# Error reporting: Sentry project divelore-site (william-warby, EU). The loader key is the
+# project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
+sentry:
+  loader_key: 93dfaa165e83f5b4a0eb85b40f743092
+
 exclude:
   - README.md
   - CLAUDE.md
