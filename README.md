@@ -37,7 +37,8 @@ Jekyll from `vercel.json`, runs `bundle install` and `bundle exec jekyll build`,
 | `www.divelore.app` | 308 redirect to `divelore.app` |
 | `divelore.wwarby.com` | 308 redirect to `divelore.app` (CNAME on Cloudflare to Vercel, DNS only) |
 
-Web Analytics and Speed Insights are on (cookieless, so no cookie banner). The deployment retention
+Web Analytics, Speed Insights and Sentry error reporting (project `divelore-site`) are on, all
+cookie-free, so there is no cookie banner. The deployment retention
 policy is 1 day for every type, and old deployments are deleted after each release, so only the live
 build is kept (see `CLAUDE.md`).
 

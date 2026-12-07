@@ -1,0 +1,33 @@
+{%- comment -%}
+  Error reporting (Sentry project divelore-site, william-warby org, EU region). Cookie-free: no
+  cookies, localStorage, sessionStorage or personal data, so the site needs no cookie banner.
+  Production builds only. The loader fetches the SDK only when an error happens. Errors only: no
+  tracing, replays, sessions or logs. Each distinct error is sent once per page view, at most 3 per
+  page view.
+{%- endcomment -%}
+{%- if jekyll.environment == 'production' and site.sentry.loader_key %}
+<script>
+  window.sentryOnLoad = function () {
+    var seen = {}, sent = 0;
+    Sentry.init({
+      environment: 'production',
+      release: 'divelore-site@{{ site.time | date: "%Y%m%d%H%M" }}',
+      sendDefaultPii: false,
+      tracesSampleRate: 0,
+      replaysSessionSampleRate: 0,
+      replaysOnErrorSampleRate: 0,
+      allowUrls: [/^https:\/\/divelore\.app\//],
+      integrations: function (all) { return all.filter(function (i) { return i.name !== 'BrowserSession'; }); },
+      ignoreErrors: [/ResizeObserver loop/, /Non-Error promise rejection/, /^AbortError/, /Load failed/, /NetworkError/, /Failed to fetch/, /^Script error\.?$/],
+      beforeSend: function (event, hint) {
+        if (location.hostname !== 'divelore.app') return null;
+        var e = hint && hint.originalException, msg = String((e && (e.message || e)) || event.message || '');
+        if (seen[msg] || sent >= 3) return null;
+        seen[msg] = true; sent++;
+        return event;
+      }
+    });
+  };
+</script>
+<script src="https://js-de.sentry-cdn.com/{{ site.sentry.loader_key }}.min.js" crossorigin="anonymous"></script>
+{%- endif %}
