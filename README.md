@@ -60,7 +60,7 @@ Jekyll from `vercel.json`, runs `bundle install` and `bundle exec jekyll build`,
 
 Web Analytics, Speed Insights and Sentry error reporting (project `divelore-site`) are on, all
 cookie-free, so there is no cookie banner. The deployment retention policy is 1 day for every type,
-and old deployments are deleted after each release, so only the live build is kept (see `CLAUDE.md`).
+and old deployments are deleted after each release, so only the live build is kept.
 
 `divelore.app` is the marketing site. If Divelore gets a web app, it goes on its own subdomain
 (`app.divelore.app`) as a separate Vercel project, so the two deploy independently.
