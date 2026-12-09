@@ -305,7 +305,7 @@ privacy:
     - h: "Describing a species"
       p: "With {app} Plus you can describe something you saw and get suggestions. Your description and a list of candidate species are sent to our server, which asks Anthropic's Claude to pick the best matches. Descriptions are not stored, and Anthropic does not use them to train its models."
     - h: "Forecasts"
-      p: "When you look at sea and weather conditions, the dive site's position is sent to Apple Weather and to our server, which fetches sea forecasts from NOAA. It isn't stored with anything that identifies you."
+      p: "When you look at sea and weather conditions, the dive site's position is sent to Apple Weather and to our server, which fetches sea forecasts from the E.U. Copernicus Marine Service. It isn't stored with anything that identifies you."
     - h: "Crash reports and usage"
       p: "If the app crashes, an anonymous report goes to Sentry so the bug can be fixed. Anonymous usage counts, such as how many dives are logged, go to TelemetryDeck, which is built not to identify anyone. Neither includes your name, your dives or your location."
     - h: "Purchases"
