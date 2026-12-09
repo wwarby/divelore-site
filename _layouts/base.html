@@ -1,28 +1,54 @@
 ---
 layout: null
 ---
+{%- comment -%}
+  Every page: <head>, navigation, the depth gauge and the seabed footer. Text comes from
+  _data/i18n/<page.lang>.yml. After rendering, the placeholders ({app}, {developer}, {email},
+  {year}, {yearly}, {monthly}, {days}) are swapped for the values in _config.yml.
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- capture html -%}
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang.hreflang }}" dir="{{ lang.dir | default: 'ltr' }}" data-locale="{{ t.meta.locale | replace: '_', '-' }}">
 <head>
   <meta charset="utf-8">
+  <script>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{{ page.title }}</title>
-  <meta name="description" content="{{ page.description }}">
-  <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow{% endif %}">
+  <title>{% if page.key == 'home' %}{{ t.meta.title }}{% else %}{{ page_title }} · {app}{% endif %}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
   <meta name="author" content="{{ site.app.developer }}">
-  <meta name="theme-color" content="#9BF1F2">
+  <meta name="theme-color" content="#E4FDFA">
   <meta name="color-scheme" content="light">
-  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta name="format-detection" content="telephone=no">
+  {%- unless page.noindex %}{% include lang-detect.html %}{% endunless %}
+  {%- if site.store.live and site.store.app_id %}
+  <meta name="apple-itunes-app" content="app-id={{ site.store.app_id }}">
+  {%- endif %}
+  <link rel="canonical" href="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  {%- unless page.noindex -%}
+  {%- for l in site.data.languages -%}{%- if l.enabled %}
+  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}">
+  {%- endif -%}{%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ page.path_suffix }}">
+  {%- endunless %}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="{{ site.app.name }}">
-  <meta property="og:title" content="{{ page.title }}">
-  <meta property="og:description" content="{{ page.description }}">
-  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:site_name" content="{app}">
+  <meta property="og:locale" content="{{ t.meta.locale }}">
+  <meta property="og:title" content="{% if page.key == 'home' %}{{ t.meta.og_title }}{% else %}{{ page_title }} · {app}{% endif %}">
+  <meta property="og:description" content="{% if page.key == 'home' %}{{ t.meta.og_description }}{% else %}{{ page_desc }}{% endif %}">
+  <meta property="og:url" content="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ t.meta.og_image_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+  {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
   <!-- Vercel Web Analytics and Speed Insights: cookieless, no personal data, so no cookie banner. -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
@@ -30,27 +56,82 @@ layout: null
   <script defer src="/_vercel/speed-insights/script.js"></script>
   {% include sentry.html %}
 </head>
-<body>
-  <div class="sea" aria-hidden="true">
-    <div class="sea__rays"><i></i><i></i><i></i><i></i><i></i></div>
-    <svg class="sea__surface" viewBox="0 0 1440 220" preserveAspectRatio="none">
-      <path d="M-20 40 Q180 0 360 46 T720 40 T1080 36 T1460 30" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
-      <path d="M-20 100 Q160 70 330 104 T680 92 T1050 100 T1460 92" stroke="#fff" stroke-width="2" fill="none" opacity=".45"/>
-      <path d="M-20 170 Q200 140 400 174 T820 162 T1200 172 T1460 160" stroke="#fff" stroke-width="1.5" fill="none" opacity=".3"/>
-    </svg>
-    <div class="sea__bubbles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <svg class="sea__floor" viewBox="0 0 1440 200" preserveAspectRatio="none">
-      <path d="M0 150 Q120 120 240 140 T480 132 T720 146 T960 128 T1200 142 T1440 130 V200 H0 Z" fill="#06244F"/>
-      <path d="M150 150 Q140 100 160 70 M160 112 Q182 96 186 74 M150 124 Q126 110 124 90" stroke="#0E3A73" stroke-width="10" fill="none" stroke-linecap="round"/>
-      <path d="M1180 146 Q1170 90 1196 52 M1188 104 Q1214 90 1222 66 M1178 118 Q1150 104 1146 80" stroke="#0E3A73" stroke-width="10" fill="none" stroke-linecap="round"/>
-      <path d="M560 140 q8 -40 0 -80 M580 140 q-10 -30 4 -64" stroke="#0E3A73" stroke-width="8" fill="none" stroke-linecap="round"/>
-    </svg>
+<body class="page-{{ page.key }}">
+  <a class="skip" href="#main">{{ t.nav.skip }}</a>
+
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <a class="brand" href="{{ base }}/" aria-label="{{ t.nav.home }}">
+        <img class="brand__icon" src="/assets/img/icon.svg" alt="" width="36" height="36">
+        <span class="brand__name">{app}</span>
+      </a>
+      <nav class="nav__links" aria-label="{{ t.nav.sections }}">
+        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#sealife">{{ t.nav.sealife }}</a>
+        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#logbook">{{ t.nav.logbook }}</a>
+        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#kit">{{ t.nav.kit }}</a>
+        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#plus">{{ t.nav.plus }}</a>
+        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#faq">{{ t.nav.faq }}</a>
+      </nav>
+      {% include lang-menu.html class="lang--nav" %}
+      <a class="btn btn--sun btn--sm nav__cta" href="{% if page.key != 'home' %}{{ base }}/{% endif %}#get">{% if site.store.live %}{{ t.store.badge_alt }}{% else %}{{ t.nav.get }}{% endif %}</a>
+    </div>
+  </header>
+
+  {%- comment -%} The page is a dive: this gauge shows how deep you've scrolled. Decoration only. {%- endcomment %}
+  <div class="gauge" aria-hidden="true" data-gauge>
+    <div class="gauge__rope"></div>
+    <span class="gauge__tick" style="--at:0">0 m</span>
+    <span class="gauge__tick" style="--at:.25">10</span>
+    <span class="gauge__tick" style="--at:.5">20</span>
+    <span class="gauge__tick" style="--at:.75">30</span>
+    <span class="gauge__tick" style="--at:1">40</span>
+    <span class="gauge__thumb" data-gauge-thumb><b data-gauge-value>0</b> m</span>
   </div>
 
+  <main id="main">
 {{ content }}
+  </main>
 
   <footer class="footer">
-    <p>&copy; {{ site.app.launched }} {{ site.app.developer }} · <a href="/privacy">Privacy</a> · <a href="/support">Support</a></p>
+    <svg class="footer__reef" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 96 Q120 62 240 84 T480 76 T720 92 T960 70 T1200 88 T1440 74 V160 H0 Z" fill="#031326"/>
+      <path d="M140 96 Q130 50 150 22 M150 64 Q172 50 176 28 M140 76 Q118 62 116 44" stroke="#0E3A63" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M1220 90 Q1210 40 1236 10 M1228 52 Q1254 40 1262 20 M1218 66 Q1190 54 1186 34" stroke="#0E3A63" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M600 92 q8 -36 0 -70 M620 92 q-10 -28 4 -58" stroke="#0E3A63" stroke-width="8" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <img src="/assets/img/icon.svg" alt="" width="52" height="52" loading="lazy">
+        <div>
+          <div class="footer__name">{app}</div>
+          <p class="footer__tag">{{ t.footer.tagline }}</p>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="{{ t.footer.support }}">
+        <a href="{{ base }}/support/">{{ t.footer.support }}</a>
+        <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
+        <a href="{{ base }}/terms/">{{ t.footer.terms }}</a>
+        <a href="{{ base }}/credits/">{{ t.footer.credits }}</a>
+        <a href="mailto:{{ site.app.support_email }}">{{ site.app.support_email }}</a>
+        {% include lang-menu.html %}
+      </nav>
+      <p class="footer__legal">{%- capture dev_link -%}<a href="{{ site.app.developer_url }}">{{ site.app.developer }}</a>{%- endcapture -%}{{ t.footer.copyright | replace: ph_year, year | replace: ph_dev, dev_link }}<br>{{ t.footer.trademark }}</p>
+    </div>
   </footer>
+
+  <script type="application/json" id="prices">{"default":{{ site.prices.default | jsonify }},"table":{{ site.prices.table | jsonify }}}</script>
+  <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
+{%- endcapture -%}
+{%- comment -%}
+  In the body each price becomes a span that site.js swaps for the visitor's own; in the
+  head (title, meta tags) it stays plain text.
+{%- endcomment -%}
+{%- capture yearly_span -%}<span class="js-price" data-plan="yearly">{{ price_yearly }}</span>{%- endcapture -%}
+{%- capture monthly_span -%}<span class="js-price" data-plan="monthly">{{ price_monthly }}</span>{%- endcapture -%}
+{%- assign email_link = '<a href="mailto:' | append: site.app.support_email | append: '">' | append: site.app.support_email | append: '</a>' -%}
+{%- assign parts = html | split: '<body' -%}
+{%- assign head_html = parts | first -%}
+{%- assign body_html = html | remove_first: head_html -%}
+{{ head_html | replace: ph_app, site.app.name | replace: ph_dev, site.app.developer | replace: ph_email, site.app.support_email | replace: ph_yearly, price_yearly | replace: ph_monthly, price_monthly | replace: ph_days, site.trial_days }}{{ body_html | replace: ph_app, site.app.name | replace: ph_dev, site.app.developer | replace: ph_email, email_link | replace: ph_yearly, yearly_span | replace: ph_monthly, monthly_span | replace: ph_days, site.trial_days }}

@@ -1,14 +1,14 @@
 ---
-layout: base
-title: Lost at sea · Divelore
-description: This page drifted off.
-permalink: /404.html
+layout: page
+lang: en
+key: "404"
+path_suffix: 404.html
 noindex: true
+permalink: /404.html
 ---
-<main id="main" class="hero">
-  <div class="hero__inner">
-    <h1 class="wordmark wordmark--sm">Lost at sea</h1>
-    <p class="tagline">This page has drifted off with the current.</p>
-    <p><a class="btn" href="/">Back to the surface</a></p>
-  </div>
-</main>
+{%- include i18n.html -%}
+<div class="notfound">
+  {% include cutout.html key="longfin-batfish" class="notfound__fish bob" %}
+  <p class="doc__lede">{{ t.notfound.body }}</p>
+  <p><a class="btn btn--sun" href="{{ base }}/">{% include icon.html name="back" size=18 stroke=2.6 %}{{ t.notfound.back }}</a></p>
+</div>

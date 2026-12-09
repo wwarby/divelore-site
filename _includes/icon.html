@@ -1,0 +1,60 @@
+{%- comment -%} Stroke icons from the app (Shotline handoff, 24 grid). {% include icon.html name="map" size=22 %} {%- endcomment -%}
+{%- assign s = include.size | default: 22 -%}{%- assign w = include.stroke | default: 2 -%}
+<svg class="icon {{ include.class }}" width="{{ s }}" height="{{ s }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{{ w }}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- case include.name -%}
+{%- when 'dives' -%}<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h4"/>
+{%- when 'sealife' -%}<path d="M3 12c3.5-5 10-5.5 14 0-4 5.5-10.5 5-14 0z"/><path d="M17 12l4-3.5v7z"/><circle cx="8" cy="11" r=".9" fill="currentColor"/>
+{%- when 'map' -%}<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>
+{%- when 'kit' -%}<rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/>
+{%- when 'you' -%}<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>
+{%- when 'plus' -%}<path d="M12 5v14M5 12h14"/>
+{%- when 'search' -%}<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+{%- when 'back' -%}<path d="m15 5-7 7 7 7"/>
+{%- when 'chev' -%}<path d="m9 5 7 7-7 7"/>
+{%- when 'down' -%}<path d="m5 9 7 7 7-7"/>
+{%- when 'import' -%}<rect x="7" y="2" width="10" height="16" rx="3"/><path d="M12 22v-3M9 20l3 3 3-3"/><circle cx="12" cy="10" r="3"/>
+{%- when 'sparkle' -%}<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>
+{%- when 'play' -%}<path d="M7 4v16l13-8z" fill="currentColor"/>
+{%- when 'share' -%}<path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>
+{%- when 'edit' -%}<path d="M4 20h4L19 9l-4-4L4 16z"/>
+{%- when 'camera' -%}<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>
+{%- when 'thermo' -%}<path d="M10 14V5a2 2 0 1 1 4 0v9a4 4 0 1 1-4 0z"/>
+{%- when 'eye' -%}<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+{%- when 'clock' -%}<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+{%- when 'depth' -%}<path d="M12 3v18M6 15l6 6 6-6"/>
+{%- when 'wind' -%}<path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/>
+{%- when 'loop' -%}<path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/>
+{%- when 'mirror' -%}<path d="M12 3v18M8 7l-5 5 5 5M16 7l5 5-5 5"/>
+{%- when 'star' -%}<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>
+{%- when 'heart' -%}<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>
+{%- when 'x' -%}<path d="M6 6l12 12M18 6 6 18"/>
+{%- when 'check' -%}<path d="m5 12 5 5 9-10"/>
+{%- when 'globe' -%}<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>
+{%- when 'wave' -%}<path d="M2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/>
+{%- when 'hand' -%}<path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4a1.5 1.5 0 0 1 3 0v7M14 10.5V5.5a1.5 1.5 0 0 1 3 0V13M8 12.5a1.5 1.5 0 0 0-3 0V15a7 7 0 0 0 7 7h1a6 6 0 0 0 6-6v-5.5a1.5 1.5 0 0 0-3 0"/>
+{%- when 'list' -%}<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>
+{%- when 'mic' -%}<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>
+{%- when 'bt' -%}<path d="m7 7 10 10-5 4V3l5 4L7 17"/>
+{%- when 'watch' -%}<rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6V3h6v3M9 18v3h6v-3"/><path d="M12 9.5V12l1.5 1"/>
+{%- when 'sos' -%}<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.01"/>
+{%- when 'phone' -%}<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>
+{%- when 'pin' -%}<path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>
+{%- when 'sun' -%}<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+{%- when 'card' -%}<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>
+{%- when 'gear' -%}<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>
+{%- when 'bell' -%}<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>
+{%- when 'lock' -%}<rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+{%- when 'download' -%}<path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 20h16"/>
+{%- when 'photo' -%}<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/>
+{%- when 'tag' -%}<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/>
+{%- when 'sync' -%}<path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/>
+{%- when 'book' -%}<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/>
+{%- when 'pack' -%}<path d="M7 7a5 5 0 0 1 10 0"/><rect x="4" y="7" width="16" height="14" rx="4"/><path d="M9 13h6"/>
+{%- when 'compass' -%}<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>
+{%- when 'gauge' -%}<path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4-6"/>
+{%- when 'plane' -%}<path d="M10 21v-6L3 14v-2l7-3V4a2 2 0 0 1 4 0v5l7 3v2l-7-1v6l3 1v1H7v-1z"/>
+{%- when 'trophy' -%}<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4a3 3 0 0 0 4 4M16 6h4a3 3 0 0 1-4 4M12 13v4M8 21h8M9 17h6"/>
+{%- when 'speaker' -%}<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 8a5 5 0 0 1 0 8"/>
+{%- when 'flag' -%}<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>
+{%- when 'users' -%}<circle cx="9" cy="8" r="3.5"/><path d="M2 20c1-3.5 3.8-5.5 7-5.5s6 2 7 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.3 1.6 5 4"/>
+{%- endcase -%}</svg>

@@ -1,0 +1,15 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+<section class="zone zone--doc">
+  <div class="rays" aria-hidden="true"><i></i><i></i><i></i></div>
+  <article class="doc wrap wrap--narrow">
+    <header class="doc__head">
+      <h1 class="title">{{ page_title }}</h1>
+    </header>
+    <div class="doc__body card">
+{{ content }}
+    </div>
+  </article>
+</section>

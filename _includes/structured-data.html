@@ -1,0 +1,48 @@
+{%- assign enabled_langs = site.data.languages | where: "enabled", true | map: "hreflang" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "{{ site.url }}/#app",
+      "name": "{app}",
+      "alternateName": "Divelore: Dive Log & Sea Life",
+      "description": {{ t.meta.description | jsonify }},
+      "applicationCategory": "SportsApplication",
+      "applicationSubCategory": "Scuba dive log",
+      "operatingSystem": "iOS, iPadOS, watchOS, Android",
+      "url": "{{ site.url }}{{ base }}/",
+      "image": "{{ site.url }}/assets/img/og.jpg",
+      "screenshot": "{{ site.url }}/assets/img/og.jpg",
+      "inLanguage": {{ enabled_langs | jsonify }},
+      "author": { "@type": "Person", "name": "{{ site.app.developer }}", "url": "{{ site.app.developer_url }}" },
+      {%- if site.store.live %}
+      "downloadUrl": "{{ site.store.url }}",
+      "installUrl": "{{ site.store.url }}",
+      {%- endif %}
+      "offers": [
+        { "@type": "Offer", "name": "{app}", "price": "0", "priceCurrency": "{{ site.prices.table[site.prices.default].currency }}" },
+        { "@type": "Offer", "name": "{app} Plus, yearly", "price": "{{ site.prices.table[site.prices.default].yearly }}", "priceCurrency": "{{ site.prices.table[site.prices.default].currency }}" },
+        { "@type": "Offer", "name": "{app} Plus, monthly", "price": "{{ site.prices.table[site.prices.default].monthly }}", "priceCurrency": "{{ site.prices.table[site.prices.default].currency }}" }
+      ],
+      "featureList": {{ t.pricing.free_items | concat: t.pricing.plus_items | jsonify }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#site",
+      "url": "{{ site.url }}/",
+      "name": "{app}",
+      "inLanguage": {{ lang.hreflang | jsonify }}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for item in t.faq.items %}
+        { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+  ]
+}
+</script>
