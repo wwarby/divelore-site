@@ -18,4 +18,13 @@ production; pull requests get preview deployments. Hosting, domains and DNS are 
 - `divelore.app` stays the marketing site. A future web app goes on `app.divelore.app` as its own
   Vercel project.
 - Self-hosted fonts and assets only. The one external script is Sentry's loader from its EU CDN.
+- **Words live in `_data/i18n/`.** Never put visible text in a layout. A change to `en.yml` goes into
+  every other enabled language in the same PR; `python3 scripts/check-i18n.py` must pass.
+- **Shotline design.** Follow the app's handoff tokens (ink #06213F, sun #FFD23F, white cards on
+  water, the rope). Text sits straight on the water only in the light zones (ink) or from #1677C6
+  down (white); mid-blue zones put text on white cards. Every text pair passes WCAG AA (check with
+  axe), and everything that moves stops under Reduce Motion.
+- **Honest marketing.** Only claim what the app does now; check the app repo when in doubt. No fake
+  urgency, fake reviews or "most popular" badges. Use Apple's and Google's badges only once the app is
+  live (`store.live`); never the Apple logo on its own.
 - Feature branches and PRs, conventional commits.

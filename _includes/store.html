@@ -1,0 +1,20 @@
+{%- comment -%}
+  Where to get the app. Before launch (store.live: false) two "coming soon" pills; after,
+  Apple's and Google's localised badges (English where there's none for this language).
+{%- endcomment -%}
+{%- if site.store.live -%}
+{%- assign badge = '/assets/img/badges/app-store-en.svg' -%}
+{%- assign localised = '/assets/img/badges/app-store-' | append: page.lang | append: '.svg' -%}
+{%- assign gbadge = '/assets/img/badges/google-play-en.png' -%}
+{%- assign gloc = '/assets/img/badges/google-play-' | append: page.lang | append: '.png' -%}
+{%- for f in site.static_files -%}{%- if f.path == localised -%}{%- assign badge = localised -%}{%- endif -%}{%- if f.path == gloc -%}{%- assign gbadge = gloc -%}{%- endif -%}{%- endfor -%}
+<div class="store {{ include.class }}">
+  <a class="store__badge" href="{{ site.store.url }}" rel="noopener"><img src="{{ badge }}" alt="{{ t.store.badge_alt }}" height="54"></a>
+  <a class="store__badge store__badge--play" href="{{ site.store.play_url }}" rel="noopener"><img src="{{ gbadge }}" alt="{{ t.store.play_badge_alt }}" height="54"></a>
+</div>
+{%- else -%}
+<ul class="store store--soon {{ include.class }}">
+  <li class="soon"><span class="soon__dot" aria-hidden="true"></span>{{ t.store.soon_ios }}</li>
+  <li class="soon"><span class="soon__dot" aria-hidden="true"></span>{{ t.store.soon_play }}</li>
+</ul>
+{%- endif -%}

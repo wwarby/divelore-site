@@ -1,0 +1,13 @@
+---
+layout: null
+permalink: /.well-known/apple-app-site-association
+---
+{%- comment -%}
+  Passkeys: lets the iPhone app use divelore.app passkeys (the API's PASSKEY_RP_ID). The app
+  needs the associated domain webcredentials:divelore.app. vercel.json serves this as JSON.
+{%- endcomment -%}
+{
+  "webcredentials": {
+    "apps": ["{{ site.app.team_id }}.{{ site.app.bundle_id }}"]
+  }
+}

@@ -4,16 +4,52 @@
 
 url: https://divelore.app
 
+# The product name, price and support address appear in every language through the
+# {app}, {yearly}, {monthly} and {email} placeholders, so changing one is a one-line change here.
 app:
   name: Divelore
-  tagline: The dive log built around the sea life you meet.
   developer: William Warby
+  developer_url: https://wwarby.com
+  bundle_id: com.wwarby.divelore
+  team_id: 57KPKGV2SY
   launched: 2026
+  support_email: support@divelore.app
+
+# Store details. While live is false the page says "coming soon" instead of showing the
+# store badges. Set live: true (and app_id, which turns on Safari's Smart App Banner) on launch day.
+store:
+  live: false
+  app_id:                          # 6844255225 once the app is on the App Store
+  url: https://apps.apple.com/app/id6844255225
+  play_url: https://play.google.com/store/apps/details?id=com.wwarby.divelore
+
+# Divelore Plus prices by store country. The page shows the visitor's own (site.js guesses
+# the country from the browser), or default when it has no row for it.
+prices:
+  default: US
+  table:
+    GB: { currency: GBP, yearly: 24.99, monthly: 3.99 }
+    US: { currency: USD, yearly: 29.99, monthly: 3.99 }
+trial_days: 14
+
+# The Divelore API (the app repo's server/). The support form posts to /v1/support,
+# which emails app.support_email with the sender as Reply-To.
+api: https://divelore-api.wwarby.workers.dev
+
+# Dates shown on the privacy policy and terms (change them when the text changes).
+privacy_updated: 2026-12-09
+terms_updated: 2026-12-09
 
 # Error reporting: Sentry project divelore-site (william-warby, EU). The loader key is the
 # project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
 sentry:
   loader_key: 93dfaa165e83f5b4a0eb85b40f743092
+
+# Languages live in _data/languages.yml and their text in _data/i18n/<code>.yml.
+default_lang: en
+
+include:
+  - .well-known
 
 exclude:
   - README.md
@@ -23,3 +59,16 @@ exclude:
   - scripts
   - vendor
   - vercel.json
+  - node_modules
+  - package.json
+  - package-lock.json
+
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }
+
+# Android app links and passkeys: SHA-256 fingerprints of the Play app signing key (and the
+# upload key for testing), from Play Console > Setup > App signing. Empty: no assetlinks.json.
+android:
+  package: com.wwarby.divelore
+  sha256: []

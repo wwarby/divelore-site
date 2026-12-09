@@ -1,0 +1,38 @@
+{%- comment -%}
+  The "What did you see?" sheet, played by site.js: tapping a description types it into the
+  field and shows that example's matches. The results list is live, so screen readers hear it.
+{%- endcomment -%}
+<div class="phone phone--sheet {{ include.class }}" data-describe>
+  <div class="screen screen--find">
+    <div class="screen__status" aria-hidden="true"><span>09:41</span><span class="screen__sys"><i></i><i></i><i></i></span></div>
+    <div class="sf-sheet">
+      <div class="sf-grab" aria-hidden="true"></div>
+      <div class="sf-head" aria-hidden="true">
+        <div><div class="sf-eyebrow">{{ t.describe.screen_eyebrow }}</div><div class="sf-title">{{ t.describe.screen_title }}</div></div>
+        <span class="sh-btn">{% include icon.html name="x" size=18 stroke=2.6 %}</span>
+      </div>
+      <div class="sf-field" aria-hidden="true">
+        <span class="sf-spark">{% include icon.html name="sparkle" size=22 stroke=2.2 %}</span>
+        <span class="sf-text"><span data-describe-text></span><span class="sf-caret"></span><span class="sf-ph" data-describe-ph>{{ t.describe.placeholder }}</span></span>
+        <span class="sf-mic">{% include icon.html name="mic" size=18 stroke=2.2 %}</span>
+      </div>
+      <p class="sf-thinking" data-describe-thinking aria-hidden="true">{% include icon.html name="sparkle" size=14 stroke=2.4 %}{{ t.describe.thinking }}</p>
+      <ol class="sf-results" data-describe-results aria-live="polite"></ol>
+    </div>
+  </div>
+  {%- comment -%} One template row per species, cloned by site.js. {%- endcomment %}
+  <div hidden>
+    {%- for row in site.data.species %}{%- assign k = row[0] %}
+    <template data-species="{{ row[0] }}">
+      <li class="sf-row">
+        <span class="sf-tile">{% include cutout.html key=k %}</span>
+        <span class="sf-name"><b>{{ t.species[k] }}</b><i>{{ row[1].sci }}</i></span>
+        <span class="sf-badge"></span>
+        <span class="sf-add" aria-hidden="true">{% include icon.html name="plus" size=14 stroke=3 %}{{ t.describe.add }}</span>
+      </li>
+    </template>
+    {%- endfor %}
+    <template data-label="best">{{ t.describe.best }}</template>
+    <template data-label="also">{{ t.describe.also }}</template>
+  </div>
+</div>

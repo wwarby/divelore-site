@@ -1,0 +1,12 @@
+{%- include i18n.html -%}
+<p class="doc__lede">{{ t.credits.intro }}</p>
+<ul class="credits">
+  {%- for row in site.data.species %}{%- assign sp = row[1] %}{%- assign k = row[0] %}
+  <li>
+    <span class="credits__tile">{% include cutout.html key=k %}</span>
+    <span><b>{{ t.species[k] }}</b> <i>{{ sp.sci }}</i><br>
+    <a href="{{ sp.page }}" rel="noopener">{{ t.credits.photo_by | replace: ph_author, sp.author }}</a>, {% if sp.licence_url != '' %}<a href="{{ sp.licence_url }}" rel="license noopener">{{ sp.licence }}</a>{% else %}{{ sp.licence }}{% endif %}</span>
+  </li>
+  {%- endfor %}
+</ul>
+<p class="fine">{{ t.credits.other }}</p>

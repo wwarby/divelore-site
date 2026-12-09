@@ -1,0 +1,8 @@
+{%- include i18n.html -%}
+{%- assign when = site.terms_updated | date: "%Y-%m-%d" -%}
+<p class="doc__lede">{{ t.terms.lede }}</p>
+<p class="doc__updated">{{ t.terms.updated | replace: ph_date, '<time datetime="DATE" data-local-date>DATE</time>' | replace: 'DATE', when }}</p>
+{%- for s in t.terms.sections %}
+<h2>{{ s.h }}</h2>
+<p>{{ s.p }}</p>
+{%- endfor %}

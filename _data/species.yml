@@ -1,0 +1,303 @@
+# Species cut-outs on the site, written by scripts/species.py. Photos from Wikimedia Commons,
+# cut out by the app's imagery pipeline; credits are listed on /credits/.
+
+green-turtle:
+  aphia: 137206
+  name: "Green Sea Turtle"
+  sci: "Chelonia mydas"
+  w: 560
+  h: 356
+  author: "Charles J. Sharp"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+moorish-idol:
+  aphia: 220083
+  name: "Moorish Idol"
+  sci: "Zanclus cornutus"
+  w: 560
+  h: 319
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:%C3%8Ddolo_moro_(Zanclus_cornutus),_Los_Cabos,_Baja_California,_M%C3%A9xico,_2024-12-17,_DD_54.jpg"
+regal-angelfish:
+  aphia: 211773
+  name: "Regal Angelfish"
+  sci: "Pygoplites diacanthus"
+  w: 560
+  h: 328
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Pez_%C3%A1ngel_real_(Pygoplites_diacanthus),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-26,_DD_155.jpg"
+raccoon-butterflyfish:
+  aphia: 218733
+  name: "Raccoon Butterflyfish"
+  sci: "Chaetodon lunula"
+  w: 560
+  h: 317
+  author: "Rickard Zerpe"
+  licence: "CC BY 2.0"
+  licence_url: "https://creativecommons.org/licenses/by/2.0"
+  page: "https://commons.wikimedia.org/wiki/File:Raccoon_butterflyfish_(Chaetodon_lunula)_(28655664667).jpg"
+yellow-boxfish:
+  aphia: 403462
+  name: "Yellow Boxfish"
+  sci: "Ostracion cubicum"
+  w: 560
+  h: 518
+  author: "portioid"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Ostracion_cubicum_339539607.jpg"
+clark-anemonefish:
+  aphia: 212783
+  name: "Clark's Anemonefish"
+  sci: "Amphiprion clarkii"
+  w: 560
+  h: 254
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Pez_payaso_de_cola_amarilla_(Amphiprion_clarkii)_en_una_an%C3%A9mona_burbuja_(Entacmaea_quadricolor),_islas_Ad_Dimaniyat,_Om%C3%A1n,_2024-08-15,_DD_27.jpg"
+ocellaris-clownfish:
+  aphia: 278400
+  name: "Ocellaris Anemonefish"
+  sci: "Amphiprion ocellaris"
+  w: 560
+  h: 340
+  author: "Nick Hobgood"
+  licence: "CC BY-SA 3.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg"
+black-margined-nudibranch:
+  aphia: 558499
+  name: "Black-margined Nudibranch"
+  sci: "Doriprismatica atromarginata"
+  w: 388
+  h: 560
+  author: "Chika Watanabe from Los Altos, USA"
+  licence: "CC BY 2.0"
+  licence_url: "https://creativecommons.org/licenses/by/2.0"
+  page: "https://commons.wikimedia.org/wiki/File:Glossodoris_atromarginata.jpg"
+varicose-wart-slug:
+  aphia: 212835
+  name: "Varicose Wart Slug"
+  sci: "Phyllidia varicosa"
+  w: 560
+  h: 319
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Phyllidia_varicosa),_Ambalihabe,_Madagascar,_2025-09-16,_DD_46.jpg"
+anna-chromodoris:
+  aphia: 558229
+  name: "Anna's Chromodoris"
+  sci: "Chromodoris annae"
+  w: 560
+  h: 178
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Chromodoris_annae),_Anilao,_Filipinas,_2023-08-21,_DD_25.jpg"
+day-octopus:
+  aphia: 210788
+  name: "Day Octopus"
+  sci: "Octopus cyanea"
+  w: 560
+  h: 514
+  author: "Ahmed Abdul Rahman"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_Maldives.JPG"
+emperor-angelfish:
+  aphia: 220001
+  name: "Emperor Angelfish"
+  sci: "Pomacanthus imperator"
+  w: 560
+  h: 310
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Pez_%C3%A1ngel_emperador_(Pomacanthus_imperator),_mar_Rojo,_Egipto,_2023-04-17,_DD_104.jpg"
+spotted-eagle-ray:
+  aphia: 217426
+  name: "Spotted Eagle Ray"
+  sci: "Aetobatus narinari"
+  w: 560
+  h: 499
+  author: "john norton"
+  licence: "CC BY 2.0"
+  licence_url: "https://creativecommons.org/licenses/by/2.0"
+  page: "https://commons.wikimedia.org/wiki/File:Spotted_Eagle_Ray_(Aetobatus_narinari)2.jpg"
+whale-shark:
+  aphia: 105847
+  name: "Whale Shark"
+  sci: "Rhincodon typus"
+  w: 560
+  h: 293
+  author: "Daniel Benák"
+  licence: "CC BY"
+  licence_url: "https://creativecommons.org/licenses/by/4.0/"
+  page: "https://www.inaturalist.org/photos/229381770"
+blacktip-reef-shark:
+  aphia: 105795
+  name: "Blacktip Reef Shark"
+  sci: "Carcharhinus melanopterus"
+  w: 560
+  h: 339
+  author: "Charles J. Sharp"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Blacktip_reef_shark_(Carcharhinus_melanopterus)_Moorea_5.jpg"
+guineafowl-puffer:
+  aphia: 219926
+  name: "Guineafowl Puffer"
+  sci: "Arothron meleagris"
+  w: 560
+  h: 249
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Botete_negro_(Arothron_meleagris),_Cabo_Pulmo,_Baja_California,_M%C3%A9xico,_2024-12-19,_DD_54.jpg"
+lyretail-anthias:
+  aphia: 218278
+  name: "Lyretail Anthias"
+  sci: "Pseudanthias squamipinnis"
+  w: 560
+  h: 370
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Anthias_cola_de_lira_(Pseudanthias_squamipinnis),_Mah%C3%A9,_Seychelles,_2025-09-08,_DD_88.jpg"
+coral-grouper:
+  aphia: 218184
+  name: "Coral Grouper"
+  sci: "Cephalopholis miniata"
+  w: 560
+  h: 340
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Cierva_coral_(Cephalopholis_miniata),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_62.jpg"
+flamingo-tongue:
+  aphia: 432297
+  name: "Flamingo Tongue Snail"
+  sci: "Cyphoma gibbosum"
+  w: 560
+  h: 328
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Caracol_lengua_de_flamenco_(Cyphoma_gibbosum),_San_Pedro,_Belice,_2025-12-17,_DD_77.jpg"
+longfin-batfish:
+  aphia: 218710
+  name: "Longfin Batfish"
+  sci: "Platax teira"
+  w: 480
+  h: 407
+  author: "Rjcastillo"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Platax_Teira_20241123.jpg"
+queen-angelfish:
+  aphia: 276012
+  name: "Queen Angelfish"
+  sci: "Holacanthus ciliaris"
+  w: 560
+  h: 361
+  author: "desertnaturalist"
+  licence: "CC BY"
+  licence_url: "https://creativecommons.org/licenses/by/4.0/"
+  page: "https://www.inaturalist.org/photos/100570488"
+orangestripe-triggerfish:
+  aphia: 219874
+  name: "Orangestripe Triggerfish"
+  sci: "Balistapus undulatus"
+  w: 560
+  h: 279
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Pez_ballesta_ondulado_(Balistapus_undulatus),_mar_Rojo,_Egipto,_2023-04-15,_DD_45.jpg"
+four-eyed-butterflyfish:
+  aphia: 159661
+  name: "Four-eyed Butterflyfish"
+  sci: "Chaetodon capistratus"
+  w: 560
+  h: 375
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Pez_mariposa_(Chaetodon_capistratus),_San_Pedro,_Belice,_2025-12-18,_DD_74.jpg"
+reef-manta:
+  aphia: 1042871
+  name: "Reef Manta Ray"
+  sci: "Mobula alfredi"
+  w: 560
+  h: 377
+  author: "R Vasconcellos"
+  licence: "CC BY"
+  licence_url: "https://creativecommons.org/licenses/by/4.0/"
+  page: "https://www.inaturalist.org/photos/464494946"
+threadfin-butterflyfish:
+  aphia: 218730
+  name: "Threadfin Butterflyfish"
+  sci: "Chaetodon auriga"
+  w: 560
+  h: 258
+  author: "Diego Delso"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Pez_mariposa_auriga_(Chaetodon_auriga),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-30,_DD_03.jpg"
+french-angelfish:
+  aphia: 276025
+  name: "French Angelfish"
+  sci: "Pomacanthus paru"
+  w: 560
+  h: 426
+  author: "Paul Harrison"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:French_angelfish_Pomacanthus_paru_1382.jpg"
+lionfish:
+  aphia: 159559
+  name: "Common Lionfish"
+  sci: "Pterois volitans"
+  w: 560
+  h: 514
+  author: "Michael Gäbler"
+  licence: "CC BY 3.0"
+  licence_url: "https://creativecommons.org/licenses/by/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:Common_lion_fish_Pterois_volitans.jpg"
+starry-puffer:
+  aphia: 219928
+  name: "Starry Puffer"
+  sci: "Arothron stellatus"
+  w: 560
+  h: 400
+  author: "Rickard Zerpe"
+  licence: "CC BY 2.0"
+  licence_url: "https://creativecommons.org/licenses/by/2.0"
+  page: "https://commons.wikimedia.org/wiki/File:Starry_puffer_juvenile_(Arothron_stellatus)_(40575539345).jpg"
+giant-moray:
+  aphia: 217502
+  name: "Giant Moray"
+  sci: "Gymnothorax javanicus"
+  w: 560
+  h: 144
+  author: "Kora27"
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0"
+  page: "https://commons.wikimedia.org/wiki/File:Gigantische_Mur%C3%A4ne_(Gymnothorax_javanicus)._Giant_Moray._%D0%93%D0%B8%D0%B3%D0%B0%D0%BD%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D1%83%D1%80%D0%B5%D0%BD%D0%B0_DSCF4495WI.jpg"
+giant-clam:
+  aphia: 207675
+  name: "Small Giant Clam"
+  sci: "Tridacna maxima"
+  w: 560
+  h: 317
+  author: "RevolverOcelot"
+  licence: "CC BY-SA 3.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/3.0"
+  page: "https://commons.wikimedia.org/wiki/File:MaximaClam.jpg"

@@ -1,0 +1,3 @@
+{%- comment -%} A species cut-out: {% include cutout.html key="green-turtle" class="bob" alt=true eager=true %}. Decorative (alt="") unless alt=true. {%- endcomment -%}
+{%- assign sp = site.data.species[include.key] -%}
+<img class="cutout {{ include.class }}" src="/assets/img/species/{{ include.key }}.webp" width="{{ sp.w }}" height="{{ sp.h }}" alt="{% if include.alt %}{{ t.species[include.key] }}{% endif %}"{% unless include.eager %} loading="lazy"{% endunless %} decoding="async"{% if include.style %} style="{{ include.style }}"{% endif %}>

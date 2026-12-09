@@ -1,0 +1,49 @@
+{%- comment -%} The app's Dives home (the surface of the Dives tab), drawn in HTML so it translates. Decorative: the page text says the same. {%- endcomment -%}
+<div class="phone {{ include.class }}" aria-hidden="true">
+  <div class="screen screen--home">
+    <div class="screen__status"><span>09:41</span><span class="screen__sys"><i></i><i></i><i></i></span></div>
+    <div class="sh-head">
+      <span class="sh-brand"><img src="/assets/img/icon.svg" alt="" width="30" height="30">{app}</span>
+      <span class="sh-btn">{% include icon.html name="photo" size=20 %}</span>
+      <span class="sh-btn sh-btn--navy">{% include icon.html name="you" size=20 %}</span>
+    </div>
+    <div class="sh-hello">{{ t.phone.greeting }}</div>
+    <div class="sh-stats">{{ t.phone.stats }}</div>
+    <div class="sh-tiles">
+      <span class="sh-tile sh-tile--sun">{% include icon.html name="plus" size=22 stroke=2.6 %}<b>{{ t.phone.log }}</b></span>
+      <span class="sh-tile">{% include icon.html name="bt" size=22 %}<b>{{ t.phone.computer }}</b></span>
+    </div>
+    <span class="sh-down">{% include icon.html name="down" size=16 stroke=2.6 %}{{ t.phone.down }}</span>
+    <div class="sh-line">
+      <div class="rope"></div>
+      <div class="sh-month"><i></i><div><b>{{ t.phone.month1 }}</b><span>{{ t.phone.month1_line }}</span></div></div>
+      <div class="sh-dive">
+        <i></i>
+        <div class="sh-eyebrow">{{ t.phone.dive1_eyebrow }}</div>
+        <div class="sh-site">{{ t.phone.dive1_site }}</div>
+        <div class="sh-nums">24.6 m&ensp;52 min&ensp;26°C</div>
+        <div class="sh-life">
+          {% include cutout.html key="whale-shark" eager=true %}{% include cutout.html key="lyretail-anthias" eager=true %}{% include cutout.html key="green-turtle" eager=true %}{% include cutout.html key="moorish-idol" eager=true %}
+          <span class="sh-more">{{ t.phone.more_species | replace: ph_n, '3' }}</span>
+        </div>
+        <svg class="sh-profile" viewBox="0 0 300 40" preserveAspectRatio="none"><path d="M0 4 C12 4 16 30 30 33 S90 36 130 34 S200 26 240 22 S280 18 290 8 L300 4 V40 H0Z" fill="#DDF5FA"/><path d="M0 4 C12 4 16 30 30 33 S90 36 130 34 S200 26 240 22 S280 18 290 8 L300 4" fill="none" stroke="#33AEE0" stroke-width="2"/></svg>
+      </div>
+      <div class="sh-dive">
+        <i></i>
+        <div class="sh-eyebrow">{{ t.phone.dive2_eyebrow }}</div>
+        <div class="sh-site">{{ t.phone.dive2_site }}</div>
+        <div class="sh-nums">31.2 m&ensp;44 min&ensp;25°C</div>
+        <div class="sh-life">
+          {% include cutout.html key="anna-chromodoris" eager=true %}{% include cutout.html key="blacktip-reef-shark" eager=true %}{% include cutout.html key="emperor-angelfish" eager=true %}
+        </div>
+      </div>
+    </div>
+    <div class="dock">
+      <span class="dock__item is-on">{% include icon.html name="dives" size=22 stroke=2.2 %}<b>{{ t.phone.dives }}</b></span>
+      <span class="dock__item">{% include icon.html name="sealife" size=22 %}<b>{{ t.phone.sealife }}</b></span>
+      <span class="dock__plus">{% include icon.html name="plus" size=26 stroke=2.6 %}</span>
+      <span class="dock__item">{% include icon.html name="map" size=22 %}<b>{{ t.phone.map }}</b></span>
+      <span class="dock__item">{% include icon.html name="kit" size=22 %}<b>{{ t.phone.kit }}</b></span>
+    </div>
+  </div>
+</div>

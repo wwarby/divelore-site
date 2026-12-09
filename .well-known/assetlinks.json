@@ -1,0 +1,16 @@
+---
+layout: null
+permalink: /.well-known/assetlinks.json
+---
+{%- comment -%}
+  Passkeys on Android: lets the Android app use divelore.app passkeys. Add the SHA-256
+  fingerprints of the Play app signing key to _config.yml (android.sha256).
+{%- endcomment -%}
+[{%- if site.android.sha256.size > 0 -%}{
+  "relation": ["delegate_permission/common.get_login_creds", "delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "{{ site.android.package }}",
+    "sha256_cert_fingerprints": {{ site.android.sha256 | jsonify }}
+  }
+}{%- endif -%}]

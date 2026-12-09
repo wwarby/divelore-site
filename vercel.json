@@ -2,5 +2,24 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "jekyll",
   "cleanUrls": true,
-  "buildCommand": "JEKYLL_ENV=$([ \"$VERCEL_ENV\" = production ] && echo production || echo development) bundle exec jekyll build"
+  "buildCommand": "JEKYLL_ENV=$([ \"$VERCEL_ENV\" = production ] && echo production || echo development) bundle exec jekyll build",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    },
+    {
+      "source": "/assets/(img|fonts)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/.well-known/(apple-app-site-association|assetlinks.json)",
+      "headers": [{ "key": "Content-Type", "value": "application/json" }]
+    }
+  ]
 }
