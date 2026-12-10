@@ -21,6 +21,7 @@
 {%- assign ph_app = '{app}' -%}{%- assign ph_dev = '{developer}' -%}{%- assign ph_email = '{email}' -%}
 {%- assign ph_year = '{year}' -%}{%- assign ph_yearly = '{yearly}' -%}{%- assign ph_monthly = '{monthly}' -%}
 {%- assign ph_days = '{days}' -%}{%- assign ph_date = '{date}' -%}{%- assign ph_n = '{n}' -%}{%- assign ph_author = '{author}' -%}
+{%- assign ph_osm = '{osm}' -%}{%- assign ph_odbl = '{odbl}' -%}{%- assign ph_file = '{file}' -%}
 {%- comment -%} The default prices, formatted for pages without JavaScript and for the head. {%- endcomment -%}
 {%- assign price_row = site.prices.table[site.prices.default] -%}
 {%- case price_row.currency -%}{%- when 'GBP' -%}{%- assign cur = '£' -%}{%- when 'EUR' -%}{%- assign cur = '€' -%}{%- else -%}{%- assign cur = '$' -%}{%- endcase -%}

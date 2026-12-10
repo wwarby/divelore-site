@@ -258,6 +258,8 @@ credits:
   intro: "The sea life on this site was cut out of photos from Wikimedia Commons, by the people below. Each cut-out is shared under the same licence as its photo."
   photo_by: "Photo by {author}"
   other: "Type: Plus Jakarta Sans by Tokotype, SIL Open Font License. World map: Natural Earth, public domain."
+  sites: "Named dive sites in the app: {osm}, available under the {odbl}. The extract {app} uses is free to download: {file}."
+  osm: "© OpenStreetMap contributors"
 
 support:
   title: "Support"
@@ -302,6 +304,8 @@ privacy:
       p: "If you allow it, {app} reads the underwater depth and water temperature your Apple Watch saved, to bring those dives into your logbook. It never writes to Health and never sends Health data to us. Dive computers are read over Bluetooth, directly by the app."
     - h: "Sea life sightings"
       p: "To show which species other divers have seen nearby, {app} can share your sightings anonymously: only the species, the month and a rough area about 150 km across. No name, account, notes, photos, exact location, date or device identifier is sent. You can turn sharing off in the app."
+    - h: "Dive sites on the map"
+      p: "{app} can add the named dive sites you log to its map, so other divers can find them. When you save a dive at a named site the map doesn't have yet, the app sends the site's name, its position to about 100 m, and a random code made on your device. The code only tells two divers apart: it isn't linked to your account, your dives or you, and we keep only a one-way code made from it. A site appears for everyone once two divers have logged it. No date, dive details or account is sent. You can turn this off in the app."
     - h: "Describing a species"
       p: "With {app} Plus you can describe something you saw and get suggestions. Your description and a list of candidate species are sent to our server, which asks Anthropic's Claude to pick the best matches. Descriptions are not stored, and Anthropic does not use them to train its models."
     - h: "Forecasts"
@@ -336,7 +340,7 @@ terms:
     - h: "{app} Plus"
       p: "Plus is a subscription, yearly or monthly, that renews automatically until you cancel it in your App Store or Google Play settings. A free trial turns into a paid subscription at its end unless you cancel before then. Prices are shown in the store before you pay. Refunds are handled by Apple or Google under their rules."
     - h: "Your content"
-      p: "Your dives, notes and photos remain yours. You give us only the permission needed to store and sync them for you when you sign in. Shared sightings are anonymous and may be shown to other divers as counts by area and month."
+      p: "Your dives, notes and photos remain yours. You give us only the permission needed to store and sync them for you when you sign in. Shared sightings are anonymous and may be shown to other divers as counts by area and month. Dive site names you share may be shown to other divers on the map once two divers have logged a site."
     - h: "Species information"
       p: "Species names, photos and suggestions, including those from Claude, may be wrong. Photos are credited to their authors and used under their licences."
     - h: "Fair use"
