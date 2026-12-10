@@ -10,3 +10,7 @@
   {%- endfor %}
 </ul>
 <p class="fine">{{ t.credits.other }}</p>
+{%- capture osm_link %}<a href="https://www.openstreetmap.org/copyright" rel="noopener">{{ t.credits.osm }}</a>{% endcapture -%}
+{%- capture odbl_link %}<a href="https://opendatacommons.org/licenses/odbl/" rel="license noopener">Open Database License</a>{% endcapture -%}
+{%- capture file_link %}<a href="/data/osm-dive-sites.json" download>osm-dive-sites.json</a>{% endcapture %}
+<p class="fine">{{ t.credits.sites | replace: ph_osm, osm_link | replace: ph_odbl, odbl_link | replace: ph_file, file_link | replace: ph_app, site.app.name }}</p>

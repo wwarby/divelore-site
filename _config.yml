@@ -37,8 +37,8 @@ trial_days: 14
 api: https://divelore-api.wwarby.workers.dev
 
 # Dates shown on the privacy policy and terms (change them when the text changes).
-privacy_updated: 2026-12-09
-terms_updated: 2026-12-09
+privacy_updated: 2026-12-10
+terms_updated: 2026-12-10
 
 # Error reporting: Sentry project divelore-site (william-warby, EU). The loader key is the
 # project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
