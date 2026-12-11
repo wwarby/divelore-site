@@ -1,9 +1,9 @@
 // Renders the share image and the icons from the app icon master (assets/img/icon.svg, the app
 // repo's design/icons/icon.svg "Through the mask"):
 //   assets/img/og.jpg (1200 × 630, from scripts/og.html), favicon.png (96), apple-touch-icon.png (180)
-// and copies favicon.svg. Needs Playwright and a build:  bundle exec jekyll build && node scripts/render-images.mjs
+// and writes favicon.svg (the same artwork with rounded corners). Needs Playwright and a build:  bundle exec jekyll build && node scripts/render-images.mjs
 import { chromium } from "playwright";
-import { copyFileSync, readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join } from "node:path";
 
@@ -28,7 +28,11 @@ for (const [file, size, round] of [["favicon.png", 96, true], ["apple-touch-icon
   await page.setContent(`<style>html,body{margin:0;background:transparent}svg{width:${size}px;height:${size}px;display:block;${round ? `border-radius:${size * 0.225}px` : ""}}</style>${svg}`);
   await page.screenshot({ path: join(root, file), omitBackground: true });
 }
-copyFileSync(join(root, "assets/img/icon.svg"), join(root, "favicon.svg"));
+// The SVG favicon is the same artwork clipped to the app's rounded corners (rx 229 of 1024).
+writeFileSync(join(root, "favicon.svg"), svg
+  .replace("renders the PNGs. -->", "renders the PNGs.\n     This website favicon copy has rounded corners (rx 229, as an app icon); assets/img/icon.svg stays square and CSS rounds it. -->")
+  .replace("</defs>", '<clipPath id="round"><rect width="1024" height="1024" rx="229"/></clipPath></defs><g clip-path="url(#round)">')
+  .replace(/(<metadata>|<\/svg>)/, "</g>$1"));
 await browser.close();
 server.close();
 console.log("rendered og.jpg, favicon.png, apple-touch-icon.png, favicon.svg");
