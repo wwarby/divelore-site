@@ -18,9 +18,14 @@
       replaysOnErrorSampleRate: 0,
       allowUrls: [/^https:\/\/divelore\.app\//],
       integrations: function (all) { return all.filter(function (i) { return i.name !== 'BrowserSession'; }); },
-      ignoreErrors: [/ResizeObserver loop/, /Non-Error promise rejection/, /^AbortError/, /Load failed/, /NetworkError/, /Failed to fetch/, /^Script error\.?$/],
+      ignoreErrors: [/ResizeObserver loop/, /Non-Error promise rejection/, /^AbortError/, /Load failed/, /NetworkError/, /Failed to fetch/, /Script error\.?/],
       beforeSend: function (event, hint) {
         if (location.hostname !== 'divelore.app') return null;
+        // Only errors with a line of the site's own scripts: a cross-origin "Script error.",
+        // an extension or an injected script can't be fixed here, so it isn't sent.
+        var frames = [];
+        ((event.exception && event.exception.values) || []).forEach(function (v) { frames = frames.concat((v.stacktrace && v.stacktrace.frames) || []); });
+        if (!frames.some(function (f) { return f.lineno && /^https:\/\/divelore\.app\//.test(f.filename || f.abs_path || ''); })) return null;
         var e = hint && hint.originalException, msg = String((e && (e.message || e)) || event.message || '');
         if (seen[msg] || sent >= 3) return null;
         seen[msg] = true; sent++;
