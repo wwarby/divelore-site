@@ -22,6 +22,9 @@ store:
   app_id:                          # 6844255225 once the app is on the App Store
   url: https://apps.apple.com/app/id6844255225
   play_url: https://play.google.com/store/apps/details?id=com.wwarby.divelore
+  # Apple's campaign provider token (App Store Connect › App Analytics › Campaign Generator, the pt= value).
+  # Store links carry ct= without it until it's set.
+  provider_token:
 
 # Divelore Plus prices by store country. The page shows the visitor's own (site.js guesses
 # the country from the browser), or default when it has no row for it.
@@ -37,7 +40,7 @@ trial_days: 14
 api: https://divelore-api.wwarby.workers.dev
 
 # Dates shown on the privacy policy and terms (change them when the text changes).
-privacy_updated: 2026-12-10
+privacy_updated: 2026-12-19
 terms_updated: 2026-12-10
 
 # Error reporting: Sentry project divelore-site. The loader key is the

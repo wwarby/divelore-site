@@ -313,13 +313,14 @@ privacy:
     - h: "Forecasts"
       p: "When you look at sea and weather conditions, the dive site's position is sent to Apple Weather and to our server, which fetches sea forecasts from the E.U. Copernicus Marine Service. It isn't stored with anything that identifies you."
     - h: "Crash reports and usage"
-      p: "If the app crashes, an anonymous report goes to Sentry so the bug can be fixed. Anonymous usage counts, such as how many dives are logged, go to TelemetryDeck, which is built not to identify anyone. Neither includes your name, your dives or your location."
+      p: "If the app crashes, an anonymous report goes to Sentry so the bug can be fixed. The app also sends anonymous usage statistics to our own server, hosted by Cloudflare: which screens and features are used and how actions such as logging a dive or subscribing turn out, with your device type, app version, language and country, and a random code made by the app that isn't linked to your account. They never include your name, email, account, dives, notes, photos, places or anything you type. You can turn them off in the app under You › Privacy › Share anonymous usage statistics."
     - h: "Purchases"
       p: "{app} Plus is bought through the App Store or Google Play. Apple and Google handle payment; we never see your payment details."
     - h: "Abuse protection"
       p: "To stop abuse, our server counts requests from each internet address for a short time. Addresses are kept in memory or as a one-way code, and never stored with your data."
     - h: "This website"
-      p: "This site uses no cookies. It counts visits with Vercel Web Analytics and reports page errors to Sentry, both without personal data. Messages sent with the support form are emailed to us and kept only in our inbox."
+      p: "This site uses no cookies and stores nothing on your device. It counts visits with Vercel Web Analytics and with our own anonymous statistics (pages viewed, how long, and buttons used, such as the store badges), and reports page errors to Sentry, all without personal data. To tell visits apart within a day, our server uses your internet address only for a moment and never stores it. Messages sent with the support form are emailed to us and kept only in our inbox."
+      opt_out: true
     - h: "Children"
       p: "{app} doesn't knowingly collect personal data from children. An account needs only an email address, and you can delete it at any time."
     - h: "Your rights"
@@ -349,6 +350,12 @@ terms:
       p: "Please don't misuse {app}: no attempts to break, overload or scrape our servers, and no unlawful content. We may suspend accounts that do."
     - h: "Changes and contact"
       p: "We may update these terms; the date above shows when. {app} is made by {developer} in the United Kingdom, and English law applies. Questions: {email}."
+
+privacy_opt:
+  out: "Don't count my visits"
+  in: "Count them again"
+  counted: "Your visits are counted anonymously."
+  not_counted: "Your visits on this browser aren't counted."
 
 notfound:
   title: "Lost at depth"

@@ -55,6 +55,11 @@ layout: null
   <script>window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };</script>
   <script defer src="/_vercel/speed-insights/script.js"></script>
   {% include sentry.html %}
+  {%- if jekyll.environment == 'production' %}
+  <!-- Anonymous usage statistics (William's own Worker, wwarby/usage-analytics): no cookies, nothing stored, opt-out on the privacy page. -->
+  <script defer src="https://i.wwarby.com/s.js" data-site="divelore-site"></script>
+  {%- endif %}
+  {%- if page.key == '404' %}<meta name="analytics-page" content="not_found">{% endif %}
 </head>
 <body class="page-{{ page.key }}">
   <a class="skip" href="#main">{{ t.nav.skip }}</a>
