@@ -5,4 +5,7 @@
 {%- for s in t.privacy.sections %}
 <h2>{{ s.h }}</h2>
 <p>{{ s.p }}</p>
+{%- if s.opt_out %}
+<p class="doc__opt" data-opt data-counted="{{ t.privacy_opt.counted }}" data-not-counted="{{ t.privacy_opt.not_counted }}"><span data-opt-status></span> <a href="#" role="button" data-analytics-opt-out>{{ t.privacy_opt.out }}</a><a href="#" role="button" data-analytics-opt-in hidden>{{ t.privacy_opt.in }}</a></p>
+{%- endif %}
 {%- endfor %}

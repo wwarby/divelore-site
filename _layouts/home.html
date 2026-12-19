@@ -21,7 +21,7 @@ layout: base
       <p class="eyebrow">{{ t.hero.eyebrow }}</p>
       <h1 id="hero-title" class="display">{{ t.hero.title }}</h1>
       <p class="lede">{{ t.hero.lede }}</p>
-      <div id="get-top">{% include store.html %}</div>
+      <div id="get-top">{% include store.html placement="hero" %}</div>
       <p class="hero__note">{% include icon.html name="check" size=18 stroke=2.6 %}{{ t.hero.free }}<span class="hero__devices">{{ t.store.devices }}</span></p>
     </div>
     <div class="hero__art">
@@ -313,6 +313,6 @@ layout: base
     <img class="get__icon" src="/assets/img/icon.svg" alt="" width="112" height="112" loading="lazy">
     <h2 class="title title--light">{{ t.hero.title }}</h2>
     <p class="get__devices">{{ t.store.devices }}</p>
-    {% include store.html class="store--center" %}
+    {% include store.html class="store--center" placement="get" %}
   </div>
 </section>

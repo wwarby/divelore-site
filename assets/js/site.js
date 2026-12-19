@@ -149,8 +149,34 @@
       }).then(function (r) {
         if (!r.ok) throw new Error(String(r.status));
         form.reset(); say('sent', 'ok');
-      }).catch(function () { say('failed', 'error'); })
+        if (window.usage) window.usage.track('form_submit', { form: 'support', outcome: 'sent' });
+      }).catch(function () {
+        say('failed', 'error');
+        if (window.usage) window.usage.track('form_submit', { form: 'support', outcome: 'failed' });
+      })
         .then(function () { send.disabled = false; });
+    });
+  }
+
+  /* 7b. Privacy page: stop or restart counting this browser's visits (the usage script keeps the
+     choice; it stores a flag only when someone opts out). */
+  var opt = document.querySelector('[data-opt]');
+  if (opt) {
+    var optOut = opt.querySelector('[data-analytics-opt-out]'), optIn = opt.querySelector('[data-analytics-opt-in]');
+    var shown = function (out) {
+      opt.querySelector('[data-opt-status]').textContent = opt.getAttribute(out ? 'data-not-counted' : 'data-counted');
+      optOut.hidden = out; optIn.hidden = !out;
+    };
+    var isOut = function () { try { return localStorage.getItem('usage-analytics-opt-out') === '1'; } catch (e) { return false; } };
+    shown(isOut());
+    [optOut, optIn].forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        var out = link === optOut;
+        if (window.usage) { if (out) window.usage.optOut(); else window.usage.optIn(); }
+        else { try { if (out) localStorage.setItem('usage-analytics-opt-out', '1'); else localStorage.removeItem('usage-analytics-opt-out'); } catch (err) {} }
+        shown(out);
+      });
     });
   }
 
