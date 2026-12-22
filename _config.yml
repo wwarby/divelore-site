@@ -1,5 +1,5 @@
-# Divelore website, served by Vercel at divelore.app.
-# Vercel builds this with Jekyll on every push to main. Local preview:
+# Divelore website, served by GitHub Pages at divelore.app.
+# GitHub Pages builds this with Jekyll on every push to main. Local preview:
 #   bundle install && bundle exec jekyll serve
 
 url: https://divelore.app
@@ -40,7 +40,7 @@ trial_days: 14
 api: https://divelore-api.wwarby.workers.dev
 
 # Dates shown on the privacy policy and terms (change them when the text changes).
-privacy_updated: 2026-12-19
+privacy_updated: 2026-12-22
 terms_updated: 2026-12-10
 
 # Error reporting: Sentry project divelore-site. The loader key is the
@@ -61,7 +61,6 @@ exclude:
   - Gemfile.lock
   - scripts
   - vendor
-  - vercel.json
   - node_modules
   - package.json
   - package-lock.json

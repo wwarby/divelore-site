@@ -4,8 +4,7 @@ The website for Divelore, the dive log for iPhone, iPad, Apple Watch and Android
 [divelore.app](https://divelore.app). It's in the app's "Shotline" style: the home page is one dive,
 from the sunlit surface down to the seabed, with a depth gauge that follows your scroll.
 
-It's a plain Jekyll site that Vercel builds on every push to `main` (pull requests get preview
-deployments). The layout follows [sunnyputt-site](https://github.com/wwarby/sunnyputt-site) and
+It's a plain Jekyll site that GitHub Pages builds on every push to `main`. The layout follows [sunnyputt-site](https://github.com/wwarby/sunnyputt-site) and
 [rainbow-yatzy-site](https://github.com/wwarby/rainbow-yatzy-site).
 
 ```
@@ -45,25 +44,24 @@ Banner. Add the Play signing key fingerprint to `android.sha256` once Play Conso
 
 The form on `/support/` posts to the Divelore API (`POST /v1/support` in the app repo's `server/`),
 which emails `support@divelore.app` with the sender as Reply-To. Only `https://divelore.app` may post
-(CORS), so on preview deployments it fails over to the email link.
+(CORS), so on a local preview it fails over to the email link.
 
 ## Hosting
 
-Vercel project `divelore-site` (team william-warby-s-projects), linked to this repo. Vercel detects
-Jekyll from `vercel.json`, runs `bundle install` and `bundle exec jekyll build`, and serves `_site/`.
+GitHub Pages builds `main` with its own Jekyll (3.10, whatever the `Gemfile` says) and serves it at the
+domain in `CNAME`. There's nothing to deploy by hand and no preview deployments: check changes locally.
 
 | Domain | What it does |
 | --- | --- |
-| `divelore.app` | The site |
-| `www.divelore.app` | 308 redirect to `divelore.app` |
-| `divelore.wwarby.com` | 308 redirect to `divelore.app` (CNAME on Cloudflare to Vercel, DNS only) |
+| `divelore.app` | The site: CNAME (flattened) on Cloudflare to `wwarby.github.io`, DNS only so GitHub can renew the certificate |
+| `www.divelore.app` | The same CNAME; GitHub redirects it to `divelore.app` |
+| `divelore.wwarby.com` | 301 redirect to `divelore.app`, a Cloudflare redirect rule on the wwarby.com zone (proxied) |
 
-Web Analytics, Speed Insights and Sentry error reporting (project `divelore-site`) are on, all
-cookie-free, so there is no cookie banner. The deployment retention policy is 1 day for every type,
-and old deployments are deleted after each release, so only the live build is kept.
+Visits are counted by our own anonymous statistics and errors by Sentry (project `divelore-site`), both
+cookie-free, so there is no cookie banner.
 
-`divelore.app` is the marketing site. If Divelore gets a web app, it goes on its own subdomain
-(`app.divelore.app`) as a separate Vercel project, so the two deploy independently.
+`divelore.app` stays the marketing site. If Divelore gets a web app, it goes on its own subdomain
+(`app.divelore.app`) and deploys separately.
 
 ## Credits
 

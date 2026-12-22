@@ -319,7 +319,7 @@ privacy:
     - h: "Abuse protection"
       p: "To stop abuse, our server counts requests from each internet address for a short time. Addresses are kept in memory or as a one-way code, and never stored with your data."
     - h: "This website"
-      p: "This site uses no cookies and stores nothing on your device. It counts visits with Vercel Web Analytics and with our own anonymous statistics (pages viewed, how long, and buttons used, such as the store badges), and reports page errors to Sentry, all without personal data. To tell visits apart within a day, our server uses your internet address only for a moment and never stores it. Messages sent with the support form are emailed to us and kept only in our inbox."
+      p: "This site uses no cookies and stores nothing on your device. It counts visits with our own anonymous statistics (pages viewed, how long, and buttons used, such as the store badges), and reports page errors to Sentry, all without personal data. To tell visits apart within a day, our server uses your internet address only for a moment and never stores it. Messages sent with the support form are emailed to us and kept only in our inbox."
       opt_out: true
     - h: "Children"
       p: "{app} doesn't knowingly collect personal data from children. An account needs only an email address, and you can delete it at any time."

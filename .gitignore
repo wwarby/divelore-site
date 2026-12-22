@@ -5,5 +5,4 @@ Gemfile.lock
 vendor/
 .DS_Store
 .bundle/
-.vercel/
 node_modules/
