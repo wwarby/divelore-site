@@ -1,0 +1,17 @@
+# What the licences page lists. The descriptions are in _data/i18n/<code>.yml under licence.items.
+software:
+  - { id: libdivecomputer, name: libdivecomputer, licence: LGPL 2.1, url: "https://www.libdivecomputer.org" }
+  - { id: libdcswift, name: LibDCSwift, licence: LGPL 2.1, url: "https://github.com/deepsealabs/libdc-swift" }
+  - { id: sentry, name: Sentry SDK for Apple, licence: MIT, url: "https://github.com/getsentry/sentry-cocoa" }
+  - { id: font, name: Plus Jakarta Sans, licence: SIL Open Font Licence 1.1, url: "https://github.com/tokotype/PlusJakartaSans" }
+data:
+  - { id: osm, name: OpenStreetMap, licence: ODbL 1.0, url: "https://www.openstreetmap.org/copyright" }
+  - { id: worms, name: World Register of Marine Species, licence: CC BY 4.0, url: "https://www.marinespecies.org" }
+  - { id: inaturalist, name: iNaturalist, licence: "", url: "https://www.inaturalist.org" }
+  - { id: rls, name: Reef Life Survey, licence: CC BY 4.0, url: "https://reeflifesurvey.com" }
+  - { id: wikidata, name: Wikidata, licence: CC0 1.0, url: "https://www.wikidata.org" }
+  - { id: wikipedia, name: Wikipedia, licence: CC BY-SA 4.0, url: "https://www.wikipedia.org" }
+  - { id: copernicus, name: Copernicus Marine Service, licence: "", url: "https://marine.copernicus.eu" }
+  - { id: nasa, name: NASA POWER, licence: "", url: "https://power.larc.nasa.gov" }
+  - { id: appleweather, name: Apple Weather, licence: "", url: "https://weatherkit.apple.com/legal-attribution.html" }
+  - { id: naturalearth, name: Natural Earth, licence: "", url: "https://www.naturalearthdata.com" }

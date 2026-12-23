@@ -1,0 +1,38 @@
+---
+layout: base
+---
+{%- include i18n.html -%}{%- assign cw = t.chapters[page.chapter] -%}
+{%- for ch in site.data.features %}{% if ch.id == page.chapter %}{% assign chap = ch %}{% assign next_i = forloop.index %}{% endif %}{% endfor -%}
+{%- if next_i >= site.data.features.size -%}{%- assign next_i = 0 -%}{%- endif -%}{%- assign next_ch = site.data.features[next_i] -%}
+{%- assign ws = chap.water | split: "," -%}
+<section class="top top--chapter" data-water style="--w1:#0D5CA6;--w2:{{ ws[0] }};--depth:4">
+  {% include swim.html name=chap.swim class="s-chap" path="cross" haze="0.2" speed="34" %}
+  <div class="wrap copy">
+    <p class="crumb"><a href="{{ base }}/features/">{% include icon.html name="back" size=18 stroke=2.8 %}{{ t.nav.features }}</a></p>
+    <h1 class="h1">{% include stars.html text=cw.title %}</h1>
+    <p class="lede">{{ cw.lede }}</p>
+  </div>
+  <div class="duet">
+    {%- for s in chap.shots %}{% assign kind = s | split: "-" | first %}{% assign dk = kind %}{% if s contains "-tall" %}{% assign dk = "ipad-tall" %}{% endif %}
+    {% capture alt %}{app}, {{ t.devices.names[kind] }}: {{ cw.name }}{% endcapture %}{% include device.html kind=dk shot=s alt=alt sizes="(min-width: 1000px) 60vw, 90vw" %}
+    {%- endfor %}
+  </div>
+</section>
+<section class="stars" data-water style="--w1:{{ ws[0] }};--w2:{{ ws[1] }};--depth:12">
+  <div class="wrap copy">
+    <ul class="starlist">{% for f in chap.items %}{% if f.star %}<li id="{{ f.id }}">{% include icon.html name=f.icon size=44 stroke=1.8 %}<h2>{{ t.features[f.id].t }}</h2><p>{{ t.features[f.id].d }}</p></li>{% endif %}{% endfor %}</ul>
+    {%- if chap.demo %}
+    <a class="trybar" href="{{ base }}/{{ chap.demo.url }}"><span><b>{{ t.chapters.try_it }}</b>{% if chap.demo.key == "sealife" %}{{ t.chapters.sealife_demo }}{% else %}{{ t.chapters.signals_demo }}{% endif %}</span>{% include icon.html name="chev" size=26 stroke=2.8 %}</a>
+    {%- endif %}
+    {%- if page.chapter == "devices" %}
+    <div class="wall wall--row" aria-hidden="true">{% assign ww = "trip,sealife,species,year,dives" | split: "," %}{% for w in ww %}{% assign wz = site.data.sizes.widget[w] %}<img src="/assets/widget/{{ w }}.webp" alt="" width="{{ wz.w }}" height="{{ wz.h }}" loading="lazy">{% endfor %}</div>
+    {%- endif %}
+  </div>
+</section>
+<section class="rest" data-water style="--w1:{{ ws[1] }};--w2:#0C579F;--depth:9">
+  <div class="wrap copy">
+    <h2 class="h2">{{ t.chapters.rest }}</h2>
+    <ul class="feats feats--page">{% for f in chap.items %}{% unless f.star %}<li class="feat" id="{{ f.id }}"><div>{% include icon.html name=f.icon size=26 %}<b>{{ t.features[f.id].t }}</b><span>{{ t.features[f.id].d }}</span></div></li>{% endunless %}{% endfor %}</ul>
+    <a class="nextup" href="{{ base }}/features/{{ next_ch.id }}/"><span>{{ t.chapters.next }}</span><b>{{ t.chapters[next_ch.id].name }}</b>{% include icon.html name="chev" size=34 stroke=2.8 %}</a>
+  </div>
+</section>

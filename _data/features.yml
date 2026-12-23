@@ -1,0 +1,158 @@
+# Every feature, by chapter, in the order the site shows them. The words are in
+# _data/i18n/<code>.yml under chapters.<id> and features.<id>. icon: _includes/icon.html.
+# star: shown large at the top of its chapter. demo: something to try there.
+- id: sea-life
+  icon: sealife
+  demo: { url: sea-life/, key: sealife }
+  shots: [iphone-species, mac-sealife]
+  swim: napoleon-wrasse
+  water: "#0E5AA0,#0B4791"
+  items:
+    - { id: guide, icon: book, star: true }
+    - { id: describe, icon: search, star: true }
+    - { id: species-page, icon: sealife, star: true }
+    - { id: looks, icon: sync }
+    - { id: any-name, icon: globe }
+    - { id: colour-search, icon: eye }
+    - { id: life-list, icon: check }
+    - { id: to-find, icon: compass }
+    - { id: nearby, icon: pin }
+    - { id: seasons, icon: clock }
+    - { id: wildlife, icon: map }
+    - { id: count, icon: plus }
+    - { id: hazards, icon: sos }
+    - { id: conservation, icon: heart }
+    - { id: just-described, icon: sparkle }
+    - { id: ask-for-species, icon: flag }
+    - { id: visual, icon: camera }
+    - { id: folklore, icon: star }
+- id: logbook
+  icon: dives
+  shots: [iphone-newdive, mac-newdive]
+  swim: turtle
+  water: "#0F5FA8,#0B4F98"
+  items:
+    - { id: quick-log, icon: depth, star: true }
+    - { id: voice, icon: mic, star: true }
+    - { id: paper, icon: camera, star: true }
+    - { id: dive-page, icon: dives }
+    - { id: photos, icon: photo }
+    - { id: videos, icon: play }
+    - { id: colour, icon: sparkle }
+    - { id: weather, icon: sun }
+    - { id: gas, icon: gauge }
+    - { id: kinds, icon: wave }
+    - { id: trips, icon: plane }
+    - { id: site-suggestions, icon: pin }
+    - { id: story, icon: edit }
+    - { id: ask, icon: search }
+    - { id: search-all, icon: list }
+    - { id: recents, icon: users }
+    - { id: merge, icon: sync }
+    - { id: stickers, icon: tag }
+- id: dive-computers
+  icon: bt
+  shots: [iphone-dive, mac-dives]
+  swim: hammerhead
+  water: "#0D58A0,#083A78"
+  items:
+    - { id: bluetooth, icon: bt, star: true }
+    - { id: watch-ultra, icon: watch, star: true }
+    - { id: import, icon: import, star: true }
+    - { id: garmin, icon: download }
+    - { id: background, icon: clock }
+    - { id: matching, icon: check }
+    - { id: several, icon: gauge }
+    - { id: open-in, icon: share }
+- id: stats-and-map
+  icon: trophy
+  shots: [iphone-stats, mac-stats]
+  swim: eagle-ray
+  water: "#0B5CA6,#07336B"
+  items:
+    - { id: journey, icon: map, star: true }
+    - { id: findings, icon: gauge, star: true }
+    - { id: milestones, icon: trophy, star: true }
+    - { id: air-use, icon: wind }
+    - { id: world, icon: globe }
+    - { id: year, icon: star }
+    - { id: buddies-stats, icon: users }
+    - { id: site-pages, icon: pin }
+    - { id: your-sites, icon: eye }
+    - { id: hidden-medals, icon: lock }
+    - { id: teaser, icon: sparkle }
+- id: planning
+  icon: compass
+  demo: { url: hand-signals/, key: signals }
+  shots: [mac-signals, mac-trip]
+  swim: lionfish
+  water: "#0E5AA0,#0B4791"
+  items:
+    - { id: signals, icon: hand, star: true }
+    - { id: planner, icon: clock, star: true }
+    - { id: trip-plan, icon: plane, star: true }
+    - { id: practise, icon: play }
+    - { id: buddy-check, icon: speaker }
+    - { id: conditions, icon: wind }
+    - { id: packing, icon: pack }
+    - { id: emergency, icon: sos }
+    - { id: emergency-details, icon: phone }
+    - { id: gear, icon: kit }
+    - { id: renewals, icon: bell }
+    - { id: cert-cards, icon: card }
+    - { id: wallet, icon: card }
+    - { id: arrival, icon: pin }
+- id: sharing
+  icon: share
+  shots: [iphone-share, mac-share]
+  swim: dolphin
+  water: "#0F5FA8,#0B4F98"
+  items:
+    - { id: share-studio, icon: share, star: true }
+    - { id: send-dive, icon: users, star: true }
+    - { id: buddy-swap, icon: bt, star: true }
+    - { id: share-video, icon: play }
+    - { id: species-cards, icon: sealife }
+    - { id: people, icon: you }
+    - { id: contacts, icon: phone }
+    - { id: share-from-photos, icon: photo }
+    - { id: community, icon: heart }
+- id: devices
+  icon: watch
+  shots: [ipad-species, mac-dives]
+  swim: manta
+  water: "#0E5AA0,#0B4791"
+  items:
+    - { id: iphone, icon: phone, star: true }
+    - { id: ipad, icon: book, star: true }
+    - { id: mac, icon: dives, star: true }
+    - { id: watch-app, icon: watch }
+    - { id: watch-site, icon: pin }
+    - { id: widgets, icon: list }
+    - { id: live-activity, icon: clock }
+    - { id: siri, icon: mic }
+    - { id: spotlight, icon: search }
+    - { id: controls, icon: gear }
+    - { id: focus, icon: bell }
+    - { id: handoff, icon: sync }
+    - { id: health, icon: heart }
+    - { id: translation, icon: globe }
+    - { id: units, icon: gauge }
+    - { id: languages, icon: speaker }
+- id: your-data
+  icon: lock
+  shots: [iphone-dives, mac-newdive]
+  swim: octopus
+  water: "#0F5FA8,#0B4F98"
+  items:
+    - { id: offline, icon: plane, star: true }
+    - { id: sync, icon: sync, star: true }
+    - { id: own-cloud, icon: photo, star: true }
+    - { id: backups, icon: download }
+    - { id: email-backup, icon: bell }
+    - { id: export, icon: share }
+    - { id: printed, icon: book }
+    - { id: bin, icon: x }
+    - { id: read-only, icon: eye }
+    - { id: privacy-first, icon: lock }
+    - { id: big-logbooks, icon: depth }

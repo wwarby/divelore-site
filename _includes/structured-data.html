@@ -1,48 +1,21 @@
-{%- assign enabled_langs = site.data.languages | where: "enabled", true | map: "hreflang" -%}
+{%- comment -%} What search engines read: the app and its price, this page's place in the site, and the questions on it. {%- endcomment -%}
+{%- if page.key == 'home' %}
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "MobileApplication",
-      "@id": "{{ site.url }}/#app",
-      "name": "{app}",
-      "alternateName": "Divelore: Dive Log & Sea Life",
-      "description": {{ t.meta.description | jsonify }},
-      "applicationCategory": "SportsApplication",
-      "applicationSubCategory": "Scuba dive log",
-      "operatingSystem": "iOS, iPadOS, watchOS, Android",
-      "url": "{{ site.url }}{{ base }}/",
-      "image": "{{ site.url }}/assets/img/og.jpg",
-      "screenshot": "{{ site.url }}/assets/img/og.jpg",
-      "inLanguage": {{ enabled_langs | jsonify }},
-      "author": { "@type": "Person", "name": "{{ site.app.developer }}", "url": "{{ site.app.developer_url }}" },
-      {%- if site.store.live %}
-      "downloadUrl": "{{ site.store.url }}",
-      "installUrl": "{{ site.store.url }}",
-      {%- endif %}
-      "offers": [
-        { "@type": "Offer", "name": "{app}", "price": "0", "priceCurrency": "{{ site.prices.table[site.prices.default].currency }}" },
-        { "@type": "Offer", "name": "{app} Plus, yearly", "price": "{{ site.prices.table[site.prices.default].yearly }}", "priceCurrency": "{{ site.prices.table[site.prices.default].currency }}" },
-        { "@type": "Offer", "name": "{app} Plus, monthly", "price": "{{ site.prices.table[site.prices.default].monthly }}", "priceCurrency": "{{ site.prices.table[site.prices.default].currency }}" }
-      ],
-      "featureList": {{ t.pricing.free_items | concat: t.pricing.plus_items | jsonify }}
-    },
-    {
-      "@type": "WebSite",
-      "@id": "{{ site.url }}/#site",
-      "url": "{{ site.url }}/",
-      "name": "{app}",
-      "inLanguage": {{ lang.hreflang | jsonify }}
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {%- for item in t.faq.items %}
-        { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
-        {%- endfor %}
-      ]
-    }
-  ]
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"MobileApplication","@id":"{{ site.url }}/#app","name":"{app}","alternateName":"Divelore: Dive Log & Sea Life","description":{{ t.meta.description | jsonify }},"applicationCategory":"SportsApplication","applicationSubCategory":"Scuba dive log","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"{{ site.url }}{{ base }}/","image":"{{ site.url }}/assets/img/og.jpg","inLanguage":{{ lang.hreflang | jsonify }},"author":{"@type":"Person","name":"{{ site.app.developer }}","url":"{{ site.app.developer_url }}"}
+{%- if site.store.live %},"downloadUrl":"{{ site.store.url }}","installUrl":"{{ site.store.url }}"{% endif %},
+"offers":[{"@type":"Offer","name":{{ t.price.yearly | jsonify }},"price":"{{ price_row.yearly }}","priceCurrency":"{{ price_row.currency }}"},{"@type":"Offer","name":{{ t.price.monthly | jsonify }},"price":"{{ price_row.monthly }}","priceCurrency":"{{ price_row.currency }}"}],
+"featureList":[{% for ch in site.data.features %}{% for f in ch.items %}{{ t.features[f.id].t | jsonify }}{% unless forloop.last and forloop.parentloop.last %},{% endunless %}{% endfor %}{% endfor %}]},
+{"@type":"WebSite","@id":"{{ site.url }}/#site","url":"{{ site.url }}/","name":"{app}","inLanguage":{{ lang.hreflang | jsonify }}},
+{"@type":"FAQPage","mainEntity":[{% for item in t.faq.items %}{"@type":"Question","name":{{ item.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+]}
 </script>
+{%- elsif page.key != '404' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"{app}","item":"{{ site.url }}{{ base }}/"}{% if page.chapter %},{"@type":"ListItem","position":2,"name":{{ t.nav.features | jsonify }},"item":"{{ site.url }}{{ base }}/features/"},{"@type":"ListItem","position":3,"name":{{ page_title | jsonify }},"item":"{{ site.url }}{{ base }}/{{ page.path_suffix }}"}{% else %},{"@type":"ListItem","position":2,"name":{{ page_title | jsonify }},"item":"{{ site.url }}{{ base }}/{{ page.path_suffix }}"}{% endif %}]}
+{%- if page.key == 'support' %},{"@type":"FAQPage","mainEntity":[{% for item in t.support.topics %}{"@type":"Question","name":{{ item.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% endif %}
+{%- if page.key == 'hand-signals' %}{% for s in site.data.signals %},{"@type":"VideoObject","name":{{ t.signals[s.id].t | jsonify }},"description":{{ t.signals[s.id].d | jsonify }},"thumbnailUrl":"{{ site.url }}/assets/signals/{{ s.id }}.webp","contentUrl":"{{ site.url }}/assets/signals/{{ s.id }}.mp4","uploadDate":"2026-12-23"}{% endfor %}{% endif %}
+]}
+</script>
+{%- endif %}

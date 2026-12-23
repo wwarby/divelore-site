@@ -1,0 +1,16 @@
+{%- include i18n.html -%}{%- assign w = t.licence -%}
+<p class="doc__lede">{{ w.lede }}</p>
+{%- capture terms_link %}<a href="{{ base }}/terms/">{{ t.footer.terms }}</a>{% endcapture -%}
+{%- capture credits_link %}<a href="{{ base }}/credits/">{{ t.footer.credits }}</a>{% endcapture %}
+<h2>{{ w.app_title }}</h2>
+<p>{{ w.app_body | replace: ph_terms, terms_link }}</p>
+<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">{{ w.app_link }}</a></p>
+<h2>{{ w.software_title }}</h2>
+<p>{{ w.software_body }}</p>
+<ul class="lic">{% for x in site.data.licences.software %}<li><a href="{{ x.url }}" rel="noopener">{{ x.name }}</a><span>{{ w.items[x.id] }}</span><i>{{ x.licence }}</i></li>{% endfor %}</ul>
+<p>{{ w.source_offer }}</p>
+<h2>{{ w.data_title }}</h2>
+<ul class="lic">{% for x in site.data.licences.data %}<li><a href="{{ x.url }}" rel="noopener">{{ x.name }}</a><span>{{ w.items[x.id] }}</span><i>{{ x.licence }}</i></li>{% endfor %}</ul>
+<h2>{{ w.photos_title }}</h2>
+<p>{{ w.photos_body | replace: ph_credits, credits_link }}</p>
+<ul class="pex">{% for p in site.data.pexels %}<li><a href="{{ p.url }}" rel="noopener"><img src="/assets/photo/{{ p.key }}-s.webp" alt="" width="160" height="110" loading="lazy"><span>{{ p.by }}</span></a></li>{% endfor %}</ul>

@@ -1,11 +1,10 @@
 # Divelore website
 
-The website for Divelore, the dive log for iPhone, iPad, Apple Watch and Android, live at
-[divelore.app](https://divelore.app). It's in the app's "Shotline" style: the home page is one dive,
-from the sunlit surface down to the seabed, with a depth gauge that follows your scroll.
+The website for Divelore, the dive log for iPhone, iPad, Mac and Apple Watch, live at
+[divelore.app](https://divelore.app). The site is one dive: the page starts at the surface, goes down
+to 32 metres, comes back to a safety stop for the price, and ends on the beach.
 
-It's a plain Jekyll site that GitHub Pages builds on every push to `main`. The layout follows [sunnyputt-site](https://github.com/wwarby/sunnyputt-site) and
-[rainbow-yatzy-site](https://github.com/wwarby/rainbow-yatzy-site).
+It's a plain Jekyll site that GitHub Pages builds on every push to `main`. No npm, no build step.
 
 ```
 bundle install && bundle exec jekyll serve      # local preview at http://localhost:4000
@@ -16,29 +15,44 @@ bundle install && bundle exec jekyll serve      # local preview at http://localh
 | What | Where |
 | --- | --- |
 | Product name, store links, prices, support address, API | `_config.yml` |
-| Words, in every language | `_data/i18n/<code>.yml` (English is the source) |
+| Words, in every language | `_data/i18n/<code>.yml` (English is the source; `*word*` in a title is the yellow word) |
 | Languages and their URLs | `_data/languages.yml` (only English is enabled so far) |
-| Home page (all sections) | `_layouts/home.html`, phone mock-ups in `_includes/screens/` |
-| Support, privacy, terms, photo credits | `_includes/pages/*.html`, one stub per language in `<slug>/<page>/index.html` |
-| Head, nav, depth gauge, footer | `_layouts/base.html` |
-| Styles, scripts | `assets/css/site.css`, `assets/js/site.js` |
-| App icon, favicons, share image | `assets/img/icon.svg` (the app's "Through the mask" master), `scripts/render-images.mjs` |
-| Sea life cut-outs and photos | `assets/img/species/`, `assets/img/photos/`, credits in `_data/species.yml` (`scripts/species.py`) |
-| World map | `assets/img/world-dots.svg` (`scripts/render-map.mjs`) |
-| Passkeys for the apps | `.well-known/apple-app-site-association`, `.well-known/assetlinks.json` |
+| Every feature, its chapter, icon and order | `_data/features.yml` (the words are in the i18n file under the same id) |
+| Home page | `_layouts/home.html`, its tiles in `_includes/bento.html`, demos in `assets/js/home.js` |
+| Feature list and chapters | `_layouts/features.html`, `_layouts/chapter.html` |
+| Sea life explorer | `_layouts/sealife.html`, `assets/js/sealife.js`, search in `assets/js/catalogue.js` |
+| Hand signals | `_layouts/signals.html`, `assets/js/signals.js`, list in `_data/signals.yml` |
+| Support, privacy, terms, licence, credits | `_includes/pages/*.html` in `_layouts/doc.html` |
+| Head, bar, depth rope | `_layouts/base.html`; the beach footer is `_includes/beach.html` |
+| The living sea (water and swimming animals, WebGL 2) | `assets/js/sea.js` |
+| App Store links with campaign and UTM tags | `_includes/store-url.html` |
+
+### The sea
+
+A section says what the water behind it looks like: `data-water style="--w1:#top;--w2:#bottom;--depth:18"`.
+`sea.js` blends those as you scroll and draws light, surface and particles to match. Without WebGL 2 the
+same two colours are a plain gradient. An animal is `{% include swim.html name="manta" class="s-top" %}`:
+CSS places it, `sea.js` bends the picture so it swims. Reduce Motion stops everything.
+
+### Pictures
+
+`_data/media.yml` lists every swimming animal, photo, device screenshot, widget and card scene.
+`scripts/media.py` cuts and sizes them (its header has the usage), so swapping a screenshot is one line
+there and one run. `scripts/catalogue.py` writes the species data and pictures in `assets/data` and
+`assets/sealife` from the app's species pack, and `scripts/handsignals.sh` the clips.
+`scripts/render-images.mjs` draws the share image and icons.
 
 ## Languages
 
 Every page body lives once; a language only adds its words and some front-matter stubs. To add one:
 `scripts/new-language.sh <code>`, translate `_data/i18n/<code>.yml`, set `enabled: true` in
 `_data/languages.yml`, then `python3 scripts/check-i18n.py` (same keys, list lengths and placeholders
-as English). Every later change to `en.yml` goes into all the others in the same PR.
+as English). Every later change to `en.yml` goes into all the others in the same commit.
 
 ## Launch day
 
-In `_config.yml` set `store.live: true` and `store.app_id: 6844255225`. The "coming soon" pills
-become Apple's and Google's localised badges (`assets/img/badges/`), and Safari shows its Smart App
-Banner. Add the Play signing key fingerprint to `android.sha256` once Play Console shows it.
+In `_config.yml` set `store.live: true`. The "coming soon" buttons become Apple's localised badge
+(`assets/img/badges/`), and Safari shows its Smart App Banner.
 
 ## Support form
 
@@ -66,5 +80,4 @@ cookie-free, so there is no cookie banner.
 ## Credits
 
 Font: [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans), SIL Open Font License,
-self-hosted. Sea life photos from Wikimedia Commons, credited on `/credits/`. World map from
-[Natural Earth](https://www.naturalearthdata.com), public domain.
+self-hosted. Species pictures, photos, data and software are credited on `/licence/` and `/credits/`.

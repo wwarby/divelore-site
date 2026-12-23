@@ -1,0 +1,360 @@
+{
+"cert": {
+"cave": {
+"h": 480,
+"w": 760
+},
+"deep": {
+"h": 480,
+"w": 760
+},
+"drift": {
+"h": 480,
+"w": 760
+},
+"free": {
+"h": 480,
+"w": 760
+},
+"ice": {
+"h": 480,
+"w": 760
+},
+"night": {
+"h": 480,
+"w": 760
+},
+"open": {
+"h": 480,
+"w": 760
+},
+"photo": {
+"h": 480,
+"w": 760
+},
+"pro": {
+"h": 480,
+"w": 760
+},
+"reef": {
+"h": 480,
+"w": 760
+},
+"rescue": {
+"h": 480,
+"w": 760
+},
+"wreck": {
+"h": 480,
+"w": 760
+}
+},
+"photo": {
+"cave": {
+"h": 720,
+"w": 1280
+},
+"cleaning-turtle": {
+"h": 853,
+"w": 1280
+},
+"clownfish": {
+"h": 720,
+"w": 1280
+},
+"green-reef": {
+"h": 960,
+"w": 1280
+},
+"kelp": {
+"h": 854,
+"w": 1280
+},
+"manta": {
+"h": 1280,
+"w": 1024
+},
+"nudibranch": {
+"h": 722,
+"w": 1280
+},
+"octopus": {
+"h": 853,
+"w": 1280
+},
+"old-wreck": {
+"h": 854,
+"w": 1280
+},
+"reef": {
+"h": 960,
+"w": 1280
+},
+"shark": {
+"h": 1280,
+"w": 853
+},
+"shawl": {
+"h": 960,
+"w": 1280
+},
+"surface-turtle": {
+"h": 853,
+"w": 1280
+},
+"turtle": {
+"h": 848,
+"w": 1280
+},
+"wreck": {
+"h": 848,
+"w": 1280
+}
+},
+"shot": {
+"ipad-dives": {
+"h": 1200,
+"w": 1600
+},
+"ipad-dives-tall": {
+"h": 1600,
+"w": 1200
+},
+"ipad-species": {
+"h": 1200,
+"w": 1600
+},
+"ipad-species-tall": {
+"h": 1600,
+"w": 1200
+},
+"ipad-stats": {
+"h": 1200,
+"w": 1600
+},
+"ipad-stats-tall": {
+"h": 1600,
+"w": 1200
+},
+"iphone-dive": {
+"h": 1600,
+"w": 736
+},
+"iphone-dives": {
+"h": 1600,
+"w": 736
+},
+"iphone-logbook": {
+"h": 1000,
+"w": 460
+},
+"iphone-newdive": {
+"h": 1000,
+"w": 460
+},
+"iphone-share": {
+"h": 1000,
+"w": 460
+},
+"iphone-species": {
+"h": 1600,
+"w": 736
+},
+"iphone-stats": {
+"h": 1600,
+"w": 736
+},
+"mac-dives": {
+"h": 900,
+"w": 1440
+},
+"mac-map": {
+"h": 900,
+"w": 1440
+},
+"mac-milestones": {
+"h": 900,
+"w": 1440
+},
+"mac-newdive": {
+"h": 1000,
+"w": 1600
+},
+"mac-planner": {
+"h": 900,
+"w": 1440
+},
+"mac-sealife": {
+"h": 900,
+"w": 1440
+},
+"mac-share": {
+"h": 900,
+"w": 1440
+},
+"mac-signals": {
+"h": 900,
+"w": 1440
+},
+"mac-species": {
+"h": 900,
+"w": 1440
+},
+"mac-stats": {
+"h": 900,
+"w": 1440
+},
+"mac-trip": {
+"h": 900,
+"w": 1440
+}
+},
+"swim": {
+"anthias": {
+"h": 236,
+"w": 420
+},
+"blue-dragon": {
+"h": 243,
+"w": 700
+},
+"boxfish": {
+"h": 297,
+"w": 600
+},
+"butterflyfish": {
+"h": 383,
+"w": 600
+},
+"clown-triggerfish": {
+"h": 402,
+"w": 700
+},
+"clownfish": {
+"h": 348,
+"w": 600
+},
+"cuttlefish": {
+"h": 252,
+"w": 700
+},
+"dolphin": {
+"h": 335,
+"w": 900
+},
+"eagle-ray": {
+"h": 489,
+"w": 800
+},
+"emperor-angelfish": {
+"h": 428,
+"w": 700
+},
+"frogfish": {
+"h": 393,
+"w": 700
+},
+"fusilier": {
+"h": 215,
+"w": 420
+},
+"hammerhead": {
+"h": 401,
+"w": 977
+},
+"leafy-seadragon": {
+"h": 456,
+"w": 800
+},
+"lionfish": {
+"h": 552,
+"w": 800
+},
+"lions-mane": {
+"h": 700,
+"w": 450
+},
+"mandarinfish": {
+"h": 423,
+"w": 700
+},
+"manta": {
+"h": 644,
+"w": 997
+},
+"mantis-shrimp": {
+"h": 417,
+"w": 900
+},
+"moon-jelly": {
+"h": 501,
+"w": 600
+},
+"moorish-idol": {
+"h": 349,
+"w": 600
+},
+"moray": {
+"h": 216,
+"w": 900
+},
+"napoleon-wrasse": {
+"h": 487,
+"w": 900
+},
+"octopus": {
+"h": 669,
+"w": 800
+},
+"reef-squid": {
+"h": 245,
+"w": 700
+},
+"ribbon-eel": {
+"h": 137,
+"w": 900
+},
+"seahorse": {
+"h": 600,
+"w": 290
+},
+"turtle": {
+"h": 533,
+"w": 800
+},
+"whale-shark": {
+"h": 379,
+"w": 980
+},
+"yellow-tang": {
+"h": 444,
+"w": 600
+}
+},
+"widget": {
+"dives": {
+"h": 340,
+"w": 340
+},
+"sealife": {
+"h": 340,
+"w": 728
+},
+"species": {
+"h": 340,
+"w": 340
+},
+"trip": {
+"h": 340,
+"w": 340
+},
+"world": {
+"h": 728,
+"w": 696
+},
+"year": {
+"h": 340,
+"w": 728
+}
+}
+}

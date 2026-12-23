@@ -1,0 +1,44 @@
+---
+layout: base
+scripts: [catalogue, sealife]
+---
+{%- include i18n.html -%}{%- assign sw = t.sealife -%}
+<section class="top top--life" data-water style="--w1:#0D5CA6;--w2:#0B4F94;--depth:3">
+  {% include swim.html name="eagle-ray" class="s-top" path="cross" haze="0.15" speed="32" %}
+  <div class="wrap copy">
+    <h1 class="h1">{% include stars.html text=sw.title %}</h1>
+    <p class="lede">{{ sw.lede }}</p>
+  </div>
+</section>
+<section class="tank" data-water style="--w1:#0B4F94;--w2:#0A3F80;--depth:12" data-sealife data-count="{{ sw.count }}" data-none="{{ sw.none }}">
+  <div class="tank__bar copy" data-bar><div class="wrap">
+    <div class="ask">{% include icon.html name="search" size=24 stroke=2.4 %}<label class="visually-hidden" for="sq">{{ sw.search }}</label><input id="sq" type="search" autocomplete="off" spellcheck="false" placeholder="{{ sw.placeholder }}" data-q><button type="button" class="btn btn--sun btn--sm" data-surprise aria-label="{{ sw.surprise }}">{% include icon.html name="sparkle" size=18 %}<span>{{ sw.surprise }}</span></button></div>
+    <div class="tank__row"><div class="dots" role="group" aria-label="{{ sw.colours }}" data-colours></div>
+      <label class="pickone"><span>{{ sw.groups_label }}</span><select data-group aria-label="{{ sw.groups_label }}"><option value="">{{ sw.all }}</option>{% for g in sw.group %}<option value="{{ g[0] }}">{{ g[1] }}</option>{% endfor %}</select>{% include icon.html name="chev" size=16 stroke=3 %}</label>
+      <label class="pickone"><span>{{ sw.sort }}</span><select data-sort aria-label="{{ sw.sort }}">{% for o in sw.sorts %}<option value="{{ forloop.index0 }}">{{ o }}</option>{% endfor %}</select>{% include icon.html name="chev" size=16 stroke=3 %}</label></div>
+  </div></div>
+  <div class="wrap copy">
+    <p class="find__count" role="status" aria-live="polite"><span data-n></span> <button type="button" class="link" data-reset hidden>{{ sw.reset }}</button></p>
+    <ul class="shoal shoal--all" data-grid>{% for f in site.data.first %}<li><a href="#{{ f[0] }}"><img src="/assets/sealife/{{ f[1].file }}" alt="" width="{{ f[1].w }}" height="{{ f[1].h }}"><span>{{ f[1].name }}</span></a></li>{% endfor %}</ul>
+    <div data-more aria-hidden="true"></div>
+    <p class="after small">{{ sw.data }}</p>
+  </div>
+</section>
+<dialog class="fish" data-fish aria-labelledby="fish-name">
+  <div class="fish__sea" data-stage><canvas data-aquarium role="img"></canvas>
+    <button type="button" class="round fish__prev" data-prev aria-label="{{ sw.previous }}">{% include icon.html name="back" size=24 stroke=2.8 %}</button><button type="button" class="round fish__next" data-next aria-label="{{ sw.next }}">{% include icon.html name="chev" size=24 stroke=2.8 %}</button>
+    <div class="fish__looks" data-looks role="group" aria-label="{{ sw.looks }}"></div></div>
+  <div class="fish__facts" data-facts tabindex="-1">
+    <h2 id="fish-name" data-name></h2><p class="fish__sci" data-sci></p><p class="fish__also" data-also></p>
+    <div class="fish__tags" data-tags></div>
+    <div class="fish__size" data-size-row><h3>{{ sw.size }} <b data-size></b></h3><div class="scale" data-scale>{% include diver.html class="scale__diver" %}<svg class="scale__hand" viewBox="0 0 90 100" aria-hidden="true"><path d="M27 98c-2-14-9-20-17-30C5 61 1 56 4 52c4-4 10 0 15 5l5 5-5-42c-1-8 9-10 11-2l6 26 0-36c0-9 11-9 12 0l3 35 6-32c2-8 12-6 11 2l-4 34 9-21c3-8 13-4 10 4-6 17-8 25-10 38-1 12-5 20-7 30z" fill="#C98F6B"/></svg><img alt="" data-scale-pic></div><p class="small" data-scale-words data-diver="{{ sw.size_diver }}" data-hand="{{ sw.size_hand }}"></p></div>
+    <dl class="fish__list" data-list></dl>
+    <div data-range-row><h3>{{ sw.range }}</h3><canvas class="fish__map" data-map width="960" height="430" role="img" aria-label="{{ sw.range }}"></canvas></div>
+    <div data-names-row><h3>{{ sw.names }}</h3><ul class="fish__names" data-names></ul><button type="button" class="link" data-names-more>{{ sw.names_more }}</button></div>
+    <p class="fish__in">{{ sw.in_app }}</p>
+    <div class="fish__foot"><a class="btn btn--sun btn--sm" data-placement="sealife" href="{% include store-url.html placement="sealife" %}" rel="noopener">{{ t.store.get }}</a><button type="button" class="btn btn--sm btn--tint" data-link data-copied="{{ sw.copied }}">{{ sw.link }}</button></div>
+    <p class="fish__credit" data-credit data-photo="{{ sw.photo }}" data-drawing="{{ sw.drawing }}"></p>
+  </div>
+  <button type="button" class="round fish__close" data-close aria-label="{{ sw.close }}">{% include icon.html name="x" size=24 stroke=2.8 %}</button>
+</dialog>
+<script type="application/json" id="sealife-words">{"colours":{{ sw.colour | jsonify }},"kinds":{{ sw.group | jsonify }},"hab":{{ sw.hab | jsonify }},"diets":{{ sw.diets | jsonify }},"danger":{{ sw.danger | jsonify }},"iucn":{{ sw.iucn | jsonify }},"look":{{ sw.look | jsonify }},"labels":{"depth":{{ sw.depth | jsonify }},"water":{{ sw.water | jsonify }},"habitat":{{ sw.habitat | jsonify }},"diet":{{ sw.diet | jsonify }},"status":{{ sw.status | jsonify }}}}</script>

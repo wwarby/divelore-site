@@ -1,132 +1,52 @@
-/* Divelore website. No cookies, no storage except the language you pick (localStorage "lang"),
-   no trackers. Everything here is progressive: the page reads fine without it. */
+/* Every page: the bar, the depth on the rope, languages, the support form, statistics opt-out,
+   dates and prices. The sea itself is sea.js; each page's demos are in their own files. */
 (function () {
   'use strict';
-  var doc = document.documentElement;
-  doc.classList.add('js');
-  var locale = doc.getAttribute('data-locale') || doc.lang;
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement, locale = doc.dataset.locale || doc.lang;
+  var each = function (sel, fn) { [].forEach.call(document.querySelectorAll(sel), fn); };
 
-  /* 1. Language menu: go to this page in the chosen language, and remember the choice. */
-  document.querySelectorAll('[data-lang-menu]').forEach(function (menu) {
-    menu.addEventListener('change', function () {
-      var opt = menu.options[menu.selectedIndex];
-      try { localStorage.setItem('lang', opt.getAttribute('data-code')); } catch (e) { /* private mode */ }
-      location.href = menu.value + location.hash;
+  /* The bar slides away on the way down and returns on the way up. */
+  var nav = document.querySelector('[data-nav]'), lastY = scrollY;
+  addEventListener('scroll', function () {
+    var y = scrollY;
+    if (Math.abs(y - lastY) < 6) return;
+    nav.classList.toggle('is-away', y > lastY && y > 500 && !menu.classList.contains('is-open'));
+    lastY = y;
+  }, { passive: true });
+
+  /* Small windows: the menu. */
+  var menu = document.getElementById('menu'), open = document.querySelector('[data-menu]');
+  var show = function (on) { menu.classList.toggle('is-open', on); open.setAttribute('aria-expanded', on); open.setAttribute('aria-label', on ? open.dataset.close : open.dataset.open); };
+  open.addEventListener('click', function () { show(!menu.classList.contains('is-open')); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) show(false); });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('is-open')) { show(false); open.focus(); } });
+  document.addEventListener('click', function (e) { if (!e.target.closest('[data-nav]')) show(false); });
+
+  /* How deep you are. */
+  var float = document.querySelector('[data-float]'), shown = -1;
+  if (window.sea) window.sea.onDepth.push(function (d, progress) {
+    float.parentNode.style.setProperty('--d', Math.min(1, d / 32));
+    float.parentNode.classList.toggle('is-light', d < 6.2 && progress > 0.4);
+    var m = Math.round(d); if (m === shown) return; shown = m;
+    each('[data-depth]', function (el) { el.textContent = m; });
+  });
+
+  /* The language menus. The choice is remembered. */
+  each('[data-lang-menu]', function (sel) {
+    sel.addEventListener('change', function () {
+      var o = sel.options[sel.selectedIndex];
+      try { localStorage.setItem('lang', o.dataset.code); } catch (e) { /* private window */ }
+      location.href = o.value + location.hash;
     });
   });
 
-  /* 2. Things drift in as you reach them (and start their animations then). */
-  var reveal = document.querySelectorAll('[data-reveal], .dive, [data-journey]');
-  if ('IntersectionObserver' in window && !reduce) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: .15 });
-    reveal.forEach(function (el) { io.observe(el); });
-  } else {
-    reveal.forEach(function (el) { el.classList.add('is-in'); });
+  /* Things that start when they come into view get .is-in. */
+  if ('IntersectionObserver' in window) {
+    var seen = new IntersectionObserver(function (list) { list.forEach(function (e) { e.target.classList.toggle('is-in', e.isIntersecting); }); }, { threshold: 0.35 });
+    each('[data-check]', function (el) { seen.observe(el); });
   }
 
-  /* 3. The depth gauge: 0 m at the top of the page, 40 m at the seabed. */
-  var gauge = document.querySelector('[data-gauge]');
-  if (gauge) {
-    var thumb = gauge.querySelector('[data-gauge-thumb]'), value = gauge.querySelector('[data-gauge-value]');
-    var last = -1, ticking = false;
-    var update = function () {
-      ticking = false;
-      var max = Math.max(1, doc.scrollHeight - innerHeight);
-      var p = Math.min(1, Math.max(0, scrollY / max));
-      var metres = Math.round(p * 40);
-      gauge.style.setProperty('--p', p.toFixed(4));
-      thumb.style.setProperty('--p', p.toFixed(4));
-      if (metres !== last) { value.textContent = metres; last = metres; }
-    };
-    addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-    addEventListener('resize', update);
-    update();
-  }
-
-  /* 4. Nav: highlight the section you're in. */
-  var links = document.querySelectorAll('.nav__links a[href^="#"]');
-  if (links.length && 'IntersectionObserver' in window) {
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        links.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id); });
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
-  }
-
-  /* 5. "Describe it": tap a description, watch it typed, see the matches pop in. */
-  var demo = document.querySelector('[data-describe]'), chips = document.querySelector('[data-describe-chips]');
-  if (demo && chips) {
-    var text = demo.querySelector('[data-describe-text]'), ph = demo.querySelector('[data-describe-ph]');
-    var thinking = demo.querySelector('[data-describe-thinking]'), results = demo.querySelector('[data-describe-results]');
-    var label = function (k) { var t = demo.querySelector('template[data-label="' + k + '"]'); return t ? t.innerHTML.trim() : ''; };
-    var run = 0, auto = true;
-    var play = function (chip) {
-      var id = ++run, q = chip.textContent.trim(), ids = chip.getAttribute('data-ids').split(',');
-      chips.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
-      results.innerHTML = ''; thinking.classList.remove('is-on'); ph.hidden = true; text.textContent = '';
-      var i = 0;
-      var show = function () {
-        if (id !== run) return;
-        thinking.classList.remove('is-on');
-        ids.forEach(function (key, n) {
-          var tpl = demo.querySelector('template[data-species="' + key + '"]');
-          if (!tpl) return;
-          var row = tpl.content.firstElementChild.cloneNode(true);
-          row.style.setProperty('--i', n);
-          row.querySelector('.sf-badge').textContent = label(n === 0 ? 'best' : 'also');
-          results.appendChild(row);
-        });
-      };
-      if (reduce) { text.textContent = q; show(); return; }
-      var type = function () {
-        if (id !== run) return;
-        text.textContent = q.slice(0, ++i);
-        if (i < q.length) setTimeout(type, 28 + Math.random() * 40);
-        else { thinking.classList.add('is-on'); setTimeout(show, 900); }
-      };
-      type();
-    };
-    chips.addEventListener('click', function (e) {
-      var chip = e.target.closest('.chip');
-      if (!chip) return;
-      auto = false;
-      play(chip);
-      var r = demo.getBoundingClientRect();
-      if (r.top < 0 || r.top > innerHeight * .5) demo.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-    });
-    // The first description plays by itself the first time the phone comes into view.
-    if ('IntersectionObserver' in window) {
-      var seen = new IntersectionObserver(function (entries) {
-        if (entries[0].isIntersecting) {
-          seen.disconnect();
-          if (auto) play(chips.querySelector('.chip'));
-        }
-      }, { threshold: .4 });
-      seen.observe(demo);
-    }
-  }
-
-  /* 6. Replay the journey on the map. */
-  var journey = document.querySelector('[data-journey]');
-  var replay = document.querySelector('[data-journey-play]');
-  if (journey && replay) {
-    replay.addEventListener('click', function () {
-      journey.classList.remove('is-in');
-      journey.classList.add('is-replay');
-      void journey.offsetWidth; // restart the animations
-      journey.classList.remove('is-replay');
-      journey.classList.add('is-in');
-    });
-  }
-
-  /* 7. Support form: posts to the Divelore API, which emails the support inbox. */
+  /* Support form: posts to the Divelore API, which emails the support inbox. */
   var form = document.querySelector('[data-support]');
   if (form) {
     var status = form.querySelector('[data-status]'), send = form.querySelector('[data-send]');
@@ -158,7 +78,7 @@
     });
   }
 
-  /* 7b. Privacy page: stop or restart counting this browser's visits (the usage script keeps the
+  /* Privacy page: stop or restart counting this browser's visits (the usage script keeps the
      choice; it stores a flag only when someone opts out). */
   var opt = document.querySelector('[data-opt]');
   if (opt) {
@@ -180,7 +100,7 @@
     });
   }
 
-  /* 8. Dates in the page's language ("9 December 2026"). */
+  /* Dates in the page's language ("9 December 2026"). */
   document.querySelectorAll('[data-local-date]').forEach(function (el) {
     try {
       var d = new Date(el.getAttribute('datetime') + 'T12:00:00Z');
@@ -188,7 +108,7 @@
     } catch (e) { /* keep the ISO date */ }
   });
 
-  /* 9. Plus prices in the visitor's currency, where the table has their country. */
+  /* Prices in the visitor's currency, where the table has their country. */
   (function () {
     var spans = document.querySelectorAll('.js-price'), data = document.getElementById('prices');
     if (!spans.length || !data || !window.Intl) return;
@@ -209,7 +129,7 @@
     spans.forEach(function (s) {
       var amount = row[s.getAttribute('data-plan')];
       if (amount == null) return;
-      try { s.textContent = new Intl.NumberFormat(locale, { style: 'currency', currency: row.currency }).format(amount); } catch (e) { /* keep */ }
+      try { s.textContent = new Intl.NumberFormat(locale, { style: 'currency', currency: row.currency, currencyDisplay: 'narrowSymbol' }).format(amount); } catch (e) { /* keep */ }
     });
   })();
 })();

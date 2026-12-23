@@ -1,0 +1,3 @@
+{%- comment -%} A headline with its *starred* words marked: {% include stars.html text=t.find.title %} {%- endcomment -%}
+{%- assign star_bits = include.text | split: '*' -%}
+{{ star_bits[0] }}{% if star_bits[1] %}<em>{{ star_bits[1] }}</em>{{ star_bits[2] }}{% endif %}

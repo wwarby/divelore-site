@@ -1,0 +1,47 @@
+{%- comment -%} The tiles under "And a great deal more". Each leads to its chapter. {%- endcomment -%}
+{%- assign m = t.more -%}
+<div class="bento">
+  <article class="tile tile--ask" data-ask>
+    <h3><a href="{{ base }}/features/logbook/#ask">{{ m.ask.t }}</a></h3><p>{{ m.ask.d }}</p>
+    <div class="ask__qs">{% for q in m.ask.q %}<button type="button" data-a="{{ m.ask.a[forloop.index0] | escape }}">{{ q }}</button>{% endfor %}</div>
+    <p class="ask__a" data-ask-out role="status" aria-live="polite">{{ m.ask.a[0] }}</p>
+  </article>
+  <article class="tile tile--cards" data-cards>
+    <h3><a href="{{ base }}/features/planning/#cert-cards">{{ m.cards.t }}</a></h3><p>{{ m.cards.d }}</p>
+    <div class="fan" data-fan>
+      {%- assign scenes = "open,reef,wreck,night,deep,cave,photo,ice,drift,free,rescue,pro" | split: "," -%}
+      {%- assign scene_names = "0,1,3,4,5,7,6,8,9,10,2,11" | split: "," -%}
+      {%- for s in scenes %}{% assign n = scene_names[forloop.index0] | plus: 0 %}
+      <button type="button" class="cert" aria-label="{{ m.cards.names[n] }}"><img src="/assets/cert/{{ s }}.webp" alt="" width="760" height="480" loading="lazy"><b>{{ m.cards.names[n] }}</b></button>
+      {%- endfor %}
+    </div>
+  </article>
+  <article class="tile tile--offline" data-offline>
+    <h3><a href="{{ base }}/features/your-data/#offline">{{ m.offline.t }}</a></h3><p>{{ m.offline.d }}</p>
+    <svg class="bars" viewBox="0 0 120 60" aria-hidden="true"><rect x="8" y="40" width="16" height="16" rx="5"/><rect x="36" y="29" width="16" height="27" rx="5"/><rect x="64" y="17" width="16" height="39" rx="5"/><rect x="92" y="4" width="16" height="52" rx="5"/></svg>
+  </article>
+  <article class="tile tile--share">
+    <h3><a href="{{ base }}/features/sharing/#share-studio">{{ m.share.t }}</a></h3><p>{{ m.share.d }}</p>
+    {% include device.html kind="iphone" shot="iphone-share" alt="" sizes="260px" %}
+  </article>
+  <article class="tile tile--sos">
+    <h3><a href="{{ base }}/features/planning/#emergency">{{ m.emergency.t }}</a></h3><p>{{ m.emergency.d }}</p>
+    {% include icon.html name="sos" size=54 stroke=1.8 class="tile__mark" %}
+  </article>
+  <article class="tile tile--gear">
+    <h3><a href="{{ base }}/features/planning/#gear">{{ m.gear.t }}</a></h3><p>{{ m.gear.d }}</p>
+    <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="86 100"/><text x="50" y="59" text-anchor="middle">86</text></svg>
+  </article>
+  <article class="tile tile--buddies">
+    <h3><a href="{{ base }}/features/sharing/#send-dive">{{ m.buddies.t }}</a></h3><p>{{ m.buddies.d }}</p>
+    {% include icon.html name="users" size=54 stroke=1.8 class="tile__mark" %}
+  </article>
+  <article class="tile tile--yours">
+    <h3><a href="{{ base }}/features/your-data/#export">{{ m.yours.t }}</a></h3><p>{{ m.yours.d }}</p>
+    {% include icon.html name="book" size=54 stroke=1.8 class="tile__mark" %}
+  </article>
+  <article class="tile tile--widgets">
+    <h3><a href="{{ base }}/features/devices/#widgets">{{ m.widgets.t }}</a></h3><p>{{ m.widgets.d }}</p>
+    <div class="wall" aria-hidden="true"><img src="/assets/widget/trip.webp" alt="" width="340" height="340" loading="lazy"><img src="/assets/widget/species.webp" alt="" width="340" height="340" loading="lazy"><img src="/assets/widget/sealife.webp" alt="" width="728" height="340" loading="lazy"></div>
+  </article>
+</div>

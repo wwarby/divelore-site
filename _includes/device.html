@@ -1,0 +1,8 @@
+{%- comment -%}
+  A screenshot in its device: {% include device.html kind="iphone" shot="iphone-dive" alt="…" %}.
+  kind: iphone, ipad, ipad-tall, duo, mac. Screens come from _data/media.yml. eager loads it at once.
+{%- endcomment -%}
+{%- assign shot = site.data.sizes.shot[include.shot] -%}
+<div class="dev dev--{{ include.kind }} {{ include.class }}"{% if include.id %} id="{{ include.id }}"{% endif %}>
+  <div class="dev__screen"><img src="/assets/shot/{{ include.shot }}-s.webp" srcset="/assets/shot/{{ include.shot }}-s.webp {{ shot.w | divided_by: 2 }}w, /assets/shot/{{ include.shot }}.webp {{ shot.w }}w" sizes="{{ include.sizes | default: '(min-width: 1000px) 40vw, 80vw' }}" width="{{ shot.w }}" height="{{ shot.h }}" alt="{{ include.alt | escape }}"{% if include.eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async"></div>
+</div>

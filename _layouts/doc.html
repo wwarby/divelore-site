@@ -1,0 +1,13 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+<section class="top" data-water style="--w1:#0D5CA6;--w2:#0B4F94;--depth:3">
+  {% include swim.html name="frogfish" class="s-doc" %}
+  <div class="wrap wrap--mid copy"><h1 class="h1">{% if page.key == '404' %}{{ t.notfound.title }}{% else %}{{ t[page.key].title }}{% endif %}</h1></div>
+</section>
+<section class="docs" data-water style="--w1:#0B4F94;--w2:#0C579F;--depth:6">
+  <div class="wrap wrap--mid copy"><article class="card doc">
+{{ content }}
+  </article></div>
+</section>

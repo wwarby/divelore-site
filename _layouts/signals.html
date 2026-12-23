@@ -1,0 +1,24 @@
+---
+layout: base
+scripts: [signals]
+---
+{%- include i18n.html -%}{%- assign gw = t.signalpage -%}
+<section class="top" data-water style="--w1:#0D5CA6;--w2:#0B4F94;--depth:3">
+  {% include swim.html name="octopus" class="s-doc" %}
+  <div class="wrap copy"><h1 class="h1">{% include stars.html text=gw.title %}</h1><p class="lede">{{ gw.lede }}</p>
+    <p class="after"><button type="button" class="btn btn--sun btn--lg" data-practise>{% include icon.html name="play" size=20 %}{{ gw.practise }}</button><span class="small">{{ gw.practise_lede }}</span></p></div>
+</section>
+<section class="signals" data-water data-signals style="--w1:#0B4F94;--w2:#0A4788;--depth:9" data-mirror="{{ gw.mirror }}" data-mirror-off="{{ gw.mirror_off }}" data-slow="{{ gw.slow }}" data-normal="{{ gw.normal }}" data-question="{{ gw.question }}" data-score="{{ gw.score }}" data-all="{{ gw.score_all }}" data-most="{{ gw.score_most }}" data-few="{{ gw.score_few }}" data-again="{{ gw.again }}" data-right="{{ t.plan.quiz_right }}" data-wrong="{{ t.plan.quiz_wrong }}" data-next="{{ t.plan.quiz_next }}">
+  <div class="wrap copy">
+    <div class="theatre card card--dark" data-theatre>
+      <div class="theatre__screen"><video muted loop playsinline preload="none" poster="/assets/signals/ok.webp" data-video></video></div>
+      <div class="theatre__words"><p class="theatre__n" data-n></p><h2 data-title>{{ t.signals.ok.t }}</h2><p data-how>{{ t.signals.ok.d }}</p>
+        <div class="theatre__quiz" data-answers hidden></div>
+        <div class="theatre__tools" data-tools><button type="button" class="chip" data-flip aria-pressed="false">{% include icon.html name="mirror" size=18 %}<span>{{ gw.mirror }}</span></button><button type="button" class="chip" data-speed aria-pressed="false">{% include icon.html name="clock" size=18 %}<span>{{ gw.slow }}</span></button></div>
+        <div class="theatre__foot"><button type="button" class="btn btn--sun btn--sm" data-quiz-go hidden></button><button type="button" class="link" data-quiz-stop hidden>{{ gw.stop }}</button></div></div>
+    </div>
+    <div class="chips" role="group" aria-label="{{ t.nav.signals }}">{% assign gs = "all,basics,air,problems,life" | split: "," %}{% for g in gs %}<button type="button" class="chip" data-g="{{ g }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ gw.groups[g] }}</button>{% endfor %}</div>
+    <ul class="siggrid">{% for x in site.data.signals %}<li data-sig="{{ x.id }}" data-group="{{ x.group }}" id="{{ x.id }}"><button type="button"><img src="/assets/signals/{{ x.id }}.webp" alt="" width="640" height="480" loading="lazy"><b>{{ t.signals[x.id].t }}</b><span>{{ t.signals[x.id].d }}</span></button></li>{% endfor %}</ul>
+    <p class="after small">{{ gw.note }} {{ gw.in_app }}</p>
+  </div>
+</section>

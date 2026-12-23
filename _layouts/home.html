@@ -1,318 +1,266 @@
 ---
 layout: base
+scripts: [catalogue, home]
 ---
-{%- comment -%}
-  The home page is one dive: it starts at the sunlit surface and every section is a little
-  deeper and darker, down to the seabed footer. Each section's water colour is fixed in
-  site.css (.zone--*), so text contrast doesn't depend on page length. Text sits straight on
-  the water only in the light zones (ink) and the deep ones (white); mid-blue zones put it on
-  white cards.
-{%- endcomment -%}
 {%- include i18n.html -%}
-
-<section class="zone zone--surface hero" aria-labelledby="hero-title">
-  <div class="rays" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-  <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M-20 30 Q180 0 360 34 T720 30 T1080 26 T1460 22" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>
-    <path d="M-20 80 Q160 56 330 84 T680 74 T1050 80 T1460 72" stroke="#fff" stroke-width="2" fill="none" opacity=".5"/>
-  </svg>
-  <div class="wrap hero__grid">
-    <div class="hero__copy">
-      <p class="eyebrow">{{ t.hero.eyebrow }}</p>
-      <h1 id="hero-title" class="display">{{ t.hero.title }}</h1>
+{%- capture ph_count -%}{{ feature_count }}{%- endcapture -%}
+<section class="hero" data-water style="--w1:#1676BC;--w2:#0F60A6;--depth:3">
+  {% include swim.html name="whale-shark" class="s-whale" path="cross" haze="0.7" speed="22" behind="#hero-phone" %}
+  {% include swim.html name="fusilier" class="s-shoal" school="34" haze="0.18" behind="#hero-phone" %}
+  {% include swim.html name="turtle" class="s-turtle" face="r" speed="34" path="cross" %}
+  {% include swim.html name="yellow-tang" class="s-tang" %}
+  <div class="wrap hero__in">
+    <h1 class="hero__title copy"><span class="hero__sky"><span>{{ t.hero.line1 }}</span></span> <span class="hero__line" data-waterline></span><span class="hero__sea">{{ t.hero.line2 }}</span></h1>
+    <div class="hero__copy copy">
       <p class="lede">{{ t.hero.lede }}</p>
-      <div id="get-top">{% include store.html placement="hero" %}</div>
-      <p class="hero__note">{% include icon.html name="check" size=18 stroke=2.6 %}{{ t.hero.free }}<span class="hero__devices">{{ t.store.devices }}</span></p>
+      {% include store.html placement="hero" %}
     </div>
-    <div class="hero__art">
-      {% include cutout.html key="green-turtle" class="float float--turtle" eager=true %}
-      {% include cutout.html key="moorish-idol" class="float float--idol" eager=true %}
-      {% include cutout.html key="anna-chromodoris" class="float float--slug" eager=true %}
-      {% include cutout.html key="lyretail-anthias" class="float float--anthias" eager=true %}
-      {% include screens/home.html class="hero__phone" %}
-    </div>
+    <div class="hero__phone">{% include device.html kind="iphone" shot="iphone-species" id="hero-phone" alt=t.hero.phone_alt sizes="(min-width: 1000px) 330px, 62vw" eager=true %}</div>
   </div>
-  <a class="hero__more" href="#sealife">{% include icon.html name="down" size=18 stroke=2.6 %}{{ t.hero.more }}</a>
+  <a class="hero__down copy" href="#find"><span>{{ t.hero.down }}</span>{% include icon.html name="down" size=20 stroke=2.6 %}</a>
 </section>
 
-<section class="zone zone--sunlit" id="sealife" aria-labelledby="describe-title">
-  <div class="wrap split">
-    <div class="split__copy">
-      <p class="eyebrow eyebrow--coral">{% include icon.html name="sparkle" size=16 stroke=2.4 %}{{ t.describe.eyebrow }}</p>
-      <h2 id="describe-title" class="title">{{ t.describe.title }}</h2>
-      <p class="lede">{{ t.describe.body }}</p>
-      <ul class="ticks">
-        {%- for p in t.describe.points %}
-        <li>{% include icon.html name="check" size=18 stroke=2.8 %}{{ p }}</li>
-        {%- endfor %}
-      </ul>
-    </div>
-    <div class="split__try">
-      <p class="chips__label" id="try-label">{{ t.describe.try }}</p>
-      <div class="chips" role="group" aria-labelledby="try-label" data-describe-chips>
-        {%- for ex in t.describe.examples %}
-        <button class="chip" type="button" data-ids="{{ ex.ids | join: ',' }}" aria-pressed="false">{{ ex.q }}</button>
-        {%- endfor %}
-      </div>
-      <p class="fine">{{ t.describe.note }}</p>
-    </div>
-    <div class="split__art">
-      {% include cutout.html key="yellow-boxfish" class="float float--box" %}
-      {% include screens/describe.html %}
-    </div>
-  </div>
-</section>
-
-<section class="zone zone--reef" aria-labelledby="nearby-title">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">{% include icon.html name="eye" size=16 stroke=2.4 %}{{ t.nearby.eyebrow }}</p>
-      <h2 id="nearby-title" class="title">{{ t.nearby.title }}</h2>
-      <p class="lede">{{ t.nearby.body }}</p>
-    </div>
-    <div class="nearby">
-      <article class="card nearby__seen">
-        <p class="card__eyebrow">{{ t.nearby.card_eyebrow }}</p>
-        <h3 class="card__title">{{ t.nearby.card_title }}</h3>
-        <ul class="specimens">
-          {%- assign seen = "lyretail-anthias:64,green-turtle:51,regal-angelfish:38,giant-moray:31,anna-chromodoris:22,spotted-eagle-ray:17" | split: "," -%}
-          {%- for s in seen %}{%- assign kv = s | split: ":" %}{%- assign k = kv[0] %}
-          <li class="specimen">{% include cutout.html key=k %}<b>{{ t.species[k] }}</b><span>{{ t.nearby.divers | replace: ph_n, kv[1] }}</span></li>
-          {%- endfor %}
-        </ul>
-        <p class="card__foot">{% include icon.html name="lock" size=16 stroke=2.4 %}{{ t.nearby.private }}</p>
-      </article>
-      <article class="card nearby__life">
-        <p class="card__eyebrow">{{ t.nearby.life_title }}</p>
-        <p class="card__body">{{ t.nearby.life_body }}</p>
-        <ul class="shelf">
-          <li class="specimen specimen--new">{% include cutout.html key="whale-shark" %}<em>{{ t.nearby.first }}</em><b>{{ t.species.whale-shark }}</b></li>
-          <li class="specimen specimen--new">{% include cutout.html key="day-octopus" %}<em>{{ t.nearby.new }}</em><b>{{ t.species.day-octopus }}</b></li>
-          <li class="specimen">{% include cutout.html key="clark-anemonefish" %}<b>{{ t.species.clark-anemonefish }}</b></li>
-          <li class="specimen">{% include cutout.html key="raccoon-butterflyfish" %}<b>{{ t.species.raccoon-butterflyfish }}</b></li>
-          <li class="specimen specimen--ghost">{% include cutout.html key="reef-manta" %}<b>{{ t.nearby.to_find }}</b></li>
-          <li class="specimen specimen--ghost">{% include cutout.html key="longfin-batfish" %}<b>{{ t.nearby.to_find }}</b></li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="zone zone--column" id="logbook" aria-labelledby="logbook-title">
-  <div class="wrap logbook">
-    <div class="card card--intro logbook__intro">
-      <p class="eyebrow">{% include icon.html name="dives" size=16 stroke=2.4 %}{{ t.logbook.eyebrow }}</p>
-      <h2 id="logbook-title" class="title">{{ t.logbook.title }}</h2>
-      <p class="lede">{{ t.logbook.body }}</p>
-    </div>
-    <div class="shotline">
-      <div class="rope rope--big" aria-hidden="true"></div>
-      {%- for p in t.logbook.points %}
-      <article class="shotline__stop" data-reveal>
-        <span class="shotline__node" aria-hidden="true"></span>
-        <div class="card shotline__card">
-          <h3 class="card__title">{{ p.title }}</h3>
-          <p class="card__body">{{ p.body }}</p>
-        </div>
-        {%- case forloop.index -%}
-          {%- when 1 -%}{% include cutout.html key="queen-angelfish" class="shotline__fish bob" %}
-          {%- when 2 -%}{% include cutout.html key="lionfish" class="shotline__fish bob" %}
-          {%- else -%}{% include cutout.html key="giant-clam" class="shotline__fish bob" %}
-        {%- endcase %}
-      </article>
+<section class="find" id="find" data-water style="--w1:#0F63AB;--w2:#0C559A;--depth:8">
+  {% include swim.html name="emperor-angelfish" class="s-find1" haze="0.05" %}
+  {% include swim.html name="moon-jelly" class="s-find2" haze="0.12" %}
+  <div class="wrap copy">
+    <h2 class="h1">{% include stars.html text=t.find.title %}</h2>
+    <p class="lede">{{ t.find.lede }}</p>
+    <form class="ask" role="search" action="{{ base }}/sea-life/" data-find>
+      <label class="visually-hidden" for="find-q">{{ t.find.label }}</label>
+      {% include icon.html name="search" size=26 stroke=2.4 %}
+      <input id="find-q" name="q" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="{{ t.find.placeholder }}">
+    </form>
+    <div class="chips" data-find-tries>{% for x in t.find.tries %}<button type="button" class="chip">{{ x }}</button>{% endfor %}</div>
+    <p class="find__count" data-find-count role="status" aria-live="polite" data-many="{{ t.find.count }}" data-one="{{ t.find.count_one }}" data-none="{{ t.find.none }}"></p>
+    <ul class="shoal" data-find-out data-page="{{ base }}/sea-life/">
+      {%- assign first = "219683,220001,137206,159559,278400,210788,278243,220297,273264,1026118,220083,212237" | split: "," -%}
+      {%- for id in first %}{% assign sp = site.data.first[id] %}
+      <li><a href="{{ base }}/sea-life/#{{ id }}"><img src="/assets/sealife/{{ sp.file }}" alt="" width="{{ sp.w }}" height="{{ sp.h }}" loading="lazy"><span>{{ sp.name }}</span></a></li>
       {%- endfor %}
+    </ul>
+    <p class="after"><a class="btn btn--glass" href="{{ base }}/sea-life/">{{ t.find.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a> <span class="small">{{ t.find.note | replace: ph_n, animal_count }}</span></p>
+  </div>
+</section>
+
+<section class="log" id="log" data-water style="--w1:#0B5194;--w2:#0A4684;--depth:13">
+  {% include swim.html name="eagle-ray" class="s-log" path="cross" haze="0.35" speed="42" %}
+  <div class="wrap copy">
+    <h2 class="h1">{% include stars.html text=t.log.title %}</h2>
+    <p class="lede">{{ t.log.lede }}</p>
+    <div class="logger" data-log data-number="{{ t.log.number }}" data-species="{{ t.log.species }}" data-species-one="{{ t.log.species_one }}" data-place="{{ t.log.place }}" data-unit="{{ t.log.time_unit }}" data-again="{{ t.log.again }}" data-save="{{ t.log.save }}">
+      <div class="logger__form card">
+        <div class="logger__water" data-log-water>
+          <div class="logger__scale" aria-hidden="true"><i>0</i><i>10</i><i>20</i><i>30</i><i>40</i></div>
+          <span class="logger__rope" aria-hidden="true"></span>
+          <button type="button" class="float" role="slider" aria-label="{{ t.log.depth }}" aria-valuemin="0" aria-valuemax="40" aria-valuenow="18" aria-orientation="vertical" data-log-float><b>18</b> m</button>
+          <p class="logger__hint">{{ t.log.depth_hint }}</p>
+        </div>
+        <div class="logger__rest">
+          <p class="logger__site"><b>{{ t.log.site }}</b><span>{{ t.log.place }}</span></p>
+          <div class="stepper"><span>{{ t.log.time }}</span><button type="button" data-log-less aria-label="{{ t.log.less }}">−</button><b><span data-log-time aria-live="polite">45</span> <small>{{ t.log.time_unit }}</small></b><button type="button" data-log-more aria-label="{{ t.log.more_time }}">+</button></div>
+          <p class="logger__q" id="log-q">{{ t.log.saw }}</p>
+          <div class="picks" role="group" aria-labelledby="log-q">
+            {%- assign picks = "137206,1026118,214557,159559,210788,217502,220001,212237,220297" | split: "," -%}
+            {%- for id in picks %}{% assign sp = site.data.first[id] %}
+            <button type="button" aria-pressed="false" data-pick><img src="/assets/sealife/{{ sp.file }}" alt="" width="{{ sp.w }}" height="{{ sp.h }}" loading="lazy"><span>{{ sp.name }}</span></button>
+            {%- endfor %}
+          </div>
+          <button type="button" class="btn btn--sun btn--wide" data-log-save>{{ t.log.save }}</button>
+        </div>
+      </div>
+      <div class="logger__book" aria-label="{{ t.log.book }}" role="region">
+        <p class="logger__saved" data-log-saved role="status" aria-live="polite" data-text="{{ t.log.saved }}">{{ t.log.book }}</p>
+        <div class="stack" data-log-stack></div>
+      </div>
+    </div>
+    <ul class="trio">
+      {%- for x in t.log.extras %}
+      <li>{% include icon.html name=x.icon size=26 %}<b>{{ x.t }}</b><span>{{ x.d }}</span></li>
+      {%- endfor %}
+    </ul>
+    <p class="after"><a class="btn btn--glass" href="{{ base }}/features/logbook/">{{ t.log.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a></p>
+  </div>
+</section>
+
+<section class="replay" id="replay" data-water style="--w1:#093E78;--w2:#083469;--depth:19">
+  {% include swim.html name="hammerhead" class="s-replay" path="cross" haze="0.55" speed="30" %}
+  <div class="wrap copy">
+    <h2 class="h1">{% include stars.html text=t.replay.title %}</h2>
+    <p class="lede">{{ t.replay.lede }}</p>
+  </div>
+  <div class="reel copy" data-replay>
+    <div class="reel__stage">
+      {%- assign reel = "manta,wreck,turtle,shawl,shark" | split: "," -%}
+      {%- for k in reel %}{% assign ph = site.data.sizes.photo[k] %}
+      <figure class="reel__shot{% if forloop.first %} is-on{% endif %}" data-shot>
+        <img src="/assets/photo/{{ k }}.webp" srcset="/assets/photo/{{ k }}-s.webp 640w, /assets/photo/{{ k }}.webp 1280w" sizes="(min-width: 1200px) 1200px, 100vw" width="{{ ph.w }}" height="{{ ph.h }}" alt="{{ t.replay.photo_alts[forloop.index0] }}" loading="lazy" decoding="async">
+        <figcaption><b>{{ t.replay.moments[forloop.index0].t }}</b><span>{{ t.replay.moments[forloop.index0].d }}</span></figcaption>
+      </figure>
+      {%- endfor %}
+      <dl class="reel__now"><div><dt>{{ t.replay.time }}</dt><dd data-now-time>8</dd></div><div><dt>{{ t.replay.depth }}</dt><dd data-now-depth>12.0 m</dd></div><div><dt>{{ t.replay.temp }}</dt><dd data-now-temp>27 °C</dd></div></dl>
+    </div>
+    <div class="reel__chart" data-chart>
+      <svg viewBox="0 0 1200 260" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="under" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FE3F2" stop-opacity=".55"/><stop offset="1" stop-color="#7FE3F2" stop-opacity="0"/></linearGradient></defs><path data-area fill="url(#under)"/><path data-line fill="none" stroke="#fff" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
+      <div class="reel__pins" data-pins aria-hidden="true">{% for k in reel %}<img src="/assets/photo/{{ k }}-s.webp" alt="" width="64" height="64" loading="lazy">{% endfor %}</div>
+      <span class="reel__dot" data-dot aria-hidden="true"></span>
+      <input type="range" min="0" max="1000" value="160" aria-label="{{ t.replay.label }}" data-scrub>
+    </div>
+  </div>
+  <div class="wrap copy"><p class="after"><a class="btn btn--glass" href="{{ base }}/features/dive-computers/">{{ t.replay.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a></p></div>
+</section>
+
+<section class="colour" id="colour" data-water style="--w1:#082F61;--w2:#062A58;--depth:22">
+  {% include swim.html name="lionfish" class="s-colour" %}
+  <div class="wrap colour__in copy">
+    <div class="colour__words">
+      <h2 class="h1">{% include stars.html text=t.colour.title %}</h2>
+      <p class="lede">{{ t.colour.lede }}</p>
+      <label class="slide"><span>{{ t.colour.strength }}</span><input type="range" min="0" max="100" value="80" data-fix-strength></label>
+      <div class="thumbs" role="group" aria-label="{{ t.colour.pick }}">
+        {%- assign fixes = "green-reef,cleaning-turtle,old-wreck" | split: "," -%}
+        {%- for k in fixes %}
+        <button type="button" data-fix-photo="/assets/photo/{{ k }}.webp"{% if forloop.first %} aria-pressed="true"{% else %} aria-pressed="false"{% endif %} aria-label="{{ t.colour.alts[forloop.index0] }}"><img src="/assets/photo/{{ k }}-s.webp" alt="" width="96" height="72" loading="lazy"></button>
+        {%- endfor %}
+        <label class="thumbs__own">{% include icon.html name="photo" size=22 %}<span>{{ t.colour.own }}</span><input type="file" accept="image/*" data-fix-own></label>
+      </div>
+      <p class="small">{{ t.colour.own_note }}</p>
+    </div>
+    <div class="compare" data-fix style="--cut:50%">
+      <svg width="0" height="0" aria-hidden="true"><filter id="fix" color-interpolation-filters="sRGB"><feColorMatrix data-fix-matrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter></svg>
+      <img class="compare__a" src="/assets/photo/green-reef.webp" alt="{{ t.colour.alts[0] }}" width="1280" height="960" loading="lazy" data-fix-img>
+      <img class="compare__b" src="/assets/photo/green-reef.webp" alt="" width="1280" height="960" loading="lazy" data-fix-img>
+      <span class="compare__tag compare__tag--a">{{ t.colour.before }}</span><span class="compare__tag compare__tag--b">{{ t.colour.after }}</span>
+      <span class="compare__bar" aria-hidden="true"><i></i></span>
+      <input type="range" min="0" max="100" value="50" aria-label="{{ t.colour.compare }}" data-fix-cut>
     </div>
   </div>
 </section>
 
-<section class="zone zone--blue" aria-labelledby="computer-title">
-  <div class="wrap">
-    <div class="card card--intro">
-      <p class="eyebrow">{% include icon.html name="watch" size=16 stroke=2.4 %}{{ t.computer.eyebrow }}</p>
-      <h2 id="computer-title" class="title">{{ t.computer.title }}</h2>
-      <p class="lede">{{ t.computer.body }}</p>
+<section class="world" id="world" data-water style="--w1:#05244C;--w2:#041B3B;--depth:26">
+  <div class="wrap world__in">
+    <div class="world__words copy">
+      <h2 class="h1">{% include stars.html text=t.globe.title %}</h2>
+      <p class="lede">{{ t.globe.lede }}</p>
+      <p><button type="button" class="btn btn--sun" data-globe-play data-play="{{ t.globe.play }}" data-stop="{{ t.globe.stop }}">{% include icon.html name="play" size=18 %}<span>{{ t.globe.play }}</span></button></p>
+      <p class="world__now" data-globe-now data-dives="{{ t.globe.counter }}" aria-live="polite"></p>
+      <p class="after"><a class="btn btn--glass" href="{{ base }}/features/stats-and-map/">{{ t.globe.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a></p>
     </div>
-    <div class="computer">
-      <article class="card dive" data-reveal>
-        <p class="card__eyebrow">{{ t.phone.dive1_eyebrow }} · 09:40</p>
-        <h3 class="dive__site">{{ t.phone.dive1_site }}</h3>
-        <dl class="dive__stats">
-          <div><dt>{{ t.computer.max }}</dt><dd>24.6<small>m</small></dd></div>
-          <div><dt>{{ t.computer.time }}</dt><dd>52<small>min</small></dd></div>
-          <div><dt>{{ t.computer.water }}</dt><dd>26<small>°C</small></dd></div>
-        </dl>
-        <div class="profile">
-          <h4 class="profile__title">{{ t.computer.profile_title }}</h4>
-          <svg viewBox="0 0 600 220" class="profile__svg" aria-hidden="true">
-            <defs><linearGradient id="pf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BDF1F6"/><stop offset="1" stop-color="#1C86CF"/></linearGradient></defs>
-            <path d="M0 20H600" stroke="#06213F" stroke-opacity=".25" stroke-dasharray="3 5"/>
-            <path class="profile__fill" d="M12 20 C30 40 36 90 50 104 S74 150 84 158 S116 186 130 190 S166 170 190 160 S240 140 262 132 S310 118 330 114 S380 102 400 96 S436 80 450 74 S490 64 505 64 L556 64 C566 64 576 34 588 20 L588 220 L12 220Z" fill="url(#pf)" opacity=".55"/>
-            <path class="profile__line" pathLength="1" d="M12 20 C30 40 36 90 50 104 S74 150 84 158 S116 186 130 190 S166 170 190 160 S240 140 262 132 S310 118 330 114 S380 102 400 96 S436 80 450 74 S490 64 505 64 L556 64 C566 64 576 34 588 20" fill="none" stroke="#06213F" stroke-width="3.5" stroke-linecap="round"/>
-            <path d="M500 64H592" stroke="#E2574C" stroke-width="2.5" stroke-dasharray="5 4"/>
-            <circle cx="130" cy="190" r="7" fill="#FFD23F" stroke="#06213F" stroke-width="3"/>
-          </svg>
-          <span class="profile__max">24.6 m</span>
-          <span class="profile__stop">{{ t.computer.stop }}</span>
-          <span class="profile__pin" style="--x:14%;--y:62%">{% include cutout.html key="lyretail-anthias" alt=true %}</span>
-          <span class="profile__pin" style="--x:30%;--y:80%">{% include cutout.html key="whale-shark" alt=true %}</span>
-          <span class="profile__pin" style="--x:55%;--y:52%">{% include cutout.html key="green-turtle" alt=true %}</span>
-          <span class="profile__pin" style="--x:74%;--y:38%">{% include cutout.html key="moorish-idol" alt=true %}</span>
-          <div class="profile__axis"><span>0 min</span><span>52 min</span></div>
-        </div>
-        <p class="card__body">{{ t.computer.profile_body }}</p>
-      </article>
-      <article class="watchcard" data-reveal>
-        <div class="watch" aria-hidden="true">
-          <div class="watch__case"><span class="watch__crown"></span><span class="watch__button"></span>
-            <div class="watch__screen">
-              <div class="watch__rope"></div>
-              <p class="watch__eyebrow">{{ t.computer.watch_dives }}</p>
-              <p class="watch__big">128</p>
-              <p class="watch__line">{{ t.computer.watch_last }}</p>
-              <p class="watch__mod"><span>{{ t.computer.watch_mod }}</span><b>33.7 m</b></p>
-            </div>
+    <div class="world__globe copy"><canvas data-globe data-stops="{{ t.globe.stops | join: '|' }}" aria-hidden="true"></canvas><p class="small"><a href="https://www.openstreetmap.org/copyright" rel="noopener">{{ t.globe.credit }}</a></p></div>
+  </div>
+</section>
+
+<section class="torch" id="torch" data-water data-torch style="--w1:#020F22;--w2:#010913;--depth:32" data-found="{{ t.torch.found }}">
+  <div class="torch__beam" aria-hidden="true"></div>
+  <div class="wrap torch__words copy">
+    <h2 class="h1">{% include stars.html text=t.torch.title %}</h2>
+    <p class="lede">{{ t.torch.lede }}</p>
+    <p class="torch__score"><b data-torch-score role="status" aria-live="polite"></b> <span class="hint-mouse">{{ t.torch.hint_mouse }}</span><span class="hint-touch">{{ t.torch.hint_touch }}</span> <button type="button" class="link" data-torch-all>{{ t.torch.reveal }}</button></p>
+  </div>
+  <ul class="torch__life copy">
+    {%- assign dark = "lions-mane,octopus,reef-squid,mantis-shrimp,ribbon-eel,cuttlefish,frogfish,moray,leafy-seadragon,blue-dragon" | split: "," -%}
+    {%- for k in dark %}{% assign z = site.data.sizes.swim[k] %}{% assign m = site.data.media.swim[k] %}{% assign idk = m.id | append: "" %}
+    <li class="d{{ forloop.index }}" data-dark><img src="/assets/swim/{{ k }}.webp" alt="" width="{{ z.w }}" height="{{ z.h }}" loading="lazy"><span>{{ site.data.first[idk].name }}</span></li>
+    {%- endfor %}
+  </ul>
+  <div class="medal copy" data-medal hidden><img src="/assets/img/medal-night.svg" alt="" width="64" height="64"><p><b>{{ t.torch.all }}</b><span>{{ t.torch.medal_note }}</span></p></div>
+</section>
+
+<section class="plan" id="plan" data-water style="--w1:#073063;--w2:#0B4C8E;--depth:18">
+  {% include swim.html name="manta" class="s-plan" path="cross" haze="0.3" speed="36" %}
+  <div class="wrap copy">
+    <h2 class="h1">{% include stars.html text=t.plan.title %}</h2>
+    <p class="lede">{{ t.plan.lede }}</p>
+    <div class="plan__grid">
+      <div class="quiz card card--dark" data-quiz data-right="{{ t.plan.quiz_right }}" data-wrong="{{ t.plan.quiz_wrong }}">
+        <video muted loop playsinline preload="none" poster="/assets/signals/turtle.webp" data-quiz-video aria-label="{{ t.plan.quiz_title }}"></video>
+        <h3>{{ t.plan.quiz_title }}</h3>
+        <div class="quiz__answers" data-quiz-answers></div>
+        <p class="quiz__said" data-quiz-said role="status" aria-live="polite"></p>
+        <div class="quiz__foot"><button type="button" class="btn btn--sun btn--sm" data-quiz-next>{{ t.plan.quiz_next }}</button><a href="{{ base }}/hand-signals/">{{ t.plan.quiz_more }}{% include icon.html name="chev" size=16 stroke=2.8 %}</a></div>
+        <script type="application/json" data-quiz-words>{ {%- for s in site.data.signals -%}{{ s.id | jsonify }}:{{ t.signals[s.id].t | jsonify }}{% unless forloop.last %},{% endunless %}{%- endfor -%} }</script>
+      </div>
+      <div class="planner card" data-planner data-deep="{{ t.plan.planner_deep }}">
+        <h3>{{ t.plan.planner_title }}</h3>
+        <div class="planner__in">
+          <div class="planner__water" data-planner-water><span class="logger__rope" aria-hidden="true"></span><button type="button" class="float" role="slider" aria-label="{{ t.plan.planner_depth }}" aria-valuemin="6" aria-valuemax="42" aria-valuenow="18" aria-orientation="vertical" data-planner-float><b>18</b> m</button></div>
+          <div class="planner__out">
+            <p class="planner__time" aria-live="polite"><b data-planner-time>56</b> <span data-planner-unit>{{ t.plan.planner_unit }}</span></p>
+            <p class="planner__label" data-planner-label>{{ t.plan.planner_label }}</p>
+            <div class="seg" role="group" aria-label="{{ t.plan.planner_gas }}">{% for g in t.plan.planner_gases %}<button type="button" data-o2="{% if forloop.index0 == 0 %}0.21{% elsif forloop.index0 == 1 %}0.32{% else %}0.36{% endif %}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ g }}</button>{% endfor %}</div>
           </div>
         </div>
-        <h3 class="card__title">{{ t.computer.watch_title }}</h3>
-        <p class="card__body">{{ t.computer.watch_body }}</p>
-      </article>
+        <p class="small">{{ t.plan.planner_note }}</p>
+      </div>
+      <div class="check card" data-check>
+        <h3>{{ t.plan.check_title }}</h3>
+        <ol>{% for c in t.plan.check %}<li><i>{% include icon.html name="check" size=20 stroke=3.2 %}</i>{{ c }}</li>{% endfor %}</ol>
+        <p class="small">{{ t.plan.check_note }}</p>
+      </div>
+    </div>
+    <p class="after"><a class="btn btn--glass" href="{{ base }}/features/planning/">{{ t.plan.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a></p>
+  </div>
+</section>
+
+<section class="devices" id="devices" data-water data-devices style="--w1:#0C5599;--w2:#0F60A9;--depth:12">
+  {% include swim.html name="dolphin" class="s-dev1" path="cross" face="r" haze="0.12" speed="80" %}
+  {% include swim.html name="anthias" class="s-dev2" school="26" %}
+  <div class="wrap copy">
+    <h2 class="h1">{% include stars.html text=t.devices.title %}</h2>
+    <p class="lede">{{ t.devices.lede }}</p>
+    <div class="seg seg--water" role="group" aria-label="{{ t.devices.pick }}">{% for v in t.devices.views %}<button type="button" data-view="{{ forloop.index0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ v }}</button>{% endfor %}</div>
+  </div>
+  {%- assign views = "dives,species,stats" | split: "," %}{% assign phones = "dive,species,stats" | split: "," %}
+  <div class="stage">
+    {%- for v in views %}{% assign i = forloop.index0 %}{% assign al = t.devices.alts[i] %}
+    <div class="stage__set{% if forloop.first %} is-on{% endif %}" data-set="{{ i }}">
+      {% assign s1 = "mac-" | append: v %}{% include device.html kind="mac" shot=s1 alt=al.mac sizes="(min-width: 1000px) 60vw, 92vw" %}
+      {% assign s2 = "ipad-" | append: v %}{% include device.html kind="ipad" shot=s2 alt=al.ipad sizes="(min-width: 1000px) 34vw, 70vw" %}
+      {% assign s3 = "iphone-" | append: phones[i] %}{% include device.html kind="iphone" shot=s3 alt=al.iphone sizes="(min-width: 1000px) 15vw, 38vw" %}
+    </div>
+    {%- endfor %}
+    {% include watch.html %}
+  </div>
+  <div class="wrap copy">
+    <ul class="devnotes">{% assign kinds = "iphone,ipad,mac,watch,duo" | split: "," %}{% for k in kinds %}<li><b>{{ t.devices.names[k] }}</b><span>{{ t.devices.notes[k] }}</span></li>{% endfor %}</ul>
+    <p class="after"><a class="btn btn--glass" href="{{ base }}/features/devices/">{{ t.devices.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a></p>
+  </div>
+</section>
+
+<section class="more" id="more" data-water style="--w1:#0F60A9;--w2:#0F66AE;--depth:7">
+  {% include swim.html name="clownfish" class="s-more" %}
+  <div class="wrap copy">
+    <h2 class="h1">{% include stars.html text=t.more.title %}</h2>
+    <p class="lede">{{ t.more.lede }}</p>
+    {% include bento.html %}
+    <p class="after"><a class="btn btn--sun btn--lg" href="{{ base }}/features/">{{ t.more.all | replace: ph_n, ph_count }}{% include icon.html name="chev" size=20 stroke=2.8 %}</a></p>
+  </div>
+</section>
+
+<section class="price light" id="price" data-water style="--w1:#6FD6E8;--w2:#9CE4F0;--depth:5">
+  {% include swim.html name="butterflyfish" class="s-price1" %}
+  {% include swim.html name="yellow-tang" class="s-price2" school="12" %}
+  <div class="wrap price__in copy">
+    <div>
+      <h2 class="h1 ink">{% include stars.html text=t.price.title %}</h2>
+      <p class="lede ink">{{ t.price.lede }}</p>
+      <ul class="ticks">{% for x in t.price.items %}<li>{% include icon.html name="check" size=20 stroke=3.2 %}{{ x }}</li>{% endfor %}</ul>
+    </div>
+    <div class="card price__card">
+      <div class="price__plan price__plan--main"><h3>{{ t.price.yearly }}</h3><p><b>{yearly}</b> {{ t.price.per_year }}</p><small>{{ t.price.yearly_note }}</small></div>
+      <div class="price__plan"><h3>{{ t.price.monthly }}</h3><p><b>{monthly}</b> {{ t.price.per_month }}</p></div>
+      {% include store.html placement="price" class="get--card" %}
+      <p class="small">{{ t.price.trial }}</p><p class="small">{{ t.price.lapse }}</p>
     </div>
   </div>
 </section>
 
-<section class="zone zone--deep" id="map" aria-labelledby="map-title">
-  <div class="wrap">
-    <div class="section-head section-head--light">
-      <p class="eyebrow">{% include icon.html name="map" size=16 stroke=2.4 %}{{ t.map.eyebrow }}</p>
-      <h2 id="map-title" class="title">{{ t.map.title }}</h2>
-      <p class="lede">{{ t.map.body }}</p>
-    </div>
-    <div class="journey" data-journey>
-      <div class="journey__stage">
-      <img class="journey__map" src="/assets/img/world-dots.svg" alt="" width="1000" height="356" loading="lazy">
-      {%- comment -%} Pins: x = (lon + 180) / 360, y = (72 − lat) / 128, as fractions of the map; the path joins them in the same 1000×356 space. {%- endcomment %}
-      <svg class="journey__path" viewBox="0 0 1000 356" preserveAspectRatio="none" aria-hidden="true">
-        <path pathLength="1" d="M67 146 Q163 76 259 144 Q375 -45 491 36 Q543 1 594 125 Q649 86 704 189 Q767 145 829 189 Q846 159 862 202 Q884 172 905 246" fill="none" stroke="#FFD23F" stroke-width="3" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1"/>
-      </svg>
-      <div class="journey__pins" aria-hidden="true">
-        <span class="pin" style="--x:6.7%;--y:40.9%;--i:0"><span>Kona</span></span>
-        <span class="pin" style="--x:25.9%;--y:40.3%;--i:1"><span>Cozumel</span></span>
-        <span class="pin" style="--x:49.1%;--y:10.2%;--i:2"><span>Scapa Flow</span></span>
-        <span class="pin" style="--x:59.4%;--y:35.0%;--i:3"><span>Hurghada</span></span>
-        <span class="pin" style="--x:70.4%;--y:53.0%;--i:4"><span>Maldives</span></span>
-        <span class="pin" style="--x:82.9%;--y:53.0%;--i:5"><span>Sipadan</span></span>
-        <span class="pin" style="--x:86.2%;--y:56.6%;--i:6"><span>Raja Ampat</span></span>
-        <span class="pin pin--now" style="--x:90.5%;--y:69.1%;--i:7"><span>Great Barrier Reef</span></span>
-      </div>
-      </div>
-      <div class="journey__stats" aria-hidden="true">
-        <span><b>9</b> {{ t.map.stat_countries }}</span><span><b>46</b> {{ t.map.stat_sites }}</span><span><b>7</b> {{ t.map.stat_years }}</span>
-      </div>
-      <button class="btn btn--sun btn--sm journey__play" type="button" data-journey-play>{% include icon.html name="play" size=16 %}{{ t.map.play }}</button>
-    </div>
-    <div class="photos">
-      <div class="photos__copy">
-        <h3 class="subtitle">{% include icon.html name="photo" size=22 stroke=2.4 %}{{ t.map.photos_title }}</h3>
-        <p>{{ t.map.photos_body }}</p>
-      </div>
-      <ul class="photos__grid" tabindex="0" aria-label="{{ t.map.photos_title }}">
-        {%- assign shots = "whale-shark,reef-manta,green-turtle,emperor-angelfish,day-octopus,lyretail-anthias" | split: "," -%}
-        {%- for k in shots %}
-        <li><img src="/assets/img/photos/{{ k }}.webp" width="720" height="900" alt="{{ t.species[k] }}" loading="lazy" decoding="async"></li>
-        {%- endfor %}
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="zone zone--deeper" id="kit" aria-labelledby="kit-title">
-  <div class="wrap">
-    <div class="section-head section-head--light">
-      <p class="eyebrow">{% include icon.html name="kit" size=16 stroke=2.4 %}{{ t.kit.eyebrow }}</p>
-      <h2 id="kit-title" class="title">{{ t.kit.title }}</h2>
-      <p class="lede">{{ t.kit.body }}</p>
-    </div>
-    <ul class="tools">
-      {%- for item in t.kit.items %}
-      <li class="tool{% if item.icon == 'sos' %} tool--sos{% endif %}" data-reveal>
-        <span class="tool__icon">{% include icon.html name=item.icon size=24 stroke=2.2 %}</span>
-        <h3>{{ item.title }}</h3>
-        <p>{{ item.body }}</p>
-      </li>
-      {%- endfor %}
-    </ul>
-    <div class="devices">
-      <div class="devices__copy">
-        <p class="eyebrow">{% include icon.html name="sync" size=16 stroke=2.4 %}{{ t.devices.eyebrow }}</p>
-        <h2 class="title">{{ t.devices.title }}</h2>
-        <p class="lede">{{ t.devices.body }}</p>
-        <p class="devices__export">{% include icon.html name="download" size=18 stroke=2.4 %}{{ t.devices.export }}</p>
-      </div>
-      <ul class="devices__list">
-        <li><span class="dev dev--phone" aria-hidden="true"></span>{{ t.devices.iphone }}</li>
-        <li><span class="dev dev--tablet" aria-hidden="true"></span>{{ t.devices.ipad }}</li>
-        <li><span class="dev dev--watch" aria-hidden="true"></span>{{ t.devices.watch }}</li>
-        <li><span class="dev dev--android" aria-hidden="true"></span>{{ t.devices.android }}</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="zone zone--abyss" id="plus" aria-labelledby="plus-title">
-  <div class="wrap">
-    <div class="section-head section-head--light section-head--center">
-      <p class="eyebrow">{% include icon.html name="star" size=16 stroke=2.4 %}{{ t.pricing.eyebrow }}</p>
-      <h2 id="plus-title" class="title">{{ t.pricing.title }}</h2>
-      <p class="lede">{{ t.pricing.body }}</p>
-    </div>
-    <div class="plans">
-      <article class="plan">
-        <h3 class="plan__name">{{ t.pricing.free_title }}</h3>
-        <p class="plan__line">{{ t.pricing.free_line }}</p>
-        <p class="plan__price">{{ t.pricing.free_price }}</p>
-        <ul class="plan__list">
-          {%- for i in t.pricing.free_items %}<li>{% include icon.html name="check" size=18 stroke=2.8 %}{{ i }}</li>{% endfor %}
-        </ul>
-      </article>
-      <article class="plan plan--plus">
-        {% include cutout.html key="reef-manta" class="plan__manta bob" %}
-        <h3 class="plan__name">{{ t.pricing.plus_title }}</h3>
-        <p class="plan__line">{{ t.pricing.plus_line }}</p>
-        <p class="plan__price">{{ t.pricing.trial | replace: ph_days, site.trial_days }}</p>
-        <p class="plan__alt">{{ t.pricing.monthly }} · {{ t.pricing.family }}</p>
-        <ul class="plan__list">
-          {%- for i in t.pricing.plus_items %}<li>{% include icon.html name="sparkle" size=18 stroke=2.2 %}{{ i }}</li>{% endfor %}
-        </ul>
-      </article>
-    </div>
-    <p class="plans__fair">{% include icon.html name="heart" size=18 stroke=2.4 %}{{ t.pricing.fair }}</p>
-    <p class="plans__fine" data-price-note>{{ t.pricing.local }}</p>
-
-    <ul class="promise" aria-label="{{ t.promise.title }}">
-      {%- for item in t.promise.items %}
-      <li>{% include icon.html name=item.icon size=24 stroke=2.2 %}<h3>{{ item.title }}</h3><p>{{ item.body }}</p></li>
-      {%- endfor %}
-    </ul>
-  </div>
-</section>
-
-<section class="zone zone--night" id="faq" aria-labelledby="faq-title">
-  <div class="wrap wrap--narrow">
-    <h2 id="faq-title" class="title title--light">{{ t.faq.title }}</h2>
-    <div class="faq">
-      {%- for item in t.faq.items %}
-      <details class="qa"{% if forloop.first %} open{% endif %}>
-        <summary>{{ item.q }}</summary>
-        <p>{{ item.a | replace: ph_days, site.trial_days }}</p>
-      </details>
-      {%- endfor %}
-    </div>
-  </div>
-  <div class="wrap get" id="get">
-    {% include cutout.html key="whale-shark" class="get__shark" %}
-    <img class="get__icon" src="/assets/img/icon.svg" alt="" width="112" height="112" loading="lazy">
-    <h2 class="title title--light">{{ t.hero.title }}</h2>
-    <p class="get__devices">{{ t.store.devices }}</p>
-    {% include store.html class="store--center" placement="get" %}
+<section class="faq light" id="faq" data-water style="--w1:#A6E8F2;--w2:#A0E5F1;--depth:4">
+  <div class="wrap wrap--mid copy">
+    <h2 class="h2 ink">{{ t.faq.title }}</h2>
+    {%- for item in t.faq.items %}
+    <details class="qa"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }}</p></details>
+    {%- endfor %}
+    <p class="after"><a class="btn btn--ink" href="{{ base }}/support/">{{ t.faq.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a></p>
   </div>
 </section>

@@ -1,16 +1,7 @@
 {%- include i18n.html -%}
-<p class="doc__lede">{{ t.credits.intro }}</p>
-<ul class="credits">
-  {%- for row in site.data.species %}{%- assign sp = row[1] %}{%- assign k = row[0] %}
-  <li>
-    <span class="credits__tile">{% include cutout.html key=k %}</span>
-    <span><b>{{ t.species[k] }}</b> <i>{{ sp.sci }}</i><br>
-    <a href="{{ sp.page }}" rel="noopener">{{ t.credits.photo_by | replace: ph_author, sp.author }}</a>, {% if sp.licence_url != '' %}<a href="{{ sp.licence_url }}" rel="license noopener">{{ sp.licence }}</a>{% else %}{{ sp.licence }}{% endif %}</span>
-  </li>
-  {%- endfor %}
-</ul>
-<p class="fine">{{ t.credits.other }}</p>
-{%- capture osm_link %}<a href="https://www.openstreetmap.org/copyright" rel="noopener">{{ t.credits.osm }}</a>{% endcapture -%}
-{%- capture odbl_link %}<a href="https://opendatacommons.org/licenses/odbl/" rel="license noopener">Open Database License</a>{% endcapture -%}
-{%- capture file_link %}<a href="/data/osm-dive-sites.json" download>osm-dive-sites.json</a>{% endcapture %}
-<p class="fine">{{ t.credits.sites | replace: ph_osm, osm_link | replace: ph_odbl, odbl_link | replace: ph_file, file_link | replace: ph_app, site.app.name }}</p>
+<p class="doc__lede">{{ t.credits.lede }}</p>
+<label class="field"><span>{{ t.credits.search }}</span><input type="search" data-credits-q autocomplete="off"></label>
+<p class="doc__date" data-credits-n data-text="{{ t.credits.count }}" role="status">{{ t.credits.loading }}</p>
+<ul class="creditlist" data-credits data-page="{{ base }}/sea-life/"></ul>
+<noscript><p><a href="/assets/data/credits.json">credits.json</a></p></noscript>
+<script src="/assets/js/credits.js" defer></script>

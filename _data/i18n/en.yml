@@ -1,405 +1,696 @@
-# English, the source text. Every other language is a copy of this file, translated.
-# Placeholders stay as they are: {app}, {developer}, {email}, {year}, {yearly}, {monthly},
-# {days}, {date}, {n}. Keep the same keys and the same number of items in each list
-# (python3 scripts/check-i18n.py checks).
-
+# English: the source text for the whole site. Placeholders: {app} {developer} {email} {year}
+# {yearly} {monthly} {days} {date} {n} and {x}. Text between *stars* in a headline is the part
+# drawn in yellow. Other languages have exactly these keys (scripts/check-i18n.py).
 meta:
   locale: en_GB
-  title: "{app}: Dive Log & Sea Life ID for iPhone, Apple Watch and Android"
-  description: "{app} is the dive log built around the sea life you meet. Log dives in seconds, name fish by describing them, see what other divers spotted nearby and bring in dives from Apple Watch Ultra and dive computers."
-  og_title: "{app}: every dive, everything you saw"
-  og_description: "The dive log built around the sea life you meet. For iPhone, iPad, Apple Watch and Android."
-  og_image_alt: "The Divelore app icon, a dive mask with fish in its lenses, beside a turtle, a nudibranch and a manta ray"
+  title: "{app}: dive log and sea life guide for iPhone"
+  description: "A dive log with a field guide inside. Log dives in seconds, name what swam past from 13,000 species, and relive it all on iPhone, iPad, Mac and Apple Watch."
+  og_title: "{app}. Every dive. Everything you saw."
+  og_description: "The dive log with a field guide to 13,000 species inside. For iPhone, iPad, Mac and Apple Watch."
+  og_image_alt: "A green sea turtle swimming beneath the surface beside the words Every dive. Everything you saw."
 
 nav:
-  skip: "Skip to content"
-  home: "{app} home"
-  sections: "Sections"
+  skip: "Skip to the page"
+  home: "{app}, home"
+  main: "Main"
+  features: "Features"
   sealife: "Sea life"
-  logbook: "Logbook"
-  kit: "Kit"
-  plus: "Plus"
-  faq: "FAQ"
-  get: "Coming soon"
-  depth: "Depth"
+  signals: "Hand signals"
+  price: "Price"
+  support: "Support"
+  menu: "Menu"
+  close: "Close"
+  depth_unit: "m"
+  depth_label: "How deep you are"
 
 store:
-  soon: "Coming soon"
-  soon_ios: "Coming soon to the App Store"
-  soon_play: "Coming soon to Google Play"
-  badge_alt: "Download on the App Store"
-  play_badge_alt: "Get it on Google Play"
-  devices: "iPhone · iPad · Apple Watch · Android"
+  get: "Get {app}"
+  long: "Get it on the App Store"
+  soon: "Coming to the App Store soon"
+  trial: "{days} days free, no payment details"
+  badge_alt: "Download {app} on the App Store"
   language: "Language"
 
 hero:
-  eyebrow: "The dive log for sea life lovers"
-  title: "Every dive. Everything you saw."
-  lede: "{app} is the dive log built around the sea life you meet. Log a dive in seconds, then add the turtle, the frogfish and the nudibranch nobody believes you found."
-  free: "Free to log. No ads, ever."
-  more: "Take a look inside"
+  line1: "Every dive."
+  line2: "Everything you saw."
+  lede: "The dive log with a field guide inside. Log a dive in seconds, put a name to what swam past, and keep the whole story on your iPhone, iPad, Mac and Apple Watch."
+  down: "Start your descent"
+  phone_alt: "{app} on an iPhone, showing its page about the lionfish, with the size, the names and the dives it was seen on"
 
-phone:
-  greeting: "Good morning"
-  stats: "128 dives · 96 hrs underwater · 214 species"
-  log: "Log a dive"
-  computer: "Dive computer"
-  down: "Down the shotline · 127 more dives"
-  dives: "Dives"
-  sealife: "Sea life"
-  map: "Map"
-  kit: "Kit"
-  log_label: "Log a dive"
-  month1: "March 2026"
-  month1_line: "Hurghada, Egypt · 9 dives · 6 new species"
-  month2: "February 2026"
-  month2_line: "Kona, United States · 6 dives"
-  dive1_eyebrow: "#128 · SAT 14 MAR"
-  dive1_site: "Shark & Yolanda Reef"
-  dive2_eyebrow: "#127 · FRI 13 MAR"
-  dive2_site: "Elphinstone"
-  dive3_eyebrow: "#126 · THU 12 MAR"
-  dive3_site: "Giftun Island"
-  more_species: "+{n}"
+find:
+  title: "What did *you* see?"
+  lede: "Yellow with black stripes? Small, red, lots of legs? Type it the way you'd say it back on the boat."
+  label: "Search the sea life guide"
+  placeholder: "Try “blue and yellow fish”"
+  tries: ["orange fish", "blue and yellow fish", "spotted ray", "turtle", "pink slug", "hammerhead"]
+  count: "{n} animals match"
+  count_one: "1 animal matches"
+  none: "Nothing by that name here. The app's guide knows many more."
+  note: "These are the app's own illustrations: {n} on this site, and more than 13,000 species in the app."
+  more: "Open the sea life explorer"
 
-describe:
-  eyebrow: "Describe it, we name it"
-  title: "Can't remember the name? Describe it."
-  body: "Type what you saw the way you'd tell your buddy. {app} narrows thousands of species down to those that live where you dived, then Claude, Anthropic's AI, picks the best matches."
-  points:
-    - "Keyword suggestions as you type, even offline"
-    - "Shape and colour filters for when words fail"
-    - "Species pages with photos, size and depth range"
-  try: "Try it: tap a description"
-  screen_eyebrow: "DIVE 128 · SHARK REEF"
-  screen_title: "What did you see?"
-  placeholder: "Describe it…"
-  best: "Best match"
-  also: "Also possible"
-  add: "Add"
-  thinking: "Looking through the Red Sea…"
-  note: "A demo with a few species. The app searches every species recorded where you dived."
-  examples:
-    - q: "stripy black and white fish with a long fin"
-      ids: [moorish-idol, threadfin-butterflyfish, raccoon-butterflyfish]
-    - q: "purple sea slug with yellow edges"
-      ids: [anna-chromodoris, varicose-wart-slug, black-margined-nudibranch]
-    - q: "yellow box fish with black spots"
-      ids: [yellow-boxfish, starry-puffer, guineafowl-puffer]
-    - q: "flat ray covered in white spots"
-      ids: [spotted-eagle-ray, reef-manta, whale-shark]
-    - q: "orange fish with white stripes"
-      ids: [clark-anemonefish, ocellaris-clownfish, coral-grouper]
-    - q: "huge spotty shark with a wide mouth"
-      ids: [whale-shark, blacktip-reef-shark, spotted-eagle-ray]
-
-nearby:
-  eyebrow: "Seen nearby"
-  title: "Know what's down there before you go"
-  body: "Divers share their sightings anonymously: just the species, the month and an area about 150 km across. Pick a site and {app} shows what turns up there, and when."
-  card_eyebrow: "SEEN NEAR HURGHADA IN MARCH"
-  card_title: "What other divers saw"
-  divers: "{n} divers"
-  private: "No names, no exact spots, no dates. You choose whether to share."
-  life_title: "Your life list"
-  life_body: "Every species you log goes on your shelf, with the dive you first met it. The ones still to find wait as silhouettes, so there's always a reason for one more dive."
-  new: "NEW"
-  first: "First ever"
-  to_find: "Still to find"
-
-logbook:
-  eyebrow: "Your logbook"
-  title: "A logbook that goes deeper"
-  body: "Your dives hang from a shotline, month by month. Scroll back in time and the water gets deeper, with the sea life you met floating beside each dive."
-  points:
-    - title: "Log a dive in seconds"
-      body: "Site, depth, time, gas and buddies, with a depth dial you drag like a shotline. Fill in more later."
-    - title: "Every field a paper log has"
-      body: "Tanks and gas, weights and suit, conditions, dive centre and boat, buddies and instructor, course, pressure groups, rating and notes."
-    - title: "Bring your old dives"
-      body: "Import Subsurface, MacDive and any UDDF file, or start your count at the dive you're on."
-
-computer:
-  eyebrow: "Dive computers and Apple Watch Ultra"
-  title: "Your profile, straight from your wrist"
-  body: "Bring in dives from Apple Watch Ultra through the Health app, or download them over Bluetooth from Shearwater, Suunto, Mares, Oceanic, Aqualung, Cressi and many more, through the open-source libdivecomputer project."
-  profile_title: "Who you met, and where"
-  profile_body: "Every dive gets its depth profile, with the sea life you saw pinned to the moment you saw it."
-  max: "Max depth"
+log:
+  title: "Logged before the kettle *boils*."
+  lede: "Drag the marker down the rope. Tap what you saw. That's a dive in the book, and there's room for all the rest when you want it."
+  card: "New dive"
+  depth: "Max depth"
+  depth_hint: "Drag on the rope"
   time: "Bottom time"
-  water: "Water"
-  stop: "Safety stop"
-  watch_title: "On your wrist"
-  watch_body: "The Apple Watch app keeps your logbook at a glance and checks the maximum operating depth of your nitrox mix."
-  watch_dives: "DIVES"
-  watch_last: "Last: Shark Reef"
-  watch_mod: "EAN32 · MOD"
+  time_unit: "min"
+  less: "Five minutes less"
+  more_time: "Five minutes more"
+  saw: "What did you see?"
+  save: "Log it"
+  again: "Log another"
+  site: "Barracuda Point"
+  place: "Sipadan, Malaysia"
+  number: "Dive {n}"
+  species: "{n} species"
+  species_one: "1 species"
+  saved: "In the book."
+  book: "Your logbook"
+  more: "Everything the logbook does"
+  extras:
+    - { icon: mic, t: "Or just say it", d: "Tell your phone about the dive and watch the form fill itself in." }
+    - { icon: camera, t: "Or photograph it", d: "Point the camera at an old paper logbook and get your dives back, page by page." }
+    - { icon: bt, t: "Or let your computer do it", d: "Download from most Bluetooth dive computers, or straight from Apple Watch Ultra." }
 
-map:
-  eyebrow: "Map and journey"
-  title: "Your diving life on a map"
-  body: "Every dive on a map, and every site with its own page: what lives there and your dives there. With Plus, see the sea there right now, then press play and fly from your first dive to your latest."
-  play: "Play your journey"
-  stat_countries: "countries"
-  stat_sites: "dive sites"
-  stat_years: "years"
-  photos_title: "Photos that look like the dive"
-  photos_body: "Add photos to every dive and browse them all in one gallery, by trip, by site or by species. Share any dive as a card made for your story."
+replay:
+  title: "Then play the *dive* back."
+  lede: "Your computer's depth profile, with every photo and animal pinned to the minute it happened. Run your finger along it."
+  label: "Move through the dive"
+  depth: "Depth"
+  time: "Minute"
+  temp: "Water"
+  moments:
+    - { t: "Down the line", d: "Forty minutes of gas and nowhere to be." }
+    - { t: "The wreck comes out of the blue", d: "Its bow is at 27 metres." }
+    - { t: "Hawksbill, unbothered", d: "It ate sponge for six minutes and ignored everyone." }
+    - { t: "Spanish shawl on the reef top", d: "Three centimetres long. The whole boat queued." }
+    - { t: "Safety stop", d: "Three minutes at five metres, looking up." }
+  photo_alts: ["A manta ray against the sun", "The bow of a wreck on white sand", "A diver photographing a hawksbill turtle", "A purple and orange nudibranch", "Sun rays above a shark"]
+  more: "See all the ways dives get in"
 
-kit:
-  eyebrow: "Kit"
-  title: "Everything for the trip"
-  body: "The tools you reach for between dives, in one place."
-  items:
-    - icon: check
-      title: "Buddy check"
-      body: "A pre-dive check you tick through together, out loud if you like."
-    - icon: pack
-      title: "Packing list"
-      body: "Your own list for every trip, so the mask comes too."
-    - icon: hand
-      title: "Hand signals"
-      body: "The signals every diver should know, shown as hands, not words."
-    - icon: gauge
-      title: "Dive planner"
-      body: "No-stop times for your depth and gas. For planning only: always dive with your computer."
-    - icon: wave
-      title: "Sea and weather"
-      body: "Waves, wind, water temperature and weather for the days ahead, with Plus."
-    - icon: sos
-      title: "Emergency"
-      body: "Diver emergency hotlines for where you are, one tap away."
-    - icon: card
-      title: "Gear and cards"
-      body: "Service dates for your kit and your certification cards in your pocket."
+colour:
+  title: "Put the *red* back."
+  lede: "Water swallows warm colours first. Fix colour works out what the sea took from each photo and returns it. The original stays exactly as you took it."
+  before: "As taken"
+  after: "Fixed"
+  strength: "Strength"
+  compare: "Drag to compare"
+  pick: "Try another photo"
+  own: "Try one of yours"
+  own_note: "Your photo stays on this device. Nothing is uploaded."
+  alts: ["Coral on a green-tinted reef", "A turtle resting at a cleaning station", "A wreck on the seabed"]
+
+globe:
+  title: "Your world, mostly *underwater*."
+  lede: "Every light on this globe is a real dive site. Log a dive and it joins your own map. Then press play and watch years of trips go by in order."
+  play: "Play a diving life"
+  stop: "Pause"
+  drag: "Drag to spin the globe"
+  stops: ["Stoney Cove, England", "Dahab, Egypt", "Marsa Alam, Egypt", "Kona, Hawaii", "Sipadan, Malaysia", "Palau"]
+  counter: "{n} dives"
+  credit: "Dive sites © OpenStreetMap contributors"
+  more: "Maps, stats and milestones"
+
+torch:
+  title: "There's always something *left to find*."
+  lede: "Thirty metres down and the light's gone. Shine your torch around: the app keeps a list of what you've seen, and quietly shows you what you haven't."
+  hint_mouse: "Move your torch with the mouse"
+  hint_touch: "Move your torch with a finger"
+  found: "Found {n} of {x}"
+  all: "All of them. That's a milestone."
+  medal_note: "One of 246 milestones, some of them hidden"
+  reveal: "Turn on the lights"
+
+plan:
+  title: "Ready before the *giant stride*."
+  lede: "Brush up on signals in the van, check your no-stop time on the boat, and run the buddy check out loud on deck."
+  quiz_title: "What's your buddy telling you?"
+  quiz_right: "Right. {x}"
+  quiz_wrong: "Not quite. That's “{x}”."
+  quiz_next: "Next signal"
+  quiz_more: "All 57 signals, on video"
+  planner_title: "How long can you stay?"
+  planner_depth: "Depth"
+  planner_gas: "Gas"
+  planner_gases: ["Air", "EAN32", "EAN36"]
+  planner_unit: "min"
+  planner_label: "no-stop time"
+  planner_deep: "Too deep for this mix"
+  planner_note: "For a first dive of the day, to help you plan. Always dive your computer and your training."
+  check_title: "The buddy check, read aloud"
+  check: ["Buoyancy", "Weights", "Releases", "Air", "Final OK"]
+  check_note: "Wet hands stay off the phone: it reads each step and waits for you."
+  more: "Everything for planning a trip"
 
 devices:
-  eyebrow: "Every device"
-  title: "On every device you dive with"
-  body: "Use {app} on iPhone, iPad and Android, with a companion on Apple Watch. Sign in only if you want to, and your logbook and photos sync across all of them."
-  iphone: "iPhone"
-  ipad: "iPad"
-  watch: "Apple Watch"
-  android: "Android"
-  export: "Export your whole log as UDDF or CSV whenever you like. It's yours."
+  title: "One logbook. *Every screen* you own."
+  lede: "Not a phone app stretched to fit. The iPad has room to lay a dive out flat, the Mac has a proper desk, and Apple Watch Ultra brings its dives home by itself."
+  pick: "Show me"
+  views: ["A dive", "A species", "Your stats"]
+  names: { iphone: "iPhone", ipad: "iPad", duo: "iPhone Duo", mac: "Mac", watch: "Apple Watch" }
+  notes:
+    mac: "Three columns, keyboard shortcuts, drag and drop."
+    ipad: "Two pages side by side, or one tall one. Turn it and it rearranges."
+    iphone: "Everything under one thumb, even with wet hands."
+    duo: "Opens into a two-page logbook."
+    watch: "Your logbook at a glance, and a nitrox check on the crown."
+  alts:
+    - { mac: "{app} on a Mac: the logbook, the depth profile and the day's weather side by side", ipad: "The same dive on an iPad", iphone: "The same dive on an iPhone" }
+    - { mac: "The Indian lionfish on a Mac, with its size, depth, range and conservation status", ipad: "The same species on an iPad", iphone: "The same species on an iPhone" }
+    - { mac: "Stats on a Mac: time underwater, records and what stands out", ipad: "Your world in stats on an iPad", iphone: "The year in review on an iPhone" }
+  more: "How it fits each device"
 
-pricing:
-  eyebrow: "Free and Plus"
-  title: "Logging is free. Forever."
-  body: "Everything you need to keep a proper logbook costs nothing. {app} Plus adds the clever extras, and pays for the servers that make them work."
-  free_title: "Free"
-  free_price: "Free"
-  free_line: "For every diver"
-  free_items:
-    - "Unlimited dives with every field"
-    - "Map of all your dives"
-    - "Your life list of species"
-    - "Sync across your devices"
-    - "Import and export: UDDF, Subsurface, CSV"
-    - "Buddy check, packing list, hand signals, planner"
-    - "3 photos on every dive"
-    - "A share card for any dive"
-  plus_title: "{app} Plus"
-  plus_line: "Go deeper with your sea life"
-  plus_items:
-    - "Describe it, we name it"
-    - "What other divers saw near your site"
-    - "Dive computer and Apple Watch import"
-    - "Unlimited photos on every dive"
-    - "Stats in depth: depth bands, records, milestones and trends"
-    - "Journey replays across your map"
-    - "Sea and weather forecasts for your trips"
-    - "Every share card and the Stories video, without the logo"
-  yearly: "{yearly} a year"
-  trial: "Free for {days} days, then {yearly} a year"
-  monthly: "or {monthly} a month"
-  family: "Family Sharing included"
-  fair: "Cancel any time in a couple of taps. We remind you before a trial ends, and nothing is hidden behind a dark pattern."
-  local: "Prices are shown for your country where we know them; the store shows the final price before you pay."
+watch:
+  title: "Logbook"
+  when: "214 · 9 Dec"
+  tiles: [{ v: "214", l: "Dives" }, { v: "173", l: "Species" }, { v: "181 h", l: "Underwater" }, { v: "38 m", l: "Deepest" }]
 
-promise:
-  eyebrow: "Our promise"
-  title: "Your log is yours"
+more:
+  title: "And a great deal *more*."
+  lede: "Pick whatever you're curious about. Skip the rest: it'll be there when you need it."
+  all: "Browse all {n} features"
+  ask: { t: "Ask your logbook", d: "Plain questions, answered on your device.", q: ["When did I last see a seahorse?", "How many dives with Sam below 30 metres?", "What was the coldest water I've dived?"], a: ["At Blenny Bay, on dive 212. It was a thorny seahorse, on the sand at 9 metres.", "Fourteen. The deepest was the Zenobia, at 38 metres.", "4 °C, at Stoney Cove in February. You wrote: “never again”."] }
+  cards: { t: "Cards worth carrying", d: "Your certifications, dressed for the course, ready at the dive shop counter. They go in Apple Wallet too.", names: ["Open Water", "Reef", "Rescue", "Wreck", "Night", "Deep", "Photographer", "Cavern", "Ice", "Drift", "Freediver", "Divemaster"] }
+  offline: { t: "No signal? No problem.", d: "The guide, your logbook and logging itself all work on a liveaboard in the middle of nowhere. It catches up when you do." }
+  buddies: { t: "Send it to your buddies", d: "One dive, everyone's logbook. Send the outline and photos to anyone who has {app}." }
+  share: { t: "Made to be shown off", d: "Turn a dive or an animal into a card, a story or a short film, made on your device." }
+  emergency: { t: "Help, in two taps", d: "Emergency numbers for where you are, your insurance and your details, all there with no signal." }
+  gear: { t: "Kit that gets serviced", d: "It counts the dives on every regulator, and tells you when one's due." }
+  widgets: { t: "On your Home Screen", d: "Your next trip, your last dive, the signal of the day." }
+  yours: { t: "Yours to take away", d: "Export everything, print a real logbook, or have a backup emailed every month." }
+
+price:
+  title: "One subscription. *Everything* in it."
+  lede: "No tiers, no locked corners, no adverts. Try all of it for {days} days before you decide."
+  yearly: "Yearly"
+  monthly: "Monthly"
+  per_year: "a year"
+  per_month: "a month"
+  yearly_note: "Works out cheaper than paying monthly for a year."
   items:
-    - icon: lock
-      title: "No ads, no tracking"
-      body: "No ads, no trackers and no selling your data. Not now, not ever."
-    - icon: pin
-      title: "Location is optional"
-      body: "Used only when you ask, such as to find dive sites near you."
-    - icon: users
-      title: "Anonymous sightings"
-      body: "Shared sightings carry no name, no account and no exact spot."
-    - icon: download
-      title: "Take it with you"
-      body: "Export everything as UDDF or CSV at any time, account or not."
+    - "Every feature, on iPhone, iPad, Mac and Apple Watch"
+    - "Unlimited dives, animals, photos and videos"
+    - "Sync between all your devices"
+    - "The whole sea life guide, offline too"
+    - "No adverts, and nothing sold to anyone"
+  trial: "The trial needs an account but no payment details, so there's nothing to remember to cancel."
+  lapse: "If you stop, your logbook stays yours: you can still read it and export every dive."
 
 faq:
-  title: "Questions"
+  title: "Before you jump in"
   items:
-    - q: "When can I get {app}?"
-      a: "{app} is being tested now and is coming soon to the App Store and Google Play, for iPhone, iPad, Apple Watch and Android."
-    - q: "Is {app} free?"
-      a: "Yes. Logging, the map, your life list, sync, import and export and the dive tools are free forever. {app} Plus adds describe-it species search, sightings from other divers, dive computer and Apple Watch import, journey replays, unlimited photos, stats in depth, sea forecasts and every share card, for {yearly} a year (with a {days}-day free trial) or {monthly} a month."
-    - q: "Which dive computers work?"
-      a: "Many Bluetooth dive computers from Shearwater, Suunto, Mares, Oceanic, Aqualung, Cressi and others, through the open-source libdivecomputer project. Dives recorded by Apple Watch Ultra come in through the Health app."
-    - q: "Do I need an account?"
-      a: "No. Your logbook lives on your device. Sign in with Apple or your email only if you want it backed up and on all your devices."
-    - q: "Can I bring in dives from another app?"
-      a: "Yes. {app} imports Subsurface, MacDive and any UDDF file, which most dive logs and desktop tools can export. You can also start your dive count at the number you're on."
-    - q: "How does describing a species work?"
-      a: "You type what you saw, such as \"small yellow fish with blue spots\". {app} picks the species that live where you dived, and Claude, Anthropic's AI, chooses the best matches from that list. Descriptions aren't stored, and Anthropic doesn't train on them."
-    - q: "Does it work offline?"
-      a: "Logging, your logbook and species search by name work offline, on the boat or on a remote island. Describe-it, shared sightings, sync and forecasts need a connection and catch up when you're back online."
-    - q: "Can I dive with {app}?"
-      a: "{app} is a logbook, not a dive computer. Its planner gives no-stop times for planning only. Always dive within your training, with your own computer."
+    - q: "Is {app} a dive computer?"
+      a: "No. It's a logbook. It records dives after they happen and helps you plan the next one, but it never replaces your dive computer, your training or your judgement."
+    - q: "Will my dive computer work with it?"
+      a: "Very likely. {app} downloads over Bluetooth from many models by Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi and others. Garmin watches come in as files, and Apple Watch Ultra dives come in by themselves."
+    - q: "Can I bring my old logbook with me?"
+      a: "Yes. Import UDDF, Subsurface, FIT and spreadsheet (CSV) files, or photograph the pages of a paper logbook and check what it read before saving."
+    - q: "Does it work with no signal?"
+      a: "Yes. Logging, your whole logbook and the species guide work offline, and everything syncs when you're back. Only live things such as forecasts and smart search need a connection."
+    - q: "What happens after the {days}-day trial?"
+      a: "You can subscribe for {yearly} a year or {monthly} a month. If you don't, your logbook becomes read-only and you can still export all of it, whenever you like."
+    - q: "Where do my photos go?"
+      a: "Into your own Apple Photos or iCloud, whichever you choose. We don't keep copies. If you send photos with a dive to a buddy, those copies are deleted after 30 days."
+    - q: "Is there an Android version?"
+      a: "Not at the moment. {app} is made for iPhone, iPad, Mac and Apple Watch."
+  more: "More help"
 
-credits:
-  title: "Photo credits"
-  meta_description: "Credits for the sea life photos on the Divelore website."
-  intro: "The sea life on this site was cut out of photos from Wikimedia Commons, by the people below. Each cut-out is shared under the same licence as its photo."
-  photo_by: "Photo by {author}"
-  other: "Type: Plus Jakarta Sans by Tokotype, SIL Open Font License. World map: Natural Earth, public domain."
-  sites: "Named dive sites in the app: {osm}, available under the {odbl}. The extract {app} uses is free to download: {file}."
-  osm: "© OpenStreetMap contributors"
+end:
+  title: "Where will you *dive* next?"
+  lede: "Bring a logbook that remembers it properly."
+
+footer:
+  features: "Features"
+  explore: "Explore"
+  help: "Help"
+  legal: "Legal"
+  support: "Support"
+  privacy: "Privacy"
+  terms: "Terms of service"
+  licence: "Licences"
+  credits: "Picture credits"
+  about: "More by {developer}"
+  tagline: "Made by a diver who kept forgetting what the fish was called."
+  copyright: "© {year} {developer}"
+  trademark: "Apple, iPhone, iPad, Mac, Apple Watch and the App Store are trademarks of Apple Inc. Other names belong to their owners, who have no connection with {app}."
+
+notfound:
+  title: "You've drifted off the site"
+  body: "There's no page here, only a very good frogfish pretending to be a rock. Surface slowly and start again."
+  back: "Back to the surface"
+
+chapters:
+  title: "Everything it *does*."
+  lede: "All {n} features, in eight short chapters. Search for the one you care about, or wander."
+  meta_title: "All features"
+  meta_description: "Every feature of {app}, the dive log for iPhone, iPad, Mac and Apple Watch: sea life guide, dive computer download, stats, planning, sharing and backups."
+  search: "Search features"
+  search_placeholder: "Try “nitrox”, “photo” or “Siri”"
+  none: "Nothing matches that. Tell us what you were hoping for on the support page."
+  all: "All"
+  count: "{n} features"
+  next: "Next chapter"
+  open: "Open this chapter"
+  star: "The big ones"
+  rest: "And the details"
+  try_it: "Try it here"
+  sealife_demo: "Explore 2,280 of the guide's animals, right in your browser."
+  signals_demo: "All 57 signals on video, with a quiz to see what stuck."
+  sea-life:
+    name: "Sea life"
+    title: "Put a *name* to it."
+    lede: "Thirteen thousand species, drawn, described and ready offline, with a search that forgives you for only remembering the stripes."
+    meta_title: "Sea life guide and fish ID for divers"
+    meta_description: "Identify what you saw on a dive from 13,000 species. Search by colour, description or any common name, then keep a life list with dates, places and numbers."
+  logbook:
+    name: "Logbook"
+    title: "A dive, *written down* properly."
+    lede: "Thirty seconds on the boat or an hour on the sofa. It takes as much detail as you want to give, and never nags for more."
+    meta_title: "Scuba dive logbook app"
+    meta_description: "Log a dive in seconds by dragging a depth marker, by voice, or by photographing your paper logbook. Photos, gas, weather, trips and search included."
+  dive-computers:
+    name: "Dive computers"
+    title: "Let your computer *do the writing*."
+    lede: "Download over Bluetooth, straight from Apple Watch Ultra, or from the files other apps leave behind."
+    meta_title: "Download your dive computer to iPhone"
+    meta_description: "Download dives from Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi and more over Bluetooth, import from Apple Watch Ultra, Garmin, Subsurface and UDDF."
+  stats-and-map:
+    name: "Stats and map"
+    title: "See what it all *adds up to*."
+    lede: "Where you've been, how you've changed, and the odd surprise. It only tells you what the numbers can support."
+    meta_title: "Dive stats, map and milestones"
+    meta_description: "See every dive site you've visited on a map, replay your diving life, track air consumption and records, and earn 246 milestones across eleven collections."
+  planning:
+    name: "Planning"
+    title: "Everything *before* the splash."
+    lede: "The trip, the kit, the signals, the gas and the forecast, in the order you'll need them."
+    meta_title: "Dive planner, hand signals and buddy check"
+    meta_description: "Plan a dive trip: no-stop times, sea conditions, 57 hand signals on video, a buddy check read aloud, packing lists, gear servicing and emergency numbers."
+  sharing:
+    name: "Sharing and people"
+    title: "Dives are better *told*."
+    lede: "Cards and films worth posting, and a quicker way to get one dive into everyone's logbook."
+    meta_title: "Share dives and swap with buddies"
+    meta_description: "Turn a dive or a species into a share card, story or short video, send dives to your buddies' logbooks, and keep a page for everyone you've dived with."
+  devices:
+    name: "On your devices"
+    title: "At home on *every Apple screen*."
+    lede: "Designed separately for each one, then joined up with widgets, Siri and the rest of the furniture."
+    meta_title: "Dive log for iPad, Mac and Apple Watch"
+    meta_description: "{app} is designed for iPhone, iPad, Mac and Apple Watch, with widgets, Siri, Spotlight, Live Activities, Handoff and Health built in."
+  your-data:
+    name: "Your data"
+    title: "It's *your* logbook."
+    lede: "It works with no signal, syncs when it can, and leaves whenever you say so."
+    meta_title: "Offline dive log with sync and backups"
+    meta_description: "Log dives with no signal and sync later. Photos stay in your own Apple Photos or iCloud. Export to UDDF, CSV or PDF, and have backups emailed every month."
+
+features:
+  guide: { t: "A guide to 13,000 species", d: "Fish, sharks, rays, slugs, corals, crabs and everything in between, chosen because divers actually see them. The 3,000 most logged have their pictures built in, so they're there on a boat with no signal." }
+  describe: { t: "Describe it, badly", d: "“Flat grey thing buried in the sand, tail like a whip.” Smart search reads your description and brings back its best guesses with pictures. You choose the one you saw." }
+  species-page: { t: "A page for every animal", d: "Its real size next to a diver, how deep it lives, where in the world it's found, what it eats and whether it bites. Your own sightings sit at the top." }
+  looks: { t: "Male, female and juvenile", d: "Some fish look like three different species in one lifetime. Pictures of each look sit side by side, and you can log the one you saw." }
+  any-name: { t: "Any name will do", d: "Search by common name, local name, scientific name, an old scientific name, or what the aquarium shop calls it. They all lead to the same animal." }
+  colour-search: { t: "Search by colour", d: "Pick the colours you remember and the guide puts the likeliest animals first." }
+  life-list: { t: "Your life list", d: "Every species you've ever logged, with when and where you first met it and how often since." }
+  to-find: { t: "Still to find", d: "The other side of the list: common animals from the places you dive that you haven't logged yet, shown as quiet silhouettes." }
+  nearby: { t: "Seen nearby", d: "What other divers have recorded around where you are. Sightings are shared anonymously, rounded to a large area and a month, and appear once two people agree." }
+  seasons: { t: "The right month", d: "When a species tends to be seen in each place, so you can book for the mantas rather than after them." }
+  wildlife: { t: "What lives there", d: "Choose anywhere in the world and see the fifty animals divers record there most, with the ones you've already seen ticked." }
+  count: { t: "One turtle or two hundred jacks", d: "Log how many you saw with a tap, and add your own words when a number isn't enough." }
+  hazards: { t: "Mind that one", d: "Venomous spines, stings, bites and bad tempers are marked clearly on the page." }
+  conservation: { t: "How it's doing", d: "Each species' conservation status, from least concern to critically endangered, on a scale you can read at a glance." }
+  just-described: { t: "Mystery animals", d: "Log a description when you never worked out what it was. {app} keeps your words and suggests matches later." }
+  ask-for-species: { t: "Can't find it?", d: "Send a request from the picker and we'll look into adding it." }
+  visual: { t: "Start from a photo", d: "Use the iPhone's Visual Intelligence on a picture of an animal to look for it in the guide." }
+  folklore: { t: "Folklore", d: "Try searching for a mermaid. Or a certain resident of Loch Ness." }
+
+  quick-log: { t: "Log it in seconds", d: "Drag the marker down the rope for depth, tap the time, tap what you saw. Your usual sites, buddies and gas are already waiting." }
+  voice: { t: "Say it instead", d: "“Twenty-two metres, fifty minutes, on nitrox with Sam, saw a frogfish.” The form fills itself in as you talk, and lights up what it heard so you can check." }
+  paper: { t: "Photograph your paper logbook", d: "Point the camera at a page and it reads the handwriting, splits the page into dives, and shows you each one to approve. Anything it isn't sure of is marked in yellow." }
+  dive-page: { t: "A page for every dive", d: "The profile, the photos, the animals, the weather and your notes, under a scene that matches the dive: reef, wreck, night, ice, kelp and more." }
+  photos: { t: "Photos where they happened", d: "Pictures are matched to dives by when they were taken, and pinned to the depth profile at that minute." }
+  videos: { t: "Videos too", d: "Clips sit beside your photos and play right in the dive." }
+  colour: { t: "Fix colour", d: "Puts back the reds the water took, with a slider to set how much. Do one photo or a whole dive. Your original is never changed." }
+  weather: { t: "The weather, remembered", d: "It fills in the sky, the air temperature, the sunset and the moon for any dive, even ones from the 1980s." }
+  gas: { t: "Gas and tanks", d: "Air, nitrox and trimix, several tanks, start and end pressures, and your air consumption worked out for you." }
+  kinds: { t: "Scuba, freediving and snorkelling", d: "Each kind is numbered and counted on its own, and freedives keep every breath-hold." }
+  trips: { t: "Trips and courses", d: "Dives gather into trips by themselves, so a fortnight in the Red Sea reads as a chapter, not a list." }
+  site-suggestions: { t: "It knows the site", d: "Start typing or stand on the shore: thousands of named dive sites, plus every one you've logged." }
+  story: { t: "A story from your notes", d: "On devices with Apple Intelligence, turn a dive's facts and scribbles into a short, readable account. It's written on your device." }
+  ask: { t: "Ask your logbook", d: "“When did I last see a seahorse?” Ask in plain words on devices with Apple Intelligence. The answer comes from your own dives, worked out on your device." }
+  search-all: { t: "One search for everything", d: "Dives, sites, people, animals, photos, signals and settings, from a single box." }
+  recents: { t: "It remembers who and where", d: "Your last buddies, guides, operators and sites are a tap away on every dive." }
+  merge: { t: "Merge and split", d: "Two computers, one dive? Merge them and keep both profiles. Surfaced halfway? Split it in two. Either can be undone." }
+  stickers: { t: "Make a sticker", d: "Turn a dive into a little picture with Image Playground, on devices that have it." }
+
+  bluetooth: { t: "Download over Bluetooth", d: "Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon and more. Pair once, then it's one tap after each dive." }
+  watch-ultra: { t: "Apple Watch Ultra, automatically", d: "Dives recorded on your Watch arrive with their depth and temperature, ready to add. No cables, no exporting." }
+  import: { t: "Bring your old logbook", d: "UDDF, Subsurface, FIT and spreadsheets all come across, in the background, with nothing imported twice." }
+  garmin: { t: "Garmin watches", d: "Export the dive from Garmin Connect as a FIT file and open it in {app}: profile, gases and breath-holds included." }
+  background: { t: "Carries on without you", d: "Long downloads and big imports keep going while you use something else, with progress on the Lock Screen." }
+  matching: { t: "No duplicates", d: "A download is matched to the dive you already logged by hand, and fills in only what's missing." }
+  several: { t: "Two computers on one dive", d: "Keep both readings and switch the chart between them." }
+  open-in: { t: "Open in {app}", d: "Tap a dive file in Mail, Files or Messages and it goes straight in." }
+
+  journey: { t: "Play your diving life", d: "Press play and the map travels from your first dive to your last, with the count climbing as it goes." }
+  findings: { t: "What the numbers noticed", d: "“Strong current costs you 9% more air.” “You see most with Alex.” Each finding says how many dives it rests on, and none appear until there are enough." }
+  milestones: { t: "246 milestones", d: "For cold water, early mornings, new countries, shared dives and seeing the small stuff. Never for going deeper than you should." }
+  air-use: { t: "Air consumption", d: "How it's changing over the years, and what changes it: current, cold, depth, company." }
+  world: { t: "Your world", d: "Every country and sea you've dived, compared by visibility, warmth, ratings and new species." }
+  year: { t: "Your year", d: "Each day underwater as a square, your best months, and what was new." }
+  buddies-stats: { t: "You and them", d: "How many dives you've shared with each person, where, and what you saw together." }
+  site-pages: { t: "A page for every site", d: "All your dives there, what you've seen, what it's usually like, and who with." }
+  your-sites: { t: "Sites from everywhere", d: "Thousands of known dive sites on the map, and new ones appear when more than one diver logs them." }
+  hidden-medals: { t: "Hidden medals", d: "We won't spoil them." }
+  teaser: { t: "Something new on dry days", d: "When you haven't dived for a while, the logbook opens with a small fact about your own diving." }
+
+  signals: { t: "57 hand signals on video", d: "Performed underwater by a diver in proper kit. Slow them down, or flip them to see your buddy's view." }
+  planner: { t: "A dive planner", d: "No-stop time, oxygen pressure and best mix as you drag the depth, on air, nitrox and at altitude or in fresh water. It's for planning, and never replaces your computer." }
+  trip-plan: { t: "Your next trip, in one place", d: "Dates, countdown, what the sea is usually like then, the forecast when it's close, and what you might see." }
+  practise: { t: "Practise the signals", d: "Your phone plays the buddy. You say what they mean." }
+  buddy-check: { t: "A buddy check that talks", d: "Reads each step aloud and waits for you to say it's done, so wet hands never touch the phone." }
+  conditions: { t: "Sea and sky", d: "Water temperature, waves, currents and wind for where you're going, now and in a typical year." }
+  packing: { t: "Packing list", d: "A sensible list to start from, with your own kit added, ticked off as it goes in the bag." }
+  emergency: { t: "In an emergency", d: "The right numbers for where you are, including the diving emergency lines, and what to do while you wait. Works with no signal, from anywhere in the app." }
+  emergency-details: { t: "Your details, to hand", d: "Insurance, medical notes and who to call, on one page you can show someone. It stays on your device unless you choose to sync it." }
+  gear: { t: "Gear and servicing", d: "Each regulator, computer and suit with its dives counted, and a nudge when a service or battery is due." }
+  renewals: { t: "Nothing runs out", d: "A reminder before your insurance, medical form or certification expires." }
+  cert-cards: { t: "Certification cards", d: "Front and back of every card you hold, on a scene to suit the course, big enough to read across a counter." }
+  wallet: { t: "Cards in Apple Wallet", d: "Add a certification to Wallet and it keeps your dive count up to date." }
+  arrival: { t: "Arrival reminder", d: "If you switch it on, {app} offers to start a log when you reach a site you've dived before. Where you are never leaves your device." }
+
+  share-studio: { t: "The share studio", d: "Turn a dive, a trip or an animal into a picture for a post, a story or a message. Choose what's on it, and what isn't." }
+  send-dive: { t: "Send it to your buddies", d: "Share the dive's outline and the photos you pick with everyone who was there, nearby or by link. They review it and it joins their logbook. They'll need {app} too." }
+  buddy-swap: { t: "Swap cards with a buddy", d: "Hold two phones together and you're in each other's logbooks, photo included." }
+  share-video: { t: "A short film of the dive", d: "The profile draws, the animals swim in, the map drops a pin. Ten to thirty seconds, made on your device." }
+  species-cards: { t: "Show off a sighting", d: "A card for the animal itself, with its names, its size and where you met it." }
+  people: { t: "A page for each person", d: "Every dive you've shared, first to last. Add a photo, or fix a name on every dive at once." }
+  contacts: { t: "Pick from your contacts", d: "Add a buddy from your address book without giving {app} access to the rest of it." }
+  share-from-photos: { t: "From Photos to the dive", d: "Share pictures to {app} from the Photos app and they find the right dive by their time." }
+  community: { t: "Useful to other divers", d: "Your sightings help show what's around for everyone, with your name, the exact place and the date left out. Switch it off if you'd rather not." }
+
+  iphone: { t: "iPhone", d: "Built for one thumb on a rocking boat, with big targets and a yellow button that always means log a dive." }
+  ipad: { t: "iPad", d: "The list on one side and the dive on the other in landscape, a slim rail in portrait, and signing with Apple Pencil." }
+  mac: { t: "Mac", d: "A real Mac app: one window, a sidebar, keyboard shortcuts, drag and drop, and a menu bar control." }
+  watch-app: { t: "Apple Watch", d: "Your logbook at a glance, complications for your next trip, and a nitrox depth check you turn with the crown." }
+  watch-site: { t: "The site, on your wrist", d: "Arrive at a site you've dived and your Watch can show what you saw there last time." }
+  widgets: { t: "Widgets", d: "Next trip, last dive, on this day, next milestone, species and signal of the day, in every size, on the Home Screen, Lock Screen, StandBy and the Mac desktop." }
+  live-activity: { t: "Live on dive days", d: "Your surface interval counts up on the Lock Screen between dives." }
+  siri: { t: "Siri and Shortcuts", d: "Ask when you last dived, who with, or tell it to log a dive." }
+  spotlight: { t: "In Spotlight", d: "Your dives, sites and animals turn up when you search your iPhone or Mac." }
+  controls: { t: "Control Centre", d: "Log a dive or open the emergency page from Control Centre, the Lock Screen or the Action button." }
+  focus: { t: "A Focus for dive trips", d: "While your trip Focus is on, {app} opens on the trip and saves other notifications for later." }
+  handoff: { t: "Handoff", d: "Start on the phone, finish on the Mac, exactly where you left off." }
+  health: { t: "Apple Health", d: "Save dives as underwater workouts if you'd like them to count. It's off until you ask." }
+  translation: { t: "Notes in any language", d: "A note or description in another language can be translated on your device." }
+  units: { t: "Your units", d: "Metres or feet, bar or psi, Celsius or Fahrenheit, kilograms or pounds. Mix them how you like." }
+  languages: { t: "Animals in your language", d: "Species names in dozens of languages, including what they're called in the country you saw them." }
+
+  offline: { t: "Works with no signal", d: "Logging, your logbook, photos and the species guide are all on your device. Live forecasts and smart search wait politely until you're back." }
+  sync: { t: "Always in step", d: "Edit on the iPad, see it on the phone. If two devices change the same dive, both changes are kept." }
+  own-cloud: { t: "Your photos stay yours", d: "They live in your own Apple Photos or iCloud, whichever you pick. We don't store them, and there's no storage to buy." }
+  backups: { t: "Backups you hold", d: "A full copy saved to any folder you choose, a moment after every change." }
+  email-backup: { t: "A backup by email", d: "Once a month, if you like, a link to download everything." }
+  export: { t: "Leave any time", d: "Export every dive as UDDF, which other dive logs can read, or as a spreadsheet." }
+  printed: { t: "A printed logbook", d: "Lay out all your dives, a trip or a course as a proper logbook in A4 or Letter, with photos and room for signatures." }
+  bin: { t: "Second thoughts", d: "Deleted dives wait thirty days in case you change your mind." }
+  read-only: { t: "Never held hostage", d: "If your subscription ends you can still open every dive and export the lot." }
+  privacy-first: { t: "No adverts, no trackers", d: "Nothing is sold and nobody follows you about. The usage statistics are anonymous, and you can switch them off." }
+  big-logbooks: { t: "Built for big logbooks", d: "Tested with 5,000 dives, on older devices." }
+
+sealife:
+  meta_title: "Sea life explorer: 2,280 marine animals"
+  meta_description: "Search 2,280 illustrated marine animals by name, colour or description. See each one's size, depth, range, diet and names in other languages."
+  title: "Meet the *locals*."
+  lede: "Tap an animal and watch it swim. This is a taste of the guide inside {app}, which knows more than 13,000 species."
+  search: "Search by name or description"
+  placeholder: "Orange fish, eagle ray, Dragón azul…"
+  colours: "Colours"
+  groups_label: "Kind"
+  all: "Everything"
+  sort: "Sort"
+  sorts: ["Most often seen", "A to Z", "Biggest first", "Smallest first"]
+  count: "{n} animals"
+  none: "No animals match all of that."
+  reset: "Start again"
+  surprise: "Surprise me"
+  close: "Close"
+  previous: "Previous animal"
+  next: "Next animal"
+  also: "Also called"
+  size: "Grows to"
+  size_diver: "Beside a diver"
+  size_hand: "Beside a hand"
+  depth: "Usual depth"
+  water: "Water"
+  range: "Recorded around the world"
+  habitat: "Lives in"
+  diet: "Eats"
+  looks: "Its other looks"
+  names: "In other languages"
+  names_more: "Show all {n}"
+  status: "Conservation"
+  photo: "Illustration based on a photo by {x}"
+  drawing: "Illustration by {app}"
+  in_app: "Seen one? Log it in {app}."
+  link: "Copy a link"
+  copied: "Copied"
+  data: "Species facts from Wikipedia, Wikidata, WoRMS and iNaturalist. See the licences page."
+  group:
+    fish: "Fish"
+    shark_ray: "Sharks and rays"
+    nudibranch: "Nudibranchs and sea slugs"
+    octopus_squid: "Octopus, squid and cuttlefish"
+    crustacean: "Crabs, shrimp and lobsters"
+    mammal: "Whales, dolphins and seals"
+    reptile: "Turtles and sea snakes"
+    cnidarian: "Corals, anemones and jellyfish"
+    echinoderm: "Starfish and urchins"
+    snail: "Sea snails"
+    bivalve: "Clams and scallops"
+    worm: "Worms"
+    sponge: "Sponges"
+    tunicate: "Sea squirts"
+    flatworm: "Flatworms"
+    bryozoan: "Bryozoans"
+    comb_jelly: "Comb jellies"
+    chiton: "Chitons"
+  colour: { black: "Black", white: "White", grey: "Grey", yellow: "Yellow", orange: "Orange", red: "Red", pink: "Pink", purple: "Purple", blue: "Blue", green: "Green", brown: "Brown" }
+  hab: { coral_reef: "Coral reef", rocky_reef: "Rocky reef", sand: "Sand", intertidal: "The shore", open_water: "Open water", estuary: "Estuaries", seagrass: "Seagrass", rubble: "Rubble", mud: "Mud", mangrove: "Mangroves", wall: "Walls", kelp: "Kelp", cave: "Caves", wreck: "Wrecks", deep_water: "Deep water" }
+  diets: { invertebrates: "Small invertebrates", fish: "Fish", algae: "Algae", plankton: "Plankton", detritus: "Leftovers", filter_feeder: "Whatever drifts by", sponges: "Sponges", coral: "Coral", omnivore: "Almost anything", seagrass: "Seagrass", carrion: "Carrion", jellyfish: "Jellyfish", parasites: "Parasites" }
+  danger: { territorial: "Territorial", venomous_spines: "Venomous spines", may_bite: "May bite", stings: "Stings", sharp_spines: "Sharp spines", venomous_barb: "Venomous barb", venomous_bite: "Venomous bite", large_shark: "Give it room", venomous_dart: "Venomous dart", stinging_bristles: "Stinging bristles" }
+  iucn: { LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered", DD: "Not enough data" }
+  look: { male: "Male", female: "Female", juvenile: "Juvenile" }
+
+signalpage:
+  meta_title: "Scuba hand signals: 57 on video"
+  meta_description: "Learn 57 scuba diving hand signals from short underwater videos: OK, problem, low on air, safety stop, and signals for sharks, rays, turtles and more."
+  title: "Say it with your *hands*."
+  lede: "57 underwater signals, on video. Watch one, slow it down, flip it round, then see if you'd know it at 18 metres."
+  groups: { all: "All 57", basics: "Basics", air: "Air", problems: "Problems", life: "Sea life" }
+  mirror: "Buddy's view"
+  mirror_off: "Your view"
+  slow: "Half speed"
+  normal: "Full speed"
+  practise: "Practise"
+  practise_lede: "Ten signals. Name what your buddy's telling you."
+  start: "Start"
+  score: "{n} out of {x}"
+  score_all: "Every one. We'd dive with you."
+  score_most: "Good. Go over the ones you missed."
+  score_few: "Worth another look before you get in."
+  again: "Go again"
+  stop: "Back to all signals"
+  question: "Signal {n} of {x}"
+  note: "Signals vary between countries, agencies and dive centres. Always agree them with your buddy before you get in."
+  in_app: "They're in the app too, offline, for the van on the way there."
 
 support:
   title: "Support"
-  meta_description: "Get help with Divelore: ask a question, suggest an idea or report a bug."
-  intro: "Found a bug, have an idea or a question? Every message is read by the person who makes {app}."
-  form_title: "Send a message"
+  meta_title: "Support and contact"
+  meta_description: "Help with {app}, the dive log for iPhone, iPad, Mac and Apple Watch. Ask a question, report a problem or suggest an idea, and a person will reply."
+  intro: "Send a message and it goes to the person who makes {app}. You'll usually hear back within a couple of days."
+  form_title: "Write to us"
   kind_label: "What's it about?"
-  kind_question: "Question"
-  kind_idea: "Idea"
-  kind_bug: "Bug"
+  kind_question: "A question"
+  kind_idea: "An idea"
+  kind_bug: "Something's broken"
   message_label: "Your message"
-  message_placeholder: "What happened, or what would you like?"
-  email_label: "Your email (optional)"
-  email_hint: "Only used to reply to you."
+  message_placeholder: "What happened, or what would you like to know?"
+  email_label: "Your email"
+  email_hint: "Only used to reply to you. Leave it empty if you don't need an answer."
   send: "Send"
   sending: "Sending…"
-  sent: "Thanks! Your message is on its way."
+  sent: "Sent. Thank you."
   failed: "That didn't send. Please email {email} instead."
   too_short: "Please write a little more."
   bad_email: "That email address doesn't look right."
-  email_us: "Or email us at {email}."
-  in_app_title: "From the app"
-  in_app_body: "In {app}, tap your profile picture, then Help. Your message opens in your email app, with your app version filled in."
-  cancel_title: "Cancelling {app} Plus"
-  cancel_body: "Plus is managed by Apple or Google. On iPhone or iPad, open Settings, tap your name, then Subscriptions. On Android, open Google Play, tap your profile, then Payments and subscriptions."
-  restore_title: "Moved to a new phone?"
-  restore_body: "Sign in with the same account to bring your logbook back, and tap Restore purchases on the Plus page to turn Plus back on."
+  email_us: "Prefer email? Write to {email}."
+  topics_title: "Quick answers"
+  topics:
+    - { q: "How do I connect my dive computer?", a: "Put the computer into its Bluetooth or PC mode, then in {app} go to You, Dive computers, and pick it from the list. After the first time, one tap downloads new dives. If it doesn't appear, check that Bluetooth is on and that the maker's own app isn't already connected to it." }
+    - { q: "How do I get my Garmin dives in?", a: "In Garmin Connect on the web, open the dive, choose the gear menu and Export Original. Open the file you get in {app}, or choose it from Import and export." }
+    - { q: "How do I bring in my old logbook?", a: "Go to You, Import and export. {app} reads UDDF, Subsurface, FIT and CSV files. For a paper logbook choose Paper logbook, photograph the pages, and check each dive before it's saved." }
+    - { q: "How do I cancel my subscription?", a: "On your iPhone or iPad open Settings, tap your name, then Subscriptions, and choose {app}. On a Mac, open the App Store, click your name, then Account Settings. You keep everything until the end of the time you've paid for." }
+    - { q: "I subscribed, but it isn't showing", a: "Make sure you're signed in to the same Apple Account that you bought it with and the same {app} account, then open the subscription page from You and tap Restore purchases. If that doesn't work, write to us." }
+    - { q: "How do I get a refund?", a: "Apple handles all App Store payments. Ask at reportaproblem.apple.com and Apple will decide." }
+    - { q: "How do I export or delete everything?", a: "Import and export saves all your dives as a file. To delete your account and everything we hold, go to You, Account and sync, and choose Delete account." }
+    - { q: "A species is missing, or a fact is wrong", a: "Tell us with the form above, or use Can't find it? in the app's animal picker. A photo helps." }
+  more_title: "Everyone asks"
+
+legal:
+  updated: "Last updated {date}"
+  on_page: "On this page"
 
 privacy:
   title: "Privacy policy"
-  meta_description: "How Divelore handles your data: no ads, no tracking, location only when you ask, and anonymous sightings."
-  updated: "Last updated {date}"
-  lede: "Your dive log is yours. {app} has no ads and no tracking, and never sells or shares your data."
+  meta_title: "Privacy policy"
+  meta_description: "What {app} keeps, where it's kept, who else is involved, and how to see, export or delete it. No adverts, no trackers and nothing sold."
+  lede: "{app} is made by {developer}, one person in the United Kingdom, who is responsible for your information. The short version: your logbook is yours, there are no adverts or trackers, and nothing is ever sold."
   sections:
-    - h: "Your logbook"
-      p: "Your dives, notes, buddies, photos and sea life are kept on your device. You can export your whole log at any time as UDDF or CSV."
-    - h: "Accounts and sync"
-      p: "An account is optional. If you sign in (with Apple, Google, an emailed code, a password or a passkey), we keep your email address, your name if you give one, and what's needed to sign you in: a scrambled (hashed) password and the public part of each passkey. Your synced dives and photos are stored with Cloudflare, our hosting provider, so they can reach your other devices. We don't keep your internet address with your account. When you delete your account in the app, your dives and photos are deleted from our servers within a day."
-    - h: "Location"
-      p: "Location is optional. {app} only uses it when you ask, such as to find dive sites near you, and it never tracks where you are."
-    - h: "Apple Health and dive computers"
-      p: "If you allow it, {app} reads the underwater depth and water temperature your Apple Watch saved, to bring those dives into your logbook. It never writes to Health and never sends Health data to us. Dive computers are read over Bluetooth, directly by the app."
-    - h: "Sea life sightings"
-      p: "To show which species other divers have seen nearby, {app} can share your sightings anonymously: only the species, the month and a rough area about 150 km across. No name, account, notes, photos, exact location, date or device identifier is sent. You can turn sharing off in the app."
-    - h: "Dive sites on the map"
-      p: "{app} can add the named dive sites you log to its map, so other divers can find them. When you save a dive at a named site the map doesn't have yet, the app sends the site's name, its position to about 100 m, and a random code made on your device. The code only tells two divers apart: it isn't linked to your account, your dives or you, and we keep only a one-way code made from it. A site appears for everyone once two divers have logged it. No date, dive details or account is sent. You can turn this off in the app."
-    - h: "Describing a species"
-      p: "With {app} Plus you can describe something you saw and get suggestions. Your description and a list of candidate species are sent to our server, which asks Anthropic's Claude to pick the best matches. Descriptions are not stored, and Anthropic does not use them to train its models."
-    - h: "Forecasts"
-      p: "When you look at sea and weather conditions, the dive site's position is sent to Apple Weather and to our server, which fetches sea forecasts from the E.U. Copernicus Marine Service. It isn't stored with anything that identifies you."
-    - h: "Crash reports and usage"
-      p: "If the app crashes, an anonymous report goes to Sentry so the bug can be fixed. The app also sends anonymous usage statistics to our own server, hosted by Cloudflare: which screens and features are used and how actions such as logging a dive or subscribing turn out, with your device type, app version, language and country, and a random code made by the app that isn't linked to your account. They never include your name, email, account, dives, notes, photos, places or anything you type. You can turn them off in the app under You › Privacy › Share anonymous usage statistics."
-    - h: "Purchases"
-      p: "{app} Plus is bought through the App Store or Google Play. Apple and Google handle payment; we never see your payment details."
-    - h: "Abuse protection"
-      p: "To stop abuse, our server counts requests from each internet address for a short time. Addresses are kept in memory or as a one-way code, and never stored with your data."
-    - h: "This website"
-      p: "This site uses no cookies and stores nothing on your device. It counts visits with our own anonymous statistics (pages viewed, how long, and buttons used, such as the store badges), and reports page errors to Sentry, all without personal data. To tell visits apart within a day, our server uses your internet address only for a moment and never stores it. Messages sent with the support form are emailed to us and kept only in our inbox."
-      opt_out: true
-    - h: "Children"
-      p: "{app} doesn't knowingly collect personal data from children. An account needs only an email address, and you can delete it at any time."
-    - h: "Your rights"
-      p: "You can see, export, correct or delete your data in the app at any time. For anything else, or a copy of everything we hold about you, email {email}."
-    - h: "Who we are"
-      p: "{app} is made by {developer} in the United Kingdom, who is responsible for your data. Questions about privacy: {email}."
-
-terms:
-  title: "Terms of use"
-  meta_description: "The terms for using Divelore and Divelore Plus."
-  updated: "Last updated {date}"
-  lede: "The short version: dive safely, be kind to the sea and other divers, and your log stays yours."
-  sections:
-    - h: "Using {app}"
-      p: "{app} is licensed to you through the App Store or Google Play. On Apple devices, Apple's standard licence agreement for apps applies; on Android, Google Play's terms apply. These terms add to them."
-    - h: "Not a dive computer"
-      p: "{app} is a logbook and reference, not a dive computer or safety device. No-stop times, nitrox limits, forecasts, hand signals and checklists are for planning and learning only and may be wrong. Always dive within your training and limits, follow your own dive computer, and check local conditions with your dive centre."
-    - h: "Emergency numbers"
-      p: "Emergency hotlines in the app are checked carefully but can change. In an emergency, call your local emergency number first."
-    - h: "{app} Plus"
-      p: "Plus is a subscription, yearly or monthly, that renews automatically until you cancel it in your App Store or Google Play settings. A free trial turns into a paid subscription at its end unless you cancel before then. Prices are shown in the store before you pay. Refunds are handled by Apple or Google under their rules."
-    - h: "Your content"
-      p: "Your dives, notes and photos remain yours. You give us only the permission needed to store and sync them for you when you sign in. Shared sightings are anonymous and may be shown to other divers as counts by area and month. Dive site names you share may be shown to other divers on the map once two divers have logged a site."
-    - h: "Species information"
-      p: "Species names, photos and suggestions, including those from Claude, may be wrong. Photos are credited to their authors and used under their licences."
-    - h: "Fair use"
-      p: "Please don't misuse {app}: no attempts to break, overload or scrape our servers, and no unlawful content. We may suspend accounts that do."
-    - h: "Changes and contact"
-      p: "We may update these terms; the date above shows when. {app} is made by {developer} in the United Kingdom, and English law applies. Questions: {email}."
+    - { h: "Your account", p: ["You need an account so your logbook can sync and be recovered. You sign in with Apple, with Google or with your email address. We keep your email address, your name if you share it, and which sign-in you used. We use them to run your account and to reply to you, never for marketing."] }
+    - { h: "Your logbook", p: ["The dives, sites, people's names, sightings, certifications, gear and settings you enter are kept on your devices and, so that your devices match and nothing is lost, on our servers at Cloudflare. They're sent over an encrypted connection and are only used to give them back to you.", "Emergency and medical details stay on your device unless you turn on syncing for them. Photos you add to buddies, and people you link to your contacts, stay on your device."] }
+    - { h: "Photos and videos", p: ["Your photos and videos stay with you. You choose whether {app} links to them in Apple Photos or keeps copies in your own iCloud. We never receive them, with one exception: if you tick photos when you send a dive to someone, small copies are held on our servers so they can be collected, and deleted after 30 days.", "Correcting colours, reading a paper logbook, listening to a spoken log, writing a dive story and answering questions about your logbook all happen on your device."] }
+    - { h: "Sending a dive", p: ["If you send a dive by link, the outline of the dive (site, time, depth, the animals, and the photos you ticked) can be seen by anyone who has the link for 30 days. Your notes, rating and signatures aren't included. Sending to phones nearby goes directly from one phone to the other."] }
+    - { h: "Sightings and dive sites", p: ["To show divers what's around, sightings are shared without your name, rounded to an area about 150 km across and to the month, and only appear once at least two divers have reported the same species there. A new dive site's name and position appear for others once two divers have logged it. You can turn sharing off in You, Privacy."] }
+    - { h: "Smart search", p: ["When you describe an animal in your own words, the description is sent through our server to Anthropic, whose Claude model suggests which species it might be. It isn't sent with your name, account or location, and Anthropic doesn't use it to train its models. Ordinary name searches happen on your device."] }
+    - { h: "Location", p: ["{app} asks for your location only to suggest dive sites, show what's nearby and fetch conditions. If you switch on the arrival reminder, your iPhone watches for sites you've dived before, and that never leaves the device. To fetch weather, sea conditions and maps, a position is sent to Apple Weather, Apple Maps, NASA POWER or the Copernicus Marine Service, without saying who you are."] }
+    - { h: "Health, Wallet and other Apple features", p: ["With your permission {app} reads dives, depth and water temperature recorded by your Apple Watch from Apple Health, and, only if you turn it on, saves your dives there as workouts. Health information is never used for anything else and never shared. When you add a certification to Apple Wallet, its details go to our server just long enough to sign the card, and aren't kept."] }
+    - { h: "Backups by email", p: ["If you turn on monthly backups, a copy of your logbook is uploaded and a private download link is emailed to you. We keep the ten most recent copies, and delete them all if you delete your account. Anyone with the link can download that copy, so treat the email with care."] }
+    - { h: "Payments", p: ["Apple handles all payments. We receive confirmation that a subscription is active, renewed or refunded, but never your card details, name or address."] }
+    - { h: "Crash reports and statistics in the app", p: ["If the app crashes, a report goes to Sentry, in the European Union, with the kind of device and what the app was doing. It contains none of your logbook.", "{app} also counts which features get used, anonymously, using our own service on Cloudflare. It never includes anything you typed, names, places or anything that identifies you. You can turn it off in You, Privacy."] }
+    - { h: "This website", p: ["The website sets no cookies and has no adverts or trackers. We count visits with the same service of our own: the page, the site you came from, the country and the kind of device, with nothing stored on your device and nothing that identifies you. Errors on a page are reported to Sentry without personal details. If you choose a language, your browser remembers it. A photo you try in the colour demo never leaves your device."], opt_out: true }
+    - { h: "Messages you send us", p: ["If you write to us, we use your message and email address to answer you, and keep the conversation in our email in case you write again. Ask and we'll delete it."] }
+    - { h: "Who else is involved", p: ["Cloudflare (servers, storage and sending emails), Apple (sign-in, payments, maps, weather), Google (sign-in, if you choose it), Sentry (error reports) and Anthropic (smart search) process information for us, only to do those jobs. Some are outside the United Kingdom and the European Union, under the standard contractual protections the law requires."] }
+    - { h: "How long we keep things", p: ["Your logbook is kept while you have an account, including after a subscription ends, so you can come back to it. Deleted dives can be recovered for 30 days. When you delete your account, everything linked to it is removed from our servers straight away, and from backups of the database within 30 days."] }
+    - { h: "Your rights", p: ["You can see and correct everything in the app, export it all from Import and export, and delete your account from Account and sync. You can also ask us for a copy, a correction or deletion, or object to how something is used, by writing to {email}. If you're unhappy with the answer you can complain to your data protection authority, which in the United Kingdom is the Information Commissioner's Office."] }
+    - { h: "Children", p: ["{app} isn't aimed at children under 13 and we don't knowingly keep information about them. If you think we do, write to us and we'll delete it."] }
+    - { h: "Changes", p: ["If this policy changes, the date at the top changes too. If a change matters, the app will tell you before it takes effect."] }
 
 privacy_opt:
+  counted: "This browser's visits are counted, anonymously."
+  not_counted: "This browser's visits aren't counted."
   out: "Don't count my visits"
-  in: "Count them again"
-  counted: "Your visits are counted anonymously."
-  not_counted: "Your visits on this browser aren't counted."
+  in: "Count my visits again"
 
-notfound:
-  title: "Lost at depth"
-  body: "That page isn't here. Follow the shotline back up."
-  back: "Back to the surface"
+terms:
+  title: "Terms of service"
+  meta_title: "Terms of service"
+  meta_description: "The terms for using {app}: your account, the subscription and free trial, diving safety, your content, and what we're each responsible for."
+  lede: "These are the terms between you and {developer}, who makes {app}, for using the app, the service behind it and this website. By using them you agree to these terms."
+  sections:
+    - { h: "Diving is your responsibility", p: ["{app} is a logbook and a planning aid. It is not a dive computer, a decompression planner, a medical device or an emergency service. Diving can injure or kill you. Dive within your training, use a dive computer and current tables, check your gas, and never rely on {app} for a decision that affects your safety.", "No-stop times, gas figures, forecasts, species warnings, emergency numbers and everything else in the app may be wrong or out of date. Check anything that matters somewhere else. In an emergency call the local emergency services first."] }
+    - { h: "Your account", p: ["You need an account, and to be 13 or older. If you're under the age of majority where you live, a parent or guardian must agree to these terms for you. Keep your sign-in safe and tell us if you think someone else has used it."] }
+    - { h: "Trial and subscription", p: ["New accounts can use everything for {days} days without giving payment details. After that a subscription costs {yearly} a year or {monthly} a month, or the price the App Store shows for your country.", "You pay through your Apple Account when you confirm the purchase. The subscription renews by itself at the end of each period unless you turn off renewal at least 24 hours before then, in your Apple Account's settings. Apple's rules on refunds apply, along with any right to cancel that the law gives you.", "Without a subscription your logbook is read-only. You can still see and export all of it. If the price goes up, Apple will tell you first and ask you to agree where the law requires it."] }
+    - { h: "The licence to use the app", p: ["You may use {app} on the Apple devices you own or control, as the App Store's rules and Apple's standard licence agreement allow. You may not copy, sell or take apart the app, scrape the service, or use it in a way that harms other people or stops it working. The open-source parts and the data in the app come with their own licences, which are listed on the licences page."] }
+    - { h: "What you put in", p: ["Your logbook, photos and notes belong to you. You give us permission to store and process them only as far as needed to run the service for you. Sightings and site names shared anonymously, as the privacy policy describes, may be combined and shown to other divers for good.", "Only share things you have the right to share, and be kind about the people in them."] }
+    - { h: "Changes and availability", p: ["We work hard to keep {app} running, but can't promise it will always be available or free of faults. Features may change. If we ever close the service, we'll give you reasonable notice, and time to export your logbook."] }
+    - { h: "Ending things", p: ["You can delete your account at any time. We may suspend an account that breaks these terms or puts the service at risk, and will let you export your logbook unless the law prevents it."] }
+    - { h: "What we're responsible for", p: ["Nothing in these terms limits our responsibility for death or injury caused by our negligence, for fraud, or for anything else the law doesn't let us limit, and your rights as a consumer aren't affected. Beyond that, we're only responsible for losses that were a foreseeable result of us breaking these terms, and not for business losses. To the extent the law allows, our total responsibility to you is limited to what you've paid for {app} in the last twelve months."] }
+    - { h: "The law that applies", p: ["The law of England and Wales applies. If you're a consumer elsewhere, you keep the protections of the law where you live and can bring a claim in your own courts."] }
+    - { h: "Changes to these terms", p: ["We may update these terms. If a change matters we'll tell you in the app before it takes effect, and if you don't agree you can stop using {app} and export your logbook."] }
+    - { h: "Getting in touch", p: ["Write to {email}."] }
 
-footer:
-  tagline: "Every dive. Everything you saw."
-  support: "Support"
-  privacy: "Privacy"
-  terms: "Terms"
-  credits: "Photo credits"
-  more_by: "More apps by {developer}"
-  copyright: "© {year} {developer}"
-  trademark: "Apple, Apple Watch, iPhone and iPad are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC. Claude is a trademark of Anthropic PBC."
+licence:
+  title: "Licences"
+  meta_title: "Licences"
+  meta_description: "The licence for using {app}, and the open-source software, fonts, photographs and open data that help make it."
+  lede: "The agreement for using the app, and thanks to the people whose work is inside it."
+  app_title: "Using {app}"
+  app_body: "When you download {app} from the App Store you agree to Apple's standard End User Licence Agreement, together with our {terms}. In short, you may use the app on Apple devices you own or control, and it's licensed to you rather than sold."
+  app_link: "Read Apple's standard agreement"
+  software_title: "Open-source software"
+  software_body: "{app} uses these projects. Their licences require us to say so, and we're glad to."
+  source_offer: "libdivecomputer and LibDCSwift are used under the LGPL. To ask for their source code as used in the app, or for what you need to relink them, write to {email}."
+  data_title: "Open data"
+  photos_title: "Photographs and illustrations"
+  photos_body: "The animal illustrations are {app}'s own, many based on photographs shared under open licences. Everyone is named on the {credits}. The diving photographs on this site are from Pexels, by the photographers below."
+  items:
+    libdivecomputer: "Talks to dive computers"
+    libdcswift: "Connects libdivecomputer to Apple devices"
+    sentry: "Reports crashes"
+    font: "The typeface used in the app and on this site"
+    osm: "Dive sites. © OpenStreetMap contributors"
+    worms: "Scientific names and classification"
+    inaturalist: "Where and when species are seen, and common names"
+    rls: "Which species reef divers record"
+    wikidata: "Names in many languages, and conservation status"
+    wikipedia: "Species facts, rewritten and shortened"
+    naturalearth: "The outlines of the continents"
+    copernicus: "Sea temperature, waves and currents. Generated using E.U. Copernicus Marine Service Information"
+    nasa: "Weather for older dives, from the NASA Langley Research Center POWER project"
+    appleweather: "Weather for recent dives and forecasts"
 
-species:
-  green-turtle: "Green sea turtle"
-  moorish-idol: "Moorish idol"
-  regal-angelfish: "Regal angelfish"
-  raccoon-butterflyfish: "Raccoon butterflyfish"
-  yellow-boxfish: "Yellow boxfish"
-  clark-anemonefish: "Clark's anemonefish"
-  ocellaris-clownfish: "Clown anemonefish"
-  black-margined-nudibranch: "Black-margined nudibranch"
-  varicose-wart-slug: "Varicose wart slug"
-  anna-chromodoris: "Anna's chromodoris"
-  day-octopus: "Day octopus"
-  emperor-angelfish: "Emperor angelfish"
-  spotted-eagle-ray: "Spotted eagle ray"
-  whale-shark: "Whale shark"
-  blacktip-reef-shark: "Blacktip reef shark"
-  guineafowl-puffer: "Guineafowl puffer"
-  lyretail-anthias: "Lyretail anthias"
-  coral-grouper: "Coral grouper"
-  flamingo-tongue: "Flamingo tongue"
-  longfin-batfish: "Longfin batfish"
-  queen-angelfish: "Queen angelfish"
-  orangestripe-triggerfish: "Orange-striped triggerfish"
-  four-eyed-butterflyfish: "Four-eyed butterflyfish"
-  reef-manta: "Reef manta ray"
-  threadfin-butterflyfish: "Threadfin butterflyfish"
-  french-angelfish: "French angelfish"
-  lionfish: "Red lionfish"
-  starry-puffer: "Starry puffer"
-  giant-moray: "Giant moray"
-  giant-clam: "Small giant clam"
+credits:
+  title: "Picture credits"
+  meta_title: "Picture credits"
+  meta_description: "The photographers whose openly licensed pictures helped {app} illustrate its sea life guide."
+  lede: "{app}'s animal illustrations were drawn from reference photographs, many of them shared by generous people under open licences. These are the photographers, and the animals they photographed."
+  search: "Search photographers or animals"
+  count: "{n} pictures"
+  loading: "Fetching the list…"
+
+# Hand signals: the app's own names and instructions.
+signals:
+  ok: { t: "OK", d: "Thumb and first finger in a circle, other fingers straight. Asked as a question, answered the same way." }
+  okSurface: { t: "OK at the surface", d: "Both arms in a circle over your head, or one hand flat on top of your head." }
+  up: { t: "Go up", d: "Thumb pointing up. Ends the dive; it doesn't mean good." }
+  down: { t: "Go down", d: "Thumb pointing down." }
+  stop: { t: "Stop", d: "Flat hand held up, palm out." }
+  slowDown: { t: "Slow down", d: "Flat hand, palm down, patting slowly downwards." }
+  level: { t: "Stay at this depth", d: "Flat hand, palm down, moving side to side." }
+  lookAtMe: { t: "Look", d: "Two fingers pointing at your eyes, then at what to look at." }
+  stayTogether: { t: "Stay together", d: "Both first fingers held side by side." }
+  direction: { t: "Go this way", d: "Flat hand pointing the way, fingers together." }
+  safetyStop: { t: "Safety stop", d: "Flat hand, palm down, with three fingers of the other hand held up under it: three minutes here." }
+  followMe: { t: "Follow me", d: "Point at yourself, then sweep your hand forward the way you're going." }
+  turnAround: { t: "Turn around", d: "First finger pointing up, drawing a circle in the water." }
+  comeHere: { t: "Come here", d: "Palm up, fingers beckoning towards you." }
+  watchMe: { t: "Watch me", d: "Two fingers pointing at your buddy's eyes, then at your own." }
+  danger: { t: "Danger", d: "A clenched fist held out, then point at the danger." }
+  checkBuoyancy: { t: "Check your buoyancy", d: "Point at your buddy's inflator, then rock a flat hand, palm down, gently up and down. Signals for this vary by instructor." }
+  armsStill: { t: "Stop using your arms", d: "Fold your arms across your chest and hold them still, then point at your buddy. Signals for this vary by instructor." }
+  checkAir: { t: "How much air?", d: "Two fingers tapping your open palm, or point at your buddy's gauge. Answer with your pressure in fingers." }
+  barLeft: { t: "Bar left", d: "Each finger is 10 bar, so seven fingers means 70 bar. Above 100 bar, make the T for 100 first, then add the tens." }
+  halfTank: { t: "100 bar", d: "One flat hand laid across the other to make a T: about half a tank, or 1,500 psi. Often the moment to turn the dive." }
+  lowAir: { t: "50 bar", d: "A fist held against your chest: down to your reserve, about 700 psi. Time to head up with your buddy." }
+  outOfAir: { t: "Out of air", d: "Flat hand slicing across your throat. Go to your buddy’s spare regulator." }
+  shareAir: { t: "Share air", d: "Fingers tapping your mouth: I need your spare regulator." }
+  problem: { t: "Something's wrong", d: "Flat hand rocking side to side, then point at the problem." }
+  ears: { t: "Ear problem", d: "Point at your ear, then rock your flat hand: can't equalise." }
+  unwell: { t: "I don't feel well", d: "Fingers pointing at yourself, draw a big oval in front of your head and body." }
+  cold: { t: "I'm cold", d: "Arms crossed, hugging yourself." }
+  cramp: { t: "Cramp", d: "Grip the cramped muscle and point at it." }
+  distressSurface: { t: "Help (at the surface)", d: "Wave one arm from side to side over your head." }
+  shark: { t: "Shark", d: "Flat hand held upright on your forehead, like a fin." }
+  hammerhead: { t: "Hammerhead", d: "Fists on either side of your head." }
+  ray: { t: "Manta ray", d: "Both arms out to the sides, flapping slowly like wings." }
+  stingray: { t: "Stingray", d: "One flat hand gliding over the other, or a finger tapping spots on the back of your hand for a blue-spotted ray." }
+  turtle: { t: "Turtle", d: "One hand flat on the other, thumbs paddling like flippers." }
+  dolphin: { t: "Dolphin", d: "First finger rippling forward, like a dolphin swimming." }
+  seal: { t: "Seal or sea lion", d: "Arms out straight in front, clapping." }
+  octopus: { t: "Octopus", d: "Fingers hanging down from your fist and wriggling." }
+  squid: { t: "Squid", d: "Like the octopus, but with the fingers pointing forward, the way a squid swims." }
+  moray: { t: "Moray eel", d: "Hand opening and closing like a mouth." }
+  crab: { t: "Crab", d: "Both hands turned sideways, fingers and thumbs pinching like claws." }
+  lobster: { t: "Lobster", d: "First two fingers of both hands opening and closing like scissors." }
+  shrimp: { t: "Shrimp", d: "First fingers up either side of your forehead, like long feelers." }
+  nudibranch: { t: "Nudibranch", d: "Two fingers standing up on the back of your other hand, like its horns." }
+  seahorse: { t: "Seahorse", d: "Both hands moving up and down, like riding a hobby horse." }
+  jellyfish: { t: "Jellyfish", d: "One hand pulsing, fingers opening and closing like tentacles." }
+  lionfish: { t: "Lionfish", d: "Fingers of both hands spread and wiggling, like its spines." }
+  scorpionfish: { t: "Scorpionfish", d: "Like the lionfish, but with your hands resting on top of your head." }
+  stonefish: { t: "Stonefish", d: "A fist placed on the palm of your other hand." }
+  barracuda: { t: "Barracuda", d: "One flat hand chopping along the other arm." }
+  pufferfish: { t: "Pufferfish", d: "Hands cupped together, moving apart and back, like puffing up." }
+  trumpetfish: { t: "Trumpetfish", d: "Fingers moving at your mouth as if playing a trumpet." }
+  napoleonWrasse: { t: "Napoleon wrasse", d: "A fist against your forehead, like its hump." }
+  triggerfish: { t: "Triggerfish", d: "First finger bending, as if pulling a trigger." }
+  angelfish: { t: "Angelfish", d: "Draw a halo above your head with one finger." }
+  tuna: { t: "Tuna", d: "One hand turning against the other, like opening a can and lifting off the lid." }
+  crocodilefish: { t: "Crocodilefish", d: "Palms together, opening and closing at the fingertips like long jaws." }

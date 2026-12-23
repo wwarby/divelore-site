@@ -9,19 +9,24 @@
 {%- assign lang = site.data.languages | where: "code", page.lang | first -%}
 {%- if lang.slug and lang.slug != '' -%}{%- assign base = '/' | append: lang.slug -%}{%- else -%}{%- assign base = '' -%}{%- endif -%}
 {%- assign year = site.time | date: '%Y' -%}
-{%- case page.key -%}
-  {%- when 'privacy' -%}{%- assign page_title = t.privacy.title -%}{%- assign page_desc = t.privacy.meta_description -%}
-  {%- when 'terms' -%}{%- assign page_title = t.terms.title -%}{%- assign page_desc = t.terms.meta_description -%}
-  {%- when 'support' -%}{%- assign page_title = t.support.title -%}{%- assign page_desc = t.support.meta_description -%}
-  {%- when 'credits' -%}{%- assign page_title = t.credits.title -%}{%- assign page_desc = t.credits.meta_description -%}
-  {%- when '404' -%}{%- assign page_title = t.notfound.title -%}{%- assign page_desc = t.notfound.body -%}
-  {%- else -%}{%- assign page_title = t.meta.title -%}{%- assign page_desc = t.meta.description -%}
-{%- endcase -%}
+{%- if page.chapter -%}{%- assign page_words = t.chapters[page.chapter] -%}
+{%- else -%}{%- case page.key -%}
+  {%- when 'home' -%}{%- assign page_words = nil -%}
+  {%- when 'features' -%}{%- assign page_words = t.chapters -%}
+  {%- when 'sea-life' -%}{%- assign page_words = t.sealife -%}
+  {%- when 'hand-signals' -%}{%- assign page_words = t.signalpage -%}
+  {%- else -%}{%- assign page_words = t[page.key] -%}
+{%- endcase -%}{%- endif -%}
+{%- if page.key == 'home' -%}{%- assign page_title = t.meta.title -%}{%- assign page_desc = t.meta.description -%}
+{%- elsif page.key == '404' -%}{%- assign page_title = t.notfound.title -%}{%- assign page_desc = t.notfound.body -%}
+{%- else -%}{%- assign page_title = page_words.meta_title | default: page_words.title -%}{%- assign page_desc = page_words.meta_description -%}{%- endif -%}
+{%- assign feature_count = 0 -%}{%- for ch in site.data.features -%}{%- assign feature_count = feature_count | plus: ch.items.size -%}{%- endfor -%}
+{%- assign animal_count = "2,280" -%}
 {%- comment -%} Placeholder tokens. Liquid can't have a "}" inside {{ }}, so they're assigned here. {%- endcomment -%}
 {%- assign ph_app = '{app}' -%}{%- assign ph_dev = '{developer}' -%}{%- assign ph_email = '{email}' -%}
 {%- assign ph_year = '{year}' -%}{%- assign ph_yearly = '{yearly}' -%}{%- assign ph_monthly = '{monthly}' -%}
 {%- assign ph_days = '{days}' -%}{%- assign ph_date = '{date}' -%}{%- assign ph_n = '{n}' -%}{%- assign ph_author = '{author}' -%}
-{%- assign ph_osm = '{osm}' -%}{%- assign ph_odbl = '{odbl}' -%}{%- assign ph_file = '{file}' -%}
+{%- assign ph_x = '{x}' -%}{%- assign ph_terms = '{terms}' -%}{%- assign ph_credits = '{credits}' -%}
 {%- comment -%} The default prices, formatted for pages without JavaScript and for the head. {%- endcomment -%}
 {%- assign price_row = site.prices.table[site.prices.default] -%}
 {%- case price_row.currency -%}{%- when 'GBP' -%}{%- assign cur = '£' -%}{%- when 'EUR' -%}{%- assign cur = '€' -%}{%- else -%}{%- assign cur = '$' -%}{%- endcase -%}

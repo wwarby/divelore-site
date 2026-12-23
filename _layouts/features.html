@@ -1,0 +1,25 @@
+---
+layout: base
+scripts: [features]
+---
+{%- include i18n.html -%}{%- assign c = t.chapters -%}{%- capture n_all -%}{{ feature_count }}{%- endcapture -%}
+<section class="top top--features" data-water style="--w1:#0D5CA6;--w2:#0B4F94;--depth:3">
+  {% include swim.html name="manta" class="s-top" path="cross" haze="0.15" speed="34" %}
+  <div class="wrap copy">
+    <h1 class="h1">{% include stars.html text=c.title %}</h1>
+    <p class="lede">{{ c.lede | replace: ph_n, n_all }}</p>
+    <div class="ask" data-filter-box>{% include icon.html name="search" size=26 stroke=2.4 %}<label class="visually-hidden" for="ff">{{ c.search }}</label><input id="ff" type="search" autocomplete="off" placeholder="{{ c.search_placeholder }}" data-filter></div>
+    <div class="chips" role="group" aria-label="{{ t.nav.features }}"><button type="button" class="chip" data-chapter="" aria-pressed="true">{{ c.all }}</button>{% for ch in site.data.features %}<button type="button" class="chip" data-chapter="{{ ch.id }}" aria-pressed="false">{{ c[ch.id].name }}</button>{% endfor %}</div>
+    <p class="find__count" data-filter-n data-text="{{ c.count }}" data-none="{{ c.none }}" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<section class="index" data-water style="--w1:#0B4F94;--w2:#0C579F;--depth:9">
+  <div class="wrap copy">
+    {%- for ch in site.data.features %}{% assign cw = c[ch.id] %}
+    <div class="chap" data-group="{{ ch.id }}">
+      <div class="chap__head"><h2 class="h2"><a href="{{ base }}/features/{{ ch.id }}/">{{ cw.name }}</a></h2><p>{{ cw.lede }}</p><a class="btn btn--glass btn--sm" href="{{ base }}/features/{{ ch.id }}/">{{ c.open }}{% include icon.html name="chev" size=16 stroke=2.8 %}</a></div>
+      <ul class="feats">{% for f in ch.items %}<li class="feat{% if f.star %} feat--star{% endif %}" data-feature><a href="{{ base }}/features/{{ ch.id }}/#{{ f.id }}">{% include icon.html name=f.icon size=26 %}<b>{{ t.features[f.id].t }}</b><span>{{ t.features[f.id].d }}</span></a></li>{% endfor %}</ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

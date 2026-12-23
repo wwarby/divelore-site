@@ -1,0 +1,54 @@
+{%- comment -%} The bottom of every page: the call to act, then the beach with the site's links. {%- endcomment -%}
+{%- unless page.noindex %}
+<section class="end" aria-labelledby="end-title" data-water style="--w1:#8FDDF0;--w2:#DDF7F6;--depth:2">
+  {% include swim.html name="turtle" class="s-end" path="cross" speed="46" haze="0.05" %}
+  <div class="wrap copy">
+    <h2 class="h1 ink" id="end-title">{% include stars.html text=t.end.title %}</h2>
+    <p class="lede ink">{{ t.end.lede }}</p>
+    {% include store.html placement="end" class="get--ink" %}
+  </div>
+</section>
+{%- endunless %}
+<footer class="beach">
+  <svg class="beach__sand" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 120Q200 60 430 104T860 92T1230 108T1440 84V220H0Z" fill="#CFEFE6"/>
+    <g fill="none" stroke-linecap="round" stroke-width="11"><g stroke="#E2574C"><path d="M190 170Q178 110 200 66M196 122Q226 104 230 70M190 140Q160 118 158 90"/></g><g stroke="#F0A93B" stroke-width="9"><path d="M268 176Q262 140 276 112M271 148Q292 136 296 114M268 156Q250 144 248 126"/></g><g stroke="#19B99E" stroke-width="10"><path d="M1186 170Q1170 104 1200 48M1190 110Q1226 92 1232 54M1184 132Q1150 112 1146 76"/></g><g stroke="#E2574C" stroke-width="9"><path d="M1280 176Q1272 138 1290 108M1284 146Q1306 134 1310 110"/></g></g>
+    <path d="M700 178l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#E2574C"/>
+    <path d="M0 162Q180 122 420 158T900 150T1260 160T1440 146V220H0Z" fill="#F7E8C6"/>
+    <path d="M0 190Q240 160 520 186T1040 182T1440 180V220H0Z" fill="#F3DEB0"/>
+  </svg>
+  <div class="beach__in">
+    <div class="wrap beach__grid">
+      <div class="beach__brand">
+        <img src="/assets/img/icon.svg" alt="" width="64" height="64" loading="lazy">
+        <p><b>{app}</b><br>{{ t.footer.tagline }}</p>
+      </div>
+      <nav aria-label="{{ t.footer.features }}">
+        <h2>{{ t.footer.features }}</h2>
+        {%- for ch in site.data.features %}
+        <a href="{{ base }}/features/{{ ch.id }}/">{{ t.chapters[ch.id].name }}</a>
+        {%- endfor %}
+      </nav>
+      <nav aria-label="{{ t.footer.explore }}">
+        <h2>{{ t.footer.explore }}</h2>
+        <a href="{{ base }}/features/">{{ t.chapters.meta_title }}</a>
+        <a href="{{ base }}/sea-life/">{{ t.nav.sealife }}</a>
+        <a href="{{ base }}/hand-signals/">{{ t.nav.signals }}</a>
+        <a href="{{ base }}/#price">{{ t.nav.price }}</a>
+        <a href="{{ site.app.developer_url }}/?utm_source=divelore.app&amp;utm_medium=website&amp;utm_campaign=footer">{{ t.footer.about }}</a>
+      </nav>
+      <nav aria-label="{{ t.footer.legal }}">
+        <h2>{{ t.footer.help }}</h2>
+        <a href="{{ base }}/support/">{{ t.footer.support }}</a>
+        <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
+        <a href="{{ base }}/terms/">{{ t.footer.terms }}</a>
+        <a href="{{ base }}/licence/">{{ t.footer.licence }}</a>
+        <a href="{{ base }}/credits/">{{ t.footer.credits }}</a>
+      </nav>
+    </div>
+    <div class="wrap beach__legal">
+      <p>{%- capture dev_link -%}<a href="{{ site.app.developer_url }}/?utm_source=divelore.app&amp;utm_medium=website&amp;utm_campaign=footer">{{ site.app.developer }}</a>{%- endcapture -%}{{ t.footer.copyright | replace: ph_year, year | replace: ph_dev, dev_link }}. {{ t.footer.trademark }}</p>
+      {% include lang-menu.html %}
+    </div>
+  </div>
+</footer>

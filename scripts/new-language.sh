@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Creates the page stubs for one language, e.g.  scripts/new-language.sh fr
-# Every page's body lives once, in _layouts/home.html or _includes/pages/<page>.html; a
+# Every page's body lives once, in _layouts/ or _includes/pages/<page>.html; a
 # language's pages are only front matter pointing at them. Then translate
 # _data/i18n/<code>.yml (copied from en.yml) and set enabled: true in _data/languages.yml.
 set -euo pipefail
@@ -11,7 +11,8 @@ slug=$(ruby -ryaml -e 'l = YAML.load_file("_data/languages.yml").find { |x| x["c
 mkdir -p "$slug"
 # The code is quoted: YAML reads a bare no (Norwegian) as false.
 printf -- '---\nlayout: home\nlang: "%s"\nkey: home\npath_suffix: ""\n---\n' "$code" > "$slug/index.html"
-for page in privacy terms support credits; do
+for page in features features/*/ sea-life hand-signals support privacy terms licence credits; do
+  page="${page%/}"
   mkdir -p "$slug/$page"
   sed -e "s/^lang: \"en\"$/lang: \"$code\"/" "$page/index.html" > "$slug/$page/index.html"
 done

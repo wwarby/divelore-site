@@ -15,18 +15,17 @@ app:
   launched: 2026
   support_email: support@divelore.app
 
-# Store details. While live is false the page says "coming soon" instead of showing the
-# store badges. Set live: true (and app_id, which turns on Safari's Smart App Banner) on launch day.
+# Store details. Every App Store link on the site is built in _includes/store-url.html from these,
+# with Apple's campaign tokens (pt, ct) and UTM parameters naming the button. While live is false
+# the buttons say the app is coming soon; set live: true on launch day and Apple's badge and Safari's
+# Smart App Banner appear too.
 store:
   live: false
-  app_id:                          # 6844255225 once the app is on the App Store
-  url: https://apps.apple.com/app/id6844255225
-  play_url: https://play.google.com/store/apps/details?id=com.wwarby.divelore
-  # Apple's campaign provider token (App Store Connect › App Analytics › Campaign Generator, the pt= value).
-  # Store links carry ct= without it until it's set.
-  provider_token:
+  app_id: 6844255225
+  url: https://apps.apple.com/app/apple-store/id6844255225
+  provider_token: 16016
 
-# Divelore Plus prices by store country. The page shows the visitor's own (site.js guesses
+# Subscription prices by store country. The page shows the visitor's own (site.js guesses
 # the country from the browser), or default when it has no row for it.
 prices:
   default: US
@@ -37,11 +36,11 @@ trial_days: 14
 
 # The Divelore API (the app repo's server/). The support form posts to /v1/support,
 # which emails app.support_email with the sender as Reply-To.
-api: https://divelore-api.wwarby.workers.dev
+api: https://api.divelore.app
 
 # Dates shown on the privacy policy and terms (change them when the text changes).
-privacy_updated: 2026-12-22
-terms_updated: 2026-12-10
+privacy_updated: 2026-12-23
+terms_updated: 2026-12-23
 
 # Error reporting: Sentry project divelore-site. The loader key is the
 # project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
@@ -68,7 +67,6 @@ exclude:
 defaults:
   - scope: { path: "" }
     values: { lang: en }
-
 # Android app links and passkeys: SHA-256 fingerprints of the Play app signing key (and the
 # upload key for testing), from Play Console > Setup > App signing. Empty: no assetlinks.json.
 android:

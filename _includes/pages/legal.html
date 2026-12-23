@@ -1,0 +1,14 @@
+{%- comment -%} Privacy and terms: {% include pages/legal.html words=t.privacy date=site.privacy_updated %} {%- endcomment -%}
+{%- assign when = include.date | date: "%Y-%m-%d" -%}
+<p class="doc__lede">{{ include.words.lede }}</p>
+<p class="doc__date">{{ t.legal.updated | replace: ph_date, '<time datetime="DATE" data-local-date>DATE</time>' | replace: 'DATE', when }}</p>
+<details class="doc__toc"><summary>{{ t.legal.on_page }}</summary><ol>{% for s in include.words.sections %}<li><a href="#s{{ forloop.index }}">{{ s.h }}</a></li>{% endfor %}</ol></details>
+{%- for s in include.words.sections %}
+<h2 id="s{{ forloop.index }}">{{ s.h }}</h2>
+{%- for para in s.p %}
+<p>{{ para }}</p>
+{%- endfor %}
+{%- if s.opt_out %}
+<p class="doc__opt" data-opt data-counted="{{ t.privacy_opt.counted }}" data-not-counted="{{ t.privacy_opt.not_counted }}"><span data-opt-status></span> <a href="#" role="button" data-analytics-opt-out>{{ t.privacy_opt.out }}</a><a href="#" role="button" data-analytics-opt-in hidden>{{ t.privacy_opt.in }}</a></p>
+{%- endif %}
+{%- endfor %}

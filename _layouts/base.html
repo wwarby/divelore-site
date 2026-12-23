@@ -2,7 +2,7 @@
 layout: null
 ---
 {%- comment -%}
-  Every page: <head>, navigation, the depth gauge and the seabed footer. Text comes from
+  Every page: <head>, navigation, the living sea, the depth rope and the beach at the bottom. Text comes from
   _data/i18n/<page.lang>.yml. After rendering, the placeholders ({app}, {developer}, {email},
   {year}, {yearly}, {monthly}, {days}) are swapped for the values in _config.yml.
 {%- endcomment -%}
@@ -14,11 +14,11 @@ layout: null
   <meta charset="utf-8">
   <script>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{% if page.key == 'home' %}{{ t.meta.title }}{% else %}{{ page_title }} · {app}{% endif %}</title>
+  <title>{% if page.key == 'home' %}{{ page_title }}{% else %}{{ page_title }} · {app}{% endif %}</title>
   <meta name="description" content="{{ page_desc }}">
   <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
   <meta name="author" content="{{ site.app.developer }}">
-  <meta name="theme-color" content="#E4FDFA">
+  <meta name="theme-color" content="{% if page.key == 'home' %}#CDEFFA{% else %}#1677C6{% endif %}">
   <meta name="color-scheme" content="light">
   <meta name="format-detection" content="telephone=no">
   {%- unless page.noindex %}{% include lang-detect.html %}{% endunless %}
@@ -48,79 +48,57 @@ layout: null
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
-  {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
+  {% include structured-data.html %}
   {% include sentry.html %}
   {%- if jekyll.environment == 'production' %}
   <!-- Anonymous usage statistics (William's own Worker, wwarby/usage-analytics): no cookies, nothing stored, opt-out on the privacy page. -->
   <script defer src="https://i.wwarby.com/s.js" data-site="divelore-site"></script>
   {%- endif %}
-  {%- if page.key == '404' %}<meta name="analytics-page" content="not_found">{% endif %}
+  {%- if page.key == '404' %}
+  <meta name="analytics-page" content="not_found">{% endif %}
 </head>
-<body class="page-{{ page.key }}">
+<body class="page-{{ page.key }}{% if page.chapter %} page-chapter{% endif %}">
   <a class="skip" href="#main">{{ t.nav.skip }}</a>
+  <canvas id="water" aria-hidden="true"></canvas>
+  <canvas id="life" aria-hidden="true"></canvas>
 
   <header class="nav" data-nav>
-    <div class="nav__bar">
-      <a class="brand" href="{{ base }}/" aria-label="{{ t.nav.home }}">
-        <img class="brand__icon" src="/assets/img/icon.svg" alt="" width="36" height="36">
-        <span class="brand__name">{app}</span>
-      </a>
-      <nav class="nav__links" aria-label="{{ t.nav.sections }}">
-        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#sealife">{{ t.nav.sealife }}</a>
-        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#logbook">{{ t.nav.logbook }}</a>
-        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#kit">{{ t.nav.kit }}</a>
-        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#plus">{{ t.nav.plus }}</a>
-        <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#faq">{{ t.nav.faq }}</a>
-      </nav>
+    <a class="brand" href="{{ base }}/" aria-label="{{ t.nav.home }}">
+      <img src="/assets/img/icon.svg" alt="" width="40" height="40"><span>{app}</span>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="{{ t.nav.main }}">
+      <a href="{{ base }}/features/"{% if page.key == 'features' or page.chapter %} aria-current="page"{% endif %}>{{ t.nav.features }}</a>
+      <a href="{{ base }}/sea-life/"{% if page.key == 'sea-life' %} aria-current="page"{% endif %}>{{ t.nav.sealife }}</a>
+      <a href="{{ base }}/hand-signals/"{% if page.key == 'hand-signals' %} aria-current="page"{% endif %}>{{ t.nav.signals }}</a>
+      <a href="{% if page.key != 'home' %}{{ base }}/{% endif %}#price">{{ t.nav.price }}</a>
+      <a href="{{ base }}/support/"{% if page.key == 'support' %} aria-current="page"{% endif %}>{{ t.nav.support }}</a>
       {% include lang-menu.html class="lang--nav" %}
-      <a class="btn btn--sun btn--sm nav__cta" href="{% if page.key != 'home' %}{{ base }}/{% endif %}#get">{% if site.store.live %}{{ t.store.badge_alt }}{% else %}{{ t.nav.get }}{% endif %}</a>
-    </div>
+    </nav>
+    <span class="nav__depth" aria-hidden="true"><b data-depth>0</b> {{ t.nav.depth_unit }}</span>
+    <a class="btn btn--sun btn--sm nav__get" data-placement="nav" href="{% include store-url.html placement="nav" %}" rel="noopener">{{ t.store.get }}</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu data-open="{{ t.nav.menu }}" data-close="{{ t.nav.close }}" aria-label="{{ t.nav.menu }}"><i></i><i></i></button>
   </header>
 
-  {%- comment -%} The page is a dive: this gauge shows how deep you've scrolled. Decoration only. {%- endcomment %}
-  <div class="gauge" aria-hidden="true" data-gauge>
-    <div class="gauge__rope"></div>
-    <span class="gauge__tick" style="--at:0">0 m</span>
-    <span class="gauge__tick" style="--at:.25">10</span>
-    <span class="gauge__tick" style="--at:.5">20</span>
-    <span class="gauge__tick" style="--at:.75">30</span>
-    <span class="gauge__tick" style="--at:1">40</span>
-    <span class="gauge__thumb" data-gauge-thumb><b data-gauge-value>0</b> m</span>
-  </div>
+  {%- comment -%} The shotline: the marker sits at the depth you've reached. Decoration only. {%- endcomment %}
+  <div class="rope" aria-hidden="true"><span class="rope__line"></span>{% for m in (0..3) %}<span class="rope__mark" style="--at:{{ m }}">{{ m | times: 10 }}</span>{% endfor %}<span class="rope__float" data-float><b data-depth>0</b> {{ t.nav.depth_unit }}</span></div>
 
   <main id="main">
 {{ content }}
   </main>
 
-  <footer class="footer">
-    <svg class="footer__reef" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 96 Q120 62 240 84 T480 76 T720 92 T960 70 T1200 88 T1440 74 V160 H0 Z" fill="#031326"/>
-      <path d="M140 96 Q130 50 150 22 M150 64 Q172 50 176 28 M140 76 Q118 62 116 44" stroke="#0E3A63" stroke-width="10" fill="none" stroke-linecap="round"/>
-      <path d="M1220 90 Q1210 40 1236 10 M1228 52 Q1254 40 1262 20 M1218 66 Q1190 54 1186 34" stroke="#0E3A63" stroke-width="10" fill="none" stroke-linecap="round"/>
-      <path d="M600 92 q8 -36 0 -70 M620 92 q-10 -28 4 -58" stroke="#0E3A63" stroke-width="8" fill="none" stroke-linecap="round"/>
-    </svg>
-    <div class="wrap footer__inner">
-      <div class="footer__brand">
-        <img src="/assets/img/icon.svg" alt="" width="52" height="52" loading="lazy">
-        <div>
-          <div class="footer__name">{app}</div>
-          <p class="footer__tag">{{ t.footer.tagline }}</p>
-        </div>
-      </div>
-      <nav class="footer__links" aria-label="{{ t.footer.support }}">
-        <a href="{{ base }}/support/">{{ t.footer.support }}</a>
-        <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
-        <a href="{{ base }}/terms/">{{ t.footer.terms }}</a>
-        <a href="{{ base }}/credits/">{{ t.footer.credits }}</a>
-        <a href="mailto:{{ site.app.support_email }}">{{ site.app.support_email }}</a>
-        {% include lang-menu.html %}
-      </nav>
-      <p class="footer__legal">{%- capture dev_link -%}<a href="{{ site.app.developer_url }}">{{ site.app.developer }}</a>{%- endcapture -%}{{ t.footer.copyright | replace: ph_year, year | replace: ph_dev, dev_link }}<br>{{ t.footer.trademark }}</p>
-    </div>
-  </footer>
+  {% include beach.html %}
 
   <script type="application/json" id="prices">{"default":{{ site.prices.default | jsonify }},"table":{{ site.prices.table | jsonify }}}</script>
-  <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+  <script type="application/json" id="swim-kinds">{ {%- for k in site.data.media.swim -%}{%- assign slug = k[0] -%}{%- assign z = site.data.sizes.swim[slug] -%}"{{ k[0] }}":{"mode":"{{ k[1].mode }}","w":{{ z.w }},"h":{{ z.h }}}{% unless forloop.last %},{% endunless %}{%- endfor -%} }</script>
+  {%- assign built = site.time | date: '%s' %}
+  <script src="/assets/js/sea.js?v={{ built }}" defer></script>
+  <script src="/assets/js/site.js?v={{ built }}" defer></script>
+  {%- for s in page.scripts %}
+  <script src="/assets/js/{{ s }}.js?v={{ built }}" defer></script>
+  {%- endfor %}
+  {%- for s in layout.scripts %}
+  <script src="/assets/js/{{ s }}.js?v={{ built }}" defer></script>
+  {%- endfor %}
 </body>
 </html>
 {%- endcapture -%}

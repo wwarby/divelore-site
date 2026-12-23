@@ -1,0 +1,103 @@
+# Pictures the site borrows from the app, made by scripts/media.py.
+# swim: animals that swim in the water (assets/swim). id is the AphiaID; mode says how it moves
+#       (see assets/js/life.js).
+swim:
+  turtle: { id: 137206, mode: flap }
+  manta: { id: 1026118, mode: flap, px: 1000 }
+  whale-shark: { id: 105847, mode: shark, px: 1024 }
+  hammerhead: { id: 105817, mode: shark, px: 1000 }
+  eagle-ray: { id: 278243, mode: flap }
+  dolphin: { id: 137111, mode: whale, px: 900 }
+  moon-jelly: { id: 1393176, mode: jelly, px: 600 }
+  lions-mane: { id: 135301, mode: jelly, px: 700 }
+  octopus: { id: 210788, mode: octopus }
+  cuttlefish: { id: 1667027, mode: octopus, px: 700 }
+  reef-squid: { id: 220317, mode: octopus, px: 700 }
+  yellow-tang: { id: 219683, mode: fish, px: 600 }
+  emperor-angelfish: { id: 220001, mode: fish, px: 700 }
+  moorish-idol: { id: 220083, mode: fish, px: 600 }
+  lionfish: { id: 159559, mode: fish }
+  clownfish: { id: 278400, mode: fish, px: 600 }
+  anthias: { id: 218278, mode: fish, px: 420 }
+  fusilier: { id: 278536, mode: fish, px: 420 }
+  butterflyfish: { id: 218730, mode: fish, px: 600 }
+  clown-triggerfish: { id: 219876, mode: fish, px: 700 }
+  napoleon-wrasse: { id: 218945, mode: fish, px: 900 }
+  mandarinfish: { id: 273264, mode: fish, px: 700 }
+  boxfish: { id: 403462, mode: fish, px: 600 }
+  frogfish: { id: 217851, mode: hover, px: 700 }
+  mantis-shrimp: { id: 220297, mode: hover, px: 900 }
+  seahorse: { id: 212237, mode: hover, px: 600 }
+  leafy-seadragon: { id: 282248, mode: eel, px: 800 }
+  ribbon-eel: { id: 217529, mode: eel, px: 900 }
+  moray: { id: 217502, mode: eel, px: 900 }
+  blue-dragon: { id: 764917, mode: hover, px: 700 }
+
+# photo: from the app's sample logbook (Pexels, credited on /licence/).
+photo:
+  turtle: { file: photo-7001667 }
+  manta: { file: ray-32279565 }
+  clownfish: { file: clown-35787453 }
+  wreck: { file: wreck-7001550 }
+  cave: { file: cave-4821643 }
+  octopus: { file: octopus-3046629 }
+  shawl: { file: macro-27257167 }
+  nudibranch: { file: macro-31795459 }
+  reef: { file: reef-17598833 }
+  surface-turtle: { file: turtle-7714552 }
+  cleaning-turtle: { file: turtle-7714549 }
+  kelp: { file: kelp-12829684 }
+  old-wreck: { file: wreck-17795203 }
+  green-reef: { file: reef-8395909 }
+  shark: { file: shark-16331433 }
+
+# shot: the app on each device. Swap a file here, run scripts/media.py, and every page follows.
+shot:
+  iphone-species: { file: ipad-mac/shots/mac-polish/p3-ios/iPhone-Species.jpg, px: 1600 }
+  iphone-dive: { file: ipad-mac/shots/mac-polish/p3-ios/iPhone-Dive.jpg, px: 1600 }
+  iphone-dives: { file: ipad-mac/shots/mac-polish/p3-ios/iPhone-Dives.jpg, px: 1600 }
+  iphone-stats: { file: ipad-mac/shots/mac-polish/p4-ios/iPhone-Stats-Year.jpg, px: 1600 }
+  iphone-share: { file: redesign-r5/shots/after/share.jpg, px: 1000 }
+  iphone-newdive: { file: redesign-r5/shots/after/newdive.jpg, px: 1000 }
+  iphone-logbook: { file: redesign-r5/shots/after/logbook.jpg, px: 1000 }
+  ipad-dives: { file: ipad-mac/shots/mac-polish/p4-ios/iPad-Dive-landscape.jpg }
+  ipad-species: { file: ipad-mac/shots/mac-polish/p4-ios/iPad-Species-landscape.jpg }
+  ipad-stats: { file: ipad-mac/shots/mac-polish/p3-ios/iPad-Stats-World-landscape.jpg }
+  ipad-dives-tall: { file: ipad-mac/shots/mac-polish/p3-ios/iPad-Dive-portrait.jpg }
+  ipad-species-tall: { file: ipad-mac/shots/mac-polish/p4-ios/iPad-Species-portrait.jpg }
+  ipad-stats-tall: { file: ipad-mac/shots/mac-polish/p3-ios/iPad-Stats-World-portrait.jpg }
+  mac-dives: { file: ipad-mac/shots/mac-polish/p3/dives-open.jpg }
+  mac-species: { file: ipad-mac/shots/mac-polish/p4/species.jpg }
+  mac-stats: { file: ipad-mac/shots/mac-polish/p3/stats.jpg }
+  mac-map: { file: ipad-mac/shots/mac-polish/p2/map.jpg }
+  mac-signals: { file: ipad-mac/shots/mac-polish/p2/plan-signals.jpg }
+  mac-planner: { file: ipad-mac/shots/mac-polish/p2/planner.jpg }
+  mac-milestones: { file: ipad-mac/shots/mac-polish/p2/milestones.jpg }
+  mac-sealife: { file: ipad-mac/shots/mac-polish/p2/sealife.jpg }
+  mac-share: { file: ipad-mac/shots/mac-polish/p2/share-species.jpg }
+  mac-newdive: { file: ipad-mac/shots/mac-polish/p5/new-dive.jpg }
+  mac-trip: { file: ipad-mac/shots/mac-polish/p2/plan-trip.jpg }
+
+# widget: cut from the widget review sheet; box is left, top, right, bottom in its pixels.
+widget:
+  trip: { box: [0, 40, 340, 380] }
+  dives: { box: [1092, 40, 1432, 380] }
+  species: { box: [364, 404, 704, 744] }
+  sealife: { box: [0, 1496, 728, 1836] }
+  year: { box: [752, 1132, 1480, 1472] }
+  world: { box: [752, 2648, 1480, 3410] }
+
+# cert: the scenes behind certification cards.
+cert:
+  open: {}
+  reef: {}
+  rescue: {}
+  wreck: {}
+  night: {}
+  deep: {}
+  photo: {}
+  cave: {}
+  ice: {}
+  drift: {}
+  free: {}
+  pro: {}

@@ -29,19 +29,11 @@
 </form>
 <p class="form__alt">{{ t.support.email_us }}</p>
 
-<h2>{{ t.support.in_app_title }}</h2>
-<p>{{ t.support.in_app_body }}</p>
-
-<h2>{{ t.support.cancel_title }}</h2>
-<p>{{ t.support.cancel_body }}</p>
-
-<h2>{{ t.support.restore_title }}</h2>
-<p>{{ t.support.restore_body }}</p>
-
-<h2>{{ t.faq.title }}</h2>
+<h2>{{ t.support.topics_title }}</h2>
+{%- for item in t.support.topics %}
+<details class="qa qa--doc"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }}</p></details>
+{%- endfor %}
+<h2>{{ t.support.more_title }}</h2>
 {%- for item in t.faq.items %}
-<details class="qa qa--doc">
-  <summary>{{ item.q }}</summary>
-  <p>{{ item.a | replace: ph_days, site.trial_days }}</p>
-</details>
+<details class="qa qa--doc"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }}</p></details>
 {%- endfor %}

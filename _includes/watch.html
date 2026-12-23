@@ -1,0 +1,6 @@
+{%- comment -%} The Apple Watch app's logbook, drawn in HTML from apple/DiveloreWatch/WatchLogbook.swift. {%- endcomment -%}
+<div class="dev dev--watch {{ include.class }}" role="img" aria-label="{app}, {{ t.devices.names.watch }}">
+  <div class="dev__screen"><div class="wface"><p class="wface__top"><b>{{ t.watch.title }}</b><span>10:09</span></p>
+    <div class="wface__tiles">{% for x in t.watch.tiles %}<span><b>{{ x.v }}</b>{{ x.l }}</span>{% endfor %}</div>
+    <div class="wface__dive"><small>{{ t.watch.when }}</small><b>{{ t.log.site }}</b><span>18 m · 52 min</span></div></div></div>
+</div>
