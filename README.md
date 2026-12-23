@@ -44,9 +44,13 @@ there and one run. `scripts/catalogue.py` writes the species data and pictures i
 
 ## Languages
 
+After changing English, `python3 scripts/translate.py out <code>` lists only the strings that language still
+needs. `search_words` are what people type into the sea life search, in every common form; animals' names come
+from the app's species pack (`assets/data/n/<code>.json`), with the home page's in `animals`.
+
 Every page body lives once; a language only adds its words and some front-matter stubs. To add one:
-`scripts/new-language.sh <code>`, translate `_data/i18n/<code>.yml`, set `enabled: true` in
-`_data/languages.yml`, then `python3 scripts/check-i18n.py` (same keys, list lengths and placeholders
+`python3 scripts/translate.py out > en.json`, translate the values, `python3 scripts/translate.py in <code> <file>`,
+`scripts/new-language.sh <code>`, set `enabled: true` in `_data/languages.yml`, then `python3 scripts/check-i18n.py` (same keys, list lengths and placeholders
 as English). Every later change to `en.yml` goes into all the others in the same commit.
 
 ## Launch day

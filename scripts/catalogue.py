@@ -7,16 +7,20 @@ The manifest is GET /v1/species/imagery and the cut-outs are GET /v1/species/cut
 Writes:
   assets/data/species.json      every illustrated animal: what the grid, search and filters need
   assets/data/s/<n>.json        the rest (credit, names in other languages, range, looks), 64 files by id
+  assets/data/n/<code>.json     each site language's names for them
   assets/sealife/<file>         a small picture of each, 320 px
 Rerun it when new illustrations ship; unchanged pictures are left alone.
 """
-import gzip, json, os, sys
+import gzip, json, os, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SMALL = 320
+# Site language: the species pack's languages to look in, best first. The rest use their own code.
+NAMES_IN = {"no": ["nb", "no"], "pt-BR": ["pt-br", "pt"], "pt-PT": ["pt"], "es-419": ["es"], "fr-CA": ["fr"],
+            "zh-Hans": ["zh-hans", "zh-cn"], "zh-Hant": ["zh-hant", "zh-tw"], "zh-HK": ["zh-hk", "zh-hant"]}
 SHARDS = 64
 COLOURS = ["black", "white", "grey", "yellow", "orange", "red", "pink", "purple", "blue", "green", "brown"]
 B32 = "0123456789bcdefghjkmnpqrstuvwxyz"
@@ -80,6 +84,8 @@ def main():
         if old.name not in sizes:
             old.unlink()
 
+    codes = [c for c in re.findall(r'code: "?([\w-]+)', (ROOT / "_data/languages.yml").read_text()) if c != "en"]
+    local = {code: {} for code in codes}
     groups, rows, shards = [], [], [dict() for _ in range(SHARDS)]
     for s in chosen:
         file = manifest["images"][str(s["id"])]
@@ -96,6 +102,14 @@ def main():
         rows.append([s["id"], english[0], s["sci"], s.get("family", ""), groups.index(s["group"]),
                      file.split("-")[1][:8], round(width / height, 2), colours, size.get("max") or 0,
                      depth, (facts.get("danger") or [""])[0], also[:6]])
+        for code in codes:
+            for key in NAMES_IN.get(code, [code]):
+                found = s["names"].get(key) or (s.get("local") or {}).get(key)
+                if found:
+                    name = found if isinstance(found, str) else found[0]
+                    if name != s["sci"]:
+                        local[code][s["id"]] = name[:1].upper() + name[1:]
+                    break
         looks = {look["form"]: look.get("look", "") for look in s.get("looks", [])}
         names = {k: v if isinstance(v, str) else v[0]
                  for source in (s.get("local") or {}, s["names"]) for k, v in source.items() if v and k != "en"}
@@ -116,6 +130,9 @@ def main():
     (data / "species.json").write_text(json.dumps({"groups": groups, "colours": COLOURS, "rows": rows}, **dump))
     for n, shard in enumerate(shards):
         (data / "s" / f"{n}.json").write_text(json.dumps(shard, **dump))
+    (data / "n").mkdir(exist_ok=True)
+    for code, names in local.items():
+        (data / "n" / f"{code}.json").write_text(json.dumps(names, **dump))
     print(f"{len(rows)} animals, {len(sizes)} pictures")
 
 

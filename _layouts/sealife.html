@@ -20,7 +20,7 @@ scripts: [catalogue, sealife]
   </div></div>
   <div class="wrap copy">
     <p class="find__count" role="status" aria-live="polite"><span data-n></span> <button type="button" class="link" data-reset hidden>{{ sw.reset }}</button></p>
-    <ul class="shoal shoal--all" data-grid>{% for f in site.data.first %}<li><a href="#{{ f[0] }}"><img src="/assets/sealife/{{ f[1].file }}" alt="" width="{{ f[1].w }}" height="{{ f[1].h }}"><span>{{ f[1].name }}</span></a></li>{% endfor %}</ul>
+    <ul class="shoal shoal--all" data-grid>{% for f in site.data.first %}<li><a href="#{{ f[0] }}"><img src="/assets/sealife/{{ f[1].file }}" alt="" width="{{ f[1].w }}" height="{{ f[1].h }}"><span>{{ t.animals[f[0]] }}</span></a></li>{% endfor %}</ul>
     <div data-more aria-hidden="true"></div>
     <p class="after small">{{ sw.data }}</p>
   </div>
@@ -53,4 +53,4 @@ scripts: [catalogue, sealife]
   </div>
   <button type="button" class="round fish__close" data-close aria-label="{{ sw.close }}">{% include icon.html name="x" size=24 stroke=2.8 %}</button>
 </dialog>
-<script type="application/json" id="sealife-words">{"colours":{{ sw.colour | jsonify }},"kinds":{{ sw.group | jsonify }},"hab":{{ sw.hab | jsonify }},"diets":{{ sw.diets | jsonify }},"danger":{{ sw.danger | jsonify }},"iucn":{{ sw.iucn | jsonify }},"note":{{ sw.iucn_note | jsonify }},"look":{{ sw.look | jsonify }}}</script>
+<script type="application/json" id="sealife-words">{ {% unless page.lang == "en" %}"names":"/assets/data/n/{{ page.lang }}.json","animals":{{ t.animals | jsonify }},"search":{{ t.search_words | jsonify }},{% endunless %}"colours":{{ sw.colour | jsonify }},"kinds":{{ sw.group | jsonify }},"hab":{{ sw.hab | jsonify }},"diets":{{ sw.diets | jsonify }},"danger":{{ sw.danger | jsonify }},"iucn":{{ sw.iucn | jsonify }},"note":{{ sw.iucn_note | jsonify }},"look":{{ sw.look | jsonify }}}</script>

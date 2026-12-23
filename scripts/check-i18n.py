@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Checks every _data/i18n/<code>.yml has exactly the keys of en.yml, the same
-list lengths, and keeps each {placeholder} that the English text uses."""
+list lengths, keeps each {placeholder} and *yellow part* of the English text, and
+keeps page titles and descriptions short enough for search results."""
 import re, sys, yaml
 from pathlib import Path
 root = Path(__file__).resolve().parent.parent / "_data" / "i18n"
@@ -21,6 +22,11 @@ def walk(a, b, path):
         if not isinstance(b, str) or not b.strip(): problems.append(f"{path}: empty"); return
         for ph in set(re.findall(r"\{[a-z_]+\}", a)):
             if ph not in b: problems.append(f"{path}: lost {ph}")
+        for ph in set(re.findall(r"\{[a-z_]+\}", b)):
+            if ph not in a: problems.append(f"{path}: invented {ph}")
+        if a.count("*") != b.count("*"): problems.append(f"{path}: the *yellow part* is missing")
+        limit = 65 if path.endswith("meta_title") or path.endswith("meta.title") else 170 if path.endswith("description") else 0
+        if limit and len(b) > limit: problems.append(f"{path}: {len(b)} letters, at most {limit}")
 for f in sorted(root.glob("*.yml")):
     if f.name == "en.yml": continue
     before = len(problems)

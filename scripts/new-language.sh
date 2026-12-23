@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Creates the page stubs for one language, e.g.  scripts/new-language.sh fr
 # Every page's body lives once, in _layouts/ or _includes/pages/<page>.html; a
-# language's pages are only front matter pointing at them. Then translate
-# _data/i18n/<code>.yml (copied from en.yml) and set enabled: true in _data/languages.yml.
+# language's pages are only front matter pointing at them. Translate the text first or after
+# with scripts/translate.py, then set enabled: true in _data/languages.yml.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 code="${1:?usage: scripts/new-language.sh <code from _data/languages.yml>}"

@@ -3,8 +3,8 @@
 window.catalogue = (function () {
   'use strict';
   var data = null, loading = null, index = null, vocab = {};
-  var words = {}, kinds = {};
-  try { var c = JSON.parse(document.getElementById('sealife-words').textContent); words = c.colours; kinds = c.kinds; } catch (e) { /* English below */ }
+  var words = {}, kinds = {}, local = {}, lexicon = {}, phrases = [];
+  try { var c = JSON.parse(document.getElementById('sealife-words').textContent); words = c.colours; kinds = c.kinds; local = c; } catch (e) { /* English below */ }
   var plain = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, ''); };
   /* Row fields. */
   var ID = 0, NAME = 1, SCI = 2, FAMILY = 3, GROUP = 4, HASH = 5, SHAPE = 6, COLOURS = 7, SIZE = 8, DEPTH = 9, DANGER = 10, NAMES = 11;
@@ -20,8 +20,29 @@ window.catalogue = (function () {
   var SKIP = /^(a|an|and|the|with|of|on|in|it|i|we|saw|seen|like|looks?|looking|some|that|this|was|were|had|has|have|its|is|very|really|lots?|many|thing|things|animal|creature|critter|body|all|over|about|cm|at|by|to|my|one|bit|kind|sort|swimming|hiding|sitting|sand|reef|bright|colou?red|colou?rful|pattern(ed)?|something|or|maybe|but|head|tail|face|eyes?|mouth|nose|back|belly|ball|shaped?)$/;
   var one = function (t) { return t.length > 3 ? t.replace(/(sh|ch|x)es$/, '$1').replace(/([^s])s$/, '$1') : t; };
 
+  /* Other languages: this page's words for colours, kinds and looks, turned into the English ones above,
+     and its names for the animals. English names and words go on working. Chinese, Japanese and Thai
+     are written without spaces, so their words are cut out of the sentence first, longest first. */
+  var UNSPACED = /[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff]/;
+  Object.keys(local.search || {}).forEach(function (english) {
+    local.search[english].split(/[,،、，]/).forEach(function (w) { w = plain(w).trim(); if (!w) return; if (/\s/.test(w) || UNSPACED.test(w)) phrases.push([w, english]); else if (!lexicon[w]) lexicon[w] = english; });
+  });
+  phrases.sort(function (a, b) { return b[0].length - a[0].length; });
+  /* The words typed, each as { w: the word to weigh, raw: as typed }. */
+  function read(text) {
+    var out = [], held = []; text = ' ' + plain(text) + ' ';
+    phrases.forEach(function (p) { var spaced = !UNSPACED.test(p[0]), at = spaced ? ' ' + p[0] + ' ' : p[0]; while (text.indexOf(at) >= 0) { text = text.replace(at, ' \u0001' + held.length + ' '); held.push(p); } });
+    text.replace(/[^\p{L}\p{M}\p{N}\u0001 ]/gu, ' ').split(/\s+/).filter(Boolean).forEach(function (t) {
+      if (t[0] === '\u0001') { var p = held[+t.slice(1)]; out.push({ w: p[1], raw: p[0] }); } else out.push({ w: lexicon[t] || t, raw: t });
+    });
+    return out;
+  }
+
   function load() {
-    return loading || (loading = fetch('/assets/data/species.json').then(function (r) { if (!r.ok) throw new Error('species ' + r.status); return r.json(); }).then(function (d) {
+    var get = function (url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }); };
+    return loading || (loading = Promise.all([get('/assets/data/species.json'), local.names ? get(local.names).catch(function () { return {}; }) : {}]).then(function (both) {
+      var d = both[0], names = both[1], id; for (id in local.animals || {}) names[id] = local.animals[id];
+      d.rows.forEach(function (r) { var n = names[r[ID]]; if (n && n !== r[NAME]) { r[NAMES] = [r[NAME]].concat(r[NAMES] || []); r[NAME] = n; } });
       data = d;
       index = d.rows.map(function (r) {
         var name = plain(r[NAME]);
@@ -51,19 +72,23 @@ window.catalogue = (function () {
   /* f: { text, group, colours: [index] } → rows, best first (the file's order is most seen first).
      Buttons rule animals out. Typed words are weighed, and only the animals that miss the fewest stay. */
   function search(f) {
-    var tokens = plain(f.text || '').replace(/[^\p{L}\p{N} ]/gu, ' ').split(/\s+/).filter(Boolean), kept = tokens.filter(function (t) { return !SKIP.test(t); });
+    var tokens = read(f.text || ''), kept = tokens.filter(function (t) { return t.w !== 'skip' && !SKIP.test(t.w); });
     if (!kept.length) kept = tokens;
     var must = f.colours || [], need = [], rest = [], soft = [];
-    kept.forEach(function (t) {
-      var c = colourOf(t.replace(/ish$/, '')), w = one(t);
+    kept.forEach(function (x) {
+      var t = x.w, c = colourOf(t.replace(/ish$/, '')), w = one(t);
       if (c >= 0) { if (need.indexOf(c) < 0) need.push(c); }
       else if (MARK[t] || MARK[w]) soft.push({ mark: MARK[t] || MARK[w] }); else if (SIZED[t]) soft.push({ size: SIZED[t], word: t }); else if (FORMED[t]) soft.push({ form: FORMED[t], word: t }); else if (PART[w]) soft.push({ part: PART[w], word: w });
-      else rest.push(t);
+      else rest.push(x);
     });
-    rest = rest.map(function (t) {
-      var w = one(t), hit = KIND[w] || index.some(function (e) { return e.all.indexOf(w) >= 0; });
-      return hit ? t : near(t);
+    rest = rest.map(function (x) {
+      var w = one(x.w), raw = plain(x.raw), hit = KIND[w] || index.some(function (e) { return e.all.indexOf(w) >= 0; });
+      return { w: hit ? w : one(near(x.w)), raw: raw === x.w ? '' : raw, short: UNSPACED.test(raw) };
     });
+    var fit = function (e, w, short) {
+      if ((' ' + e.name + ' ').indexOf(' ' + w) >= 0) return 14; if (e.name.indexOf(w) >= 0) return 10;
+      if (e.all.indexOf(' ' + w) >= 0) return 7; return (w.length > 3 || short) && e.all.indexOf(w) >= 0 ? 3 : 0;
+    };
     var whole = plain(f.text || '').trim(), out = [], fewest = 1e9, asked = rest.length + need.length;
     index.forEach(function (e, at) {
       if (f.group && e.group !== f.group) return;
@@ -76,9 +101,7 @@ window.catalogue = (function () {
         if (seen >= 0) score += Math.max(3, 10 - seen * 3 - (seen > i ? 1 : 0)); else if (named) score += 4; else missed++;
       }
       for (i = 0; i < rest.length; i++) {
-        var t = rest[i], w = one(t), kind = KIND[w], got = 0;
-        if ((' ' + e.name + ' ').indexOf(' ' + w) >= 0) got = 14; else if (e.name.indexOf(w) >= 0) got = 10;
-        else if (e.all.indexOf(' ' + w) >= 0) got = 7; else if (w.length > 3 && e.all.indexOf(w) >= 0) got = 3;
+        var w = rest[i].w, kind = KIND[w], got = Math.max(fit(e, w, rest[i].short), rest[i].raw ? fit(e, rest[i].raw, rest[i].short) : 0);
         if (kind) got = kind.indexOf(e.group) < 0 ? got - 5 : kind[0] === e.group ? 9 + (w === 'fish' ? 0 : Math.min(got, 7)) : got && got + 4;
         if (got > 0) score += got; else missed++;
       }

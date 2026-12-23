@@ -36,13 +36,14 @@ scripts: [catalogue, home]
     <ul class="shoal" data-find-out data-page="{{ base }}/sea-life/">
       {%- assign first = "219683,220001,137206,159559,278400,210788,278243,220297,273264,1026118,220083,212237" | split: "," -%}
       {%- for id in first %}{% assign sp = site.data.first[id] %}
-      <li><a href="{{ base }}/sea-life/#{{ id }}"><img src="/assets/sealife/{{ sp.file }}" alt="" width="{{ sp.w }}" height="{{ sp.h }}" loading="lazy"><span>{{ sp.name }}</span></a></li>
+      <li><a href="{{ base }}/sea-life/#{{ id }}"><img src="/assets/sealife/{{ sp.file }}" alt="" width="{{ sp.w }}" height="{{ sp.h }}" loading="lazy"><span>{{ t.animals[id] }}</span></a></li>
       {%- endfor %}
     </ul>
     <p class="after"><a class="btn btn--glass" href="{{ base }}/sea-life/">{{ t.find.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a> <span class="small">{{ t.find.note | replace: ph_n, animal_count }}</span></p>
   </div>
 </section>
 
+<script type="application/json" id="sealife-words">{ {% unless page.lang == "en" %}"names":"/assets/data/n/{{ page.lang }}.json","animals":{{ t.animals | jsonify }},"search":{{ t.search_words | jsonify }},{% endunless %}"colours":{{ t.sealife.colour | jsonify }}}</script>
 <section class="log" id="log" data-water style="--w1:#0B5194;--w2:#0A4684;--depth:13">
   {% include swim.html name="eagle-ray" class="s-log" path="cross" haze="0.35" speed="42" %}
   <div class="wrap copy">
@@ -63,7 +64,7 @@ scripts: [catalogue, home]
           <div class="picks" role="group" aria-labelledby="log-q">
             {%- assign picks = "137206,1026118,214557,159559,210788,217502,220001,212237,220297" | split: "," -%}
             {%- for id in picks %}{% assign sp = site.data.first[id] %}
-            <button type="button" aria-pressed="false" data-pick><img src="/assets/sealife/{{ sp.file }}" alt="" width="{{ sp.w }}" height="{{ sp.h }}" loading="lazy"><span>{{ sp.name }}</span></button>
+            <button type="button" aria-pressed="false" data-pick><img src="/assets/sealife/{{ sp.file }}" alt="" width="{{ sp.w }}" height="{{ sp.h }}" loading="lazy"><span>{{ t.animals[id] }}</span></button>
             {%- endfor %}
           </div>
           <button type="button" class="btn btn--sun btn--wide" data-log-save>{{ t.log.save }}</button>
@@ -160,7 +161,7 @@ scripts: [catalogue, home]
   <ul class="torch__life copy">
     {%- assign dark = "lions-mane,octopus,reef-squid,mantis-shrimp,ribbon-eel,cuttlefish,frogfish,moray,leafy-seadragon,blue-dragon" | split: "," -%}
     {%- for k in dark %}{% assign z = site.data.sizes.swim[k] %}{% assign m = site.data.media.swim[k] %}{% assign idk = m.id | append: "" %}
-    <li class="d{{ forloop.index }}" data-dark><img src="/assets/swim/{{ k }}.webp" alt="" width="{{ z.w }}" height="{{ z.h }}" loading="lazy"><span>{{ site.data.first[idk].name }}</span></li>
+    <li class="d{{ forloop.index }}" data-dark><img src="/assets/swim/{{ k }}.webp" alt="" width="{{ z.w }}" height="{{ z.h }}" loading="lazy"><span>{{ t.animals[idk] }}</span></li>
     {%- endfor %}
   </ul>
   <div class="medal copy" data-medal hidden><img src="/assets/img/medal-night.svg" alt="" width="64" height="64"><p><b>{{ t.torch.all }}</b><span>{{ t.torch.medal_note }}</span></p></div>
