@@ -10,7 +10,7 @@ scripts: [catalogue, home]
   {% include swim.html name="turtle" class="s-turtle" face="r" speed="34" path="cross" %}
   {% include swim.html name="yellow-tang" class="s-tang" %}
   <div class="wrap hero__in">
-    <h1 class="hero__title copy"><span class="hero__sky"><span>{{ t.hero.line1 }}</span></span> <span class="hero__line" data-waterline></span><span class="hero__sea">{{ t.hero.line2 }}</span></h1>
+    {% capture hero_words %}{{ t.hero.line1 }} {{ t.hero.line2 }}{% endcapture %}<h1 class="hero__title copy" {% include fit.html text=hero_words %}><span class="hero__sky"><span>{{ t.hero.line1 }}</span></span> <span class="hero__line" data-waterline></span><span class="hero__sea">{{ t.hero.line2 }}</span></h1>
     <div class="hero__copy copy">
       <p class="lede">{{ t.hero.lede }}</p>
       {% include store.html placement="hero" %}
@@ -24,7 +24,7 @@ scripts: [catalogue, home]
   {% include swim.html name="emperor-angelfish" class="s-find1" haze="0.05" %}
   {% include swim.html name="moon-jelly" class="s-find2" haze="0.12" %}
   <div class="wrap copy">
-    <h2 class="h1">{% include stars.html text=t.find.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.find.title %}>{% include stars.html text=t.find.title %}</h2>
     <p class="lede">{{ t.find.lede }}</p>
     <form class="ask" role="search" action="{{ base }}/sea-life/" data-find>
       <label class="visually-hidden" for="find-q">{{ t.find.label }}</label>
@@ -47,7 +47,7 @@ scripts: [catalogue, home]
 <section class="log" id="log" data-water style="--w1:#0B5194;--w2:#0A4684;--depth:13">
   {% include swim.html name="eagle-ray" class="s-log" path="cross" haze="0.35" speed="42" %}
   <div class="wrap copy">
-    <h2 class="h1">{% include stars.html text=t.log.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.log.title %}>{% include stars.html text=t.log.title %}</h2>
     <p class="lede">{{ t.log.lede }}</p>
     <div class="logger" data-log data-number="{{ t.log.number }}" data-species="{{ t.log.species }}" data-species-one="{{ t.log.species_one }}" data-place="{{ t.log.place }}" data-unit="{{ t.log.time_unit }}" data-again="{{ t.log.again }}" data-save="{{ t.log.save }}">
       <div class="logger__form card">
@@ -87,7 +87,7 @@ scripts: [catalogue, home]
 <section class="replay" id="replay" data-water style="--w1:#093E78;--w2:#083469;--depth:19">
   {% include swim.html name="hammerhead" class="s-replay" path="cross" haze="0.55" speed="30" %}
   <div class="wrap copy">
-    <h2 class="h1">{% include stars.html text=t.replay.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.replay.title %}>{% include stars.html text=t.replay.title %}</h2>
     <p class="lede">{{ t.replay.lede }}</p>
   </div>
   <div class="reel copy" data-replay>
@@ -115,7 +115,7 @@ scripts: [catalogue, home]
   {% include swim.html name="lionfish" class="s-colour" %}
   <div class="wrap colour__in copy">
     <div class="colour__words">
-      <h2 class="h1">{% include stars.html text=t.colour.title %}</h2>
+      <h2 class="h1" {% include fit.html text=t.colour.title %}>{% include stars.html text=t.colour.title %}</h2>
       <p class="lede">{{ t.colour.lede }}</p>
       <label class="slide"><span>{{ t.colour.strength }}</span><input type="range" min="0" max="100" value="80" data-fix-strength></label>
       <div class="thumbs" role="group" aria-label="{{ t.colour.pick }}">
@@ -141,7 +141,7 @@ scripts: [catalogue, home]
 <section class="world" id="world" data-water style="--w1:#05244C;--w2:#041B3B;--depth:26">
   <div class="wrap world__in">
     <div class="world__words copy">
-      <h2 class="h1">{% include stars.html text=t.globe.title %}</h2>
+      <h2 class="h1" {% include fit.html text=t.globe.title %}>{% include stars.html text=t.globe.title %}</h2>
       <p class="lede">{{ t.globe.lede }}</p>
       <p><button type="button" class="btn btn--sun" data-globe-play data-play="{{ t.globe.play }}" data-stop="{{ t.globe.stop }}">{% include icon.html name="play" size=18 %}<span>{{ t.globe.play }}</span></button></p>
       <p class="world__now" data-globe-now data-dives="{{ t.globe.counter }}" aria-live="polite"></p>
@@ -154,7 +154,7 @@ scripts: [catalogue, home]
 <section class="torch" id="torch" data-water data-torch style="--w1:#020F22;--w2:#010913;--depth:32" data-found="{{ t.torch.found }}">
   <div class="torch__beam" aria-hidden="true"></div>
   <div class="wrap torch__words copy">
-    <h2 class="h1">{% include stars.html text=t.torch.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.torch.title %}>{% include stars.html text=t.torch.title %}</h2>
     <p class="lede">{{ t.torch.lede }}</p>
     <p class="torch__score"><b data-torch-score role="status" aria-live="polite"></b> <span class="hint-mouse">{{ t.torch.hint_mouse }}</span><span class="hint-touch">{{ t.torch.hint_touch }}</span> <button type="button" class="link" data-torch-all>{{ t.torch.reveal }}</button></p>
   </div>
@@ -170,7 +170,7 @@ scripts: [catalogue, home]
 <section class="plan" id="plan" data-water style="--w1:#073063;--w2:#0B4C8E;--depth:18">
   {% include swim.html name="manta" class="s-plan" path="cross" haze="0.3" speed="36" %}
   <div class="wrap copy">
-    <h2 class="h1">{% include stars.html text=t.plan.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.plan.title %}>{% include stars.html text=t.plan.title %}</h2>
     <p class="lede">{{ t.plan.lede }}</p>
     <div class="plan__grid">
       <div class="quiz card card--dark" data-quiz data-right="{{ t.plan.quiz_right }}" data-wrong="{{ t.plan.quiz_wrong }}">
@@ -207,7 +207,7 @@ scripts: [catalogue, home]
   {% include swim.html name="dolphin" class="s-dev1" path="cross" face="r" haze="0.12" speed="80" %}
   {% include swim.html name="anthias" class="s-dev2" school="26" %}
   <div class="wrap copy">
-    <h2 class="h1">{% include stars.html text=t.devices.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.devices.title %}>{% include stars.html text=t.devices.title %}</h2>
     <p class="lede">{{ t.devices.lede }}</p>
     <div class="seg seg--water" role="group" aria-label="{{ t.devices.pick }}">{% for v in t.devices.views %}<button type="button" data-view="{{ forloop.index0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ v }}</button>{% endfor %}</div>
   </div>
@@ -231,7 +231,7 @@ scripts: [catalogue, home]
 <section class="more" id="more" data-water style="--w1:#0F60A9;--w2:#0F66AE;--depth:7">
   {% include swim.html name="clownfish" class="s-more" %}
   <div class="wrap copy">
-    <h2 class="h1">{% include stars.html text=t.more.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.more.title %}>{% include stars.html text=t.more.title %}</h2>
     <p class="lede">{{ t.more.lede }}</p>
     {% include bento.html %}
     <p class="after"><a class="btn btn--sun btn--lg" href="{{ base }}/features/">{{ t.more.all | replace: ph_n, ph_count }}{% include icon.html name="chev" size=20 stroke=2.8 %}</a></p>
@@ -243,7 +243,7 @@ scripts: [catalogue, home]
   {% include swim.html name="yellow-tang" class="s-price2" school="12" %}
   <div class="wrap price__in copy">
     <div>
-      <h2 class="h1 ink">{% include stars.html text=t.price.title %}</h2>
+      <h2 class="h1 ink" {% include fit.html text=t.price.title %}>{% include stars.html text=t.price.title %}</h2>
       <p class="lede ink">{{ t.price.lede }}</p>
       <ul class="ticks">{% for x in t.price.items %}<li>{% include icon.html name="check" size=20 stroke=3.2 %}{{ x }}</li>{% endfor %}</ul>
     </div>

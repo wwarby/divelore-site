@@ -1,0 +1,1342 @@
+meta:
+  locale: pl
+  title: '{app}: logbook nurkowy i atlas życia morskiego'
+  description: Logbook nurkowy z atlasem 13 000 gatunków. Zapisz nurkowanie w kilka sekund, sprawdź, co przepłynęło obok, i wracaj do tego na iPhonie, iPadzie i Macu.
+  og_title: '{app}. Każde nurkowanie. Każde spotkanie.'
+  og_description: Logbook nurkowy z atlasem 13 000 gatunków w środku. Na iPhone’a, iPada, Maca i Apple Watch.
+  og_image_alt: 'Żółw zielony płynący tuż pod powierzchnią, obok napis: Każde nurkowanie. Każde spotkanie.'
+nav:
+  skip: Przejdź do treści
+  home: '{app}, strona główna'
+  main: Menu główne
+  features: Funkcje
+  sealife: Życie morskie
+  signals: Znaki nurkowe
+  price: Cena
+  support: Pomoc
+  menu: Menu
+  close: Zamknij
+  depth_unit: m
+  depth_label: Twoja głębokość
+store:
+  get: Pobierz {app}
+  long: Pobierz z App Store
+  soon: Wkrótce w App Store
+  trial: '{days} dni za darmo, bez danych płatniczych'
+  badge_alt: Pobierz {app} z App Store
+  language: Język
+hero:
+  line1: Każde nurkowanie.
+  line2: Każde spotkanie.
+  lede: Logbook nurkowy z atlasem gatunków w środku. Zapisz nurkowanie w kilka sekund, nazwij to, co przepłynęło obok, i miej całą historię na iPhonie, iPadzie, Macu i Apple Watch.
+  down: Zacznij zanurzenie
+  phone_alt: '{app} na iPhonie: strona skrzydlicy z jej wielkością, nazwami i nurkowaniami, na których się pojawiła'
+find:
+  title: Co to *było*?
+  lede: Żółte w czarne paski? Małe, czerwone, mnóstwo nóg? Wpisz to tak, jak opowiadasz o tym na łodzi.
+  label: Szukaj w atlasie życia morskiego
+  placeholder: Np. „niebiesko-żółta ryba”
+  tries:
+  - pomarańczowa ryba
+  - niebiesko-żółta ryba
+  - cętkowana płaszczka
+  - żółw
+  - różowy ślimak morski
+  - rekin młot
+  count: 'Pasujące zwierzęta: {n}'
+  count_one: Pasuje 1 zwierzę
+  none: Nic takiego tu nie pływa. Atlas w aplikacji zna o wiele więcej gatunków.
+  note: To ilustracje z naszej aplikacji. Na tej stronie jest ich {n}, a w aplikacji czeka ponad 13 000 gatunków.
+  more: Otwórz atlas życia morskiego
+log:
+  title: Zapisane, zanim *zagotuje się* woda.
+  lede: Przeciągnij znacznik w dół liny. Stuknij to, co było widać. I już, nurkowanie wpisane, a na całą resztę jest miejsce, kiedy najdzie cię ochota.
+  card: Nowe nurkowanie
+  depth: Maks. głębokość
+  depth_hint: Przeciągnij po linie
+  time: Czas denny
+  time_unit: min
+  less: Pięć minut mniej
+  more_time: Pięć minut więcej
+  saw: Co było widać?
+  save: Dodaj
+  again: Dodaj kolejne
+  site: Barracuda Point
+  place: Sipadan, Malezja
+  number: Nurkowanie nr {n}
+  species: 'Gatunki: {n}'
+  species_one: 1 gatunek
+  saved: Wpisane.
+  book: Twój logbook
+  more: Wszystko, co potrafi logbook
+  extras:
+  - icon: mic
+    t: Albo po prostu opowiedz
+    d: Opowiedz telefonowi o nurkowaniu i patrz, jak formularz wypełnia się sam.
+  - icon: camera
+    t: Albo zrób zdjęcie
+    d: Skieruj aparat na stary papierowy logbook i odzyskaj swoje nurkowania, strona po stronie.
+  - icon: bt
+    t: Albo zostaw to komputerowi
+    d: Pobierz dane z większości komputerów nurkowych z Bluetooth albo prosto z Apple Watch Ultra.
+replay:
+  title: A potem *obejrzyj* to jeszcze raz.
+  lede: Profil głębokości z twojego komputera, a na nim każde zdjęcie i każde zwierzę dokładnie w tej minucie, w której się pojawiło. Przesuń po nim palcem.
+  label: Przewijaj nurkowanie
+  depth: Głębokość
+  time: Minuta
+  temp: Woda
+  moments:
+  - t: W dół po linie
+    d: Gazu na czterdzieści minut i nigdzie się nie spieszy.
+  - t: Z błękitu wyłania się wrak
+    d: Dziób leży na 27 metrach.
+  - t: Żółw szylkretowy, niewzruszony
+    d: Przez sześć minut jadł gąbkę i miał wszystkich w nosie.
+  - t: Ślimak nagoskrzelny na szczycie rafy
+    d: Trzy centymetry długości. Ustawiła się do niego cała łódź.
+  - t: Przystanek bezpieczeństwa
+    d: Trzy minuty na pięciu metrach, z głową zadartą do góry.
+  photo_alts:
+  - Manta na tle słońca
+  - Dziób wraku na białym piasku
+  - Nurek fotografujący żółwia szylkretowego
+  - Fioletowo-pomarańczowy ślimak nagoskrzelny
+  - Promienie słońca nad rekinem
+  more: Zobacz, jak jeszcze dodać nurkowania
+colour:
+  title: Oddaj zdjęciom *czerwień*.
+  lede: Woda najpierw połyka ciepłe barwy. Funkcja „Popraw kolory” sprawdza, co morze zabrało z każdego zdjęcia, i to oddaje. Oryginał zostaje dokładnie taki, jaki był.
+  before: Oryginał
+  after: Poprawione
+  strength: Siła
+  compare: Przeciągnij, aby porównać
+  pick: Wypróbuj inne zdjęcie
+  own: Wypróbuj własne
+  own_note: Twoje zdjęcie zostaje na tym urządzeniu. Nic nie jest wysyłane.
+  alts:
+  - Koralowce na rafie w zielonkawej wodzie
+  - Żółw odpoczywający na stacji czyszczenia
+  - Wrak na dnie morza
+globe:
+  title: Twój świat, głównie *pod wodą*.
+  lede: Każde światełko na tym globusie to prawdziwe miejsce nurkowe. Dodaj nurkowanie, a trafi na twoją własną mapę. Potem włącz odtwarzanie i patrz, jak lata wyjazdów mijają po kolei.
+  play: Odtwórz nurkowe życie
+  stop: Wstrzymaj
+  drag: Przeciągnij, aby obrócić globus
+  stops:
+  - Stoney Cove, Anglia
+  - Dahab, Egipt
+  - Marsa Alam, Egipt
+  - Kona, Hawaje
+  - Sipadan, Malezja
+  - Palau
+  counter: 'Nurkowania: {n}'
+  credit: Miejsca nurkowe © autorzy OpenStreetMap
+  more: Mapy, statystyki i kamienie milowe
+torch:
+  title: Zawsze zostaje coś *do znalezienia*.
+  lede: 'Trzydzieści metrów i po świetle. Poświeć latarką dookoła: aplikacja prowadzi listę tego, co już znasz, i dyskretnie podpowiada, kogo jeszcze brakuje.'
+  hint_mouse: Świeć latarką, poruszając myszą
+  hint_touch: Świeć latarką, przesuwając palcem
+  found: 'Znalezione: {n} z {x}'
+  all: Komplet. To już kamień milowy.
+  medal_note: Jeden z 246 kamieni milowych. Niektóre są ukryte
+  reveal: Zapal światło
+plan:
+  title: Wszystko gotowe, zanim *wskoczysz*.
+  lede: Powtórz znaki w busie, sprawdź czas bezdekompresyjny na łodzi i zrób kontrolę partnerską na głos, jeszcze na pokładzie.
+  quiz_title: Co pokazuje ci partner?
+  quiz_right: Zgadza się. {x}
+  quiz_wrong: Nie całkiem. To „{x}”.
+  quiz_next: Następny znak
+  quiz_more: Wszystkie 57 znaków na wideo
+  planner_title: Jak długo możesz zostać?
+  planner_depth: Głębokość
+  planner_gas: Gaz
+  planner_gases:
+  - Powietrze
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: czas bezdekompresyjny
+  planner_deep: Za głęboko na tę mieszankę
+  planner_note: Dla pierwszego nurkowania dnia, jako pomoc w planowaniu. Pod wodą zawsze trzymaj się wskazań komputera i swojego wyszkolenia.
+  check_title: Kontrola partnerska czytana na głos
+  check:
+  - Kamizelka
+  - Obciążenie
+  - Klamry
+  - Oddychanie
+  - Sygnał OK
+  check_note: 'Mokre ręce z dala od telefonu: aplikacja czyta każdy krok i czeka na ciebie.'
+  more: Wszystko do planowania wyjazdu
+devices:
+  title: Jeden logbook. *Każde urządzenie Apple*.
+  lede: To nie aplikacja z telefonu rozciągnięta na siłę. Na iPadzie całe nurkowanie rozłożysz jak na stole, na Macu masz porządne biurko, a Apple Watch Ultra sam przynosi nurkowania do domu.
+  pick: Pokaż
+  views:
+  - Nurkowanie
+  - Gatunek
+  - Statystyki
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Trzy kolumny, skróty klawiszowe, przeciąganie i upuszczanie.
+    ipad: Dwie strony obok siebie albo jedna wysoka. Obróć go, a wszystko ułoży się od nowa.
+    iphone: Wszystko pod jednym kciukiem, nawet mokrym.
+    duo: Otwiera się jak logbook na dwie strony.
+    watch: Logbook na jeden rzut oka i szybkie sprawdzenie nitroksu pod pokrętłem.
+  alts:
+  - mac: '{app} na Macu: logbook, profil głębokości i pogoda z tego dnia obok siebie'
+    ipad: To samo nurkowanie na iPadzie
+    iphone: To samo nurkowanie na iPhonie
+  - mac: 'Skrzydlica indyjska na Macu: wielkość, głębokość, zasięg i status ochrony'
+    ipad: Ten sam gatunek na iPadzie
+    iphone: Ten sam gatunek na iPhonie
+  - mac: 'Statystyki na Macu: czas pod wodą, rekordy i to, co się wyróżnia'
+    ipad: Twój świat w liczbach na iPadzie
+    iphone: Podsumowanie roku na iPhonie
+  more: Zobacz, jak działa na każdym urządzeniu
+watch:
+  title: Logbook
+  when: 214 · 9 gru
+  tiles:
+  - v: '214'
+    l: Nurkowania
+  - v: '173'
+    l: Gatunki
+  - v: 181 h
+    l: Pod wodą
+  - v: 38 m
+    l: Najgłębsze
+more:
+  title: I jeszcze *całe mnóstwo*.
+  lede: 'Wybierz to, co cię ciekawi. Resztę pomiń: poczeka, aż będzie potrzebna.'
+  all: Przejrzyj wszystkie funkcje ({n})
+  ask:
+    t: Zapytaj swój logbook
+    d: Zwykłe pytania, odpowiedzi prosto z twojego urządzenia.
+    q:
+    - Kiedy ostatnio trafił mi się konik morski?
+    - Ile mam nurkowań z Samem poniżej 30 metrów?
+    - Jaka była moja najzimniejsza woda?
+    a:
+    - W Blenny Bay, na nurkowaniu nr 212. Był to kolczasty konik morski, na piasku, na 9 metrach.
+    - Czternaście. Najgłębsze na wraku Zenobia, na 38 metrach.
+    - '4 °C, Stoney Cove, w lutym. Twoja notatka: „nigdy więcej”.'
+  cards:
+    t: Karty, które chce się nosić
+    d: Twoje certyfikaty w szacie dobranej do kursu, gotowe do pokazania w centrum nurkowym. Trafią też do Portfela Apple.
+    names:
+    - Open Water
+    - Rafa
+    - Rescue
+    - Wrak
+    - Noc
+    - Głębia
+    - Fotograf
+    - Kawerna
+    - Lód
+    - Prąd
+    - Freediver
+    - Divemaster
+  offline:
+    t: Bez zasięgu? Bez problemu.
+    d: Atlas, logbook i dodawanie nurkowań działają też na safari nurkowym pośrodku niczego. Reszta nadrobi zaległości, gdy wróci zasięg.
+  buddies:
+    t: Wyślij partnerom
+    d: Jedno nurkowanie, logbooki wszystkich. Wyślij dane i zdjęcia każdemu, kto ma {app}.
+  share:
+    t: Jest się czym pochwalić
+    d: Zamień nurkowanie albo zwierzę w kartę, relację lub krótki film. Wszystko powstaje na twoim urządzeniu.
+  emergency:
+    t: Pomoc w dwóch stuknięciach
+    d: Numery alarmowe dla miejsca, w którym jesteś, twoje ubezpieczenie i dane. Wszystko dostępne bez zasięgu.
+  gear:
+    t: Sprzęt, który trafia do serwisu
+    d: Aplikacja liczy nurkowania na każdym automacie i mówi, kiedy pora na przegląd.
+  widgets:
+    t: Na ekranie początkowym
+    d: Następny wyjazd, ostatnie nurkowanie, znak dnia.
+  yours:
+    t: Twoje, więc zabierz ze sobą
+    d: Wyeksportuj wszystko, wydrukuj prawdziwy logbook albo co miesiąc dostawaj backup e-mailem.
+price:
+  title: Jedna subskrypcja. *Wszystko* w środku.
+  lede: Bez poziomów, bez zamkniętych drzwi, bez reklam. Zanim zdecydujesz, przez {days} dni korzystaj ze wszystkiego.
+  yearly: Rocznie
+  monthly: Miesięcznie
+  per_year: rocznie
+  per_month: miesięcznie
+  yearly_note: Wychodzi taniej niż rok płacenia co miesiąc.
+  items:
+  - Wszystkie funkcje na iPhonie, iPadzie, Macu i Apple Watch
+  - Nurkowania, zwierzęta, zdjęcia i filmy bez limitu
+  - Synchronizacja między wszystkimi urządzeniami
+  - Cały atlas życia morskiego, także offline
+  - Żadnych reklam i żadnego sprzedawania danych
+  trial: Okres próbny wymaga konta, ale nie danych płatniczych, więc nie musisz pamiętać o żadnej rezygnacji.
+  lapse: 'Jeśli przestaniesz płacić, logbook nadal jest twój: możesz go czytać i wyeksportować każde nurkowanie.'
+faq:
+  title: Zanim wskoczysz
+  items:
+  - q: Czy {app} to komputer nurkowy?
+    a: Nie. To logbook. Zapisuje nurkowania po fakcie i pomaga zaplanować następne, ale nigdy nie zastąpi komputera nurkowego, wyszkolenia ani zdrowego rozsądku.
+  - q: Czy zadziała z moim komputerem nurkowym?
+    a: Najpewniej tak. {app} pobiera nurkowania przez Bluetooth z wielu modeli marek Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi i innych. Dane z zegarków Garmin wczytasz z plików, a nurkowania z Apple Watch Ultra pojawiają się same.
+    link: features/dive-computers/#models
+  - q: Czy mogę przenieść stary logbook?
+    a: Tak. Zaimportuj pliki UDDF, Subsurface, FIT i arkusze (CSV) albo sfotografuj strony papierowego logbooka i przed zachowaniem sprawdź, co zostało odczytane.
+  - q: Czy działa bez zasięgu?
+    a: Tak. Dodawanie nurkowań, cały logbook i atlas gatunków działają offline, a gdy wróci połączenie, wszystko się synchronizuje. Internetu wymagają tylko rzeczy na żywo, takie jak prognozy i inteligentne wyszukiwanie.
+  - q: Co po {days}-dniowym okresie próbnym?
+    a: Możesz wykupić subskrypcję za {yearly} rocznie lub {monthly} miesięcznie. Jeśli tego nie zrobisz, logbook przejdzie w tryb tylko do odczytu, a ty nadal możesz wyeksportować go w całości, kiedy tylko chcesz.
+  - q: Gdzie trafiają moje zdjęcia?
+    a: Do twojej aplikacji Zdjęcia albo iCloud, jak wolisz. Nie przechowujemy kopii. Jeśli wyślesz partnerowi zdjęcia razem z nurkowaniem, te kopie są usuwane po 30 dniach.
+  - q: Czy jest wersja na Androida?
+    a: Na razie nie. {app} powstaje na iPhone’a, iPada, Maca i Apple Watch.
+  more: Więcej pomocy
+end:
+  title: Gdzie *zanurkujesz* następnym razem?
+  lede: Zabierz logbook, który wszystko porządnie zapamięta.
+footer:
+  features: Funkcje
+  explore: Odkrywaj
+  help: Pomoc
+  legal: Informacje prawne
+  support: Pomoc i kontakt
+  privacy: Prywatność
+  terms: Warunki korzystania
+  licence: Licencje
+  credits: Autorzy zdjęć
+  about: 'Inne projekty: {developer}'
+  tagline: Dzieło nurka, który ciągle zapominał, jak nazywa się ta ryba.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch i App Store są znakami towarowymi firmy Apple Inc. Pozostałe nazwy należą do ich właścicieli, którzy nie są związani z aplikacją {app}.
+notfound:
+  title: Zniosło cię poza miejsce nurkowe
+  body: Nie ma tu żadnej strony, jest tylko bardzo dobra żabnica udająca kamień. Wynurz się powoli i zacznij od nowa.
+  back: Wróć na powierzchnię
+chapters:
+  title: Wszystko, co *potrafi*.
+  lede: Wszystkie funkcje ({n}) w ośmiu krótkich rozdziałach. Poszukaj tej, na której ci zależy, albo po prostu się rozejrzyj.
+  meta_title: Wszystkie funkcje
+  meta_description: 'Wszystkie funkcje {app}, logbooka nurkowego na iPhone’a, iPada, Maca i Apple Watch: atlas gatunków, komputery nurkowe, statystyki, planowanie, backupy.'
+  search: Szukaj funkcji
+  search_placeholder: Np. „nitrox”, „zdjęcia” albo „Siri”
+  none: Nic nie pasuje. Napisz nam na stronie pomocy, czego szukasz.
+  all: Wszystkie
+  count: 'Funkcje: {n}'
+  next: Następny rozdział
+  open: Otwórz ten rozdział
+  star: Najważniejsze
+  rest: I szczegóły
+  try_it: Wypróbuj tutaj
+  sealife_demo: Poznaj 2280 zwierząt z atlasu, prosto w przeglądarce.
+  signals_demo: Wszystkie 57 znaków na wideo i quiz, który sprawdzi, co zostało w głowie.
+  sea-life:
+    name: Życie morskie
+    title: Nazwij to *po imieniu*.
+    lede: Trzynaście tysięcy gatunków, narysowanych, opisanych i dostępnych offline, oraz wyszukiwarka, która wybaczy, że pamiętasz tylko paski.
+    meta_title: Atlas ryb i życia morskiego dla nurków
+    meta_description: 'Rozpoznaj, co widać było na nurkowaniu: 13 000 gatunków. Szukaj po kolorze, opisie lub nazwie i prowadź listę życiową z datami, miejscami i liczbami.'
+  logbook:
+    name: Logbook
+    title: Nurkowanie *zapisane* jak należy.
+    lede: Trzydzieści sekund na łodzi albo godzina na kanapie. Przyjmie tyle szczegółów, ile zechcesz podać, i nigdy nie marudzi o więcej.
+    meta_title: Logbook nurkowy w telefonie
+    meta_description: 'Zapisz nurkowanie w kilka sekund: przeciągnij znacznik głębokości, opowiedz o nim lub sfotografuj papierowy logbook. Zdjęcia, gazy, pogoda, wyjazdy.'
+  dive-computers:
+    name: Komputery nurkowe
+    title: Niech *pisze* komputer.
+    lede: Pobieraj przez Bluetooth, prosto z Apple Watch Ultra albo z plików, które zostały po innych aplikacjach.
+    meta_title: Pobieranie z komputera nurkowego na iPhone’a
+    meta_description: Pobierz nurkowania przez Bluetooth z Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi i innych. Import z Apple Watch Ultra, Garmin, Subsurface i UDDF.
+  stats-and-map:
+    name: Statystyki i mapa
+    title: Zobacz, co się z tego *uzbierało*.
+    lede: Miejsca, które już znasz, to, co się u ciebie zmienia, i niespodzianka od czasu do czasu. Mówi tylko to, co naprawdę wynika z liczb.
+    meta_title: Statystyki nurkowe, mapa i kamienie milowe
+    meta_description: Zobacz na mapie wszystkie swoje miejsca nurkowe, odtwórz nurkowe życie, śledź zużycie powietrza i rekordy, zdobywaj 246 kamieni milowych w 11 kolekcjach.
+  planning:
+    name: Planowanie
+    title: Wszystko *przed* pluskiem.
+    lede: Wyjazd, sprzęt, znaki, gaz i prognoza, w takiej kolejności, w jakiej się przydadzą.
+    meta_title: Planer nurkowań, znaki i kontrola partnerska
+    meta_description: 'Zaplanuj wyjazd nurkowy: czasy bezdekompresyjne, warunki na morzu, 57 znaków na wideo, kontrola partnerska, lista pakowania, serwis i numery alarmowe.'
+  sharing:
+    name: Udostępnianie i ludzie
+    title: Nurkowania są po to, żeby je *opowiadać*.
+    lede: Karty i filmy, które aż chce się wrzucić, oraz szybszy sposób na to, by jedno nurkowanie trafiło do wszystkich logbooków.
+    meta_title: Udostępnianie nurkowań i wymiana z partnerami
+    meta_description: Zamień nurkowanie lub gatunek w kartę, relację albo krótki film, wyślij nurkowanie do logbooków partnerów i miej stronę każdej osoby, z którą nurkujesz.
+  devices:
+    name: Na twoich urządzeniach
+    title: U siebie na *każdym ekranie Apple*.
+    lede: Zaprojektowana osobno dla każdego z nich, a potem połączona widżetami, Siri i resztą wyposażenia.
+    meta_title: Logbook nurkowy na iPada, Maca i Apple Watch
+    meta_description: '{app} działa na iPhonie, iPadzie, Macu i Apple Watch. Ma widżety, Siri, Spotlight, Aktywności na żywo, Handoff i połączenie z aplikacją Zdrowie.'
+  your-data:
+    name: Twoje dane
+    title: To *twój* logbook.
+    lede: Działa bez zasięgu, synchronizuje się, gdy może, i wyprowadza się, kiedy tylko powiesz.
+    meta_title: Logbook nurkowy offline z backupem
+    meta_description: Dodawaj nurkowania bez zasięgu, synchronizuj później. Zdjęcia zostają w twoich Zdjęciach Apple lub iCloud. Eksport do UDDF, CSV i PDF, backup e-mailem.
+features:
+  guide:
+    t: Atlas 13 000 gatunków
+    d: Ryby, rekiny, płaszczki, ślimaki, koralowce, kraby i wszystko pomiędzy, wybrane dlatego, że nurkowie naprawdę je widują. 3000 najczęściej zapisywanych ma wbudowane obrazki, więc zobaczysz je też na łodzi bez zasięgu.
+  describe:
+    t: Opisz to byle jak
+    d: „Płaskie, szare, zakopane w piasku, ogon jak bicz”. Inteligentne wyszukiwanie czyta twój opis i podsuwa najlepsze typy z obrazkami. Ty wybierasz właściwy.
+  species-page:
+    t: Strona każdego zwierzęcia
+    d: Prawdziwa wielkość obok nurka, głębokość, na jakiej żyje, gdzie na świecie występuje, co je i czy gryzie. Twoje własne obserwacje są na samej górze.
+  looks:
+    t: Samiec, samica i młode
+    d: Niektóre ryby przez całe życie wyglądają jak trzy różne gatunki. Obrazki wszystkich wersji są obok siebie i możesz zapisać dokładnie tę, która się trafiła.
+  any-name:
+    t: Każda nazwa jest dobra
+    d: Szukaj po nazwie zwyczajowej, lokalnej, naukowej, dawnej naukowej albo takiej ze sklepu akwarystycznego. Wszystkie prowadzą do tego samego zwierzęcia.
+  colour-search:
+    t: Szukanie po kolorze
+    d: Wybierz zapamiętane kolory, a atlas ustawi najbardziej prawdopodobne zwierzęta na początku.
+  life-list:
+    t: Twoja lista życiowa
+    d: 'Każdy gatunek z twojego logbooka: kiedy i gdzie było pierwsze spotkanie i ile razy od tamtej pory.'
+  to-find:
+    t: Jeszcze do znalezienia
+    d: 'Druga strona listy: pospolite zwierzęta z miejsc, w których nurkujesz, a których nie ma jeszcze w logbooku. Czekają jako dyskretne sylwetki.'
+  nearby:
+    t: Widziane w pobliżu
+    d: Co inni nurkowie zapisali w twojej okolicy. Obserwacje są udostępniane anonimowo, z dokładnością do dużego obszaru i miesiąca, i pojawiają się dopiero, gdy potwierdzą je dwie osoby.
+  seasons:
+    t: Właściwy miesiąc
+    d: Kiedy dany gatunek zwykle widuje się w danym miejscu, żeby trafić z rezerwacją na manty, a nie tuż po nich.
+  wildlife:
+    t: Kto tam mieszka
+    d: Wybierz dowolne miejsce na świecie i zobacz pięćdziesiąt zwierząt, które nurkowie zapisują tam najczęściej. Te, które już znasz, są odhaczone.
+  count:
+    t: Jeden żółw albo dwieście karanksów
+    d: Stuknięciem zapisz, ile ich było, a gdy liczba nie wystarcza, dodaj coś od siebie.
+  hazards:
+    t: Na to uważaj
+    d: Jadowite kolce, parzydełka, ugryzienia i zły charakter są wyraźnie oznaczone na stronie gatunku.
+  conservation:
+    t: Jak sobie radzi
+    d: Status ochrony każdego gatunku, od najmniejszej troski po krytycznie zagrożony, na skali czytelnej na pierwszy rzut oka.
+  just-described:
+    t: Tajemnicze zwierzęta
+    d: Jeśli nie wiadomo, co to było, zapisz sam opis. {app} zachowa twoje słowa i później podpowie, co pasuje.
+  ask-for-species:
+    t: Nie ma na liście?
+    d: Wyślij prośbę prosto z wyszukiwarki gatunków, a my sprawdzimy, czy da się go dodać.
+  visual:
+    t: Zacznij od zdjęcia
+    d: Użyj inteligencji wizualnej iPhone’a na zdjęciu zwierzęcia, aby poszukać go w atlasie.
+  folklore:
+    t: Morskie opowieści
+    d: Spróbuj wyszukać syrenę. Albo pewną mieszkankę Loch Ness.
+  quick-log:
+    t: Zapis w kilka sekund
+    d: Przeciągnij znacznik w dół liny, stuknij czas, stuknij to, co było widać. Twoje stałe miejsca, partnerzy i gaz już czekają.
+  voice:
+    t: Albo po prostu powiedz
+    d: „Dwadzieścia dwa metry, pięćdziesiąt minut, na nitroksie z Samem, była żabnica”. Formularz wypełnia się, gdy mówisz, i podświetla to, co usłyszał, żeby łatwo było sprawdzić.
+  paper:
+    t: Sfotografuj papierowy logbook
+    d: Skieruj aparat na stronę, a aplikacja odczyta pismo, rozdzieli stronę na nurkowania i pokaże ci każde do zatwierdzenia. To, czego nie jest pewna, zaznaczy na żółto.
+  dive-page:
+    t: Strona każdego nurkowania
+    d: 'Profil, zdjęcia, zwierzęta, pogoda i twoje notatki pod scenerią dobraną do nurkowania: rafa, wrak, noc, lód, las wodorostów i inne.'
+  photos:
+    t: Zdjęcia tam, gdzie powstały
+    d: Zdjęcia są dopasowywane do nurkowań według czasu zrobienia i przypinane do profilu głębokości w tej samej minucie.
+  videos:
+    t: Filmy też
+    d: Klipy są obok zdjęć i odtwarzają się prosto w nurkowaniu.
+  colour:
+    t: Popraw kolory
+    d: Przywraca czerwienie, które zabrała woda, a suwakiem ustawisz, jak mocno. Popraw jedno zdjęcie albo całe nurkowanie. Oryginał nigdy się nie zmienia.
+  weather:
+    t: Pogoda, którą się pamięta
+    d: Aplikacja sama uzupełnia niebo, temperaturę powietrza, zachód słońca i fazę księżyca dla każdego nurkowania, nawet z lat 80.
+  gas:
+    t: Gazy i butle
+    d: Powietrze, nitrox i trimix, kilka butli, ciśnienie początkowe i końcowe, a zużycie powietrza liczy się samo.
+  kinds:
+    t: Z butlą, freediving i snorkeling
+    d: Każdy rodzaj ma własną numerację i statystyki, a sesje freedivingu pamiętają każde zanurzenie na wstrzymanym oddechu.
+  trips:
+    t: Wyjazdy i kursy
+    d: Nurkowania same układają się w wyjazdy, więc dwa tygodnie nad Morzem Czerwonym czyta się jak rozdział, a nie jak listę.
+  site-suggestions:
+    t: Zna to miejsce
+    d: 'Zacznij pisać albo po prostu stań na brzegu: tysiące nazwanych miejsc nurkowych i do tego wszystkie z twojego logbooka.'
+  story:
+    t: Opowieść z twoich notatek
+    d: Na urządzeniach z Apple Intelligence zamienisz fakty i zapiski z nurkowania w krótką opowieść, którą dobrze się czyta. Powstaje na twoim urządzeniu.
+  ask:
+    t: Zapytaj swój logbook
+    d: „Kiedy ostatnio trafił mi się konik morski?” Na urządzeniach z Apple Intelligence pytaj zwykłymi słowami. Odpowiedź pochodzi z twoich nurkowań i powstaje na urządzeniu.
+  search-all:
+    t: Jedno pole do wszystkiego
+    d: Nurkowania, miejsca, ludzie, zwierzęta, zdjęcia, znaki i ustawienia, wszystko z jednego pola wyszukiwania.
+  recents:
+    t: Pamięta, kto i gdzie
+    d: Ostatni partnerzy, przewodnicy, centra nurkowe i miejsca są przy każdym nurkowaniu o jedno stuknięcie.
+  merge:
+    t: Scal i podziel
+    d: Dwa komputery, jedno nurkowanie? Scal je i zostaw oba profile. Wynurzenie w połowie? Podziel na dwa. Jedno i drugie można cofnąć.
+  stickers:
+    t: Utwórz naklejkę
+    d: Zamień nurkowanie w mały obrazek w Image Playground, na urządzeniach, które to mają.
+  bluetooth:
+    t: Pobieranie przez Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon i inne. Połącz raz, a potem wystarczy jedno stuknięcie po każdym nurkowaniu.
+  watch-ultra:
+    t: Apple Watch Ultra, automatycznie
+    d: Nurkowania zapisane na zegarku pojawiają się z głębokością i temperaturą, gotowe do dodania. Bez kabli i bez eksportowania.
+  import:
+    t: Przenieś stary logbook
+    d: Pliki UDDF, Subsurface, FIT i arkusze importują się w tle, a nic nie wchodzi dwa razy.
+  garmin:
+    t: Zegarki Garmin
+    d: 'Wyeksportuj nurkowanie z Garmin Connect jako plik FIT i otwórz je w {app}: z profilem, gazami i zanurzeniami na wstrzymanym oddechu.'
+  background:
+    t: Działa dalej bez ciebie
+    d: Długie pobierania i duże importy trwają, gdy robisz coś innego, a postęp widać na ekranie blokady.
+  matching:
+    t: Żadnych duplikatów
+    d: Pobrane dane trafiają do nurkowania, które już jest wpisane ręcznie, i uzupełniają tylko to, czego brakuje.
+  several:
+    t: Dwa komputery na jednym nurkowaniu
+    d: Zachowaj oba odczyty i przełączaj między nimi wykres.
+  open-in:
+    t: Otwórz w {app}
+    d: Stuknij plik z nurkowaniem w aplikacji Mail, Pliki lub Wiadomości, a trafi prosto do logbooka.
+  journey:
+    t: Odtwórz swoje nurkowe życie
+    d: Włącz odtwarzanie, a mapa przewędruje od pierwszego nurkowania do ostatniego, z licznikiem rosnącym po drodze.
+  findings:
+    t: Co zauważyły liczby
+    d: „Silny prąd kosztuje cię 9% więcej powietrza”. „Najwięcej widujesz z Alexem”. Każde spostrzeżenie podaje, na ilu nurkowaniach się opiera, i pojawia się dopiero, gdy jest ich dość.
+  milestones:
+    t: 246 kamieni milowych
+    d: Za zimną wodę, wczesne poranki, nowe kraje, wspólne nurkowania i wypatrywanie drobiazgów. Nigdy za schodzenie głębiej, niż powinno się schodzić.
+  air-use:
+    t: Zużycie powietrza
+    d: 'Jak zmienia się z latami i co na nie wpływa: prąd, zimno, głębokość, towarzystwo.'
+  world:
+    t: Twój świat
+    d: Wszystkie twoje nurkowe kraje i morza, porównane pod względem widoczności, ciepła, ocen i nowych gatunków.
+  year:
+    t: Twój rok
+    d: Każdy dzień pod wodą jako kwadracik, najlepsze miesiące i to, co było nowe.
+  buddies-stats:
+    t: Ty i oni
+    d: Ile macie wspólnych nurkowań z każdą osobą, gdzie i co się wam razem trafiło.
+  site-pages:
+    t: Strona każdego miejsca
+    d: Wszystkie twoje nurkowania w tym miejscu, tamtejsze zwierzęta, typowe warunki i towarzystwo.
+  your-sites:
+    t: Miejsca z całego świata
+    d: Tysiące znanych miejsc nurkowych na mapie, a nowe pojawiają się, gdy zapisze je więcej niż jeden nurek.
+  hidden-medals:
+    t: Ukryte medale
+    d: Nie będziemy psuć niespodzianki.
+  teaser:
+    t: Coś nowego na suche dni
+    d: Gdy od ostatniego nurkowania minie trochę czasu, logbook wita cię ciekawostką o twoim własnym nurkowaniu.
+  signals:
+    t: 57 znaków nurkowych na wideo
+    d: Pokazane pod wodą przez nurka w pełnym sprzęcie. Zwolnij je albo odwróć, aby zobaczyć znak oczami partnera.
+  planner:
+    t: Planer nurkowań
+    d: 'Przeciągasz głębokość i widzisz czas bezdekompresyjny, ciśnienie tlenu i najlepszą mieszankę: na powietrzu, na nitroksie, na wysokości i w wodzie słodkiej. Służy do planowania i nigdy nie zastępuje komputera.'
+  trip-plan:
+    t: Następny wyjazd w jednym miejscu
+    d: Daty, odliczanie, jakie zwykle bywa wtedy morze, prognoza, gdy termin jest blisko, i co może się trafić pod wodą.
+  practise:
+    t: Przećwicz znaki
+    d: Telefon gra partnera. Ty mówisz, o co mu chodzi.
+  buddy-check:
+    t: Kontrola partnerska, która mówi
+    d: Czyta na głos każdy krok i czeka, aż powiesz, że gotowe, więc mokre ręce nie dotykają telefonu.
+  conditions:
+    t: Morze i niebo
+    d: 'Temperatura wody, fale, prądy i wiatr tam, dokąd jedziesz: teraz i w typowym roku.'
+  packing:
+    t: Lista pakowania
+    d: Rozsądna lista na początek, do tego twój własny sprzęt, a wszystko odhaczane, gdy ląduje w torbie.
+  emergency:
+    t: W nagłym wypadku
+    d: Właściwe numery dla miejsca, w którym jesteś, w tym nurkowe linie alarmowe, oraz co robić, czekając na pomoc. Działa bez zasięgu, z każdego miejsca w aplikacji.
+  emergency-details:
+    t: Twoje dane pod ręką
+    d: Ubezpieczenie, informacje medyczne i kontakt alarmowy na jednej stronie, którą możesz komuś pokazać. Zostaje na urządzeniu, chyba że włączysz jej synchronizację.
+  gear:
+    t: Sprzęt i serwis
+    d: Każdy automat, komputer i skafander z licznikiem nurkowań oraz przypomnienie, gdy pora na przegląd lub baterię.
+  renewals:
+    t: Nic nie traci ważności
+    d: Przypomnienie, zanim wygaśnie ubezpieczenie, oświadczenie medyczne lub certyfikat.
+  cert-cards:
+    t: Karty certyfikacyjne
+    d: Przód i tył każdej twojej karty, na tle dobranym do kursu, na tyle duże, że da się je odczytać przez ladę.
+  wallet:
+    t: Karty w Portfelu Apple
+    d: Dodaj certyfikat do Portfela, a liczba nurkowań będzie na nim zawsze aktualna.
+  arrival:
+    t: Przypomnienie na miejscu
+    d: Jeśli włączysz tę funkcję, {app} zaproponuje nowy wpis, gdy dotrzesz do znanego ci miejsca nurkowego. Twoje położenie nigdy nie opuszcza urządzenia.
+  share-studio:
+    t: Studio udostępniania
+    d: Zamień nurkowanie, wyjazd albo zwierzę w obrazek do posta, relacji lub wiadomości. Ty decydujesz, co na nim jest, a czego nie ma.
+  send-dive:
+    t: Wyślij partnerom
+    d: 'Wyślij dane nurkowania i wybrane zdjęcia wszystkim, którzy tam byli: w pobliżu lub przez link. Przejrzą je i dodadzą do swoich logbooków. Też potrzebują {app}.'
+  buddy-swap:
+    t: Wymiana kart z partnerem
+    d: Zbliżcie do siebie dwa telefony i już macie się nawzajem w logbookach, razem ze zdjęciem.
+  share-video:
+    t: Krótki film z nurkowania
+    d: Profil się rysuje, zwierzęta wpływają w kadr, na mapę spada pinezka. Od dziesięciu do trzydziestu sekund, zrobione na twoim urządzeniu.
+  species-cards:
+    t: Pochwal się obserwacją
+    d: 'Karta samego zwierzęcia: nazwy, wielkość i miejsce waszego spotkania.'
+  people:
+    t: Strona każdej osoby
+    d: Wszystkie wspólne nurkowania, od pierwszego do ostatniego. Dodaj zdjęcie albo popraw imię we wszystkich nurkowaniach naraz.
+  contacts:
+    t: Wybierz z kontaktów
+    d: Dodaj partnera z książki adresowej, nie dając {app} dostępu do pozostałych kontaktów.
+  share-from-photos:
+    t: Ze Zdjęć do nurkowania
+    d: Udostępnij zdjęcia do {app} z aplikacji Zdjęcia, a po godzinie zrobienia same znajdą właściwe nurkowanie.
+  community:
+    t: Z pożytkiem dla innych
+    d: Twoje obserwacje pomagają pokazać wszystkim, co pływa w okolicy, bez twojego imienia, dokładnego miejsca i daty. Jeśli wolisz, wyłącz to.
+  iphone:
+    t: iPhone
+    d: 'Stworzona dla jednego kciuka na rozkołysanej łodzi: duże przyciski, a żółty zawsze oznacza „Dodaj nurkowanie”.'
+  ipad:
+    t: iPad
+    d: W poziomie lista po jednej stronie i nurkowanie po drugiej, w pionie wąski pasek, a do tego podpisy Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Prawdziwa aplikacja na Maca: jedno okno, pasek boczny, skróty klawiszowe, przeciąganie i upuszczanie oraz ikona na pasku menu.'
+  watch-app:
+    t: Apple Watch
+    d: Logbook na jeden rzut oka, komplikacje z następnym wyjazdem i sprawdzanie głębokości dla nitroksu, które ustawiasz pokrętłem.
+  watch-site:
+    t: Miejsce nurkowe na nadgarstku
+    d: Gdy wracasz w znane miejsce, zegarek może pokazać, co trafiło się tam ostatnim razem.
+  widgets:
+    t: Widżety
+    d: Następny wyjazd, ostatnie nurkowanie, tego dnia, następny kamień milowy, gatunek i znak dnia. W każdym rozmiarze, na ekranie początkowym, ekranie blokady, w trybie StandBy i na biurku Maca.
+  live-activity:
+    t: Na żywo w dni nurkowe
+    d: Między nurkowaniami na ekranie blokady widać rosnącą przerwę powierzchniową.
+  siri:
+    t: Siri i Skróty
+    d: Zapytaj, kiedy i z kim było ostatnie nurkowanie, albo poproś o dodanie nowego.
+  spotlight:
+    t: W Spotlight
+    d: Twoje nurkowania, miejsca i zwierzęta pojawiają się, gdy przeszukujesz iPhone’a lub Maca.
+  controls:
+    t: Centrum sterowania
+    d: Dodaj nurkowanie albo otwórz stronę alarmową z centrum sterowania, ekranu blokady lub przyciskiem czynności.
+  focus:
+    t: Tryb skupienia na wyjazd
+    d: Gdy masz włączony wyjazdowy tryb skupienia, {app} otwiera się na wyjeździe, a pozostałe powiadomienia odkłada na później.
+  handoff:
+    t: Handoff
+    d: Zacznij na telefonie, skończ na Macu, dokładnie w tym samym miejscu.
+  health:
+    t: Apple Zdrowie
+    d: Zapisuj nurkowania jako treningi podwodne, jeśli chcesz, żeby się liczyły. Funkcja jest wyłączona, dopóki jej nie włączysz.
+  translation:
+    t: Notatki w każdym języku
+    d: Notatkę lub opis w innym języku przetłumaczysz na swoim urządzeniu.
+  units:
+    t: Twoje jednostki
+    d: Metry lub stopy, bary lub psi, stopnie Celsjusza lub Fahrenheita, kilogramy lub funty. Mieszaj je, jak chcesz.
+  languages:
+    t: Zwierzęta po twojemu
+    d: Nazwy gatunków w dziesiątkach języków, także te używane w kraju, w którym doszło do spotkania.
+  offline:
+    t: Działa bez zasięgu
+    d: Dodawanie nurkowań, logbook, zdjęcia i atlas gatunków masz na urządzeniu. Prognozy na żywo i inteligentne wyszukiwanie grzecznie poczekają, aż wróci zasięg.
+  sync:
+    t: Zawsze zgodne
+    d: Zmieniasz na iPadzie, widzisz na telefonie. Jeśli dwa urządzenia zmienią to samo nurkowanie, zostają obie zmiany.
+  own-cloud:
+    t: Zdjęcia zostają twoje
+    d: Są w twojej aplikacji Zdjęcia albo w iCloud, jak wolisz. Nie przechowujemy ich i nie sprzedajemy miejsca na dane.
+  backups:
+    t: Backupy w twoich rękach
+    d: Pełna kopia w wybranym przez ciebie folderze, chwilę po każdej zmianie.
+  email-backup:
+    t: Backup e-mailem
+    d: Raz w miesiącu, jeśli chcesz, link do pobrania wszystkiego.
+  export:
+    t: Odejdź, kiedy chcesz
+    d: Wyeksportuj wszystkie nurkowania do UDDF, który czytają inne logbooki, albo do arkusza.
+  printed:
+    t: Drukowany logbook
+    d: Ułóż wszystkie nurkowania, wyjazd lub kurs w porządny logbook w formacie A4 lub Letter, ze zdjęciami i miejscem na podpisy.
+  bin:
+    t: Gdy zmienisz zdanie
+    d: Usunięte nurkowania czekają trzydzieści dni, na wypadek gdyby jednak były potrzebne.
+  read-only:
+    t: Bez brania zakładników
+    d: Gdy subskrypcja się skończy, nadal otworzysz każde nurkowanie i wyeksportujesz całość.
+  privacy-first:
+    t: Bez reklam, bez śledzenia
+    d: Niczego nie sprzedajemy i nikt za tobą nie chodzi. Statystyki użycia są anonimowe i możesz je wyłączyć.
+  big-logbooks:
+    t: Gotowa na grube logbooki
+    d: Przetestowana z 5000 nurkowań, na starszych urządzeniach.
+animals:
+  '137206': Żółw zielony
+  '220083': Idolek mauretański
+  '159559': Skrzydlica pstra
+  '214557': Rekin rafowy białopłetwy
+  '217502': Murena olbrzymia
+  '210788': Ośmiornica dzienna
+  '764917': Niebieski smok
+  '278243': Orleń cętkowany
+  '278400': Błazenek plamisty
+  '220001': Ustniczek cesarski
+  '219683': Pokolec żółty
+  '220317': Kałamarnica rafowa
+  '212237': Konik morski kuda
+  '1667027': Mątwa żałobna
+  '217529': Murena wstążkowa
+  '217851': Żabnica malowana
+  '1026118': Manta oceaniczna
+  '273264': Mandaryn wspaniały
+  '135301': Bełtwa festonowa
+  '282248': Pławikonik australijski
+  '220297': Rawka błazen
+search_words:
+  fish: ryba, ryby, rybę, rybą, ryb, rybka, rybki, rybkę, rybek
+  shark: rekin, rekiny, rekina, rekinem, rekinów, rekinek, żarłacz, żarłacze, żarłacza, zarlacz
+  ray: płaszczka, płaszczki, płaszczkę, płaszczką, płaszczek, plaszczka, plaszczki, raja, raje, orleń, orlenie
+  slug: ślimak morski, ślimaki morskie, ślimaka morskiego, ślimak bez muszli, ślimak bez skorupy, ślimaczek morski, zając morski
+  nudibranch: nagoskrzelny, nagoskrzelne, nagoskrzelnego, nagoskrzelnych, ślimak nagoskrzelny, ślimaki nagoskrzelne, ślimaka nagoskrzelnego, nudibranch, nudibranchy, nudi, nudik
+  crab: krab, kraby, kraba, krabem, krabów, krabik, krabiki, pustelnik, pustelniki, krab pustelnik
+  shrimp: krewetka, krewetki, krewetkę, krewetką, krewetek, krewetkowy
+  lobster: homar, homary, homara, homarów, langusta, langusty, langustę, langust, langustynka
+  octopus: ośmiornica, ośmiornice, ośmiornicę, ośmiornicą, ośmiornic, ośmiorniczka, ośmiorniczki
+  squid: kałamarnica, kałamarnice, kałamarnicę, kałamarnicą, kałamarnic, kalamarnica, kalamarnice, kalmar, kalmary, kalmara
+  cuttlefish: mątwa, mątwy, mątwę, mątwą, mątw, sepia, sepie, sepię
+  jellyfish: meduza, meduzy, meduzę, meduzą, meduz, meduzka
+  coral: koral, korale, korala, korali, koralowiec, koralowce, koralowca, koralowców, gorgonia, gorgonie
+  anemone: ukwiał, ukwiały, ukwiała, ukwiałem, ukwiałów, ukwial, ukwialy, anemon, anemony
+  starfish: rozgwiazda, rozgwiazdy, rozgwiazdę, rozgwiazdą, rozgwiazd, gwiazda morska, gwiazdy morskie
+  urchin: jeżowiec, jeżowce, jeżowca, jeżowcem, jeżowców, jeż morski, jeże morskie
+  snail: ślimak, ślimaki, ślimaka, ślimakiem, ślimaków, ślimaczek
+  shell: muszla, muszle, muszlę, muszlą, muszli, muszelka, muszelki, skorupa, skorupka
+  clam: małż, małże, małża, małżem, małży, malz, malze, przydacznia, przydacznie
+  worm: robak, robaki, robaka, robakiem, robaków, wieloszczet, wieloszczety, pierścienica, pierścienice, rurówka, rurówki
+  sponge: gąbka, gąbki, gąbkę, gąbką, gąbek
+  turtle: żółw, żółwie, żółwia, żółwiem, żółwi, żółwik, żółw morski, zolw, zolwie, zolwia
+  snake: wąż, węże, węża, wężem, węży, wąż morski, węże morskie, żmija
+  whale: wieloryb, wieloryby, wieloryba, wielorybem, wielorybów, waleń, walenie, humbak, humbaki
+  dolphin: delfin, delfiny, delfina, delfinem, delfinów
+  seal: foka, foki, fokę, foką, fok, uchatka, uchatki, uchatkę, lew morski, lwy morskie, lwa morskiego
+  eel: węgorz, węgorze, węgorza, węgorzem, węgorzy
+  seahorse: konik morski, koniki morskie, konika morskiego, koników morskich, konik, koniki, konika, pławikonik, pławikoniki, plawikonik
+  manta: manta, manty, mantę, mantą, mant, diabeł morski, diabły morskie, diabel morski
+  stingray: ogończa, ogończe, ogończę, ogończą, płaszczka z kolcem, stingray
+  moray: murena, mureny, murenę, mureną, muren
+  barracuda: barakuda, barakudy, barakudę, barakud, barrakuda, barrakudy, barrakudę, barracuda
+  lionfish: skrzydlica, skrzydlice, skrzydlicę, skrzydlic, ognica, ognice, ognicę, ryba lew, lionfish
+  clownfish: błazenek, błazenki, błazenka, błazenków, blazenek, blazenki, amfiprion, amfipriony, ryba klaun, ryba błazen, nemo
+  butterflyfish: ryba motyl, ryby motyle, rybka motyl, motylek, motyl, chetonik, chetoniki, chetonika
+  parrotfish: papugoryba, papugoryby, papugorybę, ryba papuga, ryby papugi, papuga, skarus, skarusy
+  pufferfish: rozdymka, rozdymki, rozdymkę, rozdymek, najeżka, najeżki, najeżkę, kolcobrzuch, ryba balon, fugu
+  hammerhead: rekin młot, rekiny młoty, rekina młota, rekin mlot, ryba młot, młot, młoty, młota, mlot, głowomłot, głowomłoty, glowomlot
+  black: czarny, czarna, czarne, czarnego, czarnej, czarną, czarnym, czarnymi, czarnych, czarno, ciemny, ciemna, ciemne, ciemną, ciemno
+  white: biały, biała, białe, białego, białej, białą, białym, białymi, białych, biało, bialy, biala, biale, bialo, bialymi
+  grey: szary, szara, szare, szarego, szarej, szarą, szarym, szarymi, szarych, szaro, srebrny, srebrna, srebrne, srebrną, srebrzysty, srebrzysta, srebrno, popielaty
+  yellow: żółty, żółta, żółte, żółtego, żółtej, żółtą, żółtym, żółtymi, żółtych, żółto, zolty, zolta, zolte, zolto, zoltymi, złoty, złota, złote, złocisty, złotą, zloty, zlota
+  orange: pomarańczowy, pomarańczowa, pomarańczowe, pomarańczowego, pomarańczowej, pomarańczową, pomarańczowym, pomarańczowymi, pomarańczowych, pomarańczowo, rudy, ruda, rude
+  red: czerwony, czerwona, czerwone, czerwonego, czerwonej, czerwoną, czerwonym, czerwonymi, czerwonych, czerwono, bordowy, bordowa, bordowe
+  pink: różowy, różowa, różowe, różowego, różowej, różową, różowym, różowymi, różowych, różowo
+  purple: fioletowy, fioletowa, fioletowe, fioletowego, fioletowej, fioletową, fioletowym, fioletowymi, fioletowych, fioletowo, purpurowy, purpurowa, purpurowe, liliowy, liliowa, liliowe
+  blue: niebieski, niebieska, niebieskie, niebieskiego, niebieskiej, niebieską, niebieskim, niebieskimi, niebieskich, niebiesko, błękitny, błękitna, błękitne, błękitną, blekitny, blekitna, granatowy, granatowa, granatowe, turkusowy, turkusowa, turkusowe
+  green: zielony, zielona, zielone, zielonego, zielonej, zieloną, zielonym, zielonymi, zielonych, zielono, zielonkawy, zielonkawa
+  brown: brązowy, brązowa, brązowe, brązowego, brązowej, brązową, brązowym, brązowymi, brązowych, brązowo, brunatny, brunatna, brunatne, beżowy, beżowa, beżowe
+  tiny: malutki, malutka, malutkie, malutką, maleńki, maleńka, maleńkie, maleńką, malusieńki, tyci, mikroskopijny, mikroskopijna, drobniutki, drobniutka
+  small: mały, mała, małe, małego, małej, małą, małym, maly, mala, male, niewielki, niewielka, niewielkie, drobny, drobna, drobne, nieduży, nieduża, nieduże
+  big: duży, duża, duże, dużego, dużej, dużą, dużym, wielki, wielka, wielkie, wielką, spory, spora, spore
+  huge: ogromny, ogromna, ogromne, ogromną, olbrzymi, olbrzymia, olbrzymie, olbrzymią, gigantyczny, gigantyczna, gigantyczne, gigantyczną, wielgachny, potężny, potężna, potężne
+  long: długi, długa, długie, długiego, długiej, długą, długim, dlugi, dluga, dlugie, podłużny, podłużna, podłużne, wydłużony, wydłużona
+  thin: cienki, cienka, cienkie, cienką, chudy, chuda, chude, chudą, smukły, smukła, smukłe, smukly, smukla, wąski, wąska, wąskie, szczupły, szczupła
+  round: okrągły, okrągła, okrągłe, okrągłą, okragly, okragla, okragle, gruby, gruba, grube, grubą, kulisty, kulista, pękaty, pękata, tłusty, tłusta
+  flat: płaski, płaska, płaskie, płaską, plaski, plaska, plaskie, spłaszczony, spłaszczona
+  striped: paski, pasek, pasy, paskami, pasami, pasiasty, pasiasta, pasiaste, pasiastą, paskowany, paskowana, prążki, prążkowany, prążkowana, pręgi, pręgowany, pręgowana
+  spotted: cętkowany, cętkowana, cętkowane, cętkowaną, cętki, cętkami, nakrapiany, nakrapiana, nakrapiane, nakrapianą, plamisty, plamista, plamiste, plamki, plamkami, plamy, plamami, kropki, kropkami, kropkowany, kropkowana, łaciaty, łaciata, łaty, laty
+  spiky: kolczasty, kolczasta, kolczaste, kolczastą, kolce, kolcami, kolec, najeżony, najeżona, najeżone, igły, igłami
+  transparent: przezroczysty, przezroczysta, przezroczyste, przezroczystą, przeźroczysty, przeźroczysta, przeźroczyste, przejrzysty, przejrzysta, przejrzyste, prześwitujący, prześwitująca
+  legs: nogi, noga, nóg, nogami, nóżki, nóżek, nóżkami, odnóża, odnóży, odnóżami
+  claws: szczypce, szczypców, szczypcami, kleszcze, pazury, pazurami
+  tentacles: macki, macka, macek, mackami, czułki, czułkami, czulki, parzydełka, parzydełkami
+  arms: ramiona, ramię, ramion, ramionami, ręce, rękami
+  wings: skrzydła, skrzydło, skrzydeł, skrzydłami, skrzydla, skrzydlami
+  skip: z, ze, w, we, na, i, a, o, od, do, u, po, pod, przy, oraz, lub, albo, ale, to, ten, ta, taki, taka, takie, coś, jakiś, jakaś, jakieś, jak, jakby, jest, był, była, było, były, ma, miał, miała, miało, się, bardzo, dużo, wiele, mnóstwo, pełno, wygląda jak, wyglądał jak, wyglądała jak, wyglądało jak, podobny do, podobna do, podobne do, który, która, które, widać, zwierzę, zwierzak, zwierzątko, zwierzęta, stworzenie, stwór
+computers:
+  title: Czy twój jest *na liście*?
+  lede: 'Komputery nurkowe, które czyta {app}: {n}. Producenci: {m}. Jeśli twojego tu nie ma, wystarczy, że jego aplikacja eksportuje pliki UDDF, FIT lub CSV.'
+  search: Znajdź swój komputer nurkowy
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Komputery nurkowe: {n}'
+  none: Jeszcze go nie ma na liście. Wyeksportuj plik UDDF, FIT lub CSV z jego aplikacji albo napisz do nas i o niego poproś.
+  bluetooth: Przez Bluetooth
+  garmin: Z plików eksportowanych z Garmin Connect
+  apple: Z aplikacji Zdrowie, automatycznie
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Atlas życia morskiego: 2280 zwierząt'
+  meta_description: Przeszukaj 2280 ilustrowanych zwierząt morskich po nazwie, kolorze lub opisie. Sprawdź wielkość, głębokość, zasięg, pokarm i nazwy w innych językach.
+  title: Poznaj *tubylców*.
+  lede: Stuknij zwierzę i patrz, jak pływa. To tylko próbka atlasu z aplikacji {app}, który zna ponad 13 000 gatunków.
+  search: Szukaj po nazwie lub opisie
+  placeholder: Mała pomarańczowa ryba, orleń, długa cienka ryba…
+  colours: Kolory
+  groups_label: Rodzaj
+  all: Wszystkie
+  sort: Sortuj
+  sorts:
+  - Najczęściej widywane
+  - Od A do Z
+  - Od największych
+  - Od najmniejszych
+  count: 'Zwierzęta: {n}'
+  none: Nic tu nie pasuje. W aplikacji możesz opisać zwierzę jednym zdaniem, a AI ustali, co to było.
+  reset: Zacznij od nowa
+  surprise: Zaskocz mnie
+  close: Zamknij
+  previous: Poprzednie zwierzę
+  next: Następne zwierzę
+  also: Inne nazwy
+  size: Dorasta do
+  size_diver: Obok nurka
+  size_hand: Obok dłoni
+  depth: Typowa głębokość
+  water: Woda
+  range: Obserwacje na świecie
+  habitat: Siedlisko
+  life: Długość życia
+  life_years: Do {n} lat
+  seen: Najczęściej widywane
+  seen_rank: Miejsce {n} z 2280
+  care: Uważaj
+  assessed: 'Rok oceny: {y}.'
+  wiki: Więcej w Wikipedii
+  ai_title: W aplikacji wystarczy opis.
+  ai: „Płaskie, brązowe, w niebieskie kropki, zakopało się w piasku”. Z takiego zdania {app} z pomocą AI ustala, co to było. Ta strona szuka po nazwie, kolorze, wielkości i rodzaju.
+  diet: Czym się żywi
+  looks: Może też wyglądać tak
+  names: W innych językach
+  names_more: Pokaż wszystkie ({n})
+  status: Jak sobie radzi
+  photo: 'Ilustracja na podstawie zdjęcia, autor: {x}'
+  drawing: 'Ilustracja: {app}'
+  in_app: Masz takie spotkanie za sobą? Zapisz je w {app}.
+  link: Copy a link
+  copied: Skopiowano
+  data: Informacje o gatunkach z Wikipedii, Wikidata, WoRMS i iNaturalist. Zobacz stronę z licencjami.
+  group:
+    fish: Ryby
+    shark_ray: Rekiny i płaszczki
+    nudibranch: Nagoskrzelne i pokrewne
+    octopus_squid: Ośmiornice, kałamarnice i mątwy
+    crustacean: Kraby, krewetki i homary
+    mammal: Wieloryby, delfiny i foki
+    reptile: Żółwie i węże morskie
+    cnidarian: Koralowce, ukwiały i meduzy
+    echinoderm: Rozgwiazdy i jeżowce
+    snail: Ślimaki z muszlą
+    bivalve: Małże i przegrzebki
+    worm: Robaki morskie
+    sponge: Gąbki
+    tunicate: Żachwy
+    flatworm: Płazińce
+    bryozoan: Mszywioły
+    comb_jelly: Żebropławy
+    chiton: Chitony
+  colour:
+    black: Czarny
+    white: Biały
+    grey: Szary
+    yellow: Żółty
+    orange: Pomarańczowy
+    red: Czerwony
+    pink: Różowy
+    purple: Fioletowy
+    blue: Niebieski
+    green: Zielony
+    brown: Brązowy
+  hab:
+    coral_reef: Rafa koralowa
+    rocky_reef: Rafa skalista
+    sand: Piasek
+    intertidal: Strefa pływów
+    open_water: Otwarta woda
+    estuary: Ujścia rzek
+    seagrass: Trawa morska
+    rubble: Rumowisko koralowe
+    mud: Muł
+    mangrove: Namorzyny
+    wall: Ściany
+    kelp: Las wodorostów
+    cave: Jaskinie
+    wreck: Wraki
+    deep_water: Głębiny
+  diets:
+    invertebrates: Małe bezkręgowce
+    fish: Ryby
+    algae: Glony
+    plankton: Plankton
+    detritus: Resztki
+    filter_feeder: Co akurat przydryfuje
+    sponges: Gąbki
+    coral: Koralowce
+    omnivore: Prawie wszystko
+    seagrass: Trawa morska
+    carrion: Padlina
+    jellyfish: Meduzy
+    parasites: Pasożyty
+  danger:
+    territorial: Broni terytorium
+    venomous_spines: Jadowite kolce
+    may_bite: Może ugryźć
+    stings: Parzy
+    sharp_spines: Ostre kolce
+    venomous_barb: Jadowity kolec ogonowy
+    venomous_bite: Jadowite ugryzienie
+    large_shark: Zachowaj dystans
+    venomous_dart: Jadowity harpun
+    stinging_bristles: Parzące szczecinki
+  iucn:
+    LC: Najmniejszej troski
+    NT: Bliski zagrożenia
+    VU: Narażony
+    EN: Zagrożony
+    CR: Krytycznie zagrożony
+    DD: Niedostateczne dane
+    EW: Wymarły na wolności
+    EX: Wymarły
+  iucn_note:
+    LC: Szeroko rozpowszechniony i na razie bezpieczny.
+    NT: Niewiele brakuje, by był zagrożony.
+    VU: Wysokie ryzyko wymarcia na wolności.
+    EN: Bardzo wysokie ryzyko wymarcia na wolności.
+    CR: Skrajnie wysokie ryzyko wymarcia na wolności.
+    DD: Nikt nie policzył ich na tyle, by to ocenić.
+    EW: Na wolności nie ma już żadnego.
+    EX: Nie ma już żadnego.
+  look:
+    male: Samiec
+    female: Samica
+    juvenile: Młode
+signalpage:
+  meta_title: 'Znaki nurkowe: 57 znaków na wideo'
+  meta_description: 'Naucz się 57 znaków nurkowych z krótkich filmów pod wodą: OK, problem, mało powietrza, przystanek bezpieczeństwa oraz rekin, płaszczka, żółw i inne.'
+  title: Powiedz to *rękami*.
+  lede: 57 podwodnych znaków na wideo. Obejrzyj, zwolnij, odwróć, a potem sprawdź, czy rozpoznasz je na 18 metrach.
+  groups:
+    all: Wszystkie 57
+    basics: Podstawy
+    air: Powietrze
+    problems: Problemy
+    life: Życie morskie
+  mirror: Oczami partnera
+  mirror_off: Twoimi oczami
+  slow: Połowa tempa
+  normal: Pełne tempo
+  practise: Poćwicz
+  practise_lede: Dziesięć znaków. Powiedz, co pokazuje partner.
+  start: Zacznij
+  score: '{n} z {x}'
+  score_all: Komplet. Z tobą możemy nurkować.
+  score_most: Dobrze. Powtórz te, które nie wyszły.
+  score_few: Warto jeszcze poćwiczyć, zanim wejdziesz do wody.
+  again: Jeszcze raz
+  stop: Wróć do wszystkich znaków
+  question: Znak {n} z {x}
+  note: Znaki różnią się między krajami, organizacjami i centrami nurkowymi. Zawsze ustal je z partnerem przed wejściem do wody.
+  in_app: Masz je też w aplikacji, offline, do powtórki w busie po drodze.
+support:
+  title: Pomoc
+  meta_title: Pomoc i kontakt
+  meta_description: Pomoc do {app}, logbooka nurkowego na iPhone’a, iPada, Maca i Apple Watch. Zadaj pytanie, zgłoś problem lub podsuń pomysł, a odpisze ci człowiek.
+  intro: Twoja wiadomość trafi prosto do osoby, która tworzy {app}. Odpowiedź przychodzi zwykle w ciągu kilku dni.
+  form_title: Napisz do nas
+  kind_label: Czego dotyczy?
+  kind_question: Pytanie
+  kind_idea: Pomysł
+  kind_bug: Coś nie działa
+  message_label: Twoja wiadomość
+  message_placeholder: Co się stało albo czego chcesz się dowiedzieć?
+  email_label: Twój e-mail
+  email_hint: Tylko po to, żeby ci odpisać. Zostaw puste, jeśli nie potrzebujesz odpowiedzi.
+  send: Wyślij
+  sending: Wysyłanie…
+  sent: Wysłano. Dziękujemy.
+  failed: Nie udało się wysłać. Napisz na adres {email}.
+  too_short: Napisz trochę więcej.
+  bad_email: Ten adres e-mail wygląda na błędny.
+  email_us: Wolisz e-mail? Napisz na adres {email}.
+  topics_title: Szybkie odpowiedzi
+  topics:
+  - q: Jak połączyć komputer nurkowy?
+    a: Włącz w komputerze tryb Bluetooth lub PC, a potem w {app} otwórz Ty, Komputery nurkowe i wybierz go z listy. Po pierwszym razie nowe nurkowania pobierzesz jednym stuknięciem. Jeśli komputera nie widać, sprawdź, czy Bluetooth jest włączony i czy komputer nie jest już połączony z aplikacją producenta.
+  - q: Jak przenieść nurkowania z Garmina?
+    a: W Garmin Connect w przeglądarce otwórz nurkowanie, a potem w menu z kołem zębatym wybierz „Eksportuj oryginał” (Export Original). Pobrany plik otwórz w {app} albo wybierz w sekcji Import i eksport.
+  - q: Jak przenieść stary logbook?
+    a: Otwórz Ty, Import i eksport. {app} czyta pliki UDDF, Subsurface, FIT i CSV. Jeśli masz logbook na papierze, wybierz Papierowy logbook, sfotografuj strony i sprawdź każde nurkowanie, zanim zostanie zachowane.
+  - q: Jak anulować subskrypcję?
+    a: Na iPhonie lub iPadzie otwórz Ustawienia, stuknij swoje imię i nazwisko, potem Subskrypcje i wybierz {app}. Na Macu otwórz App Store, kliknij swoje imię i nazwisko, a potem Ustawienia konta. Wszystko działa do końca opłaconego okresu.
+  - q: Subskrypcja jest opłacona, ale jej nie widać
+    a: Sprawdź, czy używasz tego samego konta Apple, na którym dokonano zakupu, i tego samego konta {app}. Potem w sekcji Ty otwórz stronę subskrypcji i stuknij Przywróć zakupy. Jeśli to nie pomoże, napisz do nas.
+  - q: Jak otrzymać zwrot pieniędzy?
+    a: Wszystkie płatności w App Store obsługuje Apple. Złóż wniosek na reportaproblem.apple.com, a decyzję podejmie Apple.
+  - q: Jak wyeksportować lub usunąć wszystko?
+    a: Import i eksport zapisuje wszystkie twoje nurkowania w pliku. Aby usunąć konto i wszystko, co przechowujemy, otwórz Ty, Konto i synchronizacja i wybierz Usuń konto.
+  - q: Brakuje gatunku albo coś się nie zgadza
+    a: Daj nam znać przez formularz powyżej albo użyj opcji „Nie ma na liście?” przy wyborze zwierzęcia w aplikacji. Zdjęcie bardzo pomaga.
+  more_title: Wszyscy o to pytają
+legal:
+  updated: 'Ostatnia aktualizacja: {date}'
+  on_page: Na tej stronie
+privacy:
+  title: Polityka prywatności
+  meta_title: Polityka prywatności
+  meta_description: Co przechowuje {app}, gdzie, kto jeszcze ma w tym udział oraz jak przejrzeć, wyeksportować lub usunąć dane. Bez reklam, śledzenia i sprzedaży danych.
+  lede: 'Aplikację {app} tworzy {developer}, jedna osoba w Wielkiej Brytanii, która odpowiada za twoje dane. W skrócie: twój logbook należy do ciebie, nie ma reklam ani narzędzi śledzących i nic nigdy nie jest sprzedawane.'
+  sections:
+  - h: Twoje konto
+    p:
+    - Konto jest potrzebne, aby logbook mógł się synchronizować i aby dało się go odzyskać. Logujesz się przez Apple, Google lub adres e-mail. Przechowujemy twój adres e-mail, imię i nazwisko, jeśli je udostępnisz, oraz informację o użytym sposobie logowania. Używamy ich do prowadzenia konta i do odpowiadania ci, nigdy do marketingu.
+  - h: Twój logbook
+    p:
+    - Wprowadzane przez ciebie nurkowania, miejsca, imiona i nazwiska osób, obserwacje, certyfikaty, sprzęt i ustawienia są przechowywane na twoich urządzeniach oraz, aby urządzenia były zgodne i nic nie zginęło, na naszych serwerach w Cloudflare. Są przesyłane szyfrowanym połączeniem i służą wyłącznie do tego, by móc ci je oddać.
+    - Dane alarmowe i medyczne pozostają na twoim urządzeniu, chyba że włączysz ich synchronizację. Zdjęcia dodane do partnerów oraz powiązania osób z twoimi kontaktami pozostają na urządzeniu.
+  - h: Zdjęcia i filmy
+    p:
+    - 'Twoje zdjęcia i filmy zostają u ciebie. Wybierasz, czy {app} ma tworzyć odnośniki do nich w aplikacji Zdjęcia, czy przechowywać kopie w twoim iCloud. Nigdy ich nie otrzymujemy, z jednym wyjątkiem: jeśli zaznaczysz zdjęcia przy wysyłaniu komuś nurkowania, ich małe kopie są przechowywane na naszych serwerach, aby można je było odebrać, i usuwane po 30 dniach.'
+    - Korekcja kolorów, odczytywanie papierowego logbooka, słuchanie wpisu głosowego, pisanie opowieści o nurkowaniu i odpowiadanie na pytania o logbook odbywają się w całości na twoim urządzeniu.
+  - h: Wysyłanie nurkowania
+    p:
+    - Jeśli wyślesz nurkowanie przez link, jego podstawowe dane (miejsce, godzina, głębokość, zwierzęta i zaznaczone przez ciebie zdjęcia) może przez 30 dni zobaczyć każdy, kto ma ten link. Twoje notatki, ocena i podpisy nie są dołączane. Wysyłanie do telefonów w pobliżu odbywa się bezpośrednio z jednego telefonu na drugi.
+  - h: Obserwacje i miejsca nurkowe
+    p:
+    - Aby pokazać nurkom, co można spotkać w okolicy, obserwacje są udostępniane bez twojego imienia i nazwiska, z dokładnością do obszaru o szerokości około 150 km i do miesiąca, i pojawiają się dopiero, gdy co najmniej dwóch nurków zgłosi tam ten sam gatunek. Nazwa i położenie nowego miejsca nurkowego pojawiają się u innych, gdy zapisze je dwóch nurków. Udostępnianie możesz wyłączyć w sekcji Ty, Prywatność.
+  - h: Inteligentne wyszukiwanie
+    p:
+    - Gdy opisujesz zwierzę własnymi słowami, opis jest przesyłany przez nasz serwer do firmy Anthropic, której model Claude podpowiada, jaki to może być gatunek. Nie jest przesyłany z twoim imieniem i nazwiskiem, kontem ani lokalizacją, a Anthropic nie używa go do trenowania swoich modeli. Zwykłe wyszukiwanie po nazwie odbywa się na twoim urządzeniu.
+  - h: Lokalizacja
+    p:
+    - '{app} prosi o lokalizację tylko po to, by podpowiadać miejsca nurkowe, pokazywać, co jest w pobliżu, i pobierać warunki. Jeśli włączysz przypomnienie na miejscu, iPhone sprawdza, czy jesteś przy miejscu nurkowym zapisanym w twoim logbooku, i ta informacja nigdy nie opuszcza urządzenia. Aby pobrać pogodę, warunki na morzu i mapy, położenie jest przesyłane do Apple Weather, Map Apple, NASA POWER lub Copernicus Marine Service, bez informacji o tym, kim jesteś.'
+  - h: Zdrowie, Portfel i inne funkcje Apple
+    p:
+    - Za twoją zgodą {app} odczytuje z aplikacji Zdrowie nurkowania, głębokość i temperaturę wody zapisane przez Apple Watch oraz, tylko jeśli to włączysz, zapisuje tam twoje nurkowania jako treningi. Dane dotyczące zdrowia nigdy nie są używane do niczego innego i nigdy nie są udostępniane. Gdy dodajesz certyfikat do Portfela Apple, jego dane trafiają na nasz serwer tylko na czas potrzebny do podpisania karty i nie są przechowywane.
+  - h: Backupy e-mailem
+    p:
+    - Jeśli włączysz comiesięczne backupy, kopia twojego logbooka jest przesyłana na serwer, a prywatny link do pobrania przychodzi do ciebie e-mailem. Przechowujemy dziesięć najnowszych kopii i usuwamy wszystkie, jeśli usuniesz konto. Każdy, kto ma link, może pobrać tę kopię, więc chroń tę wiadomość.
+  - h: Płatności
+    p:
+    - Wszystkie płatności obsługuje Apple. Otrzymujemy potwierdzenie, że subskrypcja jest aktywna, została odnowiona lub zwrócono za nią pieniądze, ale nigdy dane twojej karty, imię i nazwisko ani adres.
+  - h: Raporty o awariach i statystyki w aplikacji
+    p:
+    - Jeśli aplikacja ulegnie awarii, do Sentry w Unii Europejskiej trafia raport z rodzajem urządzenia i informacją o tym, co robiła aplikacja. Nie zawiera niczego z twojego logbooka.
+    - '{app} zlicza też anonimowo, które funkcje są używane, za pomocą naszej własnej usługi w Cloudflare. Nigdy nie obejmuje to wpisanych przez ciebie treści, imion i nazwisk, miejsc ani niczego, co pozwala cię zidentyfikować. Możesz to wyłączyć w sekcji Ty, Prywatność.'
+  - h: Ta strona internetowa
+    p:
+    - 'Strona nie zapisuje plików cookie i nie ma reklam ani narzędzi śledzących. Odwiedziny zliczamy tą samą własną usługą: stronę, witrynę, z której przychodzisz, kraj i rodzaj urządzenia. Nic nie jest zapisywane na twoim urządzeniu i nic cię nie identyfikuje. Błędy na stronie są zgłaszane do Sentry bez danych osobowych. Jeśli wybierzesz język, przeglądarka go zapamięta. Zdjęcie wypróbowane w pokazie korekcji kolorów nigdy nie opuszcza twojego urządzenia.'
+    opt_out: true
+  - h: Wiadomości od ciebie
+    p:
+    - Jeśli do nas napiszesz, użyjemy twojej wiadomości i adresu e-mail, aby ci odpowiedzieć, i zachowamy korespondencję w naszej poczcie na wypadek, gdyby była potrzebna przy kolejnej wiadomości. Usuniemy ją na twoją prośbę.
+  - h: Kto jeszcze bierze w tym udział
+    p:
+    - Cloudflare (serwery, przechowywanie danych i wysyłanie e-maili), Apple (logowanie, płatności, mapy, pogoda), Google (logowanie, jeśli je wybierzesz), Sentry (raporty o błędach) i Anthropic (inteligentne wyszukiwanie) przetwarzają dane w naszym imieniu, wyłącznie do tych celów. Niektóre z tych firm działają poza Wielką Brytanią i Unią Europejską, na podstawie standardowych zabezpieczeń umownych wymaganych przez prawo.
+  - h: Jak długo przechowujemy dane
+    p:
+    - Twój logbook jest przechowywany, dopóki masz konto, także po zakończeniu subskrypcji, aby można było do niego wrócić. Usunięte nurkowania można odzyskać przez 30 dni. Gdy usuniesz konto, wszystko, co jest z nim powiązane, jest natychmiast usuwane z naszych serwerów, a z kopii zapasowych bazy danych w ciągu 30 dni.
+  - h: Twoje prawa
+    p:
+    - W aplikacji możesz wszystko przejrzeć i poprawić, wyeksportować całość w sekcji Import i eksport oraz usunąć konto w sekcji Konto i synchronizacja. Możesz też poprosić nas o kopię danych, ich poprawienie lub usunięcie albo sprzeciwić się sposobowi ich użycia, pisząc na adres {email}. Jeśli odpowiedź cię nie zadowoli, możesz złożyć skargę do swojego organu ochrony danych, którym w Wielkiej Brytanii jest Information Commissioner’s Office.
+  - h: Dzieci
+    p:
+    - '{app} nie jest przeznaczona dla dzieci poniżej 13 lat i nie przechowujemy świadomie informacji o nich. Jeśli uważasz, że je mamy, napisz do nas, a je usuniemy.'
+  - h: Zmiany
+    p:
+    - Jeśli ta polityka się zmieni, zmieni się też data na górze. O istotnej zmianie aplikacja poinformuje cię, zanim zacznie ona obowiązywać.
+privacy_opt:
+  counted: Odwiedziny z tej przeglądarki są zliczane, anonimowo.
+  not_counted: Odwiedziny z tej przeglądarki nie są zliczane.
+  out: Nie zliczaj moich odwiedzin
+  in: Znów zliczaj moje odwiedziny
+terms:
+  title: Warunki korzystania
+  meta_title: Warunki korzystania
+  meta_description: 'Warunki korzystania z {app}: konto, subskrypcja i bezpłatny okres próbny, bezpieczeństwo nurkowania, twoje treści i zakres odpowiedzialności.'
+  lede: To warunki umowy między tobą a twórcą aplikacji {app} ({developer}), dotyczące korzystania z aplikacji, działającej z nią usługi i tej strony internetowej. Korzystając z nich, zgadzasz się na te warunki.
+  sections:
+  - h: Za nurkowanie odpowiadasz ty
+    p:
+    - '{app} to logbook i pomoc w planowaniu. Nie jest komputerem nurkowym, planerem dekompresji, wyrobem medycznym ani służbą ratunkową. Nurkowanie może spowodować obrażenia lub śmierć. Nurkuj w granicach swojego wyszkolenia, używaj komputera nurkowego i aktualnych tabel, sprawdzaj swój gaz i nigdy nie polegaj na {app} przy decyzjach wpływających na twoje bezpieczeństwo.'
+    - Czasy bezdekompresyjne, obliczenia gazowe, prognozy, ostrzeżenia o gatunkach, numery alarmowe i wszystko inne w aplikacji może być błędne lub nieaktualne. Wszystko, co ważne, sprawdź w innym źródle. W nagłym wypadku najpierw zadzwoń do miejscowych służb ratunkowych.
+  - h: Twoje konto
+    p:
+    - Musisz mieć konto i ukończone 13 lat. Jeśli w miejscu, w którym mieszkasz, nie jesteś jeszcze osobą pełnoletnią, na te warunki musi się za ciebie zgodzić rodzic lub opiekun prawny. Chroń swoje dane logowania i daj nam znać, jeśli podejrzewasz, że użył ich ktoś inny.
+  - h: Okres próbny i subskrypcja
+    p:
+    - Na nowym koncie można korzystać ze wszystkiego przez {days} dni bez podawania danych płatniczych. Potem subskrypcja kosztuje {yearly} rocznie lub {monthly} miesięcznie albo tyle, ile App Store pokazuje dla twojego kraju.
+    - Płacisz przez swoje konto Apple w chwili potwierdzenia zakupu. Subskrypcja odnawia się automatycznie na koniec każdego okresu, chyba że co najmniej 24 godziny wcześniej wyłączysz odnawianie w ustawieniach swojego konta Apple. Obowiązują zasady zwrotów Apple oraz wszelkie prawa do odstąpienia od umowy, które daje ci prawo.
+    - Bez subskrypcji twój logbook jest tylko do odczytu. Nadal możesz go w całości przeglądać i eksportować. Jeśli cena wzrośnie, Apple najpierw cię o tym powiadomi i poprosi o zgodę tam, gdzie wymaga tego prawo.
+  - h: Licencja na korzystanie z aplikacji
+    p:
+    - Możesz korzystać z {app} na urządzeniach Apple, które posiadasz lub kontrolujesz, w zakresie dozwolonym przez zasady App Store i standardową umowę licencyjną Apple. Nie wolno kopiować ani sprzedawać aplikacji, rozkładać jej na części, automatycznie pobierać danych z usługi ani używać jej w sposób, który szkodzi innym lub zakłóca jej działanie. Elementy open source i dane w aplikacji mają własne licencje, wymienione na stronie licencji.
+  - h: Co wprowadzasz
+    p:
+    - Twój logbook, zdjęcia i notatki należą do ciebie. Dajesz nam zgodę na ich przechowywanie i przetwarzanie tylko w zakresie potrzebnym do świadczenia ci usługi. Obserwacje i nazwy miejsc udostępniane anonimowo, jak opisuje polityka prywatności, mogą być łączone i pokazywane innym nurkom bezterminowo.
+    - Udostępniaj tylko to, do czego masz prawo, i z życzliwością dla osób, których to dotyczy.
+  - h: Zmiany i dostępność
+    p:
+    - Dokładamy starań, aby {app} działała, ale nie możemy obiecać, że zawsze będzie dostępna i wolna od błędów. Funkcje mogą się zmieniać. Jeśli kiedyś zamkniemy usługę, uprzedzimy cię z rozsądnym wyprzedzeniem i damy czas na wyeksportowanie logbooka.
+  - h: Zakończenie umowy
+    p:
+    - Konto możesz usunąć w dowolnej chwili. Możemy zawiesić konto, które narusza te warunki lub zagraża usłudze, i pozwolimy ci wyeksportować logbook, chyba że zabrania tego prawo.
+  - h: Za co odpowiadamy
+    p:
+    - Nic w tych warunkach nie ogranicza naszej odpowiedzialności za śmierć lub obrażenia ciała spowodowane naszym niedbalstwem, za oszustwo ani za cokolwiek innego, czego prawo nie pozwala nam ograniczyć, i nie narusza twoich praw konsumenta. Poza tym odpowiadamy tylko za straty, które były możliwym do przewidzenia skutkiem naruszenia przez nas tych warunków, a nie za straty związane z działalnością gospodarczą. W zakresie dozwolonym przez prawo nasza łączna odpowiedzialność wobec ciebie jest ograniczona do kwoty zapłaconej przez ciebie za {app} w ciągu ostatnich dwunastu miesięcy.
+  - h: Prawo właściwe
+    p:
+    - Obowiązuje prawo Anglii i Walii. Jeśli jesteś konsumentem w innym kraju, zachowujesz ochronę, którą daje ci prawo miejsca zamieszkania, i możesz dochodzić roszczeń przed tamtejszymi sądami.
+  - h: Zmiany tych warunków
+    p:
+    - Możemy aktualizować te warunki. O istotnej zmianie poinformujemy cię w aplikacji, zanim zacznie obowiązywać, a jeśli się na nią nie zgadzasz, możesz przestać korzystać z {app} i wyeksportować logbook.
+  - h: Kontakt
+    p:
+    - Napisz na adres {email}.
+licence:
+  title: Licencje
+  meta_title: Licencje
+  meta_description: Licencja na korzystanie z {app} oraz oprogramowanie open source, fonty, zdjęcia i otwarte dane, dzięki którym powstaje.
+  lede: Umowa dotycząca korzystania z aplikacji i podziękowania dla ludzi, których praca jest w środku.
+  app_title: Korzystanie z {app}
+  app_body: 'Pobierając {app} z App Store, akceptujesz standardową umowę licencyjną użytkownika końcowego Apple (EULA) oraz nasz dokument: {terms}. W skrócie: możesz używać aplikacji na urządzeniach Apple, które posiadasz lub kontrolujesz, a aplikacja jest licencjonowana, a nie sprzedawana.'
+  app_link: Przeczytaj standardową umowę Apple
+  software_title: Oprogramowanie open source
+  software_body: '{app} korzysta z tych projektów. Ich licencje wymagają, żeby o tym wspomnieć, a my robimy to z przyjemnością.'
+  source_offer: Biblioteki libdivecomputer i LibDCSwift są używane na licencji LGPL. Aby otrzymać ich kod źródłowy w wersji użytej w aplikacji lub to, co jest potrzebne do ich ponownego zlinkowania, napisz na adres {email}.
+  data_title: Otwarte dane
+  photos_title: Zdjęcia i ilustracje
+  photos_body: 'Ilustracje zwierząt to własne prace {app}, a wiele z nich powstało na podstawie zdjęć udostępnionych na otwartych licencjach. Wszystkich autorów wymienia strona: {credits}. Zdjęcia nurkowe na tej stronie pochodzą z Pexels, a ich autorzy są wymienieni poniżej.'
+  items:
+    libdivecomputer: Komunikuje się z komputerami nurkowymi
+    libdcswift: Łączy libdivecomputer z urządzeniami Apple
+    sentry: Zgłasza awarie
+    font: Krój pisma używany w aplikacji i na tej stronie
+    osm: Miejsca nurkowe. © autorzy OpenStreetMap
+    worms: Nazwy naukowe i klasyfikacja
+    inaturalist: Gdzie i kiedy widuje się gatunki oraz nazwy zwyczajowe
+    rls: Które gatunki zapisują nurkowie na rafach
+    wikidata: Nazwy w wielu językach i status ochrony
+    wikipedia: Informacje o gatunkach, napisane na nowo i skrócone
+    naturalearth: Kontury kontynentów
+    copernicus: Temperatura morza, fale i prądy. Opracowano z wykorzystaniem informacji E.U. Copernicus Marine Service Information
+    nasa: Pogoda dla starszych nurkowań, z projektu POWER ośrodka NASA Langley Research Center
+    appleweather: Pogoda dla niedawnych nurkowań i prognozy
+credits:
+  title: Autorzy zdjęć
+  meta_title: Autorzy zdjęć
+  meta_description: Fotografowie, których zdjęcia na otwartych licencjach pomogły zilustrować atlas życia morskiego w {app}.
+  lede: Ilustracje zwierząt w {app} powstały na podstawie zdjęć referencyjnych, z których wiele udostępnili na otwartych licencjach hojni ludzie. Oto ci fotografowie i zwierzęta z ich zdjęć.
+  search: Szukaj fotografów lub zwierząt
+  count: 'Zdjęcia: {n}'
+  loading: Pobieranie listy…
+signals:
+  ok:
+    t: OK
+    d: Kciuk i palec wskazujący tworzą kółko, pozostałe palce proste. To pytanie, na które odpowiada się tak samo.
+  okSurface:
+    t: OK na powierzchni
+    d: Obie ręce tworzą koło nad głową albo jedna dłoń leży płasko na czubku głowy.
+  up:
+    t: W górę
+    d: Kciuk skierowany w górę. Kończy nurkowanie, nie znaczy „super”.
+  down:
+    t: W dół
+    d: Kciuk skierowany w dół.
+  stop:
+    t: Stop
+    d: Płaska dłoń uniesiona, wnętrzem na zewnątrz.
+  slowDown:
+    t: Zwolnij
+    d: Płaska dłoń wnętrzem w dół, powoli poklepuje wodę ku dołowi.
+  level:
+    t: Zostań na tej głębokości
+    d: Płaska dłoń wnętrzem w dół, przesuwana na boki.
+  lookAtMe:
+    t: Patrz
+    d: Dwa palce wskazują twoje oczy, a potem to, na co trzeba spojrzeć.
+  stayTogether:
+    t: Trzymajmy się razem
+    d: Oba palce wskazujące złączone obok siebie.
+  direction:
+    t: Płyń w tę stronę
+    d: Płaska dłoń ze złączonymi palcami wskazuje kierunek.
+  safetyStop:
+    t: Przystanek bezpieczeństwa
+    d: 'Płaska dłoń wnętrzem w dół, a pod nią trzy uniesione palce drugiej ręki: trzy minuty tutaj.'
+  followMe:
+    t: Płyń za mną
+    d: Wskaż na siebie, a potem przesuń dłoń do przodu, w kierunku, w którym płyniesz.
+  turnAround:
+    t: Zawracamy
+    d: Palec wskazujący skierowany w górę rysuje w wodzie kółko.
+  comeHere:
+    t: Podpłyń tutaj
+    d: Dłoń wnętrzem w górę, palce przywołują do siebie.
+  watchMe:
+    t: Patrz na mnie
+    d: Dwa palce wskazują oczy partnera, a potem twoje.
+  danger:
+    t: Niebezpieczeństwo
+    d: Wyciągnięta zaciśnięta pięść, a potem wskaż zagrożenie.
+  checkBuoyancy:
+    t: Sprawdź pływalność
+    d: Wskaż inflator partnera, a potem łagodnie kołysz płaską dłonią, wnętrzem w dół, w górę i w dół. Ten znak bywa różny u różnych instruktorów.
+  armsStill:
+    t: Nie machaj rękami
+    d: Skrzyżuj ręce na piersi i trzymaj je nieruchomo, a potem wskaż partnera. Ten znak bywa różny u różnych instruktorów.
+  checkAir:
+    t: Ile masz powietrza?
+    d: Dwa palce stukają w otwartą dłoń albo wskaż manometr partnera. Odpowiedz, pokazując ciśnienie na palcach.
+  barLeft:
+    t: Zostało tyle barów
+    d: Każdy palec to 10 bar, więc siedem palców oznacza 70 bar. Powyżej 100 bar najpierw pokaż T, czyli 100, a potem dodaj dziesiątki.
+  halfTank:
+    t: 100 bar
+    d: 'Jedna płaska dłoń położona na drugiej w kształt litery T: mniej więcej pół butli, czyli 1500 psi. Często to moment, by zawrócić.'
+  lowAir:
+    t: 50 bar
+    d: 'Pięść przyłożona do piersi: została rezerwa, około 700 psi. Pora wynurzać się z partnerem.'
+  outOfAir:
+    t: Brak powietrza
+    d: Płaska dłoń przecina w poprzek gardło. Płyń do zapasowego automatu partnera.
+  shareAir:
+    t: Podziel się powietrzem
+    d: 'Palce stukają w usta: potrzebuję twojego zapasowego automatu.'
+  problem:
+    t: Coś jest nie tak
+    d: Płaska dłoń kołysze się na boki, a potem wskaż problem.
+  ears:
+    t: Problem z uszami
+    d: 'Wskaż ucho, a potem pokołysz płaską dłonią: nie mogę wyrównać ciśnienia.'
+  unwell:
+    t: Źle się czuję
+    d: Palcami skierowanymi na siebie narysuj duży owal przed głową i tułowiem.
+  cold:
+    t: Zimno mi
+    d: Skrzyżowane ręce obejmują ramiona.
+  cramp:
+    t: Skurcz
+    d: Chwyć mięsień, który złapał skurcz, i wskaż go.
+  distressSurface:
+    t: Pomocy (na powierzchni)
+    d: Machaj jedną ręką nad głową z boku na bok.
+  shark:
+    t: Rekin
+    d: Płaska dłoń pionowo przy czole, jak płetwa.
+  hammerhead:
+    t: Rekin młot
+    d: Pięści po obu stronach głowy.
+  ray:
+    t: Manta
+    d: Obie ręce wyciągnięte na boki, powoli falują jak skrzydła.
+  stingray:
+    t: Ogończa
+    d: Jedna płaska dłoń sunie nad drugą albo palec stuka kropki na grzbiecie dłoni, gdy to ogończa w niebieskie plamki.
+  turtle:
+    t: Żółw
+    d: Jedna dłoń płasko na drugiej, kciuki wiosłują jak płetwy.
+  dolphin:
+    t: Delfin
+    d: Palec wskazujący faluje do przodu, jak płynący delfin.
+  seal:
+    t: Foka lub lew morski
+    d: Wyprostowane ręce przed sobą, klaszczące.
+  octopus:
+    t: Ośmiornica
+    d: Palce zwisają z pięści i się wiją.
+  squid:
+    t: Kałamarnica
+    d: Jak ośmiornica, ale z palcami skierowanymi do przodu, tak jak pływa kałamarnica.
+  moray:
+    t: Murena
+    d: Dłoń otwiera się i zamyka jak paszcza.
+  crab:
+    t: Krab
+    d: Obie dłonie obrócone bokiem, palce i kciuki szczypią jak szczypce.
+  lobster:
+    t: Homar
+    d: Palce wskazujące i środkowe obu dłoni otwierają się i zamykają jak nożyczki.
+  shrimp:
+    t: Krewetka
+    d: Palce wskazujące uniesione po obu stronach czoła, jak długie czułki.
+  nudibranch:
+    t: Ślimak nagoskrzelny
+    d: Dwa palce sterczą na grzbiecie drugiej dłoni, jak jego różki.
+  seahorse:
+    t: Konik morski
+    d: Obie dłonie poruszają się w górę i w dół, jak przy jeździe na koniku na biegunach.
+  jellyfish:
+    t: Meduza
+    d: Jedna dłoń pulsuje, a palce otwierają się i zamykają jak macki.
+  lionfish:
+    t: Skrzydlica
+    d: Palce obu dłoni rozłożone i poruszające się jak jej kolce.
+  scorpionfish:
+    t: Skorpena
+    d: Jak skrzydlica, ale z dłońmi opartymi na czubku głowy.
+  stonefish:
+    t: Szkaradnica
+    d: Pięść położona na wnętrzu drugiej dłoni.
+  barracuda:
+    t: Barakuda
+    d: Płaska dłoń uderza kantem wzdłuż drugiej ręki.
+  pufferfish:
+    t: Rozdymka
+    d: Złączone, zaokrąglone dłonie rozsuwają się i wracają, jakby coś się nadymało.
+  trumpetfish:
+    t: Ryba trąbka
+    d: Palce poruszają się przy ustach jak przy grze na trąbce.
+  napoleonWrasse:
+    t: Napoleon
+    d: Pięść przy czole, jak jego garb.
+  triggerfish:
+    t: Rogatnica
+    d: Palec wskazujący zgina się, jakby naciskał spust.
+  angelfish:
+    t: Ustniczek
+    d: Narysuj palcem aureolę nad głową, bo po angielsku to „ryba anioł”.
+  tuna:
+    t: Tuńczyk
+    d: Jedna dłoń obraca się na drugiej, jakby otwierała puszkę i zdejmowała wieczko.
+  crocodilefish:
+    t: Ryba krokodyl
+    d: Złączone dłonie rozchylają się i zamykają na końcach palców jak długie szczęki.

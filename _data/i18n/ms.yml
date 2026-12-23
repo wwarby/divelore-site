@@ -1,0 +1,1342 @@
+meta:
+  locale: ms
+  title: '{app}: log selaman dan panduan hidupan laut di iPhone'
+  description: Log selaman dengan panduan hidupan laut di dalamnya. Log dalam beberapa saat, kenali 13,000 spesies dan imbas kembali di iPhone, iPad, Mac dan Apple Watch.
+  og_title: '{app}. Setiap selaman. Semua yang anda nampak.'
+  og_description: Log selaman dengan panduan 13,000 spesies di dalamnya. Untuk iPhone, iPad, Mac dan Apple Watch.
+  og_image_alt: Seekor penyu agar berenang di bawah permukaan air di sebelah tulisan Setiap selaman. Semua yang anda nampak.
+nav:
+  skip: Terus ke kandungan
+  home: '{app}, laman utama'
+  main: Utama
+  features: Ciri
+  sealife: Hidupan laut
+  signals: Isyarat tangan
+  price: Harga
+  support: Sokongan
+  menu: Menu
+  close: Tutup
+  depth_unit: m
+  depth_label: Kedalaman anda sekarang
+store:
+  get: Dapatkan {app}
+  long: Dapatkan di App Store
+  soon: Akan datang di App Store
+  trial: Percuma {days} hari, tanpa butiran pembayaran
+  badge_alt: Muat turun {app} di App Store
+  language: Bahasa
+hero:
+  line1: Setiap selaman.
+  line2: Semua yang anda nampak.
+  lede: Log selaman dengan panduan hidupan laut di dalamnya. Log selaman dalam beberapa saat, kenal pasti apa yang berenang lalu tadi, dan simpan seluruh ceritanya di iPhone, iPad, Mac dan Apple Watch anda.
+  down: Mula turun
+  phone_alt: '{app} pada iPhone, memaparkan halaman ikan lepu ayam dengan saiz, nama dan selaman yang menemukannya'
+find:
+  title: '*Anda* nampak apa?'
+  lede: Kuning berjalur hitam? Kecil, merah, banyak kaki? Taip saja seperti anda bercerita di atas bot.
+  label: Cari dalam panduan hidupan laut
+  placeholder: Cuba “ikan biru kuning”
+  tries:
+  - ikan oren
+  - ikan biru kuning
+  - pari berbintik
+  - penyu
+  - nudibranch pink
+  - jerung tukul
+  count: '{n} haiwan sepadan'
+  count_one: 1 haiwan sepadan
+  none: Tiada yang bernama begitu di sini. Panduan dalam app kenal lebih banyak lagi.
+  note: 'Semua ini ilustrasi app sendiri: {n} di laman ini, dan lebih 13,000 spesies dalam app.'
+  more: Buka peneroka hidupan laut
+log:
+  title: Siap dilog sebelum air *mendidih*.
+  lede: Seret penanda menuruni tali. Ketik apa yang anda nampak. Siap, satu selaman sudah masuk buku, dan ada ruang untuk segala butiran lain apabila anda mahu.
+  card: Selaman baharu
+  depth: Kedalaman maks.
+  depth_hint: Seret pada tali
+  time: Masa dasar
+  time_unit: min
+  less: Kurang lima minit
+  more_time: Tambah lima minit
+  saw: Anda nampak apa?
+  save: Log selaman
+  again: Log satu lagi
+  site: Barracuda Point
+  place: Sipadan, Malaysia
+  number: Selaman {n}
+  species: '{n} spesies'
+  species_one: 1 spesies
+  saved: Sudah masuk buku.
+  book: Buku log anda
+  more: Semua yang buku log ini boleh buat
+  extras:
+  - icon: mic
+    t: Atau sebut saja
+    d: Ceritakan selaman anda kepada telefon dan lihat borangnya terisi sendiri.
+  - icon: camera
+    t: Atau ambil gambarnya
+    d: Halakan kamera pada buku log kertas lama dan dapatkan semula selaman anda, sehelai demi sehelai.
+  - icon: bt
+    t: Atau biar komputer yang buat
+    d: Muat turun daripada kebanyakan komputer selam Bluetooth, atau terus daripada Apple Watch Ultra.
+replay:
+  title: Kemudian mainkan semula *selamannya*.
+  lede: Profil kedalaman daripada komputer selam anda, dengan setiap foto dan haiwan disemat pada minit ia berlaku. Gerakkan jari di sepanjangnya.
+  label: Bergerak sepanjang selaman
+  depth: Kedalaman
+  time: Minit
+  temp: Air
+  moments:
+  - t: Turun ikut tali
+    d: Gas cukup untuk empat puluh minit, dan tiada apa yang perlu dikejar.
+  - t: Bangkai kapal muncul dari kebiruan
+    d: Haluannya pada 27 meter.
+  - t: Penyu sisik, langsung tidak peduli
+    d: Enam minit ia makan span tanpa menghiraukan sesiapa.
+  - t: Spanish shawl di atas terumbu
+    d: Tiga sentimeter panjangnya. Satu bot beratur mahu tengok.
+  - t: Hentian keselamatan
+    d: Tiga minit pada lima meter, sambil memandang ke atas.
+  photo_alts:
+  - Seekor pari manta dilatari matahari
+  - Haluan bangkai kapal di atas pasir putih
+  - Seorang penyelam mengambil gambar penyu sisik
+  - Seekor nudibranch ungu dan oren
+  - Pancaran matahari di atas seekor jerung
+  more: Lihat semua cara memasukkan selaman
+colour:
+  title: Kembalikan warna *merah*.
+  lede: Air menelan warna hangat dahulu. Betulkan warna mengira apa yang laut ambil daripada setiap foto, lalu memulangkannya. Foto asal kekal seperti anda mengambilnya.
+  before: Asal
+  after: Dibetulkan
+  strength: Kekuatan
+  compare: Seret untuk banding
+  pick: Cuba foto lain
+  own: Cuba foto anda
+  own_note: Foto anda kekal pada peranti ini. Tiada apa-apa dimuat naik.
+  alts:
+  - Batu karang di terumbu yang kehijauan
+  - Seekor penyu berehat di stesen pembersihan
+  - Bangkai kapal di dasar laut
+globe:
+  title: Dunia anda, kebanyakannya *di bawah air*.
+  lede: Setiap cahaya pada glob ini ialah tapak selaman sebenar. Log satu selaman dan ia masuk ke peta anda sendiri. Kemudian tekan main dan lihat perjalanan bertahun-tahun berlalu mengikut turutan.
+  play: Mainkan kisah selaman
+  stop: Jeda
+  drag: Seret untuk memutar glob
+  stops:
+  - Stoney Cove, England
+  - Dahab, Mesir
+  - Marsa Alam, Mesir
+  - Kona, Hawaii
+  - Sipadan, Malaysia
+  - Palau
+  counter: '{n} selaman'
+  credit: Tapak selaman © penyumbang OpenStreetMap
+  more: Peta, statistik dan pencapaian
+torch:
+  title: Sentiasa ada yang *belum ditemui*.
+  lede: 'Tiga puluh meter ke bawah dan cahaya pun hilang. Suluh sekeliling: app menyimpan senarai apa yang anda pernah nampak, dan diam-diam menunjukkan apa yang belum.'
+  hint_mouse: Gerakkan lampu suluh dengan tetikus
+  hint_touch: Gerakkan lampu suluh dengan jari
+  found: 'Ditemui: {n} daripada {x}'
+  all: Semuanya sekali. Itu satu pencapaian.
+  medal_note: Satu daripada 246 pencapaian, ada yang tersembunyi
+  reveal: Buka lampu
+plan:
+  title: Bersedia sebelum *giant stride*.
+  lede: Ulang kaji isyarat dalam van, semak masa tanpa hentian di atas bot, dan buat pemeriksaan buddy dengan suara lantang di dek.
+  quiz_title: Apa yang buddy anda beritahu?
+  quiz_right: Betul. {x}
+  quiz_wrong: Belum tepat. Itu “{x}”.
+  quiz_next: Isyarat seterusnya
+  quiz_more: Semua 57 isyarat, dalam video
+  planner_title: Berapa lama anda boleh berada di bawah?
+  planner_depth: Kedalaman
+  planner_gas: Gas
+  planner_gases:
+  - Udara
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: masa tanpa hentian
+  planner_deep: Terlalu dalam untuk campuran ini
+  planner_note: Untuk selaman pertama hari itu, sebagai bantuan merancang. Sentiasa menyelam mengikut komputer selam dan latihan anda.
+  check_title: Pemeriksaan buddy, dibaca kuat
+  check:
+  - Keapungan
+  - Pemberat
+  - Pelepas
+  - Udara
+  - OK akhir
+  check_note: 'Tangan basah tidak perlu sentuh telefon: ia membaca setiap langkah dan menunggu anda.'
+  more: Semua untuk merancang perjalanan
+devices:
+  title: Satu buku log. *Setiap peranti Apple*.
+  lede: Ini bukan app telefon yang diregang. iPad cukup luas untuk membentangkan satu selaman, Mac ibarat meja kerja sebenar, dan Apple Watch Ultra membawa pulang selamannya sendiri.
+  pick: Tunjukkan
+  views:
+  - Satu selaman
+  - Satu spesies
+  - Statistik anda
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Tiga lajur, pintasan papan kekunci, seret dan lepas.
+    ipad: Dua halaman bersebelahan, atau satu yang tinggi. Pusingkan dan ia menyusun semula dirinya.
+    iphone: Semuanya dalam capaian satu ibu jari, walaupun tangan basah.
+    duo: Dibuka menjadi buku log dua halaman.
+    watch: Buku log anda sepintas lalu, dan semakan nitrox pada crown.
+  alts:
+  - mac: '{app} pada Mac: buku log, profil kedalaman dan cuaca hari itu bersebelahan'
+    ipad: Selaman yang sama pada iPad
+    iphone: Selaman yang sama pada iPhone
+  - mac: Ikan lepu ayam India pada Mac, dengan saiz, kedalaman, taburan dan status pemuliharaannya
+    ipad: Spesies yang sama pada iPad
+    iphone: Spesies yang sama pada iPhone
+  - mac: 'Statistik pada Mac: masa di bawah air, rekod dan perkara yang menonjol'
+    ipad: Dunia anda dalam statistik pada iPad
+    iphone: Imbasan tahun ini pada iPhone
+  more: Bagaimana ia disesuaikan dengan setiap peranti
+watch:
+  title: Buku log
+  when: 214 · 9 Dis
+  tiles:
+  - v: '214'
+    l: Selaman
+  - v: '173'
+    l: Spesies
+  - v: 181 j
+    l: Di bawah air
+  - v: 38 m
+    l: Paling dalam
+more:
+  title: Dan *banyak lagi*.
+  lede: 'Pilih apa yang anda ingin tahu. Langkau yang lain: ia tetap ada apabila anda perlukannya.'
+  all: Lihat semua {n} ciri
+  ask:
+    t: Tanya buku log anda
+    d: Soalan biasa, dijawab pada peranti anda.
+    q:
+    - Bila kali terakhir saya nampak kuda laut?
+    - Berapa selaman dengan Sam lebih dalam daripada 30 meter?
+    - Air paling sejuk yang pernah saya selami?
+    a:
+    - Di Blenny Bay, pada selaman 212. Seekor kuda laut berduri, di atas pasir pada 9 meter.
+    - Empat belas. Yang paling dalam ialah Zenobia, pada 38 meter.
+    - '4 °C, di Stoney Cove pada bulan Februari. Anda tulis: “tak nak lagi”.'
+  cards:
+    t: Kad yang seronok ditunjuk
+    d: Kad sijil anda, berlatarkan pemandangan yang sesuai dengan kursusnya, sedia di kaunter pusat selam. Boleh masuk Apple Wallet juga.
+    names:
+    - Open Water
+    - Terumbu
+    - Penyelamat
+    - Bangkai kapal
+    - Malam
+    - Selaman dalam
+    - Jurugambar
+    - Gua terbuka
+    - Ais
+    - Hanyut
+    - Penyelam bebas
+    - Divemaster
+  offline:
+    t: Tiada isyarat? Tiada masalah.
+    d: Panduan, buku log dan fungsi log semuanya berjalan di atas liveaboard di tengah laut entah di mana. Ia menyelaras sebaik anda kembali ke talian.
+  buddies:
+    t: Hantar kepada buddy anda
+    d: Satu selaman, masuk buku log semua orang. Hantar butiran ringkas dan foto kepada sesiapa yang ada {app}.
+  share:
+    t: Memang untuk ditunjuk-tunjuk
+    d: Jadikan selaman atau haiwan sebagai kad, story atau filem pendek, dibuat pada peranti anda.
+  emergency:
+    t: Bantuan, dua ketikan saja
+    d: Nombor kecemasan untuk tempat anda berada, insurans dan butiran anda, semuanya ada walaupun tanpa isyarat.
+  gear:
+    t: Kelengkapan yang diservis
+    d: Ia mengira selaman bagi setiap regulator, dan memberitahu anda apabila tiba masa servis.
+  widgets:
+    t: Pada Skrin Utama anda
+    d: Perjalanan seterusnya, selaman terakhir, isyarat hari ini.
+  yours:
+    t: Milik anda untuk dibawa pergi
+    d: Eksport semuanya, cetak buku log sebenar, atau terima sandaran melalui e-mel setiap bulan.
+price:
+  title: Satu langganan. *Semuanya* termasuk.
+  lede: Tiada peringkat, tiada ciri berkunci, tiada iklan. Cuba semuanya selama {days} hari sebelum membuat keputusan.
+  yearly: Tahunan
+  monthly: Bulanan
+  per_year: setahun
+  per_month: sebulan
+  yearly_note: Lebih murah daripada membayar bulanan selama setahun.
+  items:
+  - Setiap ciri, di iPhone, iPad, Mac dan Apple Watch
+  - Selaman, haiwan, foto dan video tanpa had
+  - Penyelarasan antara semua peranti anda
+  - Panduan hidupan laut penuh, termasuk luar talian
+  - Tiada iklan, dan tiada apa-apa dijual kepada sesiapa
+  trial: Percubaan memerlukan akaun tetapi tidak memerlukan butiran pembayaran, jadi tiada apa-apa yang perlu diingat untuk dibatalkan.
+  lapse: 'Jika anda berhenti, buku log tetap milik anda: anda masih boleh membacanya dan mengeksport setiap selaman.'
+faq:
+  title: Sebelum anda terjun
+  items:
+  - q: Adakah {app} komputer selam?
+    a: Bukan. Ia buku log. Ia merekodkan selaman selepas selesai dan membantu anda merancang yang seterusnya, tetapi tidak sekali-kali menggantikan komputer selam, latihan atau pertimbangan anda.
+  - q: Adakah komputer selam saya boleh digunakan dengannya?
+    a: Kemungkinan besar boleh. {app} memuat turun melalui Bluetooth daripada banyak model Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi dan lain-lain. Selaman jam Garmin masuk sebagai fail, dan selaman Apple Watch Ultra masuk dengan sendirinya.
+    link: features/dive-computers/#models
+  - q: Boleh saya bawa buku log lama?
+    a: Boleh. Import fail UDDF, Subsurface, FIT dan hamparan (CSV), atau ambil gambar halaman buku log kertas dan semak apa yang dibaca sebelum menyimpannya.
+  - q: Adakah ia berfungsi tanpa isyarat?
+    a: Ya. Fungsi log, seluruh buku log anda dan panduan spesies berfungsi luar talian, dan semuanya diselaraskan apabila anda kembali ke talian. Hanya perkara langsung seperti ramalan dan carian pintar memerlukan sambungan.
+  - q: Apa yang berlaku selepas percubaan {days} hari?
+    a: Anda boleh melanggan pada harga {yearly} setahun atau {monthly} sebulan. Jika tidak, buku log anda menjadi baca sahaja dan anda masih boleh mengeksport semuanya, bila-bila masa anda mahu.
+  - q: Ke mana foto saya pergi?
+    a: Ke app Foto Apple atau iCloud anda sendiri, ikut pilihan anda. Kami tidak menyimpan salinan. Jika anda menghantar foto bersama selaman kepada buddy, salinan itu dipadam selepas 30 hari.
+  - q: Ada versi Android?
+    a: Buat masa ini tiada. {app} dibuat untuk iPhone, iPad, Mac dan Apple Watch.
+  more: Bantuan lanjut
+end:
+  title: Ke mana anda akan *menyelam* selepas ini?
+  lede: Bawa buku log yang betul-betul mengingatinya.
+footer:
+  features: Ciri
+  explore: Teroka
+  help: Bantuan
+  legal: Undang-undang
+  support: Sokongan
+  privacy: Privasi
+  terms: Terma perkhidmatan
+  licence: Lesen
+  credits: Kredit gambar
+  about: Lagi daripada {developer}
+  tagline: Dibuat oleh seorang penyelam yang asyik lupa nama ikan.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch dan App Store ialah tanda dagangan Apple Inc. Nama lain ialah hak pemilik masing-masing, yang tiada kaitan dengan {app}.
+notfound:
+  title: Anda sudah hanyut dari tapak
+  body: Tiada halaman di sini, cuma seekor frogfish yang sangat pandai menyamar sebagai batu. Naik perlahan-lahan dan mula semula.
+  back: Kembali ke permukaan
+chapters:
+  title: Semua yang ia *boleh buat*.
+  lede: Semua {n} ciri, dalam lapan bab pendek. Cari yang penting bagi anda, atau merayau saja.
+  meta_title: Semua ciri
+  meta_description: 'Semua ciri {app}, log selaman untuk iPhone, iPad, Mac dan Apple Watch: hidupan laut, komputer selam, statistik, perancangan, perkongsian dan sandaran.'
+  search: Cari ciri
+  search_placeholder: Cuba “nitrox”, “foto” atau “Siri”
+  none: Tiada yang sepadan. Beritahu kami apa yang anda harapkan di halaman sokongan.
+  all: Semua
+  count: '{n} ciri'
+  next: Bab seterusnya
+  open: Buka bab ini
+  star: Yang utama
+  rest: Dan butirannya
+  try_it: Cuba di sini
+  sealife_demo: Teroka 2,280 haiwan daripada panduan, terus dalam pelayar anda.
+  signals_demo: Semua 57 isyarat dalam video, dengan kuiz untuk melihat apa yang melekat.
+  sea-life:
+    name: Hidupan laut
+    title: Beri ia *nama*.
+    lede: Tiga belas ribu spesies, dilukis, dihuraikan dan sedia luar talian, dengan carian yang tidak kisah walaupun anda cuma ingat jalurnya.
+    meta_title: Panduan hidupan laut dan kenal ikan untuk penyelam
+    meta_description: Kenal pasti apa yang anda nampak semasa menyelam daripada 13,000 spesies. Cari ikut warna, huraian atau nama biasa, dan bina senarai hayat anda.
+  logbook:
+    name: Buku log
+    title: Selaman yang *ditulis* dengan betul.
+    lede: Tiga puluh saat di atas bot atau sejam di sofa. Ia menerima sebanyak mana butiran yang anda mahu beri, dan tidak pernah mendesak.
+    meta_title: App buku log selam skuba
+    meta_description: 'Log selaman dalam beberapa saat: seret penanda kedalaman, guna suara, atau ambil gambar buku log kertas. Lengkap dengan foto, gas, cuaca dan perjalanan.'
+  dive-computers:
+    name: Komputer selam
+    title: Biar komputer anda *yang menulis*.
+    lede: Muat turun melalui Bluetooth, terus daripada Apple Watch Ultra, atau daripada fail yang ditinggalkan app lain.
+    meta_title: Muat turun komputer selam anda ke iPhone
+    meta_description: Muat turun selaman daripada Shearwater, Suunto, Scubapro, Mares, Cressi dan lain-lain melalui Bluetooth. Import Apple Watch Ultra, Garmin dan UDDF.
+  stats-and-map:
+    name: Statistik dan peta
+    title: Lihat *jumlah semuanya*.
+    lede: Ke mana anda pernah pergi, bagaimana anda berubah, dan sekali-sekala satu kejutan. Ia hanya memberitahu apa yang disokong oleh angka.
+    meta_title: Statistik selaman, peta dan pencapaian
+    meta_description: Lihat setiap tapak selaman anda pada peta, mainkan semula kisah selaman, jejaki penggunaan udara dan rekod, dan raih 246 pencapaian dalam sebelas koleksi.
+  planning:
+    name: Perancangan
+    title: Semuanya *sebelum* masuk air.
+    lede: Perjalanan, kelengkapan, isyarat, gas dan ramalan, mengikut turutan anda memerlukannya.
+    meta_title: Perancang selaman, isyarat tangan dan pemeriksaan buddy
+    meta_description: 'Rancang perjalanan selam: masa tanpa hentian, keadaan laut, 57 video isyarat tangan, pemeriksaan buddy, senarai bungkusan, servis dan nombor kecemasan.'
+  sharing:
+    name: Perkongsian dan orang
+    title: Selaman lebih seronok *diceritakan*.
+    lede: Kad dan filem yang layak disiarkan, dan cara lebih pantas memasukkan satu selaman ke dalam buku log semua orang.
+    meta_title: Kongsi selaman dan tukar kad dengan buddy
+    meta_description: Jadikan selaman atau spesies sebagai kad kongsi, story atau video pendek, hantar selaman ke buku log buddy, dan simpan halaman untuk setiap teman menyelam.
+  devices:
+    name: Pada peranti anda
+    title: Selesa di *setiap skrin Apple*.
+    lede: Direka berasingan untuk setiap satu, kemudian disatukan dengan widget, Siri dan segala kelengkapan lain.
+    meta_title: Log selaman untuk iPad, Mac dan Apple Watch
+    meta_description: '{app} direka untuk iPhone, iPad, Mac dan Apple Watch, lengkap dengan widget, Siri, Spotlight, Aktiviti Langsung, Handoff dan Kesihatan.'
+  your-data:
+    name: Data anda
+    title: Ini buku log *anda*.
+    lede: Ia berfungsi tanpa isyarat, menyelaras apabila boleh, dan pergi bersama anda bila-bila masa anda mahu.
+    meta_title: Log selaman luar talian dengan selaras dan sandaran
+    meta_description: Log selaman tanpa isyarat dan selaraskan kemudian. Foto kekal dalam Foto Apple atau iCloud anda. Eksport ke UDDF, CSV atau PDF, dan sandaran melalui e-mel.
+features:
+  guide:
+    t: Panduan 13,000 spesies
+    d: Ikan, jerung, pari, lintah laut, batu karang, ketam dan segala di antaranya, dipilih kerana penyelam memang menemuinya. Gambar bagi 3,000 yang paling kerap dilog sudah terbina dalam app, jadi ia ada di atas bot tanpa isyarat.
+  describe:
+    t: Huraikan, tak perlu cantik
+    d: “Benda leper kelabu tertanam dalam pasir, ekor macam cemeti.” Carian pintar membaca huraian anda dan memberikan tekaan terbaiknya bersama gambar. Anda pilih yang anda nampak.
+  species-page:
+    t: Halaman untuk setiap haiwan
+    d: Saiz sebenarnya di sebelah penyelam, sedalam mana ia hidup, di mana ia ditemui di dunia, apa yang dimakannya dan sama ada ia menggigit. Cerapan anda sendiri ada di bahagian atas.
+  looks:
+    t: Jantan, betina dan juvenil
+    d: Ada ikan yang kelihatan seperti tiga spesies berbeza sepanjang hayatnya. Gambar setiap rupa disusun bersebelahan, dan anda boleh log yang anda nampak.
+  any-name:
+    t: Apa-apa nama pun boleh
+    d: Cari dengan nama biasa, nama tempatan, nama saintifik, nama saintifik lama, atau nama yang digunakan kedai akuarium. Semuanya membawa kepada haiwan yang sama.
+  colour-search:
+    t: Cari ikut warna
+    d: Pilih warna yang anda ingat dan panduan meletakkan haiwan yang paling berkemungkinan di atas.
+  life-list:
+    t: Senarai hayat anda
+    d: Setiap spesies yang pernah anda log, dengan bila dan di mana anda mula-mula menemuinya serta berapa kerap selepas itu.
+  to-find:
+    t: Belum ditemui
+    d: 'Sisi lain senarai itu: haiwan biasa dari tempat anda menyelam yang belum anda log, ditunjukkan sebagai bayang yang diam.'
+  nearby:
+    t: Dilihat berdekatan
+    d: Apa yang direkodkan penyelam lain di sekitar anda. Cerapan dikongsi tanpa nama, dibundarkan kepada kawasan luas dan bulan, dan hanya muncul apabila dua orang bersetuju.
+  seasons:
+    t: Bulan yang tepat
+    d: Bila sesuatu spesies biasanya dilihat di setiap tempat, supaya anda menempah ketika manta ada, bukan selepas ia pergi.
+  wildlife:
+    t: Apa yang hidup di sana
+    d: Pilih mana-mana tempat di dunia dan lihat lima puluh haiwan yang paling kerap direkodkan penyelam di situ, dengan yang pernah anda nampak bertanda.
+  count:
+    t: Seekor penyu atau dua ratus ikan jack
+    d: Log berapa ekor yang anda nampak dengan satu ketikan, dan tambah kata-kata sendiri apabila nombor tidak memadai.
+  hazards:
+    t: Awas yang itu
+    d: Duri berbisa, sengatan, gigitan dan perangai garang ditandai dengan jelas pada halaman.
+  conservation:
+    t: Bagaimana keadaannya
+    d: Status pemuliharaan setiap spesies, daripada kurang membimbangkan hingga terancam kritikal, pada skala yang mudah dibaca sepintas lalu.
+  just-described:
+    t: Haiwan misteri
+    d: Log huraiannya apabila anda tidak pernah pasti apa sebenarnya. {app} menyimpan kata-kata anda dan mencadangkan padanan kemudian.
+  ask-for-species:
+    t: Tidak jumpa?
+    d: Hantar permintaan daripada pemilih haiwan dan kami akan menimbang untuk menambahkannya.
+  visual:
+    t: Mula dengan foto
+    d: Guna Visual Intelligence iPhone pada gambar haiwan untuk mencarinya dalam panduan.
+  folklore:
+    t: Cerita rakyat
+    d: Cuba cari ikan duyung. Atau penghuni tertentu di Loch Ness.
+  quick-log:
+    t: Log dalam beberapa saat
+    d: Seret penanda menuruni tali untuk kedalaman, ketik masa, ketik apa yang anda nampak. Tapak, buddy dan gas biasa anda sudah menunggu.
+  voice:
+    t: Sebut saja
+    d: “Dua puluh dua meter, lima puluh minit, guna nitrox dengan Sam, nampak frogfish.” Borang terisi sendiri semasa anda bercakap, dan menyerlahkan apa yang didengarnya supaya anda boleh menyemak.
+  paper:
+    t: Ambil gambar buku log kertas
+    d: Halakan kamera pada satu halaman dan ia membaca tulisan tangan, memisahkan halaman kepada selaman, dan menunjukkan setiap satu untuk anda luluskan. Apa-apa yang ia tidak pasti ditandai kuning.
+  dive-page:
+    t: Halaman untuk setiap selaman
+    d: 'Profil, foto, haiwan, cuaca dan nota anda, di bawah pemandangan yang sesuai dengan selaman: terumbu, bangkai kapal, malam, ais, kelp dan banyak lagi.'
+  photos:
+    t: Foto di tempat ia berlaku
+    d: Gambar dipadankan dengan selaman mengikut masa ia diambil, dan disemat pada profil kedalaman di minit itu.
+  videos:
+    t: Video juga
+    d: Klip berada di sebelah foto anda dan dimainkan terus dalam selaman.
+  colour:
+    t: Betulkan warna
+    d: Mengembalikan warna merah yang diambil air, dengan peluncur untuk menetapkan kadarnya. Satu foto atau seluruh selaman. Foto asal anda tidak sekali-kali diubah.
+  weather:
+    t: Cuaca yang diingati
+    d: Ia mengisi keadaan langit, suhu udara, waktu matahari terbenam dan bulan bagi mana-mana selaman, termasuk dari tahun 1980-an.
+  gas:
+    t: Gas dan tangki
+    d: Udara, nitrox dan trimix, beberapa tangki, tekanan mula dan akhir, dan penggunaan udara dikira untuk anda.
+  kinds:
+    t: Skuba, selam bebas dan snorkeling
+    d: Setiap jenis dinomborkan dan dikira berasingan, dan selaman bebas menyimpan setiap tahanan nafas.
+  trips:
+    t: Perjalanan dan kursus
+    d: Selaman berkumpul menjadi perjalanan dengan sendirinya, jadi dua minggu di Laut Merah dibaca seperti satu bab, bukan senarai.
+  site-suggestions:
+    t: Ia kenal tapaknya
+    d: 'Mula menaip atau berdiri di pantai: beribu-ribu tapak selaman bernama, serta setiap tapak yang pernah anda log.'
+  story:
+    t: Cerita daripada nota anda
+    d: Pada peranti dengan Apple Intelligence, jadikan fakta dan catatan ringkas selaman sebagai cerita pendek yang sedap dibaca. Ia ditulis pada peranti anda.
+  ask:
+    t: Tanya buku log anda
+    d: “Bila kali terakhir saya nampak kuda laut?” Tanya dengan bahasa biasa pada peranti dengan Apple Intelligence. Jawapannya datang daripada selaman anda sendiri, dan dicari pada peranti anda.
+  search-all:
+    t: Satu carian untuk semuanya
+    d: Selaman, tapak, orang, haiwan, foto, isyarat dan tetapan, daripada satu kotak.
+  recents:
+    t: Ia ingat siapa dan di mana
+    d: Buddy, pemandu, pengendali dan tapak terakhir anda hanya satu ketikan pada setiap selaman.
+  merge:
+    t: Gabungkan dan pisahkan
+    d: Dua komputer, satu selaman? Gabungkan dan simpan kedua-dua profil. Timbul di pertengahan? Pisahkan kepada dua. Kedua-duanya boleh dibuat asal.
+  stickers:
+    t: Buat pelekat
+    d: Jadikan selaman sebagai gambar kecil dengan Image Playground, pada peranti yang memilikinya.
+  bluetooth:
+    t: Muat turun melalui Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon dan lain-lain. Gandingkan sekali, kemudian cukup satu ketikan selepas setiap selaman.
+  watch-ultra:
+    t: Apple Watch Ultra, secara automatik
+    d: Selaman yang dirakam pada Watch anda tiba bersama kedalaman dan suhunya, sedia untuk ditambah. Tanpa kabel, tanpa eksport.
+  import:
+    t: Bawa buku log lama anda
+    d: UDDF, Subsurface, FIT dan hamparan semuanya boleh dibawa masuk, di latar belakang, tanpa apa-apa diimport dua kali.
+  garmin:
+    t: Jam Garmin
+    d: 'Eksport selaman daripada Garmin Connect sebagai fail FIT dan buka dalam {app}: termasuk profil, gas dan tahanan nafas.'
+  background:
+    t: Jalan terus tanpa anda
+    d: Muat turun yang lama dan import besar diteruskan semasa anda menggunakan app lain, dengan kemajuannya pada Skrin Kunci.
+  matching:
+    t: Tiada pendua
+    d: Muat turun dipadankan dengan selaman yang sudah anda log sendiri, dan hanya mengisi apa yang tiada.
+  several:
+    t: Dua komputer untuk satu selaman
+    d: Simpan kedua-dua bacaan dan tukar carta antara keduanya.
+  open-in:
+    t: Buka dalam {app}
+    d: Ketik fail selaman dalam Mail, Fail atau Mesej dan ia terus masuk.
+  journey:
+    t: Mainkan kisah selaman anda
+    d: Tekan main dan peta bergerak dari selaman pertama hingga yang terakhir, dengan kiraan yang terus meningkat.
+  findings:
+    t: Apa yang dikesan oleh angka
+    d: “Arus kuat menggunakan 9% lebih banyak udara.” “Anda nampak paling banyak dengan Alex.” Setiap penemuan menyatakan berapa selaman yang menjadi asasnya, dan tiada yang muncul sehingga datanya cukup.
+  milestones:
+    t: 246 pencapaian
+    d: Untuk air sejuk, awal pagi, negara baharu, selaman bersama dan mata yang tajam untuk benda kecil. Tidak sekali-kali untuk menyelam lebih dalam daripada sepatutnya.
+  air-use:
+    t: Penggunaan udara
+    d: 'Bagaimana ia berubah dari tahun ke tahun, dan apa yang mengubahnya: arus, kesejukan, kedalaman, teman.'
+  world:
+    t: Dunia anda
+    d: Setiap negara dan laut yang pernah anda selami, dibandingkan mengikut jarak penglihatan, kehangatan, penilaian dan spesies baharu.
+  year:
+    t: Tahun anda
+    d: Setiap hari di bawah air sebagai satu petak, bulan terbaik anda, dan apa yang baharu.
+  buddies-stats:
+    t: Anda dan mereka
+    d: Berapa selaman anda bersama setiap orang, di mana, dan apa yang anda nampak bersama.
+  site-pages:
+    t: Halaman untuk setiap tapak
+    d: Semua selaman anda di situ, apa yang anda nampak, keadaan biasanya, dan dengan siapa.
+  your-sites:
+    t: Tapak dari serata dunia
+    d: Beribu-ribu tapak selaman yang diketahui ada pada peta, dan tapak baharu muncul apabila lebih daripada seorang penyelam melognya.
+  hidden-medals:
+    t: Pingat tersembunyi
+    d: Kami tidak akan bocorkan.
+  teaser:
+    t: Sesuatu yang baharu pada hari kering
+    d: Apabila sudah lama anda tidak menyelam, buku log dibuka dengan satu fakta kecil tentang selaman anda sendiri.
+  signals:
+    t: 57 isyarat tangan dalam video
+    d: Dilakukan di bawah air oleh penyelam dengan kelengkapan sebenar. Perlahankan, atau terbalikkan untuk melihat dari sudut pandang buddy.
+  planner:
+    t: Perancang selaman
+    d: Masa tanpa hentian, tekanan oksigen dan campuran terbaik semasa anda menyeret kedalaman, dengan udara atau nitrox, di altitud tinggi atau air tawar. Ia untuk merancang, dan tidak sekali-kali menggantikan komputer selam anda.
+  trip-plan:
+    t: Perjalanan seterusnya, di satu tempat
+    d: Tarikh, kira detik, keadaan laut yang biasa ketika itu, ramalan apabila sudah hampir, dan apa yang mungkin anda nampak.
+  practise:
+    t: Berlatih isyarat
+    d: Telefon anda berlakon sebagai buddy. Anda sebut maksudnya.
+  buddy-check:
+    t: Pemeriksaan buddy yang bersuara
+    d: Membaca setiap langkah dengan kuat dan menunggu anda berkata ia selesai, jadi tangan basah tidak perlu menyentuh telefon.
+  conditions:
+    t: Laut dan langit
+    d: Suhu air, ombak, arus dan angin di destinasi anda, sekarang dan pada tahun biasa.
+  packing:
+    t: Senarai bungkusan
+    d: Senarai yang munasabah sebagai permulaan, ditambah kelengkapan anda sendiri, dan ditanda sebaik masuk ke dalam beg.
+  emergency:
+    t: Semasa kecemasan
+    d: Nombor yang betul untuk tempat anda berada, termasuk talian kecemasan selam, dan apa yang perlu dibuat sementara menunggu. Berfungsi tanpa isyarat, dari mana-mana dalam app.
+  emergency-details:
+    t: Butiran anda, sedia ditunjuk
+    d: Insurans, nota perubatan dan siapa yang perlu dihubungi, pada satu halaman yang boleh anda tunjukkan. Ia kekal pada peranti anda melainkan anda memilih untuk menyelaraskannya.
+  gear:
+    t: Kelengkapan dan servis
+    d: Setiap regulator, komputer dan sut dengan kiraan selamannya, dan peringatan apabila tiba masa servis atau tukar bateri.
+  renewals:
+    t: Tiada yang luput begitu saja
+    d: Peringatan sebelum insurans, borang perubatan atau pensijilan anda tamat tempoh.
+  cert-cards:
+    t: Kad sijil
+    d: Depan dan belakang setiap kad anda, pada pemandangan yang sesuai dengan kursusnya, cukup besar untuk dibaca dari seberang kaunter.
+  wallet:
+    t: Kad dalam Apple Wallet
+    d: Tambah sijil ke Wallet dan ia memastikan jumlah selaman anda sentiasa terkini.
+  arrival:
+    t: Peringatan ketibaan
+    d: Jika anda menghidupkannya, {app} menawarkan untuk memulakan log apabila anda tiba di tapak yang pernah anda selami. Lokasi anda tidak sekali-kali meninggalkan peranti.
+  share-studio:
+    t: Studio kongsi
+    d: Jadikan selaman, perjalanan atau haiwan sebagai gambar untuk siaran, story atau mesej. Pilih apa yang ada padanya, dan apa yang tiada.
+  send-dive:
+    t: Hantar kepada buddy anda
+    d: Kongsi butiran ringkas selaman dan foto pilihan anda dengan semua yang ada di situ, secara dekat atau melalui pautan. Mereka menyemaknya dan ia masuk ke buku log mereka. Mereka juga perlukan {app}.
+  buddy-swap:
+    t: Tukar kad dengan buddy
+    d: Dekatkan dua telefon dan anda berdua ada dalam buku log masing-masing, lengkap dengan foto.
+  share-video:
+    t: Filem pendek selaman
+    d: Profil terlukis, haiwan berenang masuk, peta menjatuhkan pin. Sepuluh hingga tiga puluh saat, dibuat pada peranti anda.
+  species-cards:
+    t: Tunjukkan apa yang anda nampak
+    d: Kad untuk haiwan itu sendiri, dengan nama, saiz dan tempat anda menemuinya.
+  people:
+    t: Halaman untuk setiap orang
+    d: Setiap selaman anda bersama, dari yang pertama hingga terakhir. Tambah foto, atau betulkan nama pada semua selaman serentak.
+  contacts:
+    t: Pilih daripada kenalan anda
+    d: Tambah buddy daripada senarai kenalan anda tanpa memberi {app} akses kepada yang lain.
+  share-from-photos:
+    t: Dari Foto ke selaman
+    d: Kongsi gambar ke {app} daripada app Foto dan ia menemui selaman yang betul melalui masanya.
+  community:
+    t: Berguna kepada penyelam lain
+    d: Cerapan anda membantu menunjukkan apa yang ada di sekitar kepada semua orang, tanpa nama anda, tempat sebenar atau tarikhnya. Matikan jika anda tidak mahu.
+  iphone:
+    t: iPhone
+    d: Dibina untuk satu ibu jari di atas bot yang beralun, dengan sasaran besar dan butang kuning yang sentiasa bermaksud log selaman.
+  ipad:
+    t: iPad
+    d: Senarai di satu sisi dan selaman di sisi lain dalam landskap, rel nipis dalam potret, dan tandatangan dengan Apple Pencil.
+  mac:
+    t: Mac
+    d: 'App Mac sebenar: satu tetingkap, bar sisi, pintasan papan kekunci, seret dan lepas, dan kawalan di bar menu.'
+  watch-app:
+    t: Apple Watch
+    d: Buku log anda sepintas lalu, komplikasi untuk perjalanan seterusnya, dan semakan kedalaman nitrox yang anda putar dengan crown.
+  watch-site:
+    t: Tapak selaman di pergelangan tangan
+    d: Tiba di tapak yang pernah anda selami dan Watch anda boleh menunjukkan apa yang anda nampak di situ kali lepas.
+  widgets:
+    t: Widget
+    d: Perjalanan seterusnya, selaman terakhir, pada hari ini, pencapaian seterusnya, spesies dan isyarat hari ini, dalam setiap saiz, pada Skrin Utama, Skrin Kunci, StandBy dan desktop Mac.
+  live-activity:
+    t: Langsung pada hari menyelam
+    d: Selang permukaan anda dikira naik pada Skrin Kunci antara selaman.
+  siri:
+    t: Siri dan Pintasan
+    d: Tanya bila kali terakhir anda menyelam, dengan siapa, atau suruh ia log selaman.
+  spotlight:
+    t: Dalam Spotlight
+    d: Selaman, tapak dan haiwan anda muncul apabila anda mencari di iPhone atau Mac.
+  controls:
+    t: Pusat Kawalan
+    d: Log selaman atau buka halaman kecemasan daripada Pusat Kawalan, Skrin Kunci atau butang Tindakan.
+  focus:
+    t: Fokus untuk perjalanan selam
+    d: Semasa Fokus perjalanan anda hidup, {app} dibuka pada perjalanan itu dan menyimpan pemberitahuan lain untuk kemudian.
+  handoff:
+    t: Handoff
+    d: Mula di telefon, habiskan di Mac, tepat di tempat anda berhenti.
+  health:
+    t: Kesihatan Apple
+    d: Simpan selaman sebagai senaman bawah air jika anda mahu ia dikira. Ia dimatikan sehingga anda memintanya.
+  translation:
+    t: Nota dalam apa-apa bahasa
+    d: Nota atau huraian dalam bahasa lain boleh diterjemahkan pada peranti anda.
+  units:
+    t: Unit anda
+    d: Meter atau kaki, bar atau psi, Celsius atau Fahrenheit, kilogram atau paun. Campur ikut suka.
+  languages:
+    t: Haiwan dalam bahasa anda
+    d: Nama spesies dalam berpuluh-puluh bahasa, termasuk panggilannya di negara tempat anda menemuinya.
+  offline:
+    t: Berfungsi tanpa isyarat
+    d: Fungsi log, buku log, foto dan panduan spesies semuanya ada pada peranti anda. Ramalan langsung dan carian pintar menunggu dengan sopan sehingga anda kembali.
+  sync:
+    t: Sentiasa selaras
+    d: Edit di iPad, lihat di telefon. Jika dua peranti mengubah selaman yang sama, kedua-dua perubahan disimpan.
+  own-cloud:
+    t: Foto anda kekal milik anda
+    d: Ia berada dalam Foto Apple atau iCloud anda sendiri, ikut pilihan anda. Kami tidak menyimpannya, dan tiada storan perlu dibeli.
+  backups:
+    t: Sandaran di tangan anda
+    d: Salinan penuh disimpan ke mana-mana folder pilihan anda, sebentar selepas setiap perubahan.
+  email-backup:
+    t: Sandaran melalui e-mel
+    d: Sebulan sekali, jika anda mahu, satu pautan untuk memuat turun semuanya.
+  export:
+    t: Boleh pergi bila-bila masa
+    d: Eksport setiap selaman sebagai UDDF, yang boleh dibaca oleh log selaman lain, atau sebagai hamparan.
+  printed:
+    t: Buku log bercetak
+    d: Susun semua selaman, satu perjalanan atau satu kursus sebagai buku log sebenar bersaiz A4 atau Letter, dengan foto dan ruang tandatangan.
+  bin:
+    t: Berubah fikiran
+    d: Selaman yang dipadam menunggu tiga puluh hari, kalau-kalau anda berubah fikiran.
+  read-only:
+    t: Tidak pernah jadi tebusan
+    d: Jika langganan anda tamat, anda masih boleh membuka setiap selaman dan mengeksport semuanya.
+  privacy-first:
+    t: Tiada iklan, tiada penjejak
+    d: Tiada apa-apa dijual dan tiada sesiapa mengekori anda. Statistik penggunaan adalah tanpa nama, dan anda boleh mematikannya.
+  big-logbooks:
+    t: Dibina untuk buku log besar
+    d: Diuji dengan 5,000 selaman, pada peranti yang lebih lama.
+animals:
+  '137206': Penyu Agar
+  '220083': Moorish Idol
+  '159559': Ikan Lepu Ayam
+  '214557': Jerung Karang Sirip Putih
+  '217502': Belut Moray Gergasi
+  '210788': Sotong Kurita Siang
+  '764917': Naga Biru
+  '278243': Pari Helang Bintik Putih
+  '278400': Ikan Badut Ocellaris
+  '220001': Ikan Bidadari Maharaja
+  '219683': Yellow Tang
+  '220317': Sotong Mengabang
+  '212237': Kuda Laut Biasa
+  '1667027': Mourning Cuttlefish
+  '217529': Belut Reben
+  '217851': Painted Frogfish
+  '1026118': Pari Manta Lautan
+  '273264': Ikan Mandarin
+  '135301': Obor-obor Surai Singa
+  '282248': Naga Laut Berdaun
+  '220297': Udang Mantis Merak
+search_words:
+  fish: ikan, ikan-ikan, fish
+  shark: jerung, yu, ikan yu, ikan jerung, shark
+  ray: pari, ikan pari, ray
+  slug: lintah laut, siput tanpa cangkerang, slug
+  nudibranch: nudibranch, nudi, nudibranc, nudibrank
+  crab: ketam, umang-umang, crab
+  shrimp: udang, shrimp
+  lobster: udang karang, udang kara, lobster
+  octopus: sotong kurita, kurita, gurita, octopus
+  squid: sotong, sotong mengabang, squid
+  cuttlefish: sotong katak, cuttlefish
+  jellyfish: obor-obor, ubur-ubur, obor obor, ubur ubur, jellyfish
+  coral: karang, batu karang, terumbu karang, coral
+  anemone: anemon, anemone, buran, anemon laut
+  starfish: tapak sulaiman, bintang laut, starfish
+  urchin: landak laut, tehe-tehe, tehe tehe, urchin
+  snail: siput, siput laut, snail
+  shell: cangkerang, cengkerang, kulit siput, shell
+  clam: kerang, kima, kepah, clam
+  worm: cacing, cacing laut, worm
+  sponge: span, span laut, sponge
+  turtle: penyu, kura-kura, turtle
+  snake: ular, ular laut, snake
+  whale: paus, ikan paus, whale
+  dolphin: lumba-lumba, ikan lumba-lumba, lumba lumba, dolphin
+  seal: anjing laut, singa laut, seal
+  eel: belut, belut laut, eel
+  seahorse: kuda laut, seahorse
+  manta: manta, pari manta
+  stingray: pari penyengat, pari berduri, pari sengat, stingray
+  moray: moray, belut moray, malung
+  barracuda: barracuda, barakuda, alu-alu, kacang-kacang, ikan alu-alu
+  lionfish: lepu ayam, ikan lepu ayam, lepu, ikan lepu, ikan singa, lionfish
+  clownfish: ikan badut, badut, nemo, clownfish
+  butterflyfish: ikan rama-rama, ikan kupu-kupu, rama-rama, kupu-kupu, butterflyfish
+  parrotfish: ikan bayan, bayan, ikan kakak tua, parrotfish
+  pufferfish: ikan buntal, buntal, pufferfish
+  hammerhead: jerung tukul, jerung kepala tukul, yu tukul, yu sanggul, kepala tukul, hammerhead
+  black: hitam, gelap, kehitaman
+  white: putih, keputihan
+  grey: kelabu, kekelabuan, perak, abu-abu
+  yellow: kuning, kekuningan, emas, keemasan
+  orange: oren, jingga, orange
+  red: merah, kemerahan
+  pink: pink, merah jambu, merah muda
+  purple: ungu, keunguan, lembayung, purple
+  blue: biru, kebiruan
+  green: hijau, kehijauan
+  brown: coklat, cokelat, perang, keperangan
+  tiny: sangat kecil, halus, seni, kecil sangat, kecik sangat
+  small: kecil, kecik, kecil-kecil
+  big: besar, besar-besar
+  huge: gergasi, sangat besar, besar gila, raksasa
+  long: panjang, memanjang
+  thin: kurus, nipis, halus panjang, ramping, langsing
+  round: bulat, gemuk, bundar, bujur
+  flat: leper, pipih, rata
+  striped: berjalur, jalur, belang, berbelang, jalur-jalur, belang-belang
+  spotted: berbintik, bintik, bintik-bintik, berbintik-bintik, tompok, bertompok, tompok-tompok
+  spiky: berduri, duri, duri-duri, tajam
+  transparent: lut sinar, jernih, telus, transparent
+  legs: kaki, berkaki
+  claws: sepit, penyepit, bersepit
+  tentacles: sesungut, tentakel, bersesungut
+  arms: lengan, tangan, berlengan
+  wings: sayap, bersayap, kepak
+  skip: yang, dan, dengan, di, dalam, pada, atas, ada, itu, ini, ia, saya, aku, nampak, ternampak, seekor, ekor, sangat, banyak, warna, berwarna, macam, seperti, rupa, benda, haiwan, binatang
+computers:
+  title: Komputer anda *ada dalam senarai*?
+  lede: '{app} membaca {n} komputer selam daripada {m} pengeluar. Jika komputer anda tiada di sini, mana-mana komputer yang app-nya boleh mengeksport fail UDDF, FIT atau CSV tetap boleh digunakan.'
+  search: Cari komputer selam anda
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} komputer selam'
+  none: Belum ada dalam senarai. Eksport fail UDDF, FIT atau CSV daripada app asalnya, atau tulis kepada sokongan dan minta kami menambahnya.
+  bluetooth: Melalui Bluetooth
+  garmin: Daripada fail yang dieksport Garmin Connect
+  apple: Daripada Kesihatan Apple, dengan sendirinya
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Peneroka hidupan laut: 2,280 haiwan marin'
+  meta_description: Cari 2,280 haiwan marin berilustrasi ikut nama, warna atau huraian. Lihat saiz, kedalaman, taburan, diet dan namanya dalam bahasa lain.
+  title: Kenali *penduduk tempatan*.
+  lede: Ketik seekor haiwan dan lihat ia berenang. Ini baru sedikit daripada panduan dalam {app}, yang mengenali lebih 13,000 spesies.
+  search: Cari ikut nama atau huraian
+  placeholder: Ikan oren kecil, pari helang, ikan panjang kurus…
+  colours: Warna
+  groups_label: Jenis
+  all: Semua
+  sort: Isih
+  sorts:
+  - Paling kerap dilihat
+  - A hingga Z
+  - Paling besar dahulu
+  - Paling kecil dahulu
+  count: '{n} haiwan'
+  none: Tiada yang sepadan di sini. Dalam app, anda boleh menghuraikannya dalam satu ayat dan AI mencari apa sebenarnya haiwan itu.
+  reset: Mula semula
+  surprise: Beri kejutan
+  close: Tutup
+  previous: Haiwan sebelumnya
+  next: Haiwan seterusnya
+  also: Juga dipanggil
+  size: Membesar hingga
+  size_diver: Di sebelah penyelam
+  size_hand: Di sebelah tangan
+  depth: Kedalaman biasa
+  water: Air
+  range: Direkodkan di seluruh dunia
+  habitat: Tinggal di
+  life: Jangka hayat
+  life_years: Hingga {n} tahun
+  seen: Paling kerap dilihat
+  seen_rank: Nombor {n} daripada 2,280
+  care: Berhati-hati
+  assessed: Dinilai pada {y}.
+  wiki: Baca lagi di Wikipedia
+  ai_title: Dalam app, huraikan saja.
+  ai: “Benda leper warna coklat berbintik biru yang menanam diri dalam pasir.” {app} menggunakan AI untuk mengenal pasti apa yang anda nampak daripada ayat seperti itu. Halaman ini mencari ikut nama, warna, saiz dan jenis.
+  diet: Makanan
+  looks: Rupa lainnya
+  names: Dalam bahasa lain
+  names_more: Tunjukkan semua {n}
+  status: Keadaannya
+  photo: Ilustrasi berdasarkan foto oleh {x}
+  drawing: Ilustrasi oleh {app}
+  in_app: Pernah nampak? Log dalam {app}.
+  link: Copy a link
+  copied: Disalin
+  data: Fakta spesies daripada Wikipedia, Wikidata, WoRMS dan iNaturalist. Lihat halaman lesen.
+  group:
+    fish: Ikan
+    shark_ray: Jerung dan pari
+    nudibranch: Nudibranch dan lintah laut
+    octopus_squid: Kurita, sotong dan sotong katak
+    crustacean: Ketam, udang dan udang karang
+    mammal: Paus, lumba-lumba dan anjing laut
+    reptile: Penyu dan ular laut
+    cnidarian: Batu karang, anemon dan obor-obor
+    echinoderm: Tapak sulaiman dan landak laut
+    snail: Siput laut
+    bivalve: Kerang dan kekapis
+    worm: Cacing
+    sponge: Span
+    tunicate: Pancut laut
+    flatworm: Cacing pipih
+    bryozoan: Briozoa
+    comb_jelly: Obor-obor sikat
+    chiton: Kiton
+  colour:
+    black: Hitam
+    white: Putih
+    grey: Kelabu
+    yellow: Kuning
+    orange: Oren
+    red: Merah
+    pink: Merah jambu
+    purple: Ungu
+    blue: Biru
+    green: Hijau
+    brown: Coklat
+  hab:
+    coral_reef: Terumbu karang
+    rocky_reef: Terumbu berbatu
+    sand: Pasir
+    intertidal: Tepi pantai
+    open_water: Laut lepas
+    estuary: Muara
+    seagrass: Rumput laut
+    rubble: Serpihan karang
+    mud: Lumpur
+    mangrove: Bakau
+    wall: Dinding
+    kelp: Kelp
+    cave: Gua
+    wreck: Bangkai kapal
+    deep_water: Laut dalam
+  diets:
+    invertebrates: Invertebrata kecil
+    fish: Ikan
+    algae: Alga
+    plankton: Plankton
+    detritus: Sisa-sisa
+    filter_feeder: Apa saja yang hanyut lalu
+    sponges: Span
+    coral: Batu karang
+    omnivore: Hampir apa saja
+    seagrass: Rumput laut
+    carrion: Bangkai haiwan
+    jellyfish: Obor-obor
+    parasites: Parasit
+  danger:
+    territorial: Menjaga wilayahnya
+    venomous_spines: Duri berbisa
+    may_bite: Mungkin menggigit
+    stings: Menyengat
+    sharp_spines: Duri tajam
+    venomous_barb: Sengat ekor berbisa
+    venomous_bite: Gigitan berbisa
+    large_shark: Beri ia ruang
+    venomous_dart: Jarum berbisa
+    stinging_bristles: Bulu kejur menyengat
+  iucn:
+    LC: Kurang membimbangkan
+    NT: Hampir terancam
+    VU: Mudah terancam
+    EN: Terancam
+    CR: Terancam kritikal
+    DD: Kekurangan data
+    EW: Pupus di alam liar
+    EX: Pupus
+  iucn_note:
+    LC: Tersebar luas, dan tidak bermasalah buat masa ini.
+    NT: Hampir masuk kategori terancam.
+    VU: Berisiko tinggi untuk pupus di alam liar.
+    EN: Berisiko sangat tinggi untuk pupus di alam liar.
+    CR: Berisiko amat sangat tinggi untuk pupus di alam liar.
+    DD: Belum cukup yang dibanci untuk membuat kesimpulan.
+    EW: Tiada lagi yang tinggal di alam liar.
+    EX: Tiada lagi yang tinggal.
+  look:
+    male: Jantan
+    female: Betina
+    juvenile: Juvenil
+signalpage:
+  meta_title: 'Isyarat tangan selam skuba: 57 dalam video'
+  meta_description: 'Pelajari 57 isyarat tangan selam skuba daripada video pendek bawah air: OK, masalah, udara tinggal sedikit, hentian keselamatan, jerung, pari dan penyu.'
+  title: Cakap dengan *tangan*.
+  lede: 57 isyarat bawah air, dalam video. Tonton satu, perlahankan, terbalikkan, kemudian uji sama ada anda mengenalinya pada 18 meter.
+  groups:
+    all: Semua 57
+    basics: Asas
+    air: Udara
+    problems: Masalah
+    life: Hidupan laut
+  mirror: Pandangan buddy
+  mirror_off: Pandangan anda
+  slow: Separuh laju
+  normal: Kelajuan penuh
+  practise: Berlatih
+  practise_lede: Sepuluh isyarat. Sebutkan apa yang buddy anda beritahu.
+  start: Mula
+  score: '{n} daripada {x}'
+  score_all: Semuanya betul. Kami sudi menyelam dengan anda.
+  score_most: Bagus. Ulang kaji yang terlepas.
+  score_few: Elok tengok sekali lagi sebelum masuk air.
+  again: Cuba lagi
+  stop: Kembali ke semua isyarat
+  question: Isyarat {n} daripada {x}
+  note: Isyarat berbeza antara negara, agensi dan pusat selam. Sentiasa persetujuinya dengan buddy anda sebelum masuk air.
+  in_app: Semuanya ada dalam app juga, luar talian, untuk ditonton dalam van ke sana.
+support:
+  title: Sokongan
+  meta_title: Sokongan dan hubungan
+  meta_description: Bantuan untuk {app}, log selaman bagi iPhone, iPad, Mac dan Apple Watch. Tanya soalan, laporkan masalah atau cadangkan idea, dan manusia akan membalas.
+  intro: Hantar mesej dan ia sampai kepada orang yang membuat {app}. Biasanya anda menerima balasan dalam beberapa hari.
+  form_title: Tulis kepada kami
+  kind_label: Tentang apa?
+  kind_question: Soalan
+  kind_idea: Idea
+  kind_bug: Ada yang rosak
+  message_label: Mesej anda
+  message_placeholder: Apa yang berlaku, atau apa yang anda ingin tahu?
+  email_label: E-mel anda
+  email_hint: Hanya digunakan untuk membalas anda. Biarkan kosong jika anda tidak perlukan jawapan.
+  send: Hantar
+  sending: Menghantar…
+  sent: Dihantar. Terima kasih.
+  failed: Mesej tidak dapat dihantar. Sila e-mel {email}.
+  too_short: Sila tulis sedikit lagi.
+  bad_email: Alamat e-mel itu nampaknya tidak betul.
+  email_us: Lebih suka e-mel? Tulis ke {email}.
+  topics_title: Jawapan pantas
+  topics:
+  - q: Bagaimana saya menyambungkan komputer selam?
+    a: Tetapkan komputer selam kepada mod Bluetooth atau PC, kemudian dalam {app} pergi ke Anda › Komputer selam, dan pilih daripada senarai. Selepas kali pertama, satu ketikan memuat turun selaman baharu. Jika ia tidak muncul, pastikan Bluetooth hidup dan app pengeluarnya tidak sedang bersambung dengannya.
+  - q: Bagaimana saya memasukkan selaman Garmin?
+    a: Dalam Garmin Connect di web, buka selaman, pilih menu gear dan Export Original. Buka fail yang anda terima dalam {app}, atau pilih fail itu daripada Import dan eksport.
+  - q: Bagaimana saya membawa masuk buku log lama?
+    a: Pergi ke Anda › Import dan eksport. {app} membaca fail UDDF, Subsurface, FIT dan CSV. Untuk buku log kertas, pilih Buku log kertas, ambil gambar halamannya, dan semak setiap selaman sebelum disimpan.
+  - q: Bagaimana saya membatalkan langganan?
+    a: Pada iPhone atau iPad, buka Tetapan, ketik nama anda, kemudian Langganan, dan pilih {app}. Pada Mac, buka App Store, klik nama anda, kemudian Tetapan Akaun. Semuanya kekal untuk anda sehingga tamat tempoh yang telah dibayar.
+  - q: Saya sudah melanggan, tetapi tidak dipaparkan
+    a: Pastikan anda mendaftar masuk ke Akaun Apple yang sama semasa membelinya dan akaun {app} yang sama, kemudian buka halaman langganan daripada Anda dan ketik Pulihkan Pembelian. Jika tidak berjaya, tulis kepada kami.
+  - q: Bagaimana saya mendapatkan bayaran balik?
+    a: Apple mengendalikan semua pembayaran App Store. Mohon di reportaproblem.apple.com dan Apple akan membuat keputusan.
+  - q: Bagaimana saya mengeksport atau memadam semuanya?
+    a: Import dan eksport menyimpan semua selaman anda sebagai fail. Untuk memadam akaun anda dan semua yang kami simpan, pergi ke Anda › Akaun dan penyelarasan, dan pilih Padam akaun.
+  - q: Ada spesies yang tiada, atau fakta yang salah
+    a: Beritahu kami melalui borang di atas, atau guna Tidak jumpa? dalam pemilih haiwan app. Foto sangat membantu.
+  more_title: Soalan biasa ditanya
+legal:
+  updated: Kemas kini terakhir {date}
+  on_page: Pada halaman ini
+privacy:
+  title: Dasar privasi
+  meta_title: Dasar privasi
+  meta_description: Apa yang {app} simpan, di mana, siapa lagi yang terlibat, dan cara melihat, mengeksport atau memadamnya. Tiada iklan, penjejak atau data yang dijual.
+  lede: '{app} dibuat oleh {developer}, seorang individu di United Kingdom, yang bertanggungjawab terhadap maklumat anda. Ringkasnya: buku log anda milik anda, tiada iklan atau penjejak, dan tiada apa-apa yang dijual sama sekali.'
+  sections:
+  - h: Akaun anda
+    p:
+    - Anda memerlukan akaun supaya buku log anda boleh diselaraskan dan dipulihkan. Anda mendaftar masuk dengan Apple, dengan Google atau dengan alamat e-mel anda. Kami menyimpan alamat e-mel anda, nama anda jika anda berkongsinya, dan kaedah daftar masuk yang anda gunakan. Kami menggunakannya untuk mengendalikan akaun anda dan membalas anda, tidak sekali-kali untuk pemasaran.
+  - h: Buku log anda
+    p:
+    - Selaman, tapak, nama orang, cerapan, pensijilan, kelengkapan dan tetapan yang anda masukkan disimpan pada peranti anda dan, supaya semua peranti anda sepadan dan tiada apa-apa hilang, pada pelayan kami di Cloudflare. Semuanya dihantar melalui sambungan yang disulitkan dan hanya digunakan untuk memberikannya kembali kepada anda.
+    - Butiran kecemasan dan perubatan kekal pada peranti anda melainkan anda menghidupkan penyelarasan untuknya. Foto yang anda tambahkan pada buddy, dan orang yang anda pautkan kepada kenalan anda, kekal pada peranti anda.
+  - h: Foto dan video
+    p:
+    - 'Foto dan video anda kekal bersama anda. Anda memilih sama ada {app} memautkannya dalam Foto Apple atau menyimpan salinan dalam iCloud anda sendiri. Kami tidak menerimanya sama sekali, dengan satu pengecualian: jika anda menanda foto semasa menghantar selaman kepada seseorang, salinan kecil disimpan pada pelayan kami supaya boleh diambil, dan dipadam selepas 30 hari.'
+    - Pembetulan warna, pembacaan buku log kertas, pendengaran log suara, penulisan cerita selaman dan jawapan kepada soalan tentang buku log anda semuanya berlaku pada peranti anda.
+  - h: Menghantar selaman
+    p:
+    - Jika anda menghantar selaman melalui pautan, butiran ringkas selaman (tapak, masa, kedalaman, haiwan, dan foto yang anda tandakan) boleh dilihat oleh sesiapa yang mempunyai pautan itu selama 30 hari. Nota, penilaian dan tandatangan anda tidak disertakan. Penghantaran kepada telefon berdekatan berlaku terus dari satu telefon ke telefon yang lain.
+  - h: Cerapan dan tapak selaman
+    p:
+    - Untuk menunjukkan kepada penyelam apa yang ada di sekitar, cerapan dikongsi tanpa nama anda, dibundarkan kepada kawasan selebar kira-kira 150 km dan kepada bulan, dan hanya muncul apabila sekurang-kurangnya dua penyelam telah melaporkan spesies yang sama di situ. Nama dan kedudukan tapak selaman baharu muncul kepada orang lain apabila dua penyelam telah melognya. Anda boleh mematikan perkongsian di Anda › Privasi.
+  - h: Carian pintar
+    p:
+    - Apabila anda menghuraikan haiwan dengan kata-kata anda sendiri, huraian itu dihantar melalui pelayan kami kepada Anthropic, yang model Claude-nya mencadangkan spesies yang mungkin sepadan. Ia tidak dihantar bersama nama, akaun atau lokasi anda, dan Anthropic tidak menggunakannya untuk melatih modelnya. Carian nama biasa berlaku pada peranti anda.
+  - h: Lokasi
+    p:
+    - '{app} meminta lokasi anda hanya untuk mencadangkan tapak selaman, menunjukkan apa yang ada berdekatan dan mendapatkan keadaan laut. Jika anda menghidupkan peringatan ketibaan, iPhone anda memantau tapak yang pernah anda selami, dan maklumat itu tidak sekali-kali meninggalkan peranti. Untuk mendapatkan cuaca, keadaan laut dan peta, satu kedudukan dihantar kepada Apple Weather, Apple Maps, NASA POWER atau Copernicus Marine Service, tanpa menyatakan siapa anda.'
+  - h: Kesihatan, Wallet dan ciri Apple yang lain
+    p:
+    - Dengan kebenaran anda, {app} membaca selaman, kedalaman dan suhu air yang direkodkan oleh Apple Watch anda daripada Kesihatan Apple, dan, hanya jika anda menghidupkannya, menyimpan selaman anda di situ sebagai senaman. Maklumat kesihatan tidak sekali-kali digunakan untuk tujuan lain dan tidak sekali-kali dikongsi. Apabila anda menambah pensijilan ke Apple Wallet, butirannya dihantar ke pelayan kami hanya selama yang diperlukan untuk menandatangani kad itu, dan tidak disimpan.
+  - h: Sandaran melalui e-mel
+    p:
+    - Jika anda menghidupkan sandaran bulanan, satu salinan buku log anda dimuat naik dan pautan muat turun peribadi dihantar kepada anda melalui e-mel. Kami menyimpan sepuluh salinan terbaharu, dan memadam semuanya jika anda memadam akaun anda. Sesiapa yang mempunyai pautan itu boleh memuat turun salinan tersebut, jadi jaga e-mel itu dengan baik.
+  - h: Pembayaran
+    p:
+    - Apple mengendalikan semua pembayaran. Kami menerima pengesahan bahawa langganan aktif, diperbaharui atau dibayar balik, tetapi tidak sekali-kali menerima butiran kad pembayaran, nama atau alamat anda.
+  - h: Laporan ranap dan statistik dalam app
+    p:
+    - Jika app ranap, satu laporan dihantar kepada Sentry, di Kesatuan Eropah, dengan jenis peranti dan apa yang sedang dilakukan oleh app. Laporan itu tidak mengandungi apa-apa daripada buku log anda.
+    - '{app} juga mengira ciri yang digunakan, tanpa nama, menggunakan perkhidmatan kami sendiri di Cloudflare. Ia tidak sekali-kali merangkumi apa-apa yang anda taip, nama, tempat atau apa-apa yang mengenal pasti anda. Anda boleh mematikannya di Anda › Privasi.'
+  - h: Laman web ini
+    p:
+    - 'Laman web ini tidak menetapkan kuki dan tiada iklan atau penjejak. Kami mengira lawatan dengan perkhidmatan kami sendiri yang sama: halaman, laman asal anda, negara dan jenis peranti, tanpa menyimpan apa-apa pada peranti anda dan tanpa apa-apa yang mengenal pasti anda. Ralat pada halaman dilaporkan kepada Sentry tanpa butiran peribadi. Jika anda memilih bahasa, pelayar anda mengingatinya. Foto yang anda cuba dalam demo warna tidak sekali-kali meninggalkan peranti anda.'
+    opt_out: true
+  - h: Mesej yang anda hantar kepada kami
+    p:
+    - Jika anda menulis kepada kami, kami menggunakan mesej dan alamat e-mel anda untuk menjawab anda, dan menyimpan perbualan itu dalam e-mel kami sekiranya anda menulis lagi. Minta sahaja dan kami akan memadamnya.
+  - h: Siapa lagi yang terlibat
+    p:
+    - Cloudflare (pelayan, storan dan penghantaran e-mel), Apple (daftar masuk, pembayaran, peta, cuaca), Google (daftar masuk, jika anda memilihnya), Sentry (laporan ralat) dan Anthropic (carian pintar) memproses maklumat bagi pihak kami, hanya untuk melakukan tugas tersebut. Sebahagiannya berada di luar United Kingdom dan Kesatuan Eropah, di bawah perlindungan kontrak standard yang dikehendaki oleh undang-undang.
+  - h: Berapa lama kami menyimpan maklumat
+    p:
+    - Buku log anda disimpan selagi anda mempunyai akaun, termasuk selepas langganan tamat, supaya anda boleh kembali kepadanya. Selaman yang dipadam boleh dipulihkan selama 30 hari. Apabila anda memadam akaun anda, semua yang dipautkan kepadanya dibuang daripada pelayan kami serta-merta, dan daripada sandaran pangkalan data dalam masa 30 hari.
+  - h: Hak anda
+    p:
+    - Anda boleh melihat dan membetulkan semuanya dalam app, mengeksport semuanya daripada Import dan eksport, dan memadam akaun anda daripada Akaun dan penyelarasan. Anda juga boleh meminta salinan, pembetulan atau pemadaman daripada kami, atau membantah cara sesuatu digunakan, dengan menulis ke {email}. Jika anda tidak berpuas hati dengan jawapannya, anda boleh membuat aduan kepada pihak berkuasa perlindungan data anda, iaitu Information Commissioner's Office di United Kingdom.
+  - h: Kanak-kanak
+    p:
+    - '{app} tidak ditujukan kepada kanak-kanak bawah 13 tahun dan kami tidak menyimpan maklumat tentang mereka dengan pengetahuan kami. Jika anda berpendapat kami menyimpannya, tulis kepada kami dan kami akan memadamnya.'
+  - h: Perubahan
+    p:
+    - Jika dasar ini berubah, tarikh di bahagian atas turut berubah. Jika perubahan itu penting, app akan memberitahu anda sebelum ia berkuat kuasa.
+privacy_opt:
+  counted: Lawatan pelayar ini dikira, tanpa nama.
+  not_counted: Lawatan pelayar ini tidak dikira.
+  out: Jangan kira lawatan saya
+  in: Kira semula lawatan saya
+terms:
+  title: Terma perkhidmatan
+  meta_title: Terma perkhidmatan
+  meta_description: 'Terma penggunaan {app}: akaun anda, langganan dan percubaan percuma, keselamatan menyelam, kandungan anda, dan tanggungjawab setiap pihak.'
+  lede: Inilah terma antara anda dengan {developer}, yang membuat {app}, bagi penggunaan app, perkhidmatan di sebaliknya dan laman web ini. Dengan menggunakannya, anda bersetuju dengan terma ini.
+  sections:
+  - h: Menyelam ialah tanggungjawab anda
+    p:
+    - '{app} ialah buku log dan alat bantu perancangan. Ia bukan komputer selam, perancang dekompresi, peranti perubatan atau perkhidmatan kecemasan. Menyelam boleh mencederakan atau membunuh anda. Menyelamlah dalam had latihan anda, gunakan komputer selam dan jadual terkini, periksa gas anda, dan jangan sekali-kali bergantung pada {app} untuk keputusan yang menjejaskan keselamatan anda.'
+    - Masa tanpa hentian, angka gas, ramalan, amaran spesies, nombor kecemasan dan segala yang lain dalam app mungkin salah atau lapuk. Semak apa-apa yang penting di tempat lain. Semasa kecemasan, hubungi perkhidmatan kecemasan tempatan dahulu.
+  - h: Akaun anda
+    p:
+    - Anda memerlukan akaun, dan mesti berumur 13 tahun atau lebih. Jika anda di bawah umur dewasa di sisi undang-undang di tempat tinggal anda, ibu bapa atau penjaga mesti bersetuju dengan terma ini bagi pihak anda. Simpan maklumat daftar masuk anda dengan selamat dan beritahu kami jika anda berpendapat orang lain telah menggunakannya.
+  - h: Percubaan dan langganan
+    p:
+    - Akaun baharu boleh menggunakan semuanya selama {days} hari tanpa memberikan butiran pembayaran. Selepas itu, langganan berharga {yearly} setahun atau {monthly} sebulan, atau harga yang dipaparkan App Store untuk negara anda.
+    - Anda membayar melalui Akaun Apple anda apabila mengesahkan pembelian. Langganan diperbaharui dengan sendirinya pada akhir setiap tempoh melainkan anda mematikan pembaharuan sekurang-kurangnya 24 jam sebelum itu, dalam tetapan Akaun Apple anda. Peraturan Apple tentang bayaran balik terpakai, bersama apa-apa hak untuk membatalkan yang diberikan undang-undang kepada anda.
+    - Tanpa langganan, buku log anda adalah baca sahaja. Anda masih boleh melihat dan mengeksport semuanya. Jika harga naik, Apple akan memberitahu anda dahulu dan meminta persetujuan anda jika dikehendaki oleh undang-undang.
+  - h: Lesen untuk menggunakan app
+    p:
+    - Anda boleh menggunakan {app} pada peranti Apple yang anda miliki atau kawal, seperti yang dibenarkan oleh peraturan App Store dan perjanjian lesen standard Apple. Anda tidak boleh menyalin, menjual atau menyahhimpun app, mengikis data perkhidmatan, atau menggunakannya dengan cara yang memudaratkan orang lain atau menghalangnya daripada berfungsi. Bahagian sumber terbuka dan data dalam app mempunyai lesennya sendiri, yang disenaraikan pada halaman lesen.
+  - h: Kandungan yang anda masukkan
+    p:
+    - Buku log, foto dan nota anda milik anda. Anda memberi kami kebenaran untuk menyimpan dan memprosesnya hanya setakat yang perlu untuk menjalankan perkhidmatan bagi anda. Cerapan dan nama tapak yang dikongsi tanpa nama, seperti yang diterangkan dalam dasar privasi, boleh digabungkan dan ditunjukkan kepada penyelam lain secara kekal.
+    - Kongsi hanya perkara yang anda berhak kongsi, dan bersikap baik terhadap orang di dalamnya.
+  - h: Perubahan dan ketersediaan
+    p:
+    - Kami berusaha keras memastikan {app} terus berjalan, tetapi tidak dapat menjanjikan bahawa ia sentiasa tersedia atau bebas daripada kerosakan. Ciri mungkin berubah. Jika kami menutup perkhidmatan ini suatu hari nanti, kami akan memberi anda notis yang munasabah, dan masa untuk mengeksport buku log anda.
+  - h: Penamatan
+    p:
+    - Anda boleh memadam akaun anda pada bila-bila masa. Kami boleh menggantung akaun yang melanggar terma ini atau membahayakan perkhidmatan, dan akan membenarkan anda mengeksport buku log anda melainkan undang-undang menghalangnya.
+  - h: Tanggungjawab kami
+    p:
+    - Tiada apa-apa dalam terma ini mengehadkan tanggungjawab kami bagi kematian atau kecederaan akibat kecuaian kami, bagi penipuan, atau bagi apa-apa lain yang tidak dibenarkan undang-undang untuk kami hadkan, dan hak anda sebagai pengguna tidak terjejas. Selain itu, kami hanya bertanggungjawab atas kerugian yang merupakan akibat yang boleh dijangka daripada pelanggaran terma ini oleh kami, dan bukan atas kerugian perniagaan. Setakat yang dibenarkan undang-undang, jumlah tanggungjawab kami kepada anda terhad kepada jumlah yang telah anda bayar untuk {app} dalam dua belas bulan yang lepas.
+  - h: Undang-undang yang terpakai
+    p:
+    - Undang-undang England dan Wales terpakai. Jika anda pengguna di tempat lain, anda mengekalkan perlindungan undang-undang di tempat tinggal anda dan boleh membawa tuntutan di mahkamah anda sendiri.
+  - h: Perubahan kepada terma ini
+    p:
+    - Kami boleh mengemas kini terma ini. Jika perubahan itu penting, kami akan memberitahu anda dalam app sebelum ia berkuat kuasa, dan jika anda tidak bersetuju, anda boleh berhenti menggunakan {app} dan mengeksport buku log anda.
+  - h: Menghubungi kami
+    p:
+    - Tulis ke {email}.
+licence:
+  title: Lesen
+  meta_title: Lesen
+  meta_description: Lesen untuk menggunakan {app}, serta perisian sumber terbuka, fon, gambar foto dan data terbuka yang membantu menghasilkannya.
+  lede: Perjanjian untuk menggunakan app, dan ucapan terima kasih kepada mereka yang hasil kerjanya ada di dalamnya.
+  app_title: Menggunakan {app}
+  app_body: Apabila anda memuat turun {app} dari App Store, anda bersetuju dengan Perjanjian Lesen Pengguna Akhir standard Apple, bersama {terms} kami. Ringkasnya, anda boleh menggunakan app pada peranti Apple yang anda miliki atau kawal, dan app ini dilesenkan kepada anda, bukan dijual.
+  app_link: Baca perjanjian standard Apple
+  software_title: Perisian sumber terbuka
+  software_body: '{app} menggunakan projek-projek ini. Lesennya menghendaki kami menyatakannya, dan kami berbesar hati berbuat demikian.'
+  source_offer: libdivecomputer dan LibDCSwift digunakan di bawah LGPL. Untuk meminta kod sumbernya seperti yang digunakan dalam app, atau apa yang anda perlukan untuk memautkannya semula, tulis ke {email}.
+  data_title: Data terbuka
+  photos_title: Gambar foto dan ilustrasi
+  photos_body: Ilustrasi haiwan ialah milik {app} sendiri, banyak daripadanya berdasarkan gambar foto yang dikongsi di bawah lesen terbuka. Semua orang dinamakan di {credits}. Gambar foto selaman di laman ini daripada Pexels, oleh jurugambar di bawah.
+  items:
+    libdivecomputer: Berkomunikasi dengan komputer selam
+    libdcswift: Menghubungkan libdivecomputer dengan peranti Apple
+    sentry: Melaporkan ranap
+    font: Muka taip yang digunakan dalam app dan di laman ini
+    osm: Tapak selaman. © penyumbang OpenStreetMap
+    worms: Nama saintifik dan pengelasan
+    inaturalist: Di mana dan bila spesies dilihat, dan nama biasa
+    rls: Spesies yang direkodkan oleh penyelam terumbu
+    wikidata: Nama dalam banyak bahasa, dan status pemuliharaan
+    wikipedia: Fakta spesies, ditulis semula dan dipendekkan
+    naturalearth: Garis bentuk benua
+    copernicus: Suhu laut, ombak dan arus. Dijana menggunakan E.U. Copernicus Marine Service Information
+    nasa: Cuaca untuk selaman lama, daripada projek POWER di NASA Langley Research Center
+    appleweather: Cuaca untuk selaman terkini dan ramalan
+credits:
+  title: Kredit gambar
+  meta_title: Kredit gambar
+  meta_description: Para jurugambar yang gambar berlesen terbuka mereka membantu {app} mengilustrasikan panduan hidupan lautnya.
+  lede: Ilustrasi haiwan {app} dilukis daripada gambar foto rujukan, banyak daripadanya dikongsi oleh mereka yang murah hati di bawah lesen terbuka. Inilah para jurugambar itu, dan haiwan yang mereka rakam.
+  search: Cari jurugambar atau haiwan
+  count: '{n} gambar'
+  loading: Mendapatkan senarai…
+signals:
+  ok:
+    t: OK
+    d: Ibu jari dan jari telunjuk membentuk bulatan, jari lain lurus. Ditanya sebagai soalan, dijawab dengan cara yang sama.
+  okSurface:
+    t: OK di permukaan
+    d: Kedua-dua lengan membentuk bulatan di atas kepala, atau sebelah tapak tangan diletakkan rata di atas kepala.
+  up:
+    t: Naik
+    d: Ibu jari menunjuk ke atas. Menamatkan selaman; ia tidak bermaksud bagus.
+  down:
+    t: Turun
+    d: Ibu jari menunjuk ke bawah.
+  stop:
+    t: Berhenti
+    d: Tangan rata diangkat, tapak tangan menghadap ke luar.
+  slowDown:
+    t: Perlahankan
+    d: Tangan rata, tapak tangan ke bawah, menepuk perlahan-lahan ke bawah.
+  level:
+    t: Kekal pada kedalaman ini
+    d: Tangan rata, tapak tangan ke bawah, bergerak dari sisi ke sisi.
+  lookAtMe:
+    t: Tengok
+    d: Dua jari menunjuk ke mata anda, kemudian ke arah yang perlu dilihat.
+  stayTogether:
+    t: Kekal bersama
+    d: Kedua-dua jari telunjuk dirapatkan bersebelahan.
+  direction:
+    t: Pergi ke arah ini
+    d: Tangan rata menunjuk arah, jari dirapatkan.
+  safetyStop:
+    t: Hentian keselamatan
+    d: 'Tangan rata, tapak tangan ke bawah, dengan tiga jari tangan sebelah lagi ditegakkan di bawahnya: tiga minit di sini.'
+  followMe:
+    t: Ikut saya
+    d: Tunjuk diri sendiri, kemudian ayunkan tangan ke hadapan mengikut arah anda pergi.
+  turnAround:
+    t: Patah balik
+    d: Jari telunjuk menunjuk ke atas, melukis bulatan di dalam air.
+  comeHere:
+    t: Mari sini
+    d: Tapak tangan ke atas, jari menggamit ke arah anda.
+  watchMe:
+    t: Perhatikan saya
+    d: Dua jari menunjuk ke mata buddy anda, kemudian ke mata anda sendiri.
+  danger:
+    t: Bahaya
+    d: Genggaman tangan dihulurkan, kemudian tunjuk ke arah bahaya.
+  checkBuoyancy:
+    t: Periksa keapungan anda
+    d: Tunjuk ke inflator buddy anda, kemudian goyangkan tangan rata, tapak tangan ke bawah, perlahan-lahan ke atas dan ke bawah. Isyarat ini berbeza mengikut jurulatih.
+  armsStill:
+    t: Jangan guna lengan
+    d: Silangkan lengan di dada dan diamkan, kemudian tunjuk ke arah buddy anda. Isyarat ini berbeza mengikut jurulatih.
+  checkAir:
+    t: Berapa udara?
+    d: Dua jari mengetuk tapak tangan yang terbuka, atau tunjuk ke tolok buddy anda. Jawab dengan tekanan anda menggunakan jari.
+  barLeft:
+    t: Baki bar
+    d: Setiap jari ialah 10 bar, jadi tujuh jari bermaksud 70 bar. Jika melebihi 100 bar, buat T untuk 100 dahulu, kemudian tambah puluhnya.
+  halfTank:
+    t: 100 bar
+    d: 'Sebelah tangan rata diletakkan melintang pada tangan sebelah lagi membentuk T: kira-kira separuh tangki, atau 1,500 psi. Selalunya inilah masa untuk berpatah balik.'
+  lowAir:
+    t: 50 bar
+    d: 'Genggaman tangan dirapatkan ke dada: tinggal udara simpanan, kira-kira 700 psi. Masa untuk naik bersama buddy anda.'
+  outOfAir:
+    t: Kehabisan udara
+    d: Tangan rata digerakkan melintasi leher, seperti menghiris. Dapatkan regulator ganti buddy anda.
+  shareAir:
+    t: Kongsi udara
+    d: 'Jari mengetuk mulut: saya perlukan regulator ganti anda.'
+  problem:
+    t: Ada yang tidak kena
+    d: Tangan rata digoyangkan dari sisi ke sisi, kemudian tunjuk ke arah masalahnya.
+  ears:
+    t: Masalah telinga
+    d: 'Tunjuk ke telinga, kemudian goyangkan tangan rata: tidak dapat menyamakan tekanan.'
+  unwell:
+    t: Saya rasa tidak sihat
+    d: Dengan jari menunjuk ke diri sendiri, lukis bujur besar di hadapan kepala dan badan.
+  cold:
+    t: Saya sejuk
+    d: Lengan bersilang, memeluk diri sendiri.
+  cramp:
+    t: Kejang otot
+    d: Genggam otot yang kejang dan tunjuk ke arahnya.
+  distressSurface:
+    t: Tolong (di permukaan)
+    d: Lambaikan sebelah lengan dari sisi ke sisi di atas kepala.
+  shark:
+    t: Jerung
+    d: Tangan rata ditegakkan di dahi, seperti sirip.
+  hammerhead:
+    t: Jerung tukul
+    d: Genggaman tangan di kiri dan kanan kepala.
+  ray:
+    t: Pari manta
+    d: Kedua-dua lengan dihulur ke sisi, mengibas perlahan seperti sayap.
+  stingray:
+    t: Ikan pari
+    d: Sebelah tangan rata meluncur di atas tangan sebelah lagi, atau satu jari mengetuk bintik-bintik di belakang tangan untuk pari berbintik biru.
+  turtle:
+    t: Penyu
+    d: Sebelah tangan rata di atas tangan sebelah lagi, ibu jari mengayuh seperti kaki penyu.
+  dolphin:
+    t: Lumba-lumba
+    d: Jari telunjuk beralun ke hadapan, seperti lumba-lumba berenang.
+  seal:
+    t: Anjing laut atau singa laut
+    d: Lengan lurus ke hadapan, bertepuk tangan.
+  octopus:
+    t: Sotong kurita
+    d: Jari berjuntai dari genggaman dan menggeliat.
+  squid:
+    t: Sotong
+    d: Seperti sotong kurita, tetapi dengan jari menghala ke hadapan, seperti cara sotong berenang.
+  moray:
+    t: Belut moray
+    d: Tangan membuka dan menutup seperti mulut.
+  crab:
+    t: Ketam
+    d: Kedua-dua tangan dipusing ke sisi, jari dan ibu jari menyepit seperti sepit ketam.
+  lobster:
+    t: Udang karang
+    d: Jari telunjuk dan jari hantu kedua-dua tangan membuka dan menutup seperti gunting.
+  shrimp:
+    t: Udang
+    d: Jari telunjuk ditegakkan di kiri dan kanan dahi, seperti sesungut panjang.
+  nudibranch:
+    t: Nudibranch
+    d: Dua jari tegak di belakang tangan sebelah lagi, seperti tanduknya.
+  seahorse:
+    t: Kuda laut
+    d: Kedua-dua tangan bergerak naik dan turun, seperti menunggang kuda mainan.
+  jellyfish:
+    t: Obor-obor
+    d: Sebelah tangan mengembang dan menguncup, jari membuka dan menutup seperti sesungut.
+  lionfish:
+    t: Ikan lepu ayam
+    d: Jari kedua-dua tangan dikembangkan dan digoyang-goyangkan, seperti durinya.
+  scorpionfish:
+    t: Ikan skorpion
+    d: Seperti ikan lepu ayam, tetapi dengan tangan diletakkan di atas kepala.
+  stonefish:
+    t: Ikan batu
+    d: Genggaman tangan diletakkan di atas tapak tangan sebelah lagi.
+  barracuda:
+    t: Barakuda
+    d: Sebelah tangan rata mencencang di sepanjang lengan sebelah lagi.
+  pufferfish:
+    t: Ikan buntal
+    d: Kedua-dua tangan ditangkup bersama, merenggang dan merapat semula, seperti menggembung.
+  trumpetfish:
+    t: Ikan trompet
+    d: Jari bergerak di mulut seolah-olah meniup trompet.
+  napoleonWrasse:
+    t: Ikan mameng
+    d: Genggaman tangan pada dahi, seperti bonggolnya.
+  triggerfish:
+    t: Triggerfish
+    d: Jari telunjuk dibengkokkan, seolah-olah menarik picu.
+  angelfish:
+    t: Ikan bidadari
+    d: Lukis lingkaran cahaya di atas kepala dengan satu jari.
+  tuna:
+    t: Tuna
+    d: Sebelah tangan berpusing pada tangan sebelah lagi, seperti membuka tin dan mengangkat penutupnya.
+  crocodilefish:
+    t: Ikan buaya
+    d: Tapak tangan dirapatkan, membuka dan menutup di hujung jari seperti rahang panjang.

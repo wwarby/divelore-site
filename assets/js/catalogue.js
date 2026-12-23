@@ -5,7 +5,7 @@ window.catalogue = (function () {
   var data = null, loading = null, index = null, vocab = {};
   var words = {}, kinds = {}, local = {}, lexicon = {}, phrases = [];
   try { var c = JSON.parse(document.getElementById('sealife-words').textContent); words = c.colours; kinds = c.kinds; local = c; } catch (e) { /* English below */ }
-  var plain = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, ''); };
+  var plain = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'\u200c\u200d]/g, ''); };
   /* Row fields. */
   var ID = 0, NAME = 1, SCI = 2, FAMILY = 3, GROUP = 4, HASH = 5, SHAPE = 6, COLOURS = 7, SIZE = 8, DEPTH = 9, DANGER = 10, NAMES = 11;
   var ALSO = { gray: 'grey', silver: 'grey', silvery: 'grey', gold: 'yellow', golden: 'yellow', violet: 'purple', lilac: 'purple', magenta: 'pink', navy: 'blue', turquoise: 'blue', teal: 'blue', tan: 'brown', beige: 'brown', crimson: 'red', scarlet: 'red', dark: 'black' };

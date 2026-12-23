@@ -1,0 +1,7 @@
+{%- comment -%} Tells the CSS how long a headline's longest word is, so it shrinks to fit: <h1 class="h1" {% include fit.html text=t.find.title %}>. Scripts without spaces wrap anywhere. {%- endcomment -%}
+{%- assign fit_c = 1 -%}
+{%- unless lang.code == 'ja' or lang.code == 'th' or lang.code contains 'zh' -%}
+{%- assign fit_words = include.text | remove: '*' | split: ' ' -%}
+{%- for fit_w in fit_words -%}{%- if fit_w.size > fit_c -%}{%- assign fit_c = fit_w.size -%}{%- endif -%}{%- endfor -%}
+{%- endunless -%}
+style="--c:{{ fit_c }}"

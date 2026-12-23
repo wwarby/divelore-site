@@ -1,0 +1,1342 @@
+meta:
+  locale: lt
+  title: '{app}: nėrimų žurnalas ir jūros gyvūnų žinynas iPhone'
+  description: Nėrimų žurnalas su jūros gyvūnų žinynu. Registruokite nėrimus per kelias sekundes ir atpažinkite 13 000 rūšių. iPhone, iPad, Mac ir Apple Watch.
+  og_title: '{app}. Kiekvienas nėrimas. Viskas, ką matėte.'
+  og_description: Nėrimų žurnalas, kuriame telpa ir 13 000 rūšių žinynas. Skirta iPhone, iPad, Mac ir Apple Watch.
+  og_image_alt: Po vandens paviršiumi plaukiantis žaliasis jūrinis vėžlys, šalia užrašas „Kiekvienas nėrimas. Viskas, ką matėte.“
+nav:
+  skip: Pereiti prie turinio
+  home: '{app}, pradžia'
+  main: Pagrindinis meniu
+  features: Funkcijos
+  sealife: Jūros gyvūnai
+  signals: Rankų signalai
+  price: Kaina
+  support: Pagalba
+  menu: Meniu
+  close: Uždaryti
+  depth_unit: m
+  depth_label: Jūsų gylis
+store:
+  get: Gauti {app}
+  long: Atsisiųsti iš App Store
+  soon: Netrukus App Store
+  trial: '{days} dienų nemokamai, be mokėjimo duomenų'
+  badge_alt: Atsisiųsti {app} iš App Store
+  language: Kalba
+hero:
+  line1: Kiekvienas nėrimas.
+  line2: Viskas, ką matėte.
+  lede: Nėrimų žurnalas su jūros gyvūnų žinynu viduje. Užregistruokite nėrimą per kelias sekundes, sužinokite, kas praplaukė pro šalį, ir turėkite visą istoriją savo iPhone, iPad, Mac ir Apple Watch.
+  down: Pradėkite leistis
+  phone_alt: 'Programa {app} telefone iPhone: liūtžuvės puslapis su jos dydžiu, pavadinimais ir nėrimais, per kuriuos ji matyta'
+find:
+  title: O ką matėte *jūs*?
+  lede: Geltona su juodais dryžiais? Mažas, raudonas ir labai daug kojų? Rašykite taip, kaip pasakotumėte grįžę į laivą.
+  label: Ieškoti jūros gyvūnų žinyne
+  placeholder: Pvz., „mėlyna ir geltona žuvis“
+  tries:
+  - oranžinė žuvis
+  - mėlyna ir geltona žuvis
+  - dėmėta raja
+  - vėžlys
+  - rožinis šliužas
+  - kūjagalvis
+  count: 'Tinkamų gyvūnų: {n}'
+  count_one: Tinka 1 gyvūnas
+  none: Tokio čia nėra. Programos žinynas pažįsta kur kas daugiau gyvūnų.
+  note: Tai pačios programos iliustracijos. Šioje svetainėje jų {n}, o programoje – daugiau kaip 13 000 rūšių.
+  more: Atverti jūros gyvūnų naršyklę
+log:
+  title: Užregistruosite greičiau, nei *užvirs* arbatinukas.
+  lede: Nutempkite žymeklį lynu žemyn. Palieskite, ką matėte. Štai ir viskas, nėrimas žurnale, o visoms kitoms smulkmenoms vietos bus, kai tik prireiks.
+  card: Naujas nėrimas
+  depth: Didžiausias gylis
+  depth_hint: Tempkite lynu
+  time: Laikas dugne
+  time_unit: min
+  less: Penkiomis minutėmis mažiau
+  more_time: Penkiomis minutėmis daugiau
+  saw: Ką matėte?
+  save: Registruoti
+  again: Registruoti dar vieną
+  site: Barracuda Point
+  place: Sipadanas, Malaizija
+  number: Nėrimas Nr. {n}
+  species: 'Rūšių: {n}'
+  species_one: 1 rūšis
+  saved: Jau žurnale.
+  book: Jūsų žurnalas
+  more: Viskas, ką moka žurnalas
+  extras:
+  - icon: mic
+    t: Arba tiesiog papasakokite
+    d: Papasakokite telefonui apie nėrimą ir žiūrėkite, kaip forma pildosi pati.
+  - icon: camera
+    t: Arba nufotografuokite
+    d: Nukreipkite kamerą į seną popierinį žurnalą ir susigrąžinkite savo nėrimus, puslapį po puslapio.
+  - icon: bt
+    t: Arba palikite kompiuteriui
+    d: Atsisiųskite nėrimus iš daugumos „Bluetooth“ nardymo kompiuterių arba tiesiai iš Apple Watch Ultra.
+replay:
+  title: O tada *panerkite* dar kartą.
+  lede: Jūsų kompiuterio gylio profilis, kuriame kiekviena nuotrauka ir kiekvienas gyvūnas prisegti prie savo minutės. Perbraukite pirštu.
+  label: Judėti per nėrimą
+  depth: Gylis
+  time: Minutė
+  temp: Vanduo
+  moments:
+  - t: Lynu žemyn
+    d: Dujų keturiasdešimčiai minučių ir niekur nereikia skubėti.
+  - t: Iš mėlynės išnyra laivas
+    d: Jo priekis – 27 metrų gylyje.
+  - t: Bisa, kuriai niekas nerūpi
+    d: Šis vėžlys šešias minutes kramtė pintį ir nekreipė dėmesio į nieką.
+  - t: Violetinis plikažiaunis rifo viršuje
+    d: Trijų centimetrų ilgio. Pažiūrėti stojo į eilę visas laivas.
+  - t: Saugumo sustojimas
+    d: Trys minutės penkių metrų gylyje, žvilgsnis į viršų.
+  photo_alts:
+  - Manta prieš saulę
+  - Nuskendusio laivo priekis ant balto smėlio
+  - Naras fotografuoja vėžlį bisą
+  - Violetinis ir oranžinis plikažiaunis moliuskas
+  - Saulės spinduliai virš ryklio
+  more: Visi būdai, kaip nėrimai patenka į žurnalą
+colour:
+  title: Susigrąžinkite *raudoną*.
+  lede: Vanduo pirmiausia praryja šiltas spalvas. Funkcija „Taisyti spalvas“ nustato, ką jūra atėmė iš kiekvienos nuotraukos, ir tai grąžina. Originalas lieka tiksliai toks, kokį nufotografavote.
+  before: Originalas
+  after: Pataisyta
+  strength: Stiprumas
+  compare: Tempkite ir palyginkite
+  pick: Išbandyti kitą nuotrauką
+  own: Išbandyti savo nuotrauką
+  own_note: Jūsų nuotrauka lieka šiame įrenginyje. Niekas niekur neįkeliama.
+  alts:
+  - Koralai žalsvo atspalvio rife
+  - Vėžlys ilsisi valymosi stotelėje
+  - Nuskendęs laivas jūros dugne
+globe:
+  title: Jūsų pasaulis, daugiausia *po vandeniu*.
+  lede: Kiekviena švieselė šiame gaublyje – tikra nardymo vieta. Užregistruokite nėrimą, ir jis atsiras jūsų žemėlapyje. Tada paspauskite „Leisti“ ir žiūrėkite, kaip viena po kitos prabėga ilgų metų kelionės.
+  play: Leisti nardymo gyvenimą
+  stop: Pristabdyti
+  drag: Tempkite, kad pasuktumėte gaublį
+  stops:
+  - Stoney Cove, Anglija
+  - Dahabas, Egiptas
+  - Marsa Alamas, Egiptas
+  - Kona, Havajai
+  - Sipadanas, Malaizija
+  - Palau
+  counter: 'Nėrimų: {n}'
+  credit: Nardymo vietos © OpenStreetMap talkininkai
+  more: Žemėlapiai, statistika ir pasiekimai
+torch:
+  title: Visada lieka *ko ieškoti*.
+  lede: 'Trisdešimt metrų gylio, ir šviesos nebėra. Pašvieskite aplink žibintu: programa turi sąrašą to, ką jau matėte, ir tyliai parodo, ko dar ne.'
+  hint_mouse: Žibintą judinkite pele
+  hint_touch: Žibintą judinkite pirštu
+  found: 'Rasta: {n} iš {x}'
+  all: Radote visus. Tai jau pasiekimas.
+  medal_note: Vienas iš 246 pasiekimų, o kai kurie iš jų paslėpti
+  reveal: Įjungti šviesą
+plan:
+  title: Viskas paruošta dar prieš *didįjį žingsnį*.
+  lede: Mikroautobuse pasikartokite signalus, laive pasitikrinkite bedekompresinį laiką, o denyje garsiai atlikite porininko patikrą.
+  quiz_title: Ką jums sako porininkas?
+  quiz_right: Teisingai. {x}
+  quiz_wrong: Ne visai. Tai „{x}“.
+  quiz_next: Kitas signalas
+  quiz_more: Visi 57 signalai vaizdo įrašuose
+  planner_title: Kiek laiko galite likti?
+  planner_depth: Gylis
+  planner_gas: Dujos
+  planner_gases:
+  - Oras
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: bedekompresinis laikas
+  planner_deep: Šiam mišiniui per gilu
+  planner_note: Skirta pirmam dienos nėrimui, kad būtų lengviau planuoti. Visada nerkite pagal savo kompiuterį ir savo pasirengimą.
+  check_title: Garsiai skaitoma porininko patikra
+  check:
+  - Plūdrumas
+  - Svoriai
+  - Sagtys
+  - Oras
+  - Galutinis OK
+  check_note: 'Šlapiomis rankomis telefono liesti nereikia: programa perskaito kiekvieną žingsnį ir palaukia jūsų.'
+  more: Viskas kelionei planuoti
+devices:
+  title: Vienas žurnalas. *Visi Apple įrenginiai*.
+  lede: Tai ne ištempta telefono programa. iPad ekrane nėrimą galima išskleisti kaip ant stalo, Mac – tikra darbo vieta, o Apple Watch Ultra nėrimus parneša pats.
+  pick: Rodyti
+  views:
+  - Nėrimas
+  - Rūšis
+  - Jūsų statistika
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Trys stulpeliai, spartieji klavišai, nutempimas pele.
+    ipad: Du puslapiai greta arba vienas aukštas. Pasukite, ir viskas persidėlios.
+    iphone: Viskas pasiekiama vienu nykščiu, net ir šlapiu.
+    duo: Atsiverčia kaip dviejų puslapių žurnalas.
+    watch: Žurnalas vienu žvilgsniu ir nitrokso patikra sukant karūnėlę.
+  alts:
+  - mac: 'Programa {app} kompiuteryje Mac: greta rodomi žurnalas, gylio profilis ir tos dienos orai'
+    ipad: Tas pats nėrimas iPad ekrane
+    iphone: Tas pats nėrimas iPhone ekrane
+  - mac: 'Indinė liūtžuvė Mac ekrane: dydis, gylis, paplitimas ir apsaugos būklė'
+    ipad: Ta pati rūšis iPad ekrane
+    iphone: Ta pati rūšis iPhone ekrane
+  - mac: 'Statistika Mac ekrane: laikas po vandeniu, rekordai ir tai, kas išsiskiria'
+    ipad: Jūsų pasaulio statistika iPad ekrane
+    iphone: Metų apžvalga iPhone ekrane
+  more: Kaip programa pritaikyta kiekvienam įrenginiui
+watch:
+  title: Žurnalas
+  when: 214 · gruodžio 9 d.
+  tiles:
+  - v: '214'
+    l: Nėrimai
+  - v: '173'
+    l: Rūšys
+  - v: 181 val.
+    l: Po vandeniu
+  - v: 38 m
+    l: Giliausias
+more:
+  title: Ir dar *daug visko*.
+  lede: 'Rinkitės, kas smalsu. Visa kita praleiskite: niekur nedings ir palauks, kol prireiks.'
+  all: Naršyti visas funkcijas ({n})
+  ask:
+    t: Klauskite savo žurnalo
+    d: Paprasti klausimai, atsakymai – jūsų įrenginyje.
+    q:
+    - Kada paskutinį kartą mačiau jūrų arkliuką?
+    - Kiek kartų su Sam nėrėme giliau nei 30 metrų?
+    - Koks šalčiausias vanduo, kuriame nardžiau?
+    a:
+    - Blenny Bay, per nėrimą Nr. 212. Tai buvo dygliuotasis jūrų arkliukas, ant smėlio 9 metrų gylyje.
+    - Keturiolika. Giliausias – prie „Zenobia“, 38 metrai.
+    - '4 °C, Stoney Cove karjere, vasarį. Užrašėte: „daugiau niekada“.'
+  cards:
+    t: Kortelės, kurias smagu nešiotis
+    d: Jūsų sertifikatai, kiekvienas su savo kurso vaizdu, paruošti parodyti nardymo centre. Telpa ir į Apple piniginę.
+    names:
+    - Open Water
+    - Rifai
+    - Gelbėjimas
+    - Nuskendę laivai
+    - Naktis
+    - Gylis
+    - Fotografas
+    - Kaverna
+    - Ledas
+    - Pasroviui
+    - Laisvasis naras
+    - Divemaster
+  offline:
+    t: Nėra ryšio? Ne bėda.
+    d: Žinynas, žurnalas ir nėrimų registravimas veikia ir nardymo safaryje, vidury niekur. Kai ryšys grįš, viskas susivienodins.
+  buddies:
+    t: Nusiųskite porininkams
+    d: Vienas nėrimas – visų žurnaluose. Siųskite nėrimo duomenis ir nuotraukas visiems, kas turi {app}.
+  share:
+    t: Kad būtų kuo pasigirti
+    d: Paverskite nėrimą ar gyvūną kortele, istorija arba trumpu filmuku, sukurtu jūsų įrenginyje.
+  emergency:
+    t: Pagalba dviem palietimais
+    d: Skubiosios pagalbos numeriai ten, kur esate, jūsų draudimas ir duomenys. Viskas pasiekiama ir be ryšio.
+  gear:
+    t: Laiku prižiūrėta įranga
+    d: Programa skaičiuoja kiekvieno reguliatoriaus nėrimus ir praneša, kai laikas į servisą.
+  widgets:
+    t: Jūsų pradžios ekrane
+    d: Kita kelionė, paskutinis nėrimas, dienos signalas.
+  yours:
+    t: Viskas jūsų, galite išsinešti
+    d: Eksportuokite viską, išsispausdinkite tikrą žurnalą arba kas mėnesį gaukite atsarginę kopiją el. paštu.
+price:
+  title: Viena prenumerata. Joje – *viskas*.
+  lede: Jokių planų lygių, jokių užrakintų kampelių, jokių reklamų. {days} dienų išbandykite viską, tada spręskite.
+  yearly: Metinė
+  monthly: Mėnesinė
+  per_year: per metus
+  per_month: per mėnesį
+  yearly_note: Išeina pigiau nei visus metus mokėti kas mėnesį.
+  items:
+  - Visos funkcijos iPhone, iPad, Mac ir Apple Watch įrenginiuose
+  - Neribotai nėrimų, gyvūnų, nuotraukų ir vaizdo įrašų
+  - Sinchronizavimas tarp visų jūsų įrenginių
+  - Visas jūros gyvūnų žinynas, veikiantis ir be ryšio
+  - Jokių reklamų, ir niekas niekam neparduodama
+  trial: Bandomajam laikotarpiui reikia paskyros, bet ne mokėjimo duomenų, tad nėra ko pamiršti atšaukti.
+  lapse: 'Jei nutrauksite, žurnalas liks jūsų: toliau galėsite jį skaityti ir eksportuoti visus nėrimus.'
+faq:
+  title: Prieš šokant į vandenį
+  items:
+  - q: Ar {app} yra nardymo kompiuteris?
+    a: Ne. Tai žurnalas. Jame registruojami jau įvykę nėrimai ir galima planuoti kitą, bet jis niekada nepakeičia jūsų nardymo kompiuterio, pasirengimo ar sveiko proto.
+  - q: Ar tiks mano nardymo kompiuteris?
+    a: Labai tikėtina. Programa {app} per „Bluetooth“ atsisiunčia nėrimus iš daugelio Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi ir kitų gamintojų modelių. Nėrimai iš Garmin laikrodžių importuojami kaip failai, o iš Apple Watch Ultra atkeliauja patys.
+    link: features/dive-computers/#models
+  - q: Ar galiu persikelti seną žurnalą?
+    a: Taip. Importuokite UDDF, Subsurface, FIT ir skaičiuoklės (CSV) failus arba nufotografuokite popierinio žurnalo puslapius ir prieš įrašydami patikrinkite, ką programa perskaitė.
+  - q: Ar programa veikia be ryšio?
+    a: 'Taip. Nėrimų registravimas, visas žurnalas ir rūšių žinynas veikia neprisijungus, o grįžus ryšiui viskas sinchronizuojama. Ryšio reikia tik tam, kas gyva: pavyzdžiui, prognozėms ir išmaniajai paieškai.'
+  - q: Kas bus pasibaigus {days} dienų bandomajam laikotarpiui?
+    a: Galėsite prenumeruoti už {yearly} per metus arba {monthly} per mėnesį. Jei neprenumeruosite, žurnalą bus galima tik skaityti, bet ir tada bet kada galėsite viską eksportuoti.
+  - q: Kur saugomos mano nuotraukos?
+    a: Jūsų pačių Apple programoje „Nuotraukos“ arba iCloud, kaip pasirinksite. Mes kopijų nelaikome. Jei su nėrimu nusiųsite nuotraukų porininkui, tos kopijos bus ištrintos po 30 dienų.
+  - q: Ar yra Android versija?
+    a: Šiuo metu ne. Programa {app} skirta iPhone, iPad, Mac ir Apple Watch.
+  more: Daugiau pagalbos
+end:
+  title: Kur *nersite* kitą kartą?
+  lede: Pasiimkite žurnalą, kuris viską gerai atsimins.
+footer:
+  features: Funkcijos
+  explore: Naršyti
+  help: Pagalba
+  legal: Teisinė informacija
+  support: Pagalba
+  privacy: Privatumas
+  terms: Paslaugos sąlygos
+  licence: Licencijos
+  credits: Nuotraukų autoriai
+  about: Kiti {developer} darbai
+  tagline: Sukūrė naras, kuris vis pamiršdavo, kaip vadinosi ta žuvis.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch ir App Store yra Apple Inc. prekių ženklai. Kiti pavadinimai priklauso jų savininkams, kurie su {app} niekaip nesusiję.
+notfound:
+  title: Srovė jus nunešė pro šalį
+  body: Čia nėra jokio puslapio, tik varliažuvė, labai įtikinamai apsimetanti akmeniu. Lėtai išnirkite ir pradėkite iš naujo.
+  back: Atgal į paviršių
+chapters:
+  title: Viskas, ką *moka* programa.
+  lede: Visos funkcijos (jų {n}) aštuoniuose trumpuose skyriuose. Ieškokite tos, kuri rūpi, arba tiesiog pasidairykite.
+  meta_title: Visos funkcijos
+  meta_description: 'Visos {app} funkcijos: jūros gyvūnų žinynas, nardymo kompiuteriai, statistika, planavimas, bendrinimas ir kopijos. iPhone, iPad, Mac, Apple Watch.'
+  search: Ieškoti funkcijų
+  search_placeholder: Pvz., „nitroksas“, „nuotrauka“ arba „Siri“
+  none: Nieko tokio nėra. Pagalbos puslapyje parašykite, ko tikėjotės.
+  all: Visos
+  count: 'Funkcijų: {n}'
+  next: Kitas skyrius
+  open: Atverti šį skyrių
+  star: Svarbiausios
+  rest: Ir smulkmenos
+  try_it: Išbandykite čia
+  sealife_demo: Apžiūrėkite 2 280 žinyno gyvūnų tiesiog naršyklėje.
+  signals_demo: Visi 57 signalai vaizdo įrašuose ir viktorina, kad pamatytumėte, kas įstrigo.
+  sea-life:
+    name: Jūros gyvūnai
+    title: Kas tai *buvo*?
+    lede: 'Trylika tūkstančių rūšių: nupieštos, aprašytos ir pasiekiamos be ryšio. O paieška nesupyks, jei prisiminsite tik dryžius.'
+    meta_title: 'Jūros gyvūnų žinynas narams: atpažinkite žuvis'
+    meta_description: 'Atpažinkite, ką matėte nerdami: 13 000 rūšių, paieška pagal spalvą, aprašymą ar pavadinimą ir matytų rūšių sąrašas su datomis bei vietomis.'
+  logbook:
+    name: Žurnalas
+    title: Nėrimas, *aprašytas* kaip reikiant.
+    lede: Trisdešimt sekundžių laive arba valanda ant sofos. Rašykite tiek, kiek norite, daugiau niekas neprašys.
+    meta_title: Nėrimų žurnalo programa narams
+    meta_description: 'Registruokite nėrimą per kelias sekundes: tempkite gylio žymeklį, papasakokite balsu arba nufotografuokite popierinį žurnalą. Nuotraukos, dujos, orai.'
+  dive-computers:
+    name: Nardymo kompiuteriai
+    title: Tegul *rašo* kompiuteris.
+    lede: Atsisiųskite nėrimus per „Bluetooth“, tiesiai iš Apple Watch Ultra arba iš kitų programų paliktų failų.
+    meta_title: Nardymo kompiuterio duomenys jūsų iPhone
+    meta_description: Atsisiųskite nėrimus per „Bluetooth“ iš Shearwater, Suunto, Scubapro, Mares, Cressi ir kitų, importuokite iš Apple Watch Ultra, Garmin ir UDDF.
+  stats-and-map:
+    name: Statistika ir žemėlapis
+    title: Pažiūrėkite, kiek *susikaupė*.
+    lede: Kur buvote, kas pasikeitė ir viena kita staigmena. Programa sako tik tai, ką patvirtina skaičiai.
+    meta_title: Nėrimų statistika, žemėlapis ir pasiekimai
+    meta_description: Visos jūsų nardymo vietos žemėlapyje, nardymo gyvenimo peržiūra, oro sąnaudos, rekordai ir 246 pasiekimai vienuolikoje kolekcijų.
+  planning:
+    name: Planavimas
+    title: Viskas, ko reikia *prieš* pliumpt.
+    lede: Kelionė, įranga, signalai, dujos ir prognozė ta tvarka, kuria jų prireiks.
+    meta_title: Nėrimų planavimas, rankų signalai, porininko patikra
+    meta_description: 'Planuokite nardymo kelionę: bedekompresinis laikas, jūros sąlygos, 57 rankų signalai, porininko patikra, daiktų sąrašas ir skubiosios pagalbos numeriai.'
+  sharing:
+    name: Bendrinimas ir žmonės
+    title: Nėrimus smagiausia *pasakoti*.
+    lede: Kortelės ir filmukai, kuriuos verta skelbti, ir greitesnis būdas vieną nėrimą perkelti į visų žurnalus.
+    meta_title: Bendrinkite nėrimus su porininkais
+    meta_description: Paverskite nėrimą ar rūšį kortele, istorija arba trumpu filmuku, siųskite nėrimus į porininkų žurnalus ir turėkite puslapį kiekvienam bendražygiui.
+  devices:
+    name: Jūsų įrenginiuose
+    title: Kaip namie *kiekviename Apple ekrane*.
+    lede: Kiekvienam įrenginiui kurta atskirai, o paskui sujungta valdikliais, Siri ir kitais naminiais patogumais.
+    meta_title: Nėrimų žurnalas iPad, Mac ir Apple Watch
+    meta_description: '{app} sukurta iPhone, iPad, Mac ir Apple Watch: su valdikliais, Siri, Spotlight, tiesioginėmis veiklomis, Handoff ir programa „Sveikata“.'
+  your-data:
+    name: Jūsų duomenys
+    title: Tai *jūsų* žurnalas.
+    lede: Veikia be ryšio, sinchronizuojasi, kai gali, ir iškeliauja, kai tik pasakysite.
+    meta_title: Nėrimų žurnalas be ryšio, su atsarginėmis kopijomis
+    meta_description: Registruokite nėrimus be ryšio, sinchronizuokite vėliau. Nuotraukos lieka jūsų iCloud. Eksportas į UDDF, CSV ar PDF, kopijos el. paštu kas mėnesį.
+features:
+  guide:
+    t: 13 000 rūšių žinynas
+    d: Žuvys, rykliai, rajos, šliužai, koralai, krabai ir visa, kas tarp jų, atrinkta todėl, kad narai juos tikrai mato. 3 000 dažniausiai registruojamų rūšių paveikslėliai jau yra programoje, tad matysite juos ir laive be ryšio.
+  describe:
+    t: Apibūdinkite, kad ir prastai
+    d: „Plokščias pilkas daiktas smėlyje, uodega kaip botagas.“ Išmanioji paieška perskaito aprašymą ir parodo labiausiai tikėtinus gyvūnus su paveikslėliais. Jums lieka pasirinkti tą, kurį matėte.
+  species-page:
+    t: Puslapis kiekvienam gyvūnui
+    d: Tikrasis dydis šalia naro, kokiame gylyje gyvena, kur pasaulyje aptinkamas, ką ėda ir ar kandžiojasi. Viršuje – jūsų pačių stebėjimai.
+  looks:
+    t: Patinas, patelė ir jauniklis
+    d: Kai kurios žuvys per vieną gyvenimą atrodo kaip trys skirtingos rūšys. Visų išvaizdų paveikslėliai rodomi greta, tad galite užregistruoti būtent tą, kurią matėte.
+  any-name:
+    t: Tiks bet koks pavadinimas
+    d: Ieškokite pagal įprastą, vietinį, mokslinį ar seną mokslinį pavadinimą arba pagal tai, kaip gyvūną vadina akvariumų parduotuvėje. Visi keliai veda prie to paties gyvūno.
+  colour-search:
+    t: Paieška pagal spalvą
+    d: Pasirinkite spalvas, kurias prisimenate, ir žinynas pirmiausia parodys labiausiai tikėtinus gyvūnus.
+  life-list:
+    t: Jūsų matytų rūšių sąrašas
+    d: 'Visos kada nors užregistruotos rūšys: kada ir kur pirmą kartą susitikote ir kiek kartų matėtės vėliau.'
+  to-find:
+    t: Dar nematyta
+    d: 'Kita sąrašo pusė: jūsų nardymo vietose įprasti gyvūnai, kurių dar neužregistravote. Jie rodomi kaip tylūs siluetai.'
+  nearby:
+    t: Matyta netoliese
+    d: Ką aplink jus užregistravo kiti narai. Stebėjimai bendrinami anonimiškai, suapvalinami iki didelio ploto ir mėnesio ir parodomi tik tada, kai sutampa dviejų žmonių duomenys.
+  seasons:
+    t: Tinkamas mėnuo
+    d: Kada kurioje vietoje rūšis dažniausiai matoma, kad kelionę užsisakytumėte tada, kai mantos dar ten, o ne jau išplaukusios.
+  wildlife:
+    t: Kas ten gyvena
+    d: Pasirinkite bet kurią pasaulio vietą ir pamatykite penkiasdešimt gyvūnų, kuriuos narai ten registruoja dažniausiai. Jau matyti bus pažymėti varnele.
+  count:
+    t: Vienas vėžlys ar du šimtai stauridžių
+    d: Vienu palietimu pažymėkite, kiek matėte, o jei skaičiaus negana, pridėkite savo žodžių.
+  hazards:
+    t: Su šituo atsargiai
+    d: Nuodingi dygliai, dilginimas, įkandimai ir prastas būdas puslapyje aiškiai pažymėti.
+  conservation:
+    t: Kaip jam sekasi
+    d: Kiekvienos rūšies apsaugos būklė, nuo nekeliančios susirūpinimo iki kritiškai grėsmingos, skalėje, kurią suprasite vienu žvilgsniu.
+  just-described:
+    t: Paslaptingi gyvūnai
+    d: Taip ir neišsiaiškinote, kas tai buvo? Užregistruokite aprašymą. {app} išsaugos jūsų žodžius ir vėliau pasiūlys tinkamų rūšių.
+  ask-for-species:
+    t: Nerandate?
+    d: Nusiųskite prašymą tiesiai iš gyvūnų parinkiklio, ir mes pasidomėsime, ar galime jį įtraukti.
+  visual:
+    t: Pradėkite nuo nuotraukos
+    d: Naudokite iPhone funkciją „Visual Intelligence“ gyvūno nuotraukai ir ieškokite jo žinyne.
+  folklore:
+    t: Tautosaka
+    d: Pabandykite paieškoti undinės. Arba vienos tokios Loch Neso gyventojos.
+  quick-log:
+    t: Užregistruota per kelias sekundes
+    d: Nutempkite žymeklį lynu iki gylio, palieskite laiką, palieskite, ką matėte. Įprastos vietos, porininkai ir dujos jau laukia.
+  voice:
+    t: Pasakykite balsu
+    d: „Dvidešimt du metrai, penkiasdešimt minučių, nitroksas, su Sam, matėme varliažuvę.“ Forma pildosi jums kalbant ir paryškina, ką išgirdo, kad galėtumėte patikrinti.
+  paper:
+    t: Nufotografuokite popierinį žurnalą
+    d: 'Nukreipkite kamerą į puslapį: programa perskaitys raštą, atskirs nėrimus ir parodys kiekvieną patvirtinti. Kas kelia abejonių, bus pažymėta geltonai.'
+  dive-page:
+    t: Puslapis kiekvienam nėrimui
+    d: 'Profilis, nuotraukos, gyvūnai, orai ir jūsų pastabos, o viršuje – nėrimą atitinkantis vaizdas: rifas, nuskendęs laivas, naktis, ledas, rudadumblių miškas ir kiti.'
+  photos:
+    t: Nuotraukos savo vietoje
+    d: Nuotraukos priskiriamos nėrimams pagal fotografavimo laiką ir prisegamos prie tos pačios minutės gylio profilyje.
+  videos:
+    t: Ir vaizdo įrašai
+    d: Vaizdo įrašai rodomi greta nuotraukų ir leidžiami tiesiog nėrimo puslapyje.
+  colour:
+    t: Taisyti spalvas
+    d: Grąžina vandens pasiglemžtus raudonius, o kiek jų grąžinti, nustatote slankikliu. Taisykite vieną nuotrauką arba viso nėrimo. Originalas niekada nekeičiamas.
+  weather:
+    t: Orai, kurių nereikia prisiminti
+    d: Programa pati užpildo, koks buvo dangus, oro temperatūra, saulėlydis ir mėnulis per bet kurį nėrimą, net ir devintojo dešimtmečio.
+  gas:
+    t: Dujos ir balionai
+    d: Oras, nitroksas ir trimiksas, keli balionai, pradinis ir galutinis slėgis, o oro sąnaudos apskaičiuojamos už jus.
+  kinds:
+    t: Akvalangas, laisvasis nardymas ir vamzdelis
+    d: Kiekviena rūšis numeruojama ir skaičiuojama atskirai, o laisvuosiuose nėrimuose išsaugomas kiekvienas kvėpavimo sulaikymas.
+  trips:
+    t: Kelionės ir kursai
+    d: Nėrimai patys susiburia į keliones, tad dvi savaitės Raudonojoje jūroje skaitomos kaip skyrius, o ne kaip sąrašas.
+  site-suggestions:
+    t: Programa pažįsta vietą
+    d: 'Pradėkite rašyti arba tiesiog atsistokite ant kranto: tūkstančiai nardymo vietų su pavadinimais ir visos, kurias jau užregistravote.'
+  story:
+    t: Pasakojimas iš jūsų pastabų
+    d: Įrenginiuose su Apple Intelligence nėrimo faktus ir užrašus paverskite trumpu, sklandžiu pasakojimu. Jis parašomas jūsų įrenginyje.
+  ask:
+    t: Klauskite savo žurnalo
+    d: „Kada paskutinį kartą mačiau jūrų arkliuką?“ Įrenginiuose su Apple Intelligence klauskite paprastais žodžiais. Atsakymas randamas jūsų pačių nėrimuose, jūsų įrenginyje.
+  search-all:
+    t: Viena paieška viskam
+    d: Nėrimai, vietos, žmonės, gyvūnai, nuotraukos, signalai ir nustatymai viename laukelyje.
+  recents:
+    t: Atsimena, su kuo ir kur
+    d: Paskutiniai porininkai, gidai, nardymo centrai ir vietos kiekvienam nėrimui parenkami vienu palietimu.
+  merge:
+    t: Suliejimas ir skaidymas
+    d: Du kompiuteriai, vienas nėrimas? Suliekite ir pasilikite abu profilius. Įpusėjus teko išnirti? Išskaidykite į du. Abu veiksmus galima anuliuoti.
+  stickers:
+    t: Pasidarykite lipduką
+    d: Paverskite nėrimą mažu paveikslėliu su Image Playground, jei jūsų įrenginys šią funkciją turi.
+  bluetooth:
+    t: Atsisiuntimas per „Bluetooth“
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon ir kiti. Susiekite kartą, o po kiekvieno nėrimo užteks vieno palietimo.
+  watch-ultra:
+    t: Apple Watch Ultra, automatiškai
+    d: Laikrodžio užfiksuoti nėrimai atkeliauja su gyliu ir temperatūra, belieka pridėti. Jokių laidų, jokio eksportavimo.
+  import:
+    t: Atsineškite seną žurnalą
+    d: UDDF, Subsurface, FIT ir skaičiuoklių failai importuojami fone, ir niekas neimportuojama dukart.
+  garmin:
+    t: Garmin laikrodžiai
+    d: 'Eksportuokite nėrimą iš Garmin Connect kaip FIT failą ir atidarykite jį programoje {app}: su profiliu, dujomis ir kvėpavimo sulaikymais.'
+  background:
+    t: Tęsia ir be jūsų
+    d: Ilgi atsisiuntimai ir dideli importai vyksta toliau, kol darote ką nors kita, o eigą matote užrakinimo ekrane.
+  matching:
+    t: Jokių dublikatų
+    d: Atsisiųsti duomenys susiejami su nėrimu, kurį jau užregistravote ranka, ir užpildo tik tai, ko trūksta.
+  several:
+    t: Du kompiuteriai per vieną nėrimą
+    d: Pasilikite abiejų duomenis ir grafike perjunkite vieną į kitą.
+  open-in:
+    t: Atidaryti su {app}
+    d: Palieskite nėrimo failą programose „Paštas“, „Failai“ arba „Žinutės“, ir jis pateks tiesiai į žurnalą.
+  journey:
+    t: Paleiskite savo nardymo gyvenimą
+    d: Paspauskite „Leisti“, ir žemėlapis nukeliaus nuo pirmo jūsų nėrimo iki paskutinio, o skaitiklis vis kils.
+  findings:
+    t: Ką pastebėjo skaičiai
+    d: „Stiprioje srovėje sunaudojate 9 % daugiau oro.“ „Daugiausia pamatote su Alex.“ Prie kiekvienos įžvalgos nurodyta, keliais nėrimais ji pagrįsta, ir nė viena nerodoma, kol jų per mažai.
+  milestones:
+    t: 246 pasiekimai
+    d: Už šaltą vandenį, ankstyvus rytus, naujas šalis, bendrus nėrimus ir pastebėtas smulkmenas. Niekada už tai, kad nėrėte giliau, nei derėtų.
+  air-use:
+    t: Oro sąnaudos
+    d: 'Kaip jos kinta metams bėgant ir kas jas keičia: srovė, šaltis, gylis, kompanija.'
+  world:
+    t: Jūsų pasaulis
+    d: Visos šalys ir jūros, kuriose nardėte, palygintos pagal matomumą, šilumą, įvertinimus ir naujas rūšis.
+  year:
+    t: Jūsų metai
+    d: Kiekviena diena po vandeniu – langelis. Geriausi mėnesiai ir kas buvo nauja.
+  buddies-stats:
+    t: Jūs ir jie
+    d: Kiek kartų nėrėte su kiekvienu žmogumi, kur ir ką matėte kartu.
+  site-pages:
+    t: Puslapis kiekvienai vietai
+    d: Visi jūsų nėrimai ten, ką matėte, kaip ten paprastai būna ir su kuo nėrėte.
+  your-sites:
+    t: Vietos iš viso pasaulio
+    d: Tūkstančiai žinomų nardymo vietų žemėlapyje, o naujos atsiranda, kai jas užregistruoja daugiau nei vienas naras.
+  hidden-medals:
+    t: Paslėpti medaliai
+    d: Staigmenos negadinsime.
+  teaser:
+    t: Naujiena sausomis dienomis
+    d: Kai kurį laiką nenardote, žurnalas pasitinka mažu faktu apie jūsų pačių nėrimus.
+  signals:
+    t: 57 rankų signalai vaizdo įrašuose
+    d: Juos po vandeniu rodo naras su visa įranga. Sulėtinkite arba apverskite, kad matytumėte taip, kaip mato porininkas.
+  planner:
+    t: Nėrimo planuoklė
+    d: 'Tempkite gylį ir matykite bedekompresinį laiką, deguonies slėgį ir geriausią mišinį: su oru ar nitroksu, dideliame aukštyje ar gėlame vandenyje. Tai skirta planuoti ir niekada nepakeičia jūsų kompiuterio.'
+  trip-plan:
+    t: Visa kita kelionė vienoje vietoje
+    d: Datos, kiek liko dienų, kokia tuo metu paprastai būna jūra, prognozė, kai kelionė jau arti, ir ką galite pamatyti.
+  practise:
+    t: Pasitreniruokite signalus
+    d: Telefonas vaidina porininką. Jūs sakote, ką jis rodo.
+  buddy-check:
+    t: Porininko patikra, kuri kalba
+    d: Garsiai perskaito kiekvieną žingsnį ir palaukia, kol pasakysite, kad atlikta, tad šlapiomis rankomis telefono liesti nereikia.
+  conditions:
+    t: Jūra ir dangus
+    d: 'Vandens temperatūra, bangos, srovės ir vėjas ten, kur keliaujate: dabar ir įprastais metais.'
+  packing:
+    t: Kelionės daiktų sąrašas
+    d: Protingas sąrašas pradžiai. Pridėkite savo įrangą ir žymėkite, kas jau krepšyje.
+  emergency:
+    t: Nelaimės atvejis
+    d: Tinkami numeriai ten, kur esate, įskaitant nardymo nelaimių linijas, ir ką daryti, kol laukiate. Veikia be ryšio, pasiekiama iš bet kurios programos vietos.
+  emergency-details:
+    t: Jūsų duomenys po ranka
+    d: 'Draudimas, medicininės pastabos ir kam skambinti: viename puslapyje, kurį galite parodyti. Jis lieka jūsų įrenginyje, nebent patys pasirinksite jį sinchronizuoti.'
+  gear:
+    t: Įranga ir jos priežiūra
+    d: Kiekvienas reguliatorius, kompiuteris ir kostiumas su suskaičiuotais nėrimais ir priminimas, kai laikas į servisą ar keisti bateriją.
+  renewals:
+    t: Niekas nepasibaigs netikėtai
+    d: Priminimas prieš baigiantis draudimo, medicininės anketos ar sertifikato galiojimui.
+  cert-cards:
+    t: Sertifikatų kortelės
+    d: Abi kiekvienos jūsų kortelės pusės kursą atitinkančiame fone, pakankamai didelės, kad įskaitytų ir kitapus prekystalio.
+  wallet:
+    t: Kortelės Apple piniginėje
+    d: Pridėkite sertifikatą į Apple piniginę, ir nėrimų skaičius jame visada bus naujausias.
+  arrival:
+    t: Priminimas atvykus
+    d: Jei įjungsite, {app} pasiūlys pradėti registruoti nėrimą, kai atvyksite į vietą, kurioje jau nėrėte. Jūsų buvimo vieta niekada nepalieka įrenginio.
+  share-studio:
+    t: Bendrinimo studija
+    d: Paverskite nėrimą, kelionę ar gyvūną paveikslėliu įrašui, istorijai ar žinutei. Patys pasirinkite, kas jame bus ir ko nebus.
+  send-dive:
+    t: Nusiųskite porininkams
+    d: 'Nėrimo duomenis ir pasirinktas nuotraukas nusiųskite visiems, kas nėrė kartu: esantiems šalia arba nuoroda. Jie peržiūri, ir nėrimas atsiduria jų žurnale. {app} reikės ir jiems.'
+  buddy-swap:
+    t: Apsikeiskite kortelėmis
+    d: Suglauskite du telefonus, ir jūs su porininku jau vienas kito žurnaluose, su nuotrauka.
+  share-video:
+    t: Trumpas nėrimo filmukas
+    d: Nusibrėžia profilis, atplaukia gyvūnai, žemėlapyje įsminga smeigtukas. Nuo dešimties iki trisdešimties sekundžių, sukurta jūsų įrenginyje.
+  species-cards:
+    t: Pasigirkite, ką matėte
+    d: 'Kortelė pačiam gyvūnui: jo pavadinimai, dydis ir kur susitikote.'
+  people:
+    t: Puslapis kiekvienam žmogui
+    d: Visi bendri nėrimai nuo pirmo iki paskutinio. Pridėkite nuotrauką arba iš karto pataisykite vardą visuose nėrimuose.
+  contacts:
+    t: Pasirinkite iš kontaktų
+    d: Pridėkite porininką iš adresų knygos, nesuteikdami {app} prieigos prie visų kitų kontaktų.
+  share-from-photos:
+    t: Iš nuotraukų į nėrimą
+    d: Bendrinkite nuotraukas su {app} iš programos „Nuotraukos“, ir pagal laiką jos pačios ras savo nėrimą.
+  community:
+    t: Naudinga kitiems narams
+    d: Jūsų stebėjimai padeda visiems matyti, kas gyvena aplink, bet be jūsų vardo, tikslios vietos ir datos. Jei nenorite, išjunkite.
+  iphone:
+    t: iPhone
+    d: 'Sukurta vienam nykščiui siūbuojančiame laive: dideli mygtukai, o geltonas visada reiškia „registruoti nėrimą“.'
+  ipad:
+    t: iPad
+    d: Gulsčiai – sąrašas vienoje pusėje, nėrimas kitoje. Stačiai – siaura šoninė juosta. O pasirašyti galima Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Tikra Mac programa: vienas langas, šoninė juosta, spartieji klavišai, nutempimas pele ir valdiklis meniu juostoje.'
+  watch-app:
+    t: Apple Watch
+    d: Žurnalas vienu žvilgsniu, komplikacijos su kita kelione ir nitrokso gylio patikra, kurią atliekate sukdami karūnėlę.
+  watch-site:
+    t: Nardymo vieta ant riešo
+    d: Atvykus į vietą, kurioje jau nėrėte, laikrodis gali parodyti, ką ten matėte praeitą kartą.
+  widgets:
+    t: Valdikliai
+    d: Kita kelionė, paskutinis nėrimas, šią dieną anksčiau, kitas pasiekimas, dienos rūšis ir signalas. Visų dydžių, pradžios ir užrakinimo ekranuose, StandBy režimu ir Mac darbalaukyje.
+  live-activity:
+    t: Gyvai nardymo dienomis
+    d: Tarp nėrimų užrakinimo ekrane skaičiuojamas paviršiaus intervalas.
+  siri:
+    t: Siri ir spartieji klavišai
+    d: Paklauskite, kada ir su kuo nėrėte paskutinį kartą, arba paprašykite užregistruoti nėrimą.
+  spotlight:
+    t: Spotlight paieškoje
+    d: Jūsų nėrimai, vietos ir gyvūnai pasirodo, kai ieškote savo iPhone ar Mac.
+  controls:
+    t: Valdymo centras
+    d: Registruokite nėrimą arba atverkite nelaimės atvejo puslapį iš valdymo centro, užrakinimo ekrano ar veiksmo mygtuku.
+  focus:
+    t: Susitelkimas nardymo kelionėms
+    d: Kol įjungtas kelionės susitelkimas, {app} atsiveria ties kelione, o kitus pranešimus atideda vėlesniam laikui.
+  handoff:
+    t: Handoff
+    d: Pradėkite telefone, baikite Mac kompiuteryje, tiksliai nuo tos pačios vietos.
+  health:
+    t: Apple „Sveikata“
+    d: Jei norite, kad nėrimai būtų užskaityti, įrašykite juos kaip povandenines treniruotes. Kol nepaprašysite, funkcija išjungta.
+  translation:
+    t: Pastabos bet kuria kalba
+    d: Kita kalba parašytą pastabą ar aprašymą galima išversti jūsų įrenginyje.
+  units:
+    t: Jūsų vienetai
+    d: Metrai arba pėdos, bar arba psi, Celsijaus arba Farenheito laipsniai, kilogramai arba svarai. Derinkite, kaip patinka.
+  languages:
+    t: Gyvūnai jūsų kalba
+    d: Rūšių pavadinimai dešimtimis kalbų, taip pat ir tai, kaip gyvūnas vadinamas šalyje, kurioje jį matėte.
+  offline:
+    t: Veikia be ryšio
+    d: Nėrimų registravimas, žurnalas, nuotraukos ir rūšių žinynas yra jūsų įrenginyje. Naujausios prognozės ir išmanioji paieška mandagiai palauks, kol ryšys grįš.
+  sync:
+    t: Visur tas pats
+    d: Pakeiskite iPad, matykite telefone. Jei tą patį nėrimą pakeisite dviejuose įrenginiuose, išliks abu pakeitimai.
+  own-cloud:
+    t: Jūsų nuotraukos lieka jūsų
+    d: Jos saugomos jūsų Apple programoje „Nuotraukos“ arba iCloud, kaip pasirinksite. Mes jų nesaugome, ir vietos pirkti nereikia.
+  backups:
+    t: Atsarginės kopijos jūsų rankose
+    d: Visa kopija įrašoma į jūsų pasirinktą aplanką netrukus po kiekvieno pakeitimo.
+  email-backup:
+    t: Atsarginė kopija el. paštu
+    d: Jei norite, kartą per mėnesį gausite nuorodą viskam atsisiųsti.
+  export:
+    t: Išeikite, kada norite
+    d: Eksportuokite visus nėrimus kaip UDDF, kurį skaito ir kiti nėrimų žurnalai, arba kaip skaičiuoklę.
+  printed:
+    t: Spausdintas žurnalas
+    d: Visus nėrimus, kelionę ar kursą sudėkite į tikrą A4 arba Letter formato žurnalą su nuotraukomis ir vieta parašams.
+  bin:
+    t: Jei persigalvotumėte
+    d: Ištrinti nėrimai dar trisdešimt dienų laukia, gal apsigalvosite.
+  read-only:
+    t: Žurnalas – ne įkaitas
+    d: Pasibaigus prenumeratai vis tiek galėsite atverti kiekvieną nėrimą ir eksportuoti juos visus.
+  privacy-first:
+    t: Jokių reklamų, jokio sekimo
+    d: Niekas neparduodama, ir niekas jūsų neseka. Naudojimo statistika anoniminė, ją galima išjungti.
+  big-logbooks:
+    t: Sukurta dideliems žurnalams
+    d: Išbandyta su 5 000 nėrimų senesniuose įrenginiuose.
+animals:
+  '137206': Žaliasis jūrinis vėžlys
+  '220083': Maurų stabas
+  '159559': Paprastoji liūtžuvė
+  '214557': Baltapelekis rifinis ryklys
+  '217502': Didžioji murena
+  '210788': Dieninis aštuonkojis
+  '764917': Mėlynasis drakonas
+  '278243': Baltadėmė erelinė raja
+  '278400': Paprastoji klounžuvė
+  '220001': Imperatoriškoji angelžuvė
+  '219683': Geltonoji chirurgžuvė
+  '220317': Didžiapelekis rifinis kalmaras
+  '212237': Paprastasis jūrų arkliukas
+  '1667027': Gedulingoji sepija
+  '217529': Juostinė murena
+  '217851': Margoji varliažuvė
+  '1026118': Didžioji manta
+  '273264': Mandarinžuvė
+  '135301': Plaukuotoji cianėja
+  '282248': Lapuotasis jūrų drakonas
+  '220297': Povinė krevetė maldininkė
+search_words:
+  fish: žuvis, žuvys, žuvį, žuvies, žuvų, žuvytė, žuvytės, žuvytę, žuvelė, žuvelės
+  shark: ryklys, rykliai, ryklį, ryklio, ryklių, rykliukas
+  ray: raja, rajos, rają, rajų, erelinė raja, elektrinė raja
+  slug: šliužas, šliužai, šliužą, šliužo, šliužų, šliužiukas, jūrų šliužas, jūrų šliužai, jūros šliužas
+  nudibranch: plikažiaunis, plikažiauniai, plikažiaunį, plikažiaunių, plikažiaunis moliuskas, plikažiauniai moliuskai, nudibranchas, nudibranchai, nudis
+  crab: krabas, krabai, krabą, krabo, krabų, krabukas, krabiukas, vėžys atsiskyrėlis
+  shrimp: krevetė, krevetės, krevetę, krevečių, krevetytė, krevetė maldininkė
+  lobster: omaras, omarai, omarą, omarų, langustas, langustai, langustą, vėžys, vėžiai
+  octopus: aštuonkojis, aštuonkojai, aštuonkojį, aštuonkojo, aštuonkojų
+  squid: kalmaras, kalmarai, kalmarą, kalmaro, kalmarų
+  cuttlefish: sepija, sepijos, sepiją, sepijų
+  jellyfish: medūza, medūzos, medūzą, medūzų
+  coral: koralas, koralai, koralą, koralų, koralo
+  anemone: aktinija, aktinijos, aktiniją, aktinijų, anemonas, anemonai, anemonė, anemonės, jūrų anemonas, jūrų anemonė
+  starfish: jūrų žvaigždė, jūrų žvaigždės, jūrų žvaigždę, jūros žvaigždė, jūros žvaigždės, jūros žvaigždę, žvaigždė, žvaigždės
+  urchin: jūrų ežys, jūrų ežiai, jūrų ežį, jūros ežys, jūros ežiai, jūros ežį, ežys, ežiai, ežį
+  snail: sraigė, sraigės, sraigę, sraigių, jūrų sraigė, jūrinė sraigė
+  shell: kriauklė, kriauklės, kriauklę, kriauklių, kiautas, kiautai, geldelė
+  clam: dvigeldis, dvigeldžiai, geldutė, geldutės, midija, midijos, tridakna, tridaknos, austrė, austrės, šukutė, šukutės, moliuskas, moliuskai
+  worm: kirmėlė, kirmėlės, kirmėlę, kirmėlių, kirminas, kirminai, kirminą
+  sponge: pintis, pintys, pintį, pinčių, kempinė, kempinės
+  turtle: vėžlys, vėžliai, vėžlį, vėžlio, vėžlių, vėžliukas, jūrinis vėžlys, jūriniai vėžliai, jūrų vėžlys, jūros vėžlys
+  snake: gyvatė, gyvatės, gyvatę, gyvačių, jūrų gyvatė, jūrinė gyvatė, jūros gyvatė
+  whale: banginis, banginiai, banginį, banginio, banginių
+  dolphin: delfinas, delfinai, delfiną, delfino, delfinų
+  seal: ruonis, ruoniai, ruonį, ruonių, ruoniukas, jūrų liūtas, jūrų liūtai, jūrų liūtą
+  eel: ungurys, unguriai, ungurį, ungurių
+  seahorse: jūrų arkliukas, jūrų arkliukai, jūrų arkliuką, jūros arkliukas, jūros arkliukai, jūros arkliuką, arkliukas, arkliukai, arkliuką
+  manta: manta, mantos, mantą, mantų, manta raja
+  stingray: dygliuotoji raja, dygliuotosios rajos, dygliuota raja, dygliaraja, dygliarajos, dygliauodegė raja
+  moray: murena, murenos, mureną, murenų
+  barracuda: barakuda, barakudos, barakudą, barakudų
+  lionfish: liūtžuvė, liūtžuvės, liūtžuvę, liūtžuvių, žuvis liūtas
+  clownfish: klounžuvė, klounžuvės, klounžuvę, klounžuvių, žuvis klounas, žuvys klounai, žuvytė klounas, klounas, nemo
+  butterflyfish: drugelžuvė, drugelžuvės, drugelžuvę, drugiažuvė, drugiažuvės, žuvis drugelis, žuvys drugeliai
+  parrotfish: papūgžuvė, papūgžuvės, papūgžuvę, papūgžuvių, žuvis papūga, žuvys papūgos
+  pufferfish: pūsliažuvė, pūsliažuvės, pūsliažuvę, kamuolžuvė, kamuolžuvės, kamuolžuvę, dygliažuvė, žuvis kamuolys, žuvis ežys, fugu
+  hammerhead: kūjagalvis, kūjagalviai, kūjagalvį, kūjagalvis ryklys, kūjagalviai rykliai, kūjagalvį ryklį, ryklys kūjagalvis, kūjo ryklys
+  black: juoda, juodas, juodi, juodos, juodą, juodai, juodais, juodomis, tamsi, tamsus, tamsūs, tamsios
+  white: balta, baltas, balti, baltos, baltą, baltai, baltais, baltomis
+  grey: pilka, pilkas, pilki, pilkos, pilką, pilkai, pilkais, pilkomis, sidabrinė, sidabrinis, sidabriniai, sidabrinės
+  yellow: geltona, geltonas, geltoni, geltonos, geltoną, geltonai, geltonais, geltonomis, auksinė, auksinis, auksinės, auksiniai
+  orange: oranžinė, oranžinis, oranžiniai, oranžinės, oranžinę, oranžinį, oranžiniais, oranžinėmis, oranžine
+  red: raudona, raudonas, raudoni, raudonos, raudoną, raudonai, raudonais, raudonomis
+  pink: rožinė, rožinis, rožiniai, rožinės, rožinę, rožinį, rožiniais, rožinėmis, rausva, rausvas
+  purple: violetinė, violetinis, violetiniai, violetinės, violetinę, violetinį, violetiniais, violetinėmis, purpurinė, purpurinis, alyvinė, alyvinis
+  blue: mėlyna, mėlynas, mėlyni, mėlynos, mėlyną, mėlynai, mėlynais, mėlynomis, žydra, žydras, žydros, žydri, melsva, melsvas
+  green: žalia, žalias, žali, žalios, žalią, žaliai, žaliais, žaliomis, žalsva, žalsvas
+  brown: ruda, rudas, rudi, rudos, rudą, rudai, rudais, rudomis, rusva, rusvas, smėlinė, smėlinis
+  tiny: mažytė, mažytis, mažytės, mažyčiai, mažutė, mažutis, mažulytė, mažulytis, labai maža, labai mažas
+  small: maža, mažas, maži, mažos, mažą, nedidelė, nedidelis
+  big: didelė, didelis, dideli, didelės, didelę, didelį, stambi, stambus
+  huge: milžiniška, milžiniškas, milžiniški, milžiniškos, didžiulė, didžiulis, didžiuliai, didžiulės, labai didelė, labai didelis
+  long: ilga, ilgas, ilgi, ilgos, ilgą, pailga, pailgas
+  thin: plona, plonas, ploni, plonos, ploną, liekna, lieknas, siaura, siauras
+  round: apvali, apvalus, apvalūs, apvalios, apvalią, stora, storas, stori, storos, apskrita, apskritas
+  flat: plokščia, plokščias, plokšti, plokščios, plokščią
+  striped: dryžuota, dryžuotas, dryžuoti, dryžuotos, dryžuotą, dryžiai, dryžiais, dryžiukai, juostuota, juostuotas, juostelės, juostelėmis, juostos, juostomis
+  spotted: dėmėta, dėmėtas, dėmėti, dėmėtos, dėmėtą, dėmės, dėmėmis, dėmelės, dėmelėmis, taškuota, taškuotas, taškuoti, taškuotos, taškai, taškais, taškeliai, taškeliais
+  spiky: dygliuota, dygliuotas, dygliuoti, dygliuotos, dygliuotą, dygliai, dygliais, spygliai, spygliais, spygliuota, spygliuotas
+  transparent: permatoma, permatomas, permatomi, permatomos, permatomą, skaidri, skaidrus, skaidrūs, skaidrios, perregima, perregimas
+  legs: kojos, kojų, kojas, kojomis, koja, kojytės, kojyčių
+  claws: žnyplės, žnyplių, žnyples, žnyplėmis, žnyplė
+  tentacles: čiuptuvai, čiuptuvų, čiuptuvus, čiuptuvais, čiuptuvėliai
+  arms: rankos, rankų, rankas, rankomis, ranka
+  wings: sparnai, sparnų, sparnus, sparnais, sparnas
+  skip: ir, su, ant, po, prie, į, iš, per, o, ar, bet, aš, tai, kas, kažkas, kažkoks, kažkokia, toks, tokia, buvo, yra, matyta, mačiau, matėme, labai, daug, turi, kaip, panašus į, panaši į, atrodo kaip, spalvos, gyvūnas, gyvūnai, gyvūną, padaras, daiktas, jūroje, smėlyje
+computers:
+  title: Ar jūsiškis *sąraše*?
+  lede: 'Programa {app} nuskaito nėrimus iš įvairių nardymo kompiuterių. Modelių: {n}, gamintojų: {m}. Jei savojo nerandate, tiks bet kuris kompiuteris, kurio programa eksportuoja UDDF, FIT ar CSV failus.'
+  search: Raskite savo nardymo kompiuterį
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Nardymo kompiuterių: {n}'
+  none: Sąraše dar nėra. Eksportuokite UDDF, FIT ar CSV failą iš kompiuterio gamintojo programos arba parašykite pagalbai ir paprašykite jį įtraukti.
+  bluetooth: Per „Bluetooth“
+  garmin: Iš Garmin Connect eksportuotų failų
+  apple: Iš Apple programos „Sveikata“, automatiškai
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Jūros gyvūnų naršyklė: 2 280 gyvūnų'
+  meta_description: Ieškokite tarp 2 280 iliustruotų jūros gyvūnų pagal pavadinimą, spalvą ar aprašymą. Dydis, gylis, paplitimas, mityba ir pavadinimai kitomis kalbomis.
+  title: Susipažinkite su *vietiniais*.
+  lede: 'Palieskite gyvūną ir žiūrėkite, kaip jis plaukia. Tai tik mažas programos {app} žinyno kąsnelis: visame žinyne – daugiau kaip 13 000 rūšių.'
+  search: Ieškoti pagal pavadinimą ar aprašymą
+  placeholder: Mažytė oranžinė žuvis, raja, ilga plona žuvis…
+  colours: Spalvos
+  groups_label: Grupė
+  all: Visi
+  sort: Rikiuoti
+  sorts:
+  - Dažniausiai matomi
+  - Nuo A iki Ž
+  - Didžiausi pirmiau
+  - Mažiausi pirmiau
+  count: 'Gyvūnų: {n}'
+  none: Nieko tokio čia nėra. Programoje galite apibūdinti gyvūną sakiniu, o DI nustatys, kas tai buvo.
+  reset: Pradėti iš naujo
+  surprise: Nustebinkite mane
+  close: Uždaryti
+  previous: Ankstesnis gyvūnas
+  next: Kitas gyvūnas
+  also: Dar vadinamas
+  size: Užauga iki
+  size_diver: Šalia naro
+  size_hand: Šalia plaštakos
+  depth: Įprastas gylis
+  water: Vanduo
+  range: Kur pasaulyje užregistruotas
+  habitat: Kur gyvena
+  life: Gyvena
+  life_years: Iki {n} metų
+  seen: Dažniausiai matomas
+  seen_rank: '{n} vieta iš 2 280'
+  care: Atsargiai
+  assessed: Įvertinta {y} m.
+  wiki: Skaityti daugiau Vikipedijoje
+  ai_title: Programoje tiesiog apibūdinkite.
+  ai: „Plokščias rudas daiktas su mėlynomis dėmėmis, įsikasęs į smėlį.“ Iš tokio sakinio {app}, pasitelkusi DI, nustato, ką matėte. Šiame puslapyje ieškoma pagal pavadinimą, spalvą, dydį ir grupę.
+  diet: Minta
+  looks: Kitos išvaizdos
+  names: Kitomis kalbomis
+  names_more: Rodyti visus ({n})
+  status: Kaip jam sekasi
+  photo: 'Iliustracija pagal nuotrauką, autorius: {x}'
+  drawing: 'Iliustracija: {app}'
+  in_app: Matėte tokį? Užregistruokite programoje {app}.
+  link: Copy a link
+  copied: Nukopijuota
+  data: Rūšių faktai iš Wikipedia, Wikidata, WoRMS ir iNaturalist. Žr. licencijų puslapį.
+  group:
+    fish: Žuvys
+    shark_ray: Rykliai ir rajos
+    nudibranch: Plikažiauniai ir jūrų šliužai
+    octopus_squid: Aštuonkojai, kalmarai ir sepijos
+    crustacean: Krabai, krevetės ir omarai
+    mammal: Banginiai, delfinai ir ruoniai
+    reptile: Vėžliai ir jūrų gyvatės
+    cnidarian: Koralai, aktinijos ir medūzos
+    echinoderm: Jūrų žvaigždės ir ežiai
+    snail: Jūrų sraigės
+    bivalve: Dvigeldžiai ir šukutės
+    worm: Kirmėlės
+    sponge: Pintys
+    tunicate: Ascidijos
+    flatworm: Plokščiosios kirmėlės
+    bryozoan: Samangyviai
+    comb_jelly: Šukuočiai
+    chiton: Chitonai
+  colour:
+    black: Juoda
+    white: Balta
+    grey: Pilka
+    yellow: Geltona
+    orange: Oranžinė
+    red: Raudona
+    pink: Rožinė
+    purple: Violetinė
+    blue: Mėlyna
+    green: Žalia
+    brown: Ruda
+  hab:
+    coral_reef: Koralų rifas
+    rocky_reef: Uolinis rifas
+    sand: Smėlis
+    intertidal: Pakrantė
+    open_water: Atviras vanduo
+    estuary: Upių žiotys
+    seagrass: Jūržolės
+    rubble: Koralų nuolaužos
+    mud: Dumblas
+    mangrove: Mangrovės
+    wall: Povandeninės sienos
+    kelp: Rudadumblių miškai
+    cave: Urvai
+    wreck: Nuskendę laivai
+    deep_water: Gilus vanduo
+  diets:
+    invertebrates: Smulkiais bestuburiais
+    fish: Žuvimis
+    algae: Dumbliais
+    plankton: Planktonu
+    detritus: Likučiais
+    filter_feeder: Viskuo, kas praplaukia
+    sponges: Pintimis
+    coral: Koralais
+    omnivore: Beveik viskuo
+    seagrass: Jūržolėmis
+    carrion: Dvėsena
+    jellyfish: Medūzomis
+    parasites: Parazitais
+  danger:
+    territorial: Gina teritoriją
+    venomous_spines: Nuodingi dygliai
+    may_bite: Gali įkąsti
+    stings: Dilgina
+    sharp_spines: Aštrūs dygliai
+    venomous_barb: Nuodingas uodegos dyglys
+    venomous_bite: Nuodingas įkandimas
+    large_shark: Laikykitės atstumo
+    venomous_dart: Nuodingas geluonis
+    stinging_bristles: Dilginantys šereliai
+  iucn:
+    LC: Nekelianti susirūpinimo
+    NT: Arti grėsmės
+    VU: Pažeidžiama
+    EN: Grėsmingos būklės
+    CR: Kritiškai grėsmingos būklės
+    DD: Trūksta duomenų
+    EW: Išnykusi gamtoje
+    EX: Išnykusi
+  iucn_note:
+    LC: Plačiai paplitusi, ir kol kas jai niekas negresia.
+    NT: Nedaug trūksta, kad rūšiai kiltų grėsmė.
+    VU: Didelė rizika išnykti gamtoje.
+    EN: Labai didelė rizika išnykti gamtoje.
+    CR: Ypač didelė rizika išnykti gamtoje.
+    DD: Niekas jų nesuskaičiavo tiek, kad būtų galima pasakyti.
+    EW: Gamtoje nebeliko nė vieno individo.
+    EX: Nebeliko nė vieno individo.
+  look:
+    male: Patinas
+    female: Patelė
+    juvenile: Jauniklis
+signalpage:
+  meta_title: 'Narų rankų signalai: 57 vaizdo įrašai'
+  meta_description: 'Išmokite 57 narų rankų signalus iš trumpų povandeninių vaizdo įrašų: OK, kažkas negerai, mažai oro, saugumo sustojimas, ryklys, raja, vėžlys ir kiti.'
+  title: Pasakykite *rankomis*.
+  lede: 57 povandeniniai signalai vaizdo įrašuose. Peržiūrėkite, sulėtinkite, apverskite, o tada pasitikrinkite, ar atpažintumėte 18 metrų gylyje.
+  groups:
+    all: Visi 57
+    basics: Pagrindai
+    air: Oras
+    problems: Problemos
+    life: Jūros gyvūnai
+  mirror: Kaip mato porininkas
+  mirror_off: Kaip matote jūs
+  slow: Perpus lėčiau
+  normal: Įprastas greitis
+  practise: Treniruotis
+  practise_lede: Dešimt signalų. Pasakykite, ką jums rodo porininkas.
+  start: Pradėti
+  score: '{n} iš {x}'
+  score_all: Visi iki vieno. Su jumis nertume.
+  score_most: Gerai. Pasikartokite tuos, kurių neatspėjote.
+  score_few: Prieš lipant į vandenį verta peržiūrėti dar kartą.
+  again: Dar kartą
+  stop: Atgal prie visų signalų
+  question: Signalas {n} iš {x}
+  note: Skirtingose šalyse, agentūrose ir nardymo centruose signalai skiriasi. Prieš lipdami į vandenį visada dėl jų susitarkite su porininku.
+  in_app: Jie yra ir programoje, pasiekiami be ryšio, kad būtų ką veikti mikroautobuse pakeliui.
+support:
+  title: Pagalba
+  meta_title: Pagalba ir kontaktai
+  meta_description: '{app}, nėrimų žurnalo iPhone, iPad, Mac ir Apple Watch, pagalba. Klauskite, praneškite apie problemą ar siūlykite idėją – atsakys žmogus.'
+  intro: Jūsų žinutė pasieks žmogų, kuris kuria {app}. Paprastai atsakymą gausite per porą dienų.
+  form_title: Parašykite mums
+  kind_label: Apie ką rašote?
+  kind_question: Klausimas
+  kind_idea: Idėja
+  kind_bug: Kažkas neveikia
+  message_label: Jūsų žinutė
+  message_placeholder: Kas nutiko arba ką norėtumėte sužinoti?
+  email_label: Jūsų el. paštas
+  email_hint: Naudosime tik atsakymui. Jei atsakymo nereikia, palikite tuščią.
+  send: Siųsti
+  sending: Siunčiama…
+  sent: Išsiųsta. Ačiū.
+  failed: Išsiųsti nepavyko. Parašykite el. paštu {email}.
+  too_short: Parašykite šiek tiek daugiau.
+  bad_email: Šis el. pašto adresas atrodo neteisingas.
+  email_us: Patogiau el. paštu? Rašykite {email}.
+  topics_title: Greiti atsakymai
+  topics:
+  - q: Kaip susieti nardymo kompiuterį?
+    a: Įjunkite kompiuterio „Bluetooth“ arba PC režimą, tada programoje {app} atverkite „Jūs“ › „Nardymo kompiuteriai“ ir pasirinkite jį iš sąrašo. Po pirmo karto naujus nėrimus atsisiųsite vienu palietimu. Jei kompiuteris nerodomas, patikrinkite, ar įjungtas „Bluetooth“ ir ar prie kompiuterio jau nėra prisijungusi gamintojo programa.
+  - q: Kaip perkelti nėrimus iš Garmin?
+    a: Garmin Connect svetainėje atverkite nėrimą, spustelėkite krumpliaračio meniu ir pasirinkite „Export Original“ (eksportuoti originalą). Gautą failą atidarykite su {app} arba pasirinkite jį skiltyje „Importas ir eksportas“.
+  - q: Kaip perkelti seną žurnalą?
+    a: Atverkite „Jūs“ › „Importas ir eksportas“. {app} skaito UDDF, Subsurface, FIT ir CSV failus. Jei žurnalas popierinis, pasirinkite „Popierinis žurnalas“, nufotografuokite puslapius ir patikrinkite kiekvieną nėrimą prieš jį įrašydami.
+  - q: Kaip atšaukti prenumeratą?
+    a: iPhone arba iPad įrenginyje atverkite „Nustatymai“, palieskite savo vardą, tada „Prenumeratos“ ir pasirinkite {app}. Mac kompiuteryje atverkite App Store, spustelėkite savo vardą, tada „Paskyros nustatymai“. Viskuo galėsite naudotis iki apmokėto laikotarpio pabaigos.
+  - q: Prenumeruoju, bet prenumeratos nematyti
+    a: Patikrinkite, ar prisijungėte prie tos pačios Apple paskyros, su kuria pirkote, ir prie tos pačios {app} paskyros. Tada skiltyje „Jūs“ atverkite prenumeratos puslapį ir palieskite „Atkurti pirkinius“. Jei nepadės, parašykite mums.
+  - q: Kaip susigrąžinti pinigus?
+    a: Visus App Store mokėjimus tvarko Apple. Pateikite prašymą adresu reportaproblem.apple.com, ir Apple priims sprendimą.
+  - q: Kaip viską eksportuoti arba ištrinti?
+    a: Skiltyje „Importas ir eksportas“ visus nėrimus įrašysite į failą. Norėdami ištrinti paskyrą ir viską, ką saugome, atverkite „Jūs“ › „Paskyra ir sinchronizavimas“ ir pasirinkite „Ištrinti paskyrą“.
+  - q: Trūksta rūšies arba faktas neteisingas
+    a: Praneškite mums aukščiau esančia forma arba programos gyvūnų parinkiklyje palieskite „Nerandate?“. Nuotrauka padėtų.
+  more_title: Dažnai klausiama
+legal:
+  updated: Paskutinį kartą atnaujinta {date}
+  on_page: Šiame puslapyje
+privacy:
+  title: Privatumo politika
+  meta_title: Privatumo politika
+  meta_description: Ką {app} saugo, kur saugo, kas dar dalyvauja ir kaip duomenis peržiūrėti, eksportuoti ar ištrinti. Jokių reklamų, sekiklių, niekas neparduodama.
+  lede: 'Programą {app} kuria {developer}, vienas asmuo Jungtinėje Karalystėje, atsakingas už jūsų informaciją. Trumpai: jūsų žurnalas yra jūsų, reklamų ir sekiklių nėra, ir niekas niekada neparduodama.'
+  sections:
+  - h: Jūsų paskyra
+    p:
+    - Paskyros reikia, kad žurnalą būtų galima sinchronizuoti ir atkurti. Prisijungiate su Apple, su Google arba el. pašto adresu. Saugome jūsų el. pašto adresą, vardą, jei jį pateikiate, ir tai, kurį prisijungimo būdą naudojote. Šiuos duomenis naudojame jūsų paskyrai tvarkyti ir jums atsakyti, bet niekada rinkodarai.
+  - h: Jūsų žurnalas
+    p:
+    - Jūsų įvesti nėrimai, vietos, žmonių vardai, stebėjimai, sertifikatai, įranga ir nustatymai saugomi jūsų įrenginiuose ir, kad įrenginių duomenys sutaptų ir niekas nedingtų, mūsų serveriuose, kuriuos teikia Cloudflare. Jie siunčiami šifruotu ryšiu ir naudojami tik tam, kad būtų grąžinti jums.
+    - Nelaimės atvejo ir medicininiai duomenys lieka jūsų įrenginyje, nebent įjungiate jų sinchronizavimą. Prie porininkų pridėtos nuotraukos ir žmonių susiejimas su jūsų kontaktais lieka jūsų įrenginyje.
+  - h: Nuotraukos ir vaizdo įrašai
+    p:
+    - 'Jūsų nuotraukos ir vaizdo įrašai lieka pas jus. Jūs pasirenkate, ar {app} juos susieja Apple programoje „Nuotraukos“, ar laiko kopijas jūsų pačių iCloud. Mes jų niekada negauname, su viena išimtimi: jei siųsdami kam nors nėrimą pažymite nuotraukas, mažos jų kopijos laikomos mūsų serveriuose, kad gavėjas galėtų jas pasiimti, ir ištrinamos po 30 dienų.'
+    - Spalvų taisymas, popierinio žurnalo skaitymas, balsu pasakojamo nėrimo klausymas, nėrimo pasakojimo rašymas ir atsakymai į klausimus apie jūsų žurnalą vyksta jūsų įrenginyje.
+  - h: Nėrimo siuntimas
+    p:
+    - Jei siunčiate nėrimą nuoroda, pagrindinius nėrimo duomenis (vietą, laiką, gylį, gyvūnus ir jūsų pažymėtas nuotraukas) 30 dienų gali matyti kiekvienas, kas turi nuorodą. Jūsų pastabos, įvertinimas ir parašai neįtraukiami. Siunčiant šalia esantiems telefonams, duomenys keliauja tiesiai iš vieno telefono į kitą.
+  - h: Stebėjimai ir nardymo vietos
+    p:
+    - Kad narai matytų, kas gyvena aplink, stebėjimai bendrinami be jūsų vardo, suapvalinti iki maždaug 150 km skersmens ploto ir iki mėnesio, ir parodomi tik tada, kai apie tą pačią rūšį toje vietoje praneša bent du narai. Naujos nardymo vietos pavadinimas ir padėtis kitiems parodomi, kai ją užregistruoja du narai. Bendrinimą galite išjungti skiltyje „Jūs“ › „Privatumas“.
+  - h: Išmanioji paieška
+    p:
+    - Kai gyvūną apibūdinate savais žodžiais, aprašymas per mūsų serverį siunčiamas bendrovei Anthropic, kurios modelis Claude pasiūlo, kokia tai galėtų būti rūšis. Jis siunčiamas be jūsų vardo, paskyros ir buvimo vietos, o Anthropic nenaudoja jo savo modeliams mokyti. Įprasta paieška pagal pavadinimą vyksta jūsų įrenginyje.
+  - h: Buvimo vieta
+    p:
+    - '{app} prašo jūsų buvimo vietos tik tam, kad pasiūlytų nardymo vietas, parodytų, kas yra netoliese, ir gautų sąlygų duomenis. Jei įjungiate priminimą atvykus, jūsų iPhone stebi, ar esate prie vietų, kuriose jau nėrėte, ir ši informacija niekada nepalieka įrenginio. Kad būtų gauti orų, jūros sąlygų ir žemėlapių duomenys, padėtis siunčiama Apple Weather, Apple Maps, NASA POWER arba Copernicus Marine Service, nenurodant, kas jūs esate.'
+  - h: „Sveikata“, „Piniginė“ ir kitos Apple funkcijos
+    p:
+    - Jums leidus, {app} iš Apple programos „Sveikata“ nuskaito jūsų Apple Watch užfiksuotus nėrimus, gylį ir vandens temperatūrą ir, tik jei tai įjungiate, įrašo ten jūsų nėrimus kaip treniruotes. Sveikatos informacija niekada nenaudojama jokiam kitam tikslui ir niekada niekam neperduodama. Kai pridedate sertifikatą į Apple piniginę, jo duomenys mūsų serveryje būna tik tiek, kiek reikia kortelei pasirašyti, ir nesaugomi.
+  - h: Atsarginės kopijos el. paštu
+    p:
+    - Jei įjungiate mėnesines atsargines kopijas, jūsų žurnalo kopija įkeliama ir jums el. paštu išsiunčiama privati atsisiuntimo nuoroda. Saugome dešimt naujausių kopijų ir visas jas ištriname, jei ištrinate paskyrą. Tą kopiją gali atsisiųsti kiekvienas, kas turi nuorodą, todėl laišką saugokite.
+  - h: Mokėjimai
+    p:
+    - Visus mokėjimus tvarko Apple. Gauname patvirtinimą, kad prenumerata galioja, pratęsta arba kad už ją grąžinti pinigai, bet niekada negauname jūsų mokėjimo kortelės duomenų, vardo ar adreso.
+  - h: Strigčių ataskaitos ir statistika programoje
+    p:
+    - Jei programa užstringa, Europos Sąjungoje veikiančiai tarnybai Sentry siunčiama ataskaita, kurioje nurodytas įrenginio tipas ir ką programa tuo metu darė. Joje nėra jokių jūsų žurnalo duomenų.
+    - '{app} taip pat anonimiškai skaičiuoja, kurios funkcijos naudojamos; tam naudojame savo pačių paslaugą, veikiančią Cloudflare. Į šiuos duomenis niekada neįtraukiama nieko, ką įvedėte, jokių vardų, vietų ar ko nors, kas leistų nustatyti jūsų tapatybę. Tai galite išjungti skiltyje „Jūs“ › „Privatumas“.'
+  - h: Ši svetainė
+    p:
+    - 'Svetainė nenaudoja slapukų, joje nėra reklamų ar sekiklių. Apsilankymus skaičiuojame ta pačia savo paslauga: puslapį, svetainę, iš kurios atėjote, šalį ir įrenginio tipą. Jūsų įrenginyje niekas neįrašoma, ir nėra nieko, kas leistų nustatyti jūsų tapatybę. Apie puslapio klaidas pranešama Sentry be asmens duomenų. Jei pasirenkate kalbą, ją įsimena jūsų naršyklė. Spalvų taisymo demonstracijoje išbandyta nuotrauka niekada nepalieka jūsų įrenginio.'
+    opt_out: true
+  - h: Mums siunčiamos žinutės
+    p:
+    - Jei mums parašote, jūsų žinutę ir el. pašto adresą naudojame jums atsakyti ir saugome susirašinėjimą savo el. pašte, jei parašytumėte dar kartą. Paprašykite, ir jį ištrinsime.
+  - h: Kas dar dalyvauja
+    p:
+    - Cloudflare (serveriai, saugykla ir el. laiškų siuntimas), Apple (prisijungimas, mokėjimai, žemėlapiai, orai), Google (prisijungimas, jei jį pasirenkate), Sentry (klaidų ataskaitos) ir Anthropic (išmanioji paieška) tvarko informaciją mūsų pavedimu ir tik šiems darbams atlikti. Kai kurios iš šių bendrovių yra už Jungtinės Karalystės ir Europos Sąjungos ribų; joms taikomos įstatymų reikalaujamos standartinės sutartinės apsaugos priemonės.
+  - h: Kiek laiko saugome duomenis
+    p:
+    - Jūsų žurnalas saugomas tol, kol turite paskyrą, taip pat ir pasibaigus prenumeratai, kad galėtumėte prie jo grįžti. Ištrintus nėrimus galima atkurti 30 dienų. Kai ištrinate paskyrą, viskas, kas su ja susieta, iš mūsų serverių pašalinama iš karto, o iš duomenų bazės atsarginių kopijų – per 30 dienų.
+  - h: Jūsų teisės
+    p:
+    - Programoje galite viską peržiūrėti ir pataisyti, viską eksportuoti skiltyje „Importas ir eksportas“ ir ištrinti paskyrą skiltyje „Paskyra ir sinchronizavimas“. Taip pat galite paprašyti mūsų kopijos, pataisymo ar ištrynimo arba nesutikti su tuo, kaip kas nors naudojama, parašydami {email}. Jei atsakymas netenkina, galite pateikti skundą savo duomenų apsaugos institucijai; Jungtinėje Karalystėje tai yra Information Commissioner's Office (Informacijos komisaro biuras).
+  - h: Vaikai
+    p:
+    - '{app} nėra skirta vaikams iki 13 metų, ir mes sąmoningai nesaugome informacijos apie juos. Jei manote, kad tokios informacijos turime, parašykite mums, ir ją ištrinsime.'
+  - h: Pakeitimai
+    p:
+    - Jei ši politika keičiasi, keičiasi ir viršuje nurodyta data. Jei pakeitimas svarbus, programa jums apie jį praneš prieš jam įsigaliojant.
+privacy_opt:
+  counted: Apsilankymai iš šios naršyklės skaičiuojami anonimiškai.
+  not_counted: Apsilankymai iš šios naršyklės neskaičiuojami.
+  out: Neskaičiuoti mano apsilankymų
+  in: Vėl skaičiuoti mano apsilankymus
+terms:
+  title: Paslaugos sąlygos
+  meta_title: Paslaugos sąlygos
+  meta_description: 'Naudojimosi {app} sąlygos: jūsų paskyra, prenumerata ir nemokamas bandomasis laikotarpis, nardymo sauga, jūsų turinys ir kas už ką atsako.'
+  lede: Tai sąlygos, kurias jūs ir {developer}, {app} kūrėjas, sudarote dėl naudojimosi programa, ją palaikančia paslauga ir šia svetaine. Jomis naudodamiesi sutinkate su šiomis sąlygomis.
+  sections:
+  - h: Už nardymą atsakote jūs
+    p:
+    - '{app} yra žurnalas ir pagalbinė planavimo priemonė. Tai nėra nardymo kompiuteris, dekompresijos planuoklė, medicinos priemonė ar skubiosios pagalbos tarnyba. Nardydami galite susižaloti arba žūti. Nerkite neviršydami savo pasirengimo, naudokite nardymo kompiuterį ir galiojančias lenteles, tikrinkite savo dujas ir niekada nesiremkite {app} priimdami sprendimą, nuo kurio priklauso jūsų saugumas.'
+    - Bedekompresinis laikas, dujų skaičiavimai, prognozės, įspėjimai apie rūšis, skubiosios pagalbos numeriai ir visa kita programoje gali būti neteisinga arba pasenę. Viską, kas svarbu, patikrinkite kitur. Nelaimės atveju pirmiausia skambinkite vietos skubiosios pagalbos tarnyboms.
+  - h: Jūsų paskyra
+    p:
+    - Jums reikia paskyros ir turite būti ne jaunesni kaip 13 metų. Jei pagal savo gyvenamosios vietos įstatymus esate nepilnamečiai, su šiomis sąlygomis už jus turi sutikti vienas iš tėvų arba globėjas. Saugokite prisijungimo duomenis ir praneškite mums, jei manote, kad jais pasinaudojo kas nors kitas.
+  - h: Bandomasis laikotarpis ir prenumerata
+    p:
+    - Su nauja paskyra {days} dienų galima naudotis viskuo, nepateikiant mokėjimo duomenų. Vėliau prenumerata kainuoja {yearly} per metus arba {monthly} per mėnesį, arba tiek, kiek App Store nurodyta jūsų šaliai.
+    - Mokate per savo Apple paskyrą, kai patvirtinate pirkimą. Kiekvieno laikotarpio pabaigoje prenumerata pratęsiama automatiškai, nebent likus bent 24 valandoms iki jo pabaigos pratęsimą išjungiate savo Apple paskyros nustatymuose. Taikomos Apple pinigų grąžinimo taisyklės ir bet kokia įstatymų jums suteikiama teisė atsisakyti sutarties.
+    - Be prenumeratos žurnalą galima tik skaityti. Vis tiek galite jį visą peržiūrėti ir eksportuoti. Jei kaina didėja, Apple jums apie tai praneš iš anksto ir, kai to reikalauja įstatymai, paprašys sutikimo.
+  - h: Licencija naudotis programa
+    p:
+    - Galite naudoti {app} jums priklausančiuose arba jūsų valdomuose Apple įrenginiuose, kaip leidžia App Store taisyklės ir standartinė Apple licencinė sutartis. Draudžiama programą kopijuoti, parduoti ar ardyti, automatiškai rinkti paslaugos duomenis arba naudoti ją taip, kad būtų kenkiama kitiems žmonėms ar sutriktų jos veikimas. Programoje esančioms atvirojo kodo dalims ir duomenims taikomos jų pačių licencijos, išvardytos licencijų puslapyje.
+  - h: Jūsų turinys
+    p:
+    - Jūsų žurnalas, nuotraukos ir pastabos priklauso jums. Suteikiate mums leidimą juos saugoti ir tvarkyti tik tiek, kiek reikia paslaugai jums teikti. Stebėjimai ir vietų pavadinimai, bendrinami anonimiškai, kaip aprašyta privatumo politikoje, gali būti sujungti ir rodomi kitiems narams neribotą laiką.
+    - Bendrinkite tik tai, ką turite teisę bendrinti, ir gerbkite ten esančius žmones.
+  - h: Pakeitimai ir prieinamumas
+    p:
+    - Labai stengiamės, kad {app} veiktų, bet negalime pažadėti, kad ji visada bus prieinama ar be klaidų. Funkcijos gali keistis. Jei kada nors nutrauktume paslaugą, praneštume apie tai prieš pagrįstą laikotarpį ir suteiktume laiko jūsų žurnalui eksportuoti.
+  - h: Naudojimosi pabaiga
+    p:
+    - Paskyrą galite ištrinti bet kada. Galime sustabdyti paskyrą, kuria pažeidžiamos šios sąlygos arba keliamas pavojus paslaugai, ir leisime jums eksportuoti žurnalą, nebent tai draustų įstatymai.
+  - h: Už ką atsakome mes
+    p:
+    - Niekas šiose sąlygose neriboja mūsų atsakomybės už mirtį ar sužalojimą dėl mūsų aplaidumo, už sukčiavimą ar už bet ką kita, ko įstatymai neleidžia mums riboti, ir neturi įtakos jūsų, kaip vartotojo, teisėms. Visais kitais atvejais atsakome tik už nuostolius, kurie buvo numatoma mūsų padaryto šių sąlygų pažeidimo pasekmė, ir neatsakome už verslo nuostolius. Kiek leidžia įstatymai, visa mūsų atsakomybė jums ribojama suma, kurią sumokėjote už {app} per pastaruosius dvylika mėnesių.
+  - h: Taikoma teisė
+    p:
+    - Taikoma Anglijos ir Velso teisė. Jei esate vartotojas ir gyvenate kitur, jums ir toliau taikoma jūsų gyvenamosios vietos teisės aktų apsauga ir galite pareikšti ieškinį savo šalies teismuose.
+  - h: Šių sąlygų pakeitimai
+    p:
+    - Šias sąlygas galime atnaujinti. Jei pakeitimas svarbus, pranešime jums programoje prieš jam įsigaliojant, o jei nesutiksite, galėsite nustoti naudotis {app} ir eksportuoti savo žurnalą.
+  - h: Kaip susisiekti
+    p:
+    - Rašykite {email}.
+licence:
+  title: Licencijos
+  meta_title: Licencijos
+  meta_description: Naudojimosi {app} licencija ir atvirojo kodo programinė įranga, šriftai, nuotraukos bei atvirieji duomenys, padedantys ją kurti.
+  lede: Naudojimosi programa sutartis ir padėka žmonėms, kurių darbas yra joje.
+  app_title: Naudojimasis {app}
+  app_body: 'Atsisiųsdami {app} iš App Store sutinkate su standartine Apple galutinio vartotojo licencine sutartimi ir mūsų dokumentu „{terms}“. Trumpai: programą galite naudoti jums priklausančiuose arba jūsų valdomuose Apple įrenginiuose, ir ji jums licencijuojama, o ne parduodama.'
+  app_link: Skaityti standartinę Apple sutartį
+  software_title: Atvirojo kodo programinė įranga
+  software_body: '{app} naudoja šiuos projektus. Jų licencijos reikalauja tai nurodyti, ir mes mielai tai darome.'
+  source_offer: libdivecomputer ir LibDCSwift naudojamos pagal LGPL licenciją. Jei norite gauti programoje naudojamą jų išeitinį kodą arba tai, ko reikia joms iš naujo susieti, rašykite {email}.
+  data_title: Atvirieji duomenys
+  photos_title: Nuotraukos ir iliustracijos
+  photos_body: 'Gyvūnų iliustracijos yra pačios {app}, daugelis jų sukurtos pagal nuotraukas, bendrinamas su atvirosiomis licencijomis. Visi autoriai išvardyti čia: {credits}. Šios svetainės nardymo nuotraukos yra iš Pexels, jų fotografai nurodyti toliau.'
+  items:
+    libdivecomputer: Bendrauja su nardymo kompiuteriais
+    libdcswift: Susieja libdivecomputer su Apple įrenginiais
+    sentry: Praneša apie strigtis
+    font: Programoje ir šioje svetainėje naudojamas šriftas
+    osm: Nardymo vietos. © OpenStreetMap talkininkai
+    worms: Moksliniai pavadinimai ir klasifikacija
+    inaturalist: Kur ir kada matomos rūšys, įprasti pavadinimai
+    rls: Kokias rūšis registruoja rifų narai
+    wikidata: Pavadinimai daugeliu kalbų ir apsaugos būklė
+    wikipedia: Rūšių faktai, perrašyti ir sutrumpinti
+    naturalearth: Žemynų kontūrai
+    copernicus: Jūros temperatūra, bangos ir srovės. Sukurta naudojant E.U. Copernicus Marine Service Information
+    nasa: Senesnių nėrimų orai iš NASA Langley Research Center projekto POWER
+    appleweather: Naujesnių nėrimų orai ir prognozės
+credits:
+  title: Nuotraukų autoriai
+  meta_title: Nuotraukų autoriai
+  meta_description: Fotografai, kurių nuotraukos su atvirosiomis licencijomis padėjo {app} iliustruoti jūros gyvūnų žinyną.
+  lede: '{app} gyvūnų iliustracijos nupieštos pagal nuotraukas, kurių daugelį dosnūs žmonės bendrino su atvirosiomis licencijomis. Štai tie fotografai ir jų nufotografuoti gyvūnai.'
+  search: Ieškoti fotografų ar gyvūnų
+  count: 'Nuotraukų: {n}'
+  loading: Gaunamas sąrašas…
+signals:
+  ok:
+    t: OK
+    d: Nykštys ir smilius sudaro ratą, kiti pirštai ištiesti. Rodoma kaip klausimas, atsakoma taip pat.
+  okSurface:
+    t: OK paviršiuje
+    d: Abi rankos ratu virš galvos arba viena plaštaka ant viršugalvio.
+  up:
+    t: Kylame
+    d: Nykštys aukštyn. Reiškia nėrimo pabaigą, o ne „gerai“.
+  down:
+    t: Leidžiamės
+    d: Nykštys žemyn.
+  stop:
+    t: Stop
+    d: Ištiesta plaštaka pakelta, delnas į priekį.
+  slowDown:
+    t: Lėčiau
+    d: Ištiesta plaštaka delnu žemyn lėtai tapšnoja žemyn.
+  level:
+    t: Likime šiame gylyje
+    d: Ištiesta plaštaka delnu žemyn juda į šonus.
+  lookAtMe:
+    t: Žiūrėk
+    d: Du pirštai rodo į savo akis, tada į tai, į ką žiūrėti.
+  stayTogether:
+    t: Laikykimės kartu
+    d: Abu smiliai suglausti vienas šalia kito.
+  direction:
+    t: Plaukiame ten
+    d: Ištiesta plaštaka suglaustais pirštais rodo kryptį.
+  safetyStop:
+    t: Saugumo sustojimas
+    d: 'Ištiesta plaštaka delnu žemyn, po ja – trys pakelti kitos rankos pirštai: čia trys minutės.'
+  followMe:
+    t: Sek paskui mane
+    d: Parodykite į save, tada mostelėkite ranka pirmyn, plaukimo kryptimi.
+  turnAround:
+    t: Apsisukame
+    d: Aukštyn pakeltas smilius vandenyje brėžia ratą.
+  comeHere:
+    t: Plauk čia
+    d: Delnas aukštyn, pirštai mojuoja į save.
+  watchMe:
+    t: Stebėk mane
+    d: Du pirštai rodo į porininko akis, tada į savo.
+  danger:
+    t: Pavojus
+    d: Ištiestas sugniaužtas kumštis, tada parodykite į pavojų.
+  checkBuoyancy:
+    t: Patikrink plūdrumą
+    d: Parodykite į porininko inflatorių, tada delnu žemyn ištiestą plaštaką švelniai pasupkite aukštyn ir žemyn. Skirtingi instruktoriai šį signalą rodo skirtingai.
+  armsStill:
+    t: Nemosuok rankomis
+    d: Sukryžiuokite rankas ant krūtinės ir laikykite nejudindami, tada parodykite į porininką. Skirtingi instruktoriai šį signalą rodo skirtingai.
+  checkAir:
+    t: Kiek liko oro?
+    d: Du pirštai tapšnoja atvirą delną arba parodykite į porininko manometrą. Atsakoma slėgį rodant pirštais.
+  barLeft:
+    t: Kiek bar liko
+    d: Kiekvienas pirštas – 10 bar, tad septyni pirštai reiškia 70 bar. Jei daugiau nei 100 bar, pirma parodykite T (100), tada pridėkite dešimtis.
+  halfTank:
+    t: 100 bar
+    d: 'Viena plaštaka skersai ant kitos, kad išeitų T raidė: maždaug pusė baliono, arba 1 500 psi. Dažnai metas suktis atgal.'
+  lowAir:
+    t: 50 bar
+    d: 'Kumštis prie krūtinės: liko tik rezervas, apie 700 psi. Metas kilti kartu su porininku.'
+  outOfAir:
+    t: Nebėra oro
+    d: Ištiesta plaštaka brėžia per gerklę. Plaukite prie porininko atsarginio reguliatoriaus.
+  shareAir:
+    t: Dalykimės oru
+    d: 'Pirštai tapšnoja prie burnos: man reikia tavo atsarginio reguliatoriaus.'
+  problem:
+    t: Kažkas negerai
+    d: Ištiesta plaštaka svyruoja į šonus, tada parodykite, kur problema.
+  ears:
+    t: Problema su ausimis
+    d: 'Parodykite į ausį, tada pasvyruokite ištiesta plaštaka: nepavyksta išlyginti slėgio.'
+  unwell:
+    t: Man negera
+    d: Pirštais rodydami į save, nubrėžkite didelį ovalą prieš galvą ir kūną.
+  cold:
+    t: Man šalta
+    d: Rankos sukryžiuotos, lyg apkabintumėte save.
+  cramp:
+    t: Mėšlungis
+    d: Suimkite mėšlungio sutrauktą raumenį ir parodykite į jį.
+  distressSurface:
+    t: Pagalbos (paviršiuje)
+    d: Mojuokite viena ranka virš galvos iš vienos pusės į kitą.
+  shark:
+    t: Ryklys
+    d: Plaštaka stačiai prie kaktos, kaip pelekas.
+  hammerhead:
+    t: Kūjagalvis ryklys
+    d: Kumščiai abiejose galvos pusėse.
+  ray:
+    t: Manta
+    d: Abi rankos į šonus, lėtai mojuokite lyg sparnais.
+  stingray:
+    t: Dygliuotoji raja
+    d: Viena plaštaka slysta virš kitos, o jei raja mėlyndėmė, pirštas baksnoja taškelius ant plaštakos viršaus.
+  turtle:
+    t: Vėžlys
+    d: Viena plaštaka ant kitos, nykščiai irkluoja kaip plaukmenys.
+  dolphin:
+    t: Delfinas
+    d: Smilius banguoja pirmyn, kaip plaukiantis delfinas.
+  seal:
+    t: Ruonis arba jūrų liūtas
+    d: Rankos ištiestos į priekį ir ploja.
+  octopus:
+    t: Aštuonkojis
+    d: Pirštai kabo žemyn nuo kumščio ir raitosi.
+  squid:
+    t: Kalmaras
+    d: Kaip aštuonkojis, tik pirštai nukreipti pirmyn, taip, kaip plaukia kalmaras.
+  moray:
+    t: Murena
+    d: Plaštaka atsiveria ir užsiveria kaip nasrai.
+  crab:
+    t: Krabas
+    d: Abi plaštakos pasuktos šonu, pirštai ir nykščiai žnybia kaip žnyplės.
+  lobster:
+    t: Omaras
+    d: Abiejų rankų smiliai ir didieji pirštai atsiveria ir užsiveria kaip žirklės.
+  shrimp:
+    t: Krevetė
+    d: Smiliai pakelti abiejose kaktos pusėse, kaip ilgi ūsai.
+  nudibranch:
+    t: Plikažiaunis moliuskas
+    d: Du pirštai stovi ant kitos rankos plaštakos viršaus, kaip jo rageliai.
+  seahorse:
+    t: Jūrų arkliukas
+    d: Abi rankos juda aukštyn ir žemyn, lyg jotumėte ant žaislinio arkliuko.
+  jellyfish:
+    t: Medūza
+    d: Viena plaštaka pulsuoja, pirštai išsiskleidžia ir susiglaudžia kaip čiuptuvai.
+  lionfish:
+    t: Liūtžuvė
+    d: Abiejų rankų pirštai išskėsti ir juda, kaip jos dygliai.
+  scorpionfish:
+    t: Skorpionžuvė
+    d: Kaip liūtžuvė, tik rankos padėtos ant viršugalvio.
+  stonefish:
+    t: Akmenžuvė
+    d: Kumštis ant kitos rankos delno.
+  barracuda:
+    t: Barakuda
+    d: Plaštakos briauna kapoja išilgai kitos rankos.
+  pufferfish:
+    t: Pūsliažuvė
+    d: Suglaustos plaštakos atsitraukia ir vėl suartėja, lyg pūstųsi.
+  trumpetfish:
+    t: Trimitžuvė
+    d: Pirštai juda prie burnos, lyg grotumėte trimitu.
+  napoleonWrasse:
+    t: Napoleonžuvė
+    d: Kumštis prie kaktos, kaip jos kupra.
+  triggerfish:
+    t: Ragadyglė (triggerfish)
+    d: Smilius lenkiamas, lyg spaustumėte gaiduką (angl. „trigger“).
+  angelfish:
+    t: Angelžuvė
+    d: Vienu pirštu nubrėžkite aureolę virš galvos.
+  tuna:
+    t: Tunas
+    d: Viena plaštaka sukasi ant kitos, lyg atidarytumėte konservų dėžutę ir nukeltumėte dangtelį.
+  crocodilefish:
+    t: Krokodilžuvė
+    d: Suglausti delnai prasiveria ir susiglaudžia ties pirštų galais, kaip ilgi nasrai.

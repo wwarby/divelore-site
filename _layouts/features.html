@@ -6,7 +6,7 @@ scripts: [features]
 <section class="top top--features" data-water style="--w1:#0D5CA6;--w2:#0B4F94;--depth:3">
   {% include swim.html name="manta" class="s-top" path="cross" haze="0.15" speed="34" %}
   <div class="wrap copy">
-    <h1 class="h1">{% include stars.html text=c.title %}</h1>
+    <h1 class="h1" {% include fit.html text=c.title %}>{% include stars.html text=c.title %}</h1>
     <p class="lede">{{ c.lede | replace: ph_n, n_all }}</p>
     <div class="ask" data-filter-box>{% include icon.html name="search" size=26 stroke=2.4 %}<label class="visually-hidden" for="ff">{{ c.search }}</label><input id="ff" type="search" autocomplete="off" placeholder="{{ c.search_placeholder }}" data-filter></div>
     <div class="chips" role="group" aria-label="{{ t.nav.features }}"><button type="button" class="chip" data-chapter="" aria-pressed="true">{{ c.all }}</button>{% for ch in site.data.features %}<button type="button" class="chip" data-chapter="{{ ch.id }}" aria-pressed="false">{{ c[ch.id].name }}</button>{% endfor %}</div>

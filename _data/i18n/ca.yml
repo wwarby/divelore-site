@@ -1,0 +1,1342 @@
+meta:
+  locale: ca
+  title: '{app}: quadern d’immersions i vida marina per a iPhone'
+  description: Quadern d’immersions amb guia de vida marina. Registra-les en segons i identifica el que has vist entre 13.000 espècies. Per a iPhone, iPad, Mac i Watch.
+  og_title: '{app}. Cada immersió. Tot el que has vist.'
+  og_description: El quadern d’immersions que porta a dins una guia de 13.000 espècies. Per a iPhone, iPad, Mac i Apple Watch.
+  og_image_alt: Una tortuga verda neda sota la superfície al costat de les paraules Cada immersió. Tot el que has vist.
+nav:
+  skip: Anar al contingut
+  home: '{app}, inici'
+  main: Principal
+  features: Funcions
+  sealife: Vida marina
+  signals: Senyals manuals
+  price: Preu
+  support: Ajuda
+  menu: Menú
+  close: Tancar
+  depth_unit: m
+  depth_label: La teva profunditat
+store:
+  get: Descarregar {app}
+  long: Descarregar a l’App Store
+  soon: Ben aviat a l’App Store
+  trial: '{days} dies gratis, sense dades de pagament'
+  badge_alt: Descarregar {app} a l’App Store
+  language: Idioma
+hero:
+  line1: Cada immersió.
+  line2: Tot el que has vist.
+  lede: El quadern d’immersions que porta una guia de camp a dins. Registra una immersió en segons, posa nom al que t’ha passat pel davant i guarda tota la història a l’iPhone, l’iPad, el Mac i l’Apple Watch.
+  down: Comença el descens
+  phone_alt: '{app} en un iPhone, amb la pàgina del peix lleó: la mida, els noms i les immersions on s’ha vist'
+find:
+  title: I tu, *què* has vist?
+  lede: Groc amb ratlles negres? Petit, vermell i ple de potes? Escriu-ho tal com ho explicaries un cop a la barca.
+  label: Cercar a la guia de vida marina
+  placeholder: Prova “peix blau i groc”
+  tries:
+  - peix taronja
+  - peix blau i groc
+  - ratjada tacada
+  - tortuga
+  - llimac rosa
+  - tauró martell
+  count: 'Animals trobats: {n}'
+  count_one: 1 animal trobat
+  none: Aquí no hi ha res amb aquest nom. La guia de l’app en coneix molts més.
+  note: 'Són les il·lustracions de la mateixa app: {n} en aquest web i més de 13.000 espècies a l’app.'
+  more: Obrir l’explorador de vida marina
+log:
+  title: Registrada abans que *pugi* el cafè.
+  lede: Arrossega el marcador cap avall per la corda. Toca el que has vist. Ja tens la immersió al quadern, i hi ha lloc per a tota la resta quan en tinguis ganes.
+  card: Immersió nova
+  depth: Prof. màxima
+  depth_hint: Arrossega per la corda
+  time: Temps de fons
+  time_unit: min
+  less: Cinc minuts menys
+  more_time: Cinc minuts més
+  saw: Què has vist?
+  save: Registrar
+  again: Registrar-ne una altra
+  site: Barracuda Point
+  place: Sipadan, Malàisia
+  number: Immersió {n}
+  species: 'Espècies: {n}'
+  species_one: 1 espècie
+  saved: Ja és al quadern.
+  book: El teu quadern
+  more: Tot el que fa el quadern
+  extras:
+  - icon: mic
+    t: O explica-ho i prou
+    d: Explica la immersió al telèfon i mira com el formulari s’omple sol.
+  - icon: camera
+    t: O fes-hi una foto
+    d: Enfoca un quadern vell en paper i recupera les immersions, pàgina a pàgina.
+  - icon: bt
+    t: O que ho faci l’ordinador
+    d: Descarrega-les de la majoria d’ordinadors de busseig amb Bluetooth, o directament de l’Apple Watch Ultra.
+replay:
+  title: I després, *reviu* la immersió.
+  lede: El perfil de profunditat del teu ordinador, amb cada foto i cada animal clavats al minut en què van passar. Ressegueix-lo amb el dit.
+  label: Moure’s per la immersió
+  depth: Profunditat
+  time: Minut
+  temp: Aigua
+  moments:
+  - t: Baixant pel cap
+    d: Quaranta minuts de gas i cap pressa.
+  - t: El derelicte surt del blau
+    d: La proa és a 27 metres.
+  - t: Una tortuga carei, com si res
+    d: Es va passar sis minuts menjant esponja sense fer cas de ningú.
+  - t: Un nudibranqui al cim de l’escull
+    d: Tres centímetres de bestiola. Tota la barca feia cua.
+  - t: Parada de seguretat
+    d: Tres minuts a cinc metres, mirant amunt.
+  photo_alts:
+  - Una manta a contrallum
+  - La proa d’un derelicte sobre sorra blanca
+  - Algú fotografia una tortuga carei sota l’aigua
+  - Un nudibranqui lila i taronja
+  - Raigs de sol damunt d’un tauró
+  more: Totes les maneres d’afegir immersions
+colour:
+  title: Torna el *vermell* al seu lloc.
+  lede: L’aigua s’empassa primer els colors càlids. La correcció del color calcula què ha pres el mar a cada foto i l’hi torna. L’original es queda exactament com el vas fer.
+  before: Original
+  after: Corregida
+  strength: Intensitat
+  compare: Arrossega per comparar
+  pick: Provar una altra foto
+  own: Provar-ho amb una de teva
+  own_note: La foto no surt d’aquest dispositiu. No es puja res.
+  alts:
+  - Corall en un escull de tons verdosos
+  - Una tortuga reposa en una estació de neteja
+  - Un derelicte al fons del mar
+globe:
+  title: El teu món, gairebé tot *sota l’aigua*.
+  lede: Cada llum d’aquest globus és un punt d’immersió real. Registra una immersió i s’afegirà al teu mapa. Després prem reproduir i mira passar anys de viatges, un rere l’altre.
+  play: Reproduir una vida de busseig
+  stop: Pausa
+  drag: Arrossega per fer girar el globus
+  stops:
+  - Stoney Cove, Anglaterra
+  - Dahab, Egipte
+  - Marsa Alam, Egipte
+  - Kona, Hawaii
+  - Sipadan, Malàisia
+  - Palau
+  counter: 'Immersions: {n}'
+  credit: Punts d’immersió © col·laboradors d’OpenStreetMap
+  more: Mapes, estadístiques i fites
+torch:
+  title: Sempre queda alguna cosa *per trobar*.
+  lede: 'A trenta metres la llum ja no hi arriba. Passeja-hi la llanterna: l’app porta la llista del que has vist i, sense fer soroll, t’ensenya el que et falta.'
+  hint_mouse: Mou la llanterna amb el ratolí
+  hint_touch: Mou la llanterna amb el dit
+  found: 'Trobats: {n} de {x}'
+  all: Tots. Això és una fita.
+  medal_note: Una de les 246 fites; n’hi ha d’amagades
+  reveal: Encendre els llums
+plan:
+  title: Tot a punt abans del *pas de gegant*.
+  lede: Repassa els senyals a la furgoneta, consulta el temps sense descompressió a la barca i fes la comprovació de company en veu alta a coberta.
+  quiz_title: Què et diu el company?
+  quiz_right: Correcte. {x}
+  quiz_wrong: No ben bé. Això és “{x}”.
+  quiz_next: Senyal següent
+  quiz_more: Els 57 senyals, en vídeo
+  planner_title: Quanta estona t’hi pots quedar?
+  planner_depth: Profunditat
+  planner_gas: Gas
+  planner_gases:
+  - Aire
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: temps sense descompressió
+  planner_deep: Massa fondo per a aquesta mescla
+  planner_note: Per a la primera immersió del dia, com a ajuda per planificar. Busseja sempre segons el teu ordinador i la teva formació.
+  check_title: La comprovació de company, llegida en veu alta
+  check:
+  - Flotabilitat
+  - Llast
+  - Tancaments
+  - Aire
+  - Revisió final
+  check_note: 'Amb les mans molles, el telèfon ni tocar-lo: llegeix cada pas i t’espera.'
+  more: Tot per planificar un viatge
+devices:
+  title: Un sol quadern. *Tots els dispositius Apple*.
+  lede: No és una app de telèfon estirada. L’iPad té espai per desplegar tota una immersió, el Mac és un escriptori com cal i l’Apple Watch Ultra porta les immersions a casa tot sol.
+  pick: Mostra’m
+  views:
+  - Una immersió
+  - Una espècie
+  - Estadístiques
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Tres columnes, dreceres de teclat, arrossegar i deixar anar.
+    ipad: Dues pàgines de costat o una de ben alta. Gira’l i es reordena.
+    iphone: Tot a l’abast del polze, fins i tot amb les mans molles.
+    duo: S’obre com un quadern de dues pàgines.
+    watch: El quadern en un cop d’ull, i una consulta de nitrox amb la corona.
+  alts:
+  - mac: '{app} en un Mac: el quadern, el perfil de profunditat i el temps que feia aquell dia, de costat'
+    ipad: La mateixa immersió en un iPad
+    iphone: La mateixa immersió en un iPhone
+  - mac: El peix lleó de l’Índic en un Mac, amb la mida, la profunditat, la distribució i l’estat de conservació
+    ipad: La mateixa espècie en un iPad
+    iphone: La mateixa espècie en un iPhone
+  - mac: 'Estadístiques en un Mac: temps sota l’aigua, rècords i dades destacades'
+    ipad: El teu món en estadístiques, en un iPad
+    iphone: El resum de l’any en un iPhone
+  more: Com s’adapta a cada dispositiu
+watch:
+  title: Quadern
+  when: 214 · 9 des.
+  tiles:
+  - v: '214'
+    l: Immersions
+  - v: '173'
+    l: Espècies
+  - v: 181 h
+    l: Sota l’aigua
+  - v: 38 m
+    l: Més profunda
+more:
+  title: I encara molt *més*.
+  lede: 'Mira el que et faci gràcia i salta’t la resta: hi serà quan et calgui.'
+  all: Veure les {n} funcions
+  ask:
+    t: Pregunta-ho al quadern
+    d: Preguntes normals i corrents, amb resposta al mateix dispositiu.
+    q:
+    - Quan vaig veure un cavallet de mar per última vegada?
+    - Quantes immersions he fet amb en Sam a més de 30 metres?
+    - Quina és l’aigua més freda on he bussejat?
+    a:
+    - A Blenny Bay, a la immersió 212. Era un cavallet de mar espinós, a la sorra, a 9 metres.
+    - Catorze. La més profunda va ser al Zenobia, a 38 metres.
+    - '4 °C, a Stoney Cove, al febrer. Hi vas escriure: “mai més”.'
+  cards:
+    t: Targetes que fan de bon ensenyar
+    d: Les teves certificacions, vestides segons el curs i a punt per al taulell del centre d’immersió. També van a l’app Cartera.
+    names:
+    - Open Water
+    - Escull
+    - Rescat
+    - Derelictes
+    - Nocturna
+    - Profunda
+    - Fotografia
+    - Caverna
+    - Sota gel
+    - Deriva
+    - Apnea
+    - Divemaster
+  offline:
+    t: Sense cobertura? Cap problema.
+    d: La guia, el quadern i el registre funcionen en un creuer de busseig enmig del no-res. Quan torni la connexió, es posarà al dia.
+  buddies:
+    t: Envia-la als companys
+    d: Una immersió, al quadern de tothom. Envia’n les dades bàsiques i les fotos a qui tingui {app}.
+  share:
+    t: Fet per presumir
+    d: Converteix una immersió o un animal en una targeta, una història o un vídeo curt, creats al teu dispositiu.
+  emergency:
+    t: Ajuda en dos tocs
+    d: Els números d’emergència d’on ets, l’assegurança i les teves dades, tot a mà encara que no hi hagi cobertura.
+  gear:
+    t: Un equip ben revisat
+    d: Compta les immersions de cada regulador i t’avisa quan en toca la revisió.
+  widgets:
+    t: A la pantalla d’inici
+    d: El pròxim viatge, l’última immersió, el senyal del dia.
+  yours:
+    t: Teu, i te’l pots endur
+    d: Exporta-ho tot, imprimeix un quadern de veritat o rep cada mes una còpia de seguretat per correu.
+price:
+  title: Una sola subscripció. *Tot* inclòs.
+  lede: Sense categories, sense racons tancats amb clau, sense anuncis. Prova-ho tot durant {days} dies abans de decidir.
+  yearly: Anual
+  monthly: Mensual
+  per_year: l’any
+  per_month: al mes
+  yearly_note: Surt més a compte que pagar cada mes durant un any.
+  items:
+  - Totes les funcions, a l’iPhone, l’iPad, el Mac i l’Apple Watch
+  - Immersions, animals, fotos i vídeos sense límit
+  - Sincronització entre tots els teus dispositius
+  - Tota la guia de vida marina, també sense connexió
+  - Sense anuncis i sense vendre res a ningú
+  trial: 'Per a la prova cal un compte, però no dades de pagament: no hauràs de recordar-te de cancel·lar res.'
+  lapse: 'Si ho deixes, el quadern continua sent teu: el pots consultar i exportar-ne totes les immersions.'
+faq:
+  title: Abans de saltar a l’aigua
+  items:
+  - q: '{app} és un ordinador de busseig?'
+    a: No. És un quadern d’immersions. Registra les immersions un cop fetes i t’ajuda a planificar la següent, però no substitueix mai l’ordinador de busseig, la formació ni el teu criteri.
+  - q: Funcionarà amb el meu ordinador de busseig?
+    a: Molt probablement. {app} descarrega per Bluetooth de molts models de Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi i altres. Les immersions dels rellotges Garmin s’importen amb fitxers, i les de l’Apple Watch Ultra arriben soles.
+    link: features/dive-computers/#models
+  - q: Em puc endur el quadern que ja tinc?
+    a: Sí. Importa fitxers UDDF, Subsurface, FIT i fulls de càlcul (CSV), o fotografia les pàgines d’un quadern en paper i revisa què n’ha llegit abans de desar-ho.
+  - q: Funciona sense cobertura?
+    a: Sí. El registre, tot el quadern i la guia d’espècies funcionen sense connexió, i tot se sincronitza quan tornes a tenir-ne. Només en necessiten les coses en directe, com ara les previsions i la cerca intel·ligent.
+  - q: Què passa després dels {days} dies de prova?
+    a: Pots subscriure-t’hi per {yearly} l’any o {monthly} al mes. Si no ho fas, el quadern passa a ser només de lectura i el pots continuar exportant sencer quan vulguis.
+  - q: On van a parar les meves fotos?
+    a: A la teva app Fotos d’Apple o al teu iCloud, el que triïs. Nosaltres no en guardem cap còpia. Si envies fotos amb una immersió a un company, aquelles còpies s’eliminen al cap de 30 dies.
+  - q: Hi ha versió per a Android?
+    a: De moment, no. {app} està feta per a iPhone, iPad, Mac i Apple Watch.
+  more: Més ajuda
+end:
+  title: On serà la pròxima *immersió*?
+  lede: Porta-hi un quadern que la recordi com cal.
+footer:
+  features: Funcions
+  explore: Explorar
+  help: Ajuda
+  legal: Legal
+  support: Contacte
+  privacy: Privacitat
+  terms: Condicions del servei
+  licence: Llicències
+  credits: Crèdits de les imatges
+  about: Més coses de {developer}
+  tagline: Fet per un bussejador que mai no recordava com es deia aquell peix.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch i App Store són marques comercials d’Apple Inc. Els altres noms pertanyen als seus propietaris, que no tenen cap relació amb {app}.
+notfound:
+  title: El corrent t’ha tret del web
+  body: Aquí no hi ha cap pàgina, només un peix granota que fa de pedra d’allò més bé. Puja a poc a poc i torna a començar.
+  back: Tornar a la superfície
+chapters:
+  title: Tot el que *fa*.
+  lede: Les {n} funcions, en vuit capítols curts. Cerca la que t’interessa o passeja-t’hi.
+  meta_title: Totes les funcions
+  meta_description: 'Totes les funcions de {app}, el quadern d’immersions per a iPhone, iPad, Mac i Apple Watch: vida marina, ordinadors de busseig, estadístiques i còpies.'
+  search: Cercar funcions
+  search_placeholder: Prova “nitrox”, “foto” o “Siri”
+  none: No hi ha res que hi coincideixi. Explica’ns què hi buscaves a la pàgina d’ajuda.
+  all: Totes
+  count: 'Funcions: {n}'
+  next: Capítol següent
+  open: Obrir aquest capítol
+  star: Les grosses
+  rest: I els detalls
+  try_it: Prova-ho aquí
+  sealife_demo: Explora 2280 dels animals de la guia sense sortir del navegador.
+  signals_demo: Els 57 senyals en vídeo, amb un qüestionari per veure què se t’ha quedat.
+  sea-life:
+    name: Vida marina
+    title: Posa-hi *nom*.
+    lede: Tretze mil espècies, dibuixades, descrites i disponibles sense connexió, amb una cerca que et perdona si només recordes les ratlles.
+    meta_title: Guia de vida marina i peixos per a bussejadors
+    meta_description: Identifica peixos i animals marins entre 13.000 espècies. Cerca per color, descripció o nom comú i fes la teva llista de vida amb dates i llocs.
+  logbook:
+    name: Quadern
+    title: Una immersió, *escrita* com cal.
+    lede: Trenta segons a la barca o una hora al sofà. Hi cap tant detall com vulguis, i mai no et dona la llauna perquè n’hi posis més.
+    meta_title: App de quadern d’immersions de busseig
+    meta_description: 'Registra una immersió en segons: arrossega el marcador, explica-la en veu alta o fotografia el quadern en paper. Amb fotos, gas, temps, viatges i cerca.'
+  dive-computers:
+    name: Ordinadors de busseig
+    title: Que *escrigui* l’ordinador.
+    lede: Descarrega per Bluetooth, directament de l’Apple Watch Ultra o dels fitxers que deixen altres apps.
+    meta_title: Descarrega l’ordinador de busseig a l’iPhone
+    meta_description: Descarrega immersions de Shearwater, Suunto, Scubapro, Mares, Cressi i més per Bluetooth, o importa-les de l’Apple Watch Ultra, Garmin, Subsurface i UDDF.
+  stats-and-map:
+    name: Estadístiques i mapa
+    title: Mira què *suma* tot plegat.
+    lede: On has estat, com has canviat i alguna sorpresa. Només et diu allò que els números poden sostenir.
+    meta_title: Estadístiques de busseig, mapa i fites
+    meta_description: Mira al mapa tots els teus punts d’immersió, reviu la teva vida de busseig, segueix el consum d’aire i els rècords, i aconsegueix 246 fites.
+  planning:
+    name: Planificació
+    title: Tot el que ve *abans* de l’esquitx.
+    lede: El viatge, l’equip, els senyals, el gas i la previsió, en l’ordre en què et faran falta.
+    meta_title: Planificar immersions, senyals i comprovació
+    meta_description: 'Planifica un viatge de busseig: temps sense descompressió, estat de la mar, 57 senyals en vídeo, comprovació de company, equipatge i emergències.'
+  sharing:
+    name: Compartir i persones
+    title: Les immersions, *explicades*, són millors.
+    lede: Targetes i vídeos que val la pena publicar, i una manera més ràpida de posar una immersió al quadern de tothom.
+    meta_title: Comparteix immersions amb els companys
+    meta_description: Converteix una immersió o una espècie en targeta, història o vídeo curt, envia immersions als companys i tingues una pàgina per a cada persona.
+  devices:
+    name: Als teus dispositius
+    title: Com a casa a *cada pantalla d’Apple*.
+    lede: Dissenyada expressament per a cada dispositiu i lligada amb ginys, Siri i la resta del mobiliari.
+    meta_title: Quadern d’immersions per a iPad, Mac i Apple Watch
+    meta_description: '{app} està dissenyada per a iPhone, iPad, Mac i Apple Watch, amb ginys, Siri, Spotlight, activitats en directe, Handoff i l’app Salut.'
+  your-data:
+    name: Les teves dades
+    title: El quadern és *teu*.
+    lede: Funciona sense cobertura, se sincronitza quan pot i marxa amb tu quan ho dius.
+    meta_title: Quadern d’immersions sense connexió i amb còpies
+    meta_description: Registra immersions sense cobertura i sincronitza-les després. Les fotos, a la teva app Fotos o a iCloud. Exporta a UDDF, CSV o PDF, amb còpia mensual.
+features:
+  guide:
+    t: Una guia de 13.000 espècies
+    d: Peixos, taurons, ratjades, llimacs, coralls, crancs i tot el que hi ha entremig, triats perquè qui busseja els veu de debò. Les 3000 espècies més registrades ja porten la imatge incorporada, també a la barca i sense cobertura.
+  describe:
+    t: Descriu-lo, ni que sigui malament
+    d: “Una cosa grisa i plana enterrada a la sorra, amb cua de fuet.” La cerca intel·ligent llegeix la descripció i et porta els candidats més probables, amb imatges. Tu tries el que vas veure.
+  species-page:
+    t: Una pàgina per a cada animal
+    d: La mida real al costat d’una persona, a quina profunditat viu, en quins llocs del món es troba, què menja i si mossega. Els teus albiraments surten a dalt de tot.
+  looks:
+    t: Mascle, femella i juvenil
+    d: Hi ha peixos que en una sola vida semblen tres espècies diferents. Les imatges de cada aspecte surten de costat, i pots registrar el que vas veure.
+  any-name:
+    t: Qualsevol nom serveix
+    d: Cerca pel nom comú, el nom local, el científic, un d’antic o el que fan servir a la botiga d’aquaris. Tots porten al mateix animal.
+  colour-search:
+    t: Cerca per color
+    d: Tria els colors que recordes i la guia posa primer els animals més probables.
+  life-list:
+    t: La teva llista de vida
+    d: Totes les espècies que has registrat, amb quan i on vas veure cadascuna per primera vegada i quants cops l’has retrobada.
+  to-find:
+    t: Encara per trobar
+    d: 'L’altra cara de la llista: animals habituals dels llocs on busseges que encara no has registrat, en forma de siluetes discretes.'
+  nearby:
+    t: Vist a prop
+    d: El que altres bussejadors han registrat prop d’on ets. Els albiraments es comparteixen de manera anònima, arrodonits a una zona àmplia i a un mes, i surten quan dues persones coincideixen.
+  seasons:
+    t: El mes bo
+    d: Quan se sol veure cada espècie a cada lloc, perquè reservis per a les mantes i no per a quan ja han marxat.
+  wildlife:
+    t: Qui hi viu
+    d: Tria qualsevol lloc del món i mira els cinquanta animals que més s’hi registren, amb els que ja has vist marcats.
+  count:
+    t: Una tortuga o dos-cents sorells
+    d: Registra quants n’has vist amb un toc, i afegeix-hi paraules teves quan el número es queda curt.
+  hazards:
+    t: Compte amb aquest
+    d: Les espines verinoses, les picades, les mossegades i el mal geni surten ben marcats a la pàgina.
+  conservation:
+    t: Com li van les coses
+    d: L’estat de conservació de cada espècie, de risc mínim a en perill crític, en una escala que s’entén d’un cop d’ull.
+  just-described:
+    t: Animals misteriosos
+    d: Registra una descripció quan no hagis arribat a saber què era. {app} guarda les teves paraules i més endavant et suggereix candidats.
+  ask-for-species:
+    t: No el trobes?
+    d: Envia una petició des del selector i mirarem d’afegir-lo.
+  visual:
+    t: Comença amb una foto
+    d: Fes servir la intel·ligència visual de l’iPhone amb la imatge d’un animal per buscar-lo a la guia.
+  folklore:
+    t: Folklore
+    d: Prova de cercar una sirena. O certa veïna del llac Ness.
+  quick-log:
+    t: Registra-la en segons
+    d: Arrossega el marcador per la corda fins a la profunditat, toca el temps, toca el que has vist. Els teus punts, companys i gasos habituals ja t’esperen.
+  voice:
+    t: Digues-ho en veu alta
+    d: “Vint-i-dos metres, cinquanta minuts, amb nitrox i amb en Sam, hem vist un peix granota.” El formulari s’omple mentre parles i il·lumina el que ha sentit perquè ho revisis.
+  paper:
+    t: Fotografia el quadern en paper
+    d: 'Enfoca una pàgina: llegeix la lletra, separa la pàgina en immersions i te les ensenya una per una perquè les aprovis. El que no té clar surt marcat en groc.'
+  dive-page:
+    t: Una pàgina per a cada immersió
+    d: 'El perfil, les fotos, els animals, el temps i les notes, sota una escena que hi fa joc: escull, derelicte, nocturna, gel, laminàries i més.'
+  photos:
+    t: Cada foto al seu moment
+    d: Les fotos s’assignen a les immersions segons l’hora en què es van fer i es claven al perfil de profunditat en aquell minut.
+  videos:
+    t: I els vídeos també
+    d: Els clips van al costat de les fotos i es reprodueixen dins de la mateixa immersió.
+  colour:
+    t: Corregir el color
+    d: Torna els vermells que l’aigua s’ha quedat, amb un regulador per triar-ne la intensitat. Una foto o tota la immersió. L’original no es toca mai.
+  weather:
+    t: El temps que feia
+    d: Omple el cel, la temperatura de l’aire, la posta de sol i la lluna de qualsevol immersió, fins i tot de les dels anys vuitanta.
+  gas:
+    t: Gas i ampolles
+    d: Aire, nitrox i trimix, més d’una ampolla, pressions inicial i final, i el consum d’aire ja calculat.
+  kinds:
+    t: Escafandre, apnea i snorkel
+    d: Cada modalitat es numera i es compta per separat, i les sessions d’apnea conserven cada retenció.
+  trips:
+    t: Viatges i cursos
+    d: Les immersions s’agrupen soles en viatges, i així quinze dies al mar Roig es llegeixen com un capítol i no com una llista.
+  site-suggestions:
+    t: Ja sap on ets
+    d: 'Comença a escriure o planta’t a la costa: hi ha milers de punts d’immersió amb nom, més tots els que has registrat.'
+  story:
+    t: Una història amb les teves notes
+    d: Als dispositius amb Apple Intelligence, converteix les dades i els gargots d’una immersió en un relat curt i ben llegidor. S’escriu al teu dispositiu.
+  ask:
+    t: Pregunta-ho al quadern
+    d: “Quan vaig veure un cavallet de mar per última vegada?” Pregunta-ho amb paraules normals als dispositius amb Apple Intelligence. La resposta surt de les teves immersions i es calcula al dispositiu.
+  search-all:
+    t: Una sola cerca per a tot
+    d: Immersions, punts, persones, animals, fotos, senyals i configuració, des d’un únic camp.
+  recents:
+    t: Recorda amb qui i on
+    d: Els últims companys, guies, centres i punts d’immersió, a un toc en cada immersió.
+  merge:
+    t: Fusionar i dividir
+    d: Dos ordinadors, una immersió? Fusiona-les i conserva els dos perfils. Has sortit a la superfície a mig fer? Divideix-la en dues. Totes dues coses es poden desfer.
+  stickers:
+    t: Fer un adhesiu
+    d: Converteix una immersió en un dibuixet amb Image Playground, als dispositius que en tenen.
+  bluetooth:
+    t: Descàrrega per Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon i més. Enllaça’l un cop i després és un toc per immersió.
+  watch-ultra:
+    t: Apple Watch Ultra, automàticament
+    d: Les immersions enregistrades amb el Watch arriben amb la profunditat i la temperatura, a punt per afegir. Sense cables i sense exportar res.
+  import:
+    t: Porta el quadern que ja tens
+    d: 'UDDF, Subsurface, FIT i fulls de càlcul: tot passa en segon pla i no s’importa res dues vegades.'
+  garmin:
+    t: Rellotges Garmin
+    d: Exporta la immersió de Garmin Connect com a fitxer FIT i obre’l a {app}, amb perfil, gasos i apnees inclosos.
+  background:
+    t: Continua sense tu
+    d: Les descàrregues llargues i les importacions grans continuen mentre fas una altra cosa, amb el progrés a la pantalla de bloqueig.
+  matching:
+    t: Sense duplicats
+    d: La descàrrega es relaciona amb la immersió que ja havies registrat a mà i només omple el que hi falta.
+  several:
+    t: Dos ordinadors en una immersió
+    d: Conserva les dues lectures i passa de l’una a l’altra al gràfic.
+  open-in:
+    t: Obrir a {app}
+    d: Toca un fitxer d’immersió a Mail, Fitxers o Missatges i hi va directe.
+  journey:
+    t: Reviu la teva vida de busseig
+    d: Prem reproduir i el mapa viatja de la primera immersió a l’última, mentre el comptador va pujant.
+  findings:
+    t: El que han vist els números
+    d: “El corrent fort et costa un 9 % més d’aire.” “Amb l’Àlex és quan més coses veus.” Cada dada diu en quantes immersions es basa, i no en surt cap fins que n’hi ha prou.
+  milestones:
+    t: 246 fites
+    d: Per l’aigua freda, les matinades, els països nous, les immersions compartides i saber veure les coses petites. Mai per baixar més del compte.
+  air-use:
+    t: Consum d’aire
+    d: 'Com va canviant amb els anys i què el fa canviar: el corrent, el fred, la profunditat, la companyia.'
+  world:
+    t: El teu món
+    d: Tots els països i mars on has bussejat, comparats per visibilitat, temperatura, valoració i espècies noves.
+  year:
+    t: El teu any
+    d: Cada dia sota l’aigua és un quadradet, amb els teus millors mesos i les novetats.
+  buddies-stats:
+    t: Vosaltres dos
+    d: Quantes immersions has compartit amb cada persona, on, i què heu vist plegats.
+  site-pages:
+    t: Una pàgina per a cada punt
+    d: Totes les immersions que hi has fet, què hi has vist, com sol estar i amb qui hi anaves.
+  your-sites:
+    t: Punts d’arreu
+    d: Milers de punts d’immersió coneguts al mapa, i en surten de nous quan els registra més d’una persona.
+  hidden-medals:
+    t: Medalles amagades
+    d: No t’aixafarem la sorpresa.
+  teaser:
+    t: Novetats per als dies secs
+    d: Quan fa temps que no busseges, el quadern s’obre amb una petita curiositat sobre les teves immersions.
+  signals:
+    t: 57 senyals manuals en vídeo
+    d: Fets sota l’aigua per un bussejador equipat de veritat. Alenteix-los, o gira’ls per veure’ls com els veu el teu company.
+  planner:
+    t: Un planificador d’immersions
+    d: Temps sense descompressió, pressió d’oxigen i millor mescla mentre arrossegues la profunditat, amb aire o nitrox, en altitud o en aigua dolça. Serveix per planificar i no substitueix mai l’ordinador.
+  trip-plan:
+    t: El pròxim viatge, tot en un lloc
+    d: Dates, compte enrere, com sol estar la mar en aquella època, la previsió quan s’acosta el dia i què hi podries veure.
+  practise:
+    t: Practica els senyals
+    d: El telèfon fa de company. Tu dius què significa cada senyal.
+  buddy-check:
+    t: Una comprovació que parla
+    d: Llegeix cada pas en veu alta i espera que diguis que està fet. Així les mans molles no toquen el telèfon.
+  conditions:
+    t: Mar i cel
+    d: Temperatura de l’aigua, onades, corrents i vent del lloc on vas, ara i en un any típic.
+  packing:
+    t: Llista d’equipatge
+    d: Una llista assenyada per començar, amb el teu equip afegit i tot marcat a mesura que entra a la bossa.
+  emergency:
+    t: En cas d’emergència
+    d: Els números correctes d’on ets, incloses les línies d’emergència de busseig, i què cal fer mentre esperes. Funciona sense cobertura i des de qualsevol lloc de l’app.
+  emergency-details:
+    t: Les teves dades, a mà
+    d: Assegurança, notes mèdiques i a qui cal trucar, en una sola pàgina que pots ensenyar. Es queda al dispositiu, tret que triïs sincronitzar-la.
+  gear:
+    t: Equip i revisions
+    d: Cada regulador, ordinador i vestit amb les immersions comptades, i un avís quan toca la revisió o canviar la pila.
+  renewals:
+    t: Que no caduqui res
+    d: Un recordatori abans que caduqui l’assegurança, el qüestionari mèdic o una certificació.
+  cert-cards:
+    t: Targetes de certificació
+    d: L’anvers i el revers de cada targeta que tens, sobre una escena a joc amb el curs, prou grossa per llegir-la des de l’altra banda del taulell.
+  wallet:
+    t: Targetes a l’app Cartera
+    d: Afegeix una certificació a Cartera i s’hi actualitzarà el teu nombre d’immersions.
+  arrival:
+    t: Avís d’arribada
+    d: Si l’actives, {app} et proposa començar un registre quan arribes a un punt on ja has bussejat. La teva ubicació no surt mai del dispositiu.
+  share-studio:
+    t: L’estudi per compartir
+    d: Converteix una immersió, un viatge o un animal en una imatge per a una publicació, una història o un missatge. Tria què hi surt i què no.
+  send-dive:
+    t: Envia-la als companys
+    d: Comparteix les dades bàsiques de la immersió i les fotos que triïs amb tothom que hi era, de prop o amb un enllaç. La revisen i passa al seu quadern. També els caldrà {app}.
+  buddy-swap:
+    t: Intercanvia targetes
+    d: Acosteu els dos telèfons i ja sou l’un al quadern de l’altre, amb foto i tot.
+  share-video:
+    t: Un vídeo curt de la immersió
+    d: El perfil es dibuixa, els animals entren nedant, el mapa hi clava una agulla. De deu a trenta segons, fet al teu dispositiu.
+  species-cards:
+    t: Presumeix d’albirament
+    d: Una targeta per a l’animal, amb els noms, la mida i on te’l vas trobar.
+  people:
+    t: Una pàgina per a cada persona
+    d: Totes les immersions que heu fet plegats, de la primera a l’última. Afegeix-hi una foto o corregeix un nom a totes les immersions de cop.
+  contacts:
+    t: Tria dels contactes
+    d: Afegeix un company des dels contactes sense donar a {app} accés a tots els altres.
+  share-from-photos:
+    t: De Fotos a la immersió
+    d: Comparteix imatges amb {app} des de l’app Fotos i trobaran la seva immersió per l’hora.
+  community:
+    t: Útil per a altres bussejadors
+    d: Els teus albiraments ajuden tothom a saber què hi ha per la zona, sense el teu nom, el lloc exacte ni la data. Si no ho vols, desactiva-ho.
+  iphone:
+    t: iPhone
+    d: Fet per a un sol polze en una barca que es belluga, amb botons grossos i un de groc que sempre vol dir registrar una immersió.
+  ipad:
+    t: iPad
+    d: En horitzontal, la llista a una banda i la immersió a l’altra; en vertical, una barra estreta. I signatures amb l’Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Una app de Mac de veritat: una finestra, barra lateral, dreceres de teclat, arrossegar i deixar anar, i un control a la barra de menús.'
+  watch-app:
+    t: Apple Watch
+    d: El quadern en un cop d’ull, complicacions per al pròxim viatge i una consulta de profunditat per a nitrox que gires amb la corona.
+  watch-site:
+    t: El punt, al canell
+    d: Quan arribes a un punt on ja has bussejat, el Watch et pot ensenyar què hi vas veure l’última vegada.
+  widgets:
+    t: Ginys
+    d: Pròxim viatge, última immersió, un dia com avui, pròxima fita, espècie i senyal del dia, en totes les mides, a la pantalla d’inici, la de bloqueig, StandBy i l’escriptori del Mac.
+  live-activity:
+    t: En directe els dies d’immersió
+    d: L’interval en superfície va sumant a la pantalla de bloqueig entre immersions.
+  siri:
+    t: Siri i Dreceres
+    d: Pregunta quan vas bussejar per última vegada i amb qui, o demana que registri una immersió.
+  spotlight:
+    t: A Spotlight
+    d: Les teves immersions, punts i animals surten quan cerques a l’iPhone o al Mac.
+  controls:
+    t: Centre de control
+    d: Registra una immersió o obre la pàgina d’emergència des del centre de control, la pantalla de bloqueig o el botó d’acció.
+  focus:
+    t: Concentració per als viatges
+    d: Mentre tens activat el mode de concentració del viatge, {app} s’obre directament al viatge i deixa les altres notificacions per a després.
+  handoff:
+    t: Handoff
+    d: Comença al telèfon i acaba al Mac, just on ho havies deixat.
+  health:
+    t: App Salut
+    d: Desa les immersions com a entrenaments subaquàtics si vols que comptin. Està desactivat fins que ho demanes.
+  translation:
+    t: Notes en qualsevol llengua
+    d: Una nota o una descripció en una altra llengua es pot traduir al mateix dispositiu.
+  units:
+    t: Les teves unitats
+    d: Metres o peus, bar o psi, Celsius o Fahrenheit, quilos o lliures. Barreja-les com vulguis.
+  languages:
+    t: Animals en la teva llengua
+    d: Noms d’espècies en desenes de llengües, inclòs com es diuen al país on les vas veure.
+  offline:
+    t: Funciona sense cobertura
+    d: El registre, el quadern, les fotos i la guia d’espècies són al teu dispositiu. La previsió en directe i la cerca intel·ligent esperen amb educació que tornis.
+  sync:
+    t: Sempre al dia
+    d: Edita a l’iPad i mira-ho al telèfon. Si dos dispositius canvien la mateixa immersió, es conserven tots dos canvis.
+  own-cloud:
+    t: Les fotos continuen sent teves
+    d: Viuen a la teva app Fotos d’Apple o al teu iCloud, el que triïs. Nosaltres no les guardem, i no has de comprar-nos espai.
+  backups:
+    t: Còpies a les teves mans
+    d: Una còpia completa desada a la carpeta que vulguis, un moment després de cada canvi.
+  email-backup:
+    t: Una còpia per correu
+    d: Un cop al mes, si vols, un enllaç per descarregar-ho tot.
+  export:
+    t: Marxa quan vulguis
+    d: Exporta totes les immersions en UDDF, que altres quaderns d’immersions poden llegir, o com a full de càlcul.
+  printed:
+    t: Un quadern imprès
+    d: Maqueta totes les immersions, un viatge o un curs com un quadern de veritat, en A4 o Carta, amb fotos i espai per a les signatures.
+  bin:
+    t: Per si te’n penedeixes
+    d: Les immersions eliminades s’esperen trenta dies per si canvies d’opinió.
+  read-only:
+    t: Sense ostatges
+    d: Si se t’acaba la subscripció, pots continuar obrint cada immersió i exportar-ho tot.
+  privacy-first:
+    t: Sense anuncis ni rastrejadors
+    d: No es ven res i ningú no et segueix. Les estadístiques d’ús són anònimes i les pots desactivar.
+  big-logbooks:
+    t: Per a quaderns ben gruixuts
+    d: Provada amb 5000 immersions, en dispositius antics.
+animals:
+  '137206': Tortuga verda
+  '220083': Ídol moro
+  '159559': Peix lleó comú
+  '214557': Tauró de puntes blanques d’escull
+  '217502': Morena gegant
+  '210788': Pop diürn
+  '764917': Drac blau
+  '278243': Ratjada àguila tacada
+  '278400': Peix pallasso comú
+  '220001': Peix àngel emperador
+  '219683': Peix cirurgià groc
+  '220317': Calamar d’escull d’aleta gran
+  '212237': Cavallet de mar comú
+  '1667027': Sípia de dol
+  '217529': Morena cinta
+  '217851': Peix granota pintat
+  '1026118': Manta oceànica
+  '273264': Peix mandarí
+  '135301': Medusa de crinera de lleó
+  '282248': Drac de mar foliaci
+  '220297': Gamba mantis paó
+search_words:
+  fish: peix, peixos, peixet, peixets
+  shark: tauró, taurons, tauro, esqual, esquals
+  ray: ratjada, ratjades, rajada, rajades, raja
+  slug: llimac, llimacs, llimac de mar, llimacs de mar, babosa, babosa de mar
+  nudibranch: nudibranqui, nudibranquis
+  crab: cranc, crancs, crustaci, cabra de mar
+  shrimp: gamba, gambes, gambeta, gambetes, llagostí, llagostins, camaró
+  lobster: llagosta, llagostes, llamàntol, llamàntols, llamantol
+  octopus: pop, pops, popet, polp, polps
+  squid: calamar, calamars, calamarsó, calamarsons
+  cuttlefish: sípia, sípies, sipia, sépia, sépies, sepia
+  jellyfish: medusa, meduses, grumer, grumers
+  coral: corall, coralls, gorgònia, gorgònies
+  anemone: anemone, anemones, anèmona, anèmones, anemona
+  starfish: estrella de mar, estrelles de mar, estrella, estrelles
+  urchin: eriçó, eriçons, eriçó de mar, eriçons de mar, garota, garotes
+  snail: cargol, cargols, cargol de mar, cargols de mar, caragol, caragols
+  shell: petxina, petxines, closca, closques, conquilla, conquilles
+  clam: cloïssa, cloïsses, cloissa, tridacna, tridacnes, bivalve, bivalves
+  worm: cuc, cucs, cuc de mar, cucs de mar
+  sponge: esponja, esponges
+  turtle: tortuga, tortugues, tortuga marina, tortugues marines
+  snake: serp, serps, serp de mar, serps de mar, serp marina
+  whale: balena, balenes, rorqual, rorquals
+  dolphin: dofí, dofins, dofi
+  seal: foca, foques, lleó marí, lleons marins, otària, otàries
+  eel: anguila, anguiles, congre, congres
+  seahorse: cavallet de mar, cavallets de mar, cavallet, cavallets, cavall de mar
+  manta: manta, mantes, manta ratlla, manta raia
+  stingray: escurçana, escurçanes, ratjada de fibló, tortor, vaca de mar
+  moray: morena, morenes
+  barracuda: barracuda, barracudes, espet, espets
+  lionfish: peix lleó, peixos lleó, peix lleo, peix escorpí
+  clownfish: peix pallasso, peixos pallasso, nemo
+  butterflyfish: peix papallona, peixos papallona
+  parrotfish: peix lloro, peixos lloro
+  pufferfish: peix globus, peixos globus, peix ós
+  hammerhead: tauró martell, taurons martell, tauro martell, peix martell, martell
+  black: negre, negra, negres, fosc, fosca, foscos, fosques
+  white: blanc, blanca, blancs, blanques
+  grey: gris, grisa, grisos, grises, platejat, platejada, platejats, platejades, plata
+  yellow: groc, groga, grocs, grogues, daurat, daurada, daurats, daurades
+  orange: taronja, taronges, carabassa
+  red: vermell, vermella, vermells, vermelles, roig, roja, roigs, rojos, roges
+  pink: rosa, roses, rosat, rosada, rosats, rosades
+  purple: lila, liles, porpra, violeta, violetes, morat, morada, morats, morades
+  blue: blau, blava, blaus, blaves
+  green: verd, verda, verds, verdes, verdós, verdosa
+  brown: marró, marrons, bru, bruna, bruns, brunes, castany, castanya
+  tiny: minúscul, minúscula, minúsculs, minúscules, diminut, diminuta, diminuts, diminutes, petitó, petitona
+  small: petit, petita, petits, petites, menut, menuda, menuts, menudes, xic, xicotet
+  big: gran, grans, gros, grossa, grossos, grosses
+  huge: enorme, enormes, gegant, geganta, gegants, gegantí, gegantina, immens, immensa
+  long: llarg, llarga, llargs, llargues, allargat, allargada
+  thin: prim, prima, prims, primes, fi, fina, fins, fines, estret, estreta, esvelt, esvelta
+  round: rodó, rodona, rodons, rodones, gras, grassa, grassos, grasses, arrodonit, arrodonida
+  flat: pla, plana, plans, planes, aplanat, aplanada, aplanats, aplanades
+  striped: ratllat, ratllada, ratllats, ratllades, ratlla, ratlles, franja, franges, llistat, llistada
+  spotted: tacat, tacada, tacats, tacades, taca, taques, pigat, pigada, piga, pigues, punt, punts, topos
+  spiky: espinós, espinosa, espinosos, espinoses, espina, espines, punxa, punxes, pua, pues, punxegut, punxeguda
+  transparent: transparent, transparents, translúcid, translúcida, translúcids, translúcides
+  legs: pota, potes, cama, cames
+  claws: pinça, pinces, urpa, urpes
+  tentacles: tentacle, tentacles
+  arms: braç, braços
+  wings: ala, ales
+  skip: un, una, uns, unes, el, la, els, les, l, d, amb, i, de, del, dels, en, a, al, als, per, que, hi, ha, havia, tenia, té, és, era, eren, he vist, vaig veure, vist, molt, molta, molts, moltes, ple de, plena de, sembla, semblava, com, cosa, animal, animals, bestiola
+computers:
+  title: El teu és *a la llista*?
+  lede: '{app} llegeix {n} ordinadors de busseig de {m} fabricants. Si el teu no hi és, també serveix qualsevol ordinador amb una app que exporti fitxers UDDF, FIT o CSV.'
+  search: Cerca el teu ordinador de busseig
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Ordinadors de busseig: {n}'
+  none: Encara no és a la llista. Exporta un fitxer UDDF, FIT o CSV des de la seva app, o escriu-nos i demana’l.
+  bluetooth: Per Bluetooth
+  garmin: Amb els fitxers que exporta Garmin Connect
+  apple: Des de l’app Salut, automàticament
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Explorador de vida marina: 2280 animals'
+  meta_description: Cerca entre 2280 animals marins il·lustrats per nom, color o descripció. Mida, profunditat, distribució, alimentació i noms en altres llengües.
+  title: Coneix els *veïns*.
+  lede: Toca un animal i mira com neda. És un tast de la guia que porta {app}, que coneix més de 13.000 espècies.
+  search: Cercar per nom o descripció
+  placeholder: Peix taronja petit, ratjada, peix llarg i prim…
+  colours: Colors
+  groups_label: Grup
+  all: Tot
+  sort: Ordenar
+  sorts:
+  - Més vistos
+  - De la A a la Z
+  - Primer els més grans
+  - Primer els més petits
+  count: 'Animals: {n}'
+  none: Aquí no hi ha res que hi coincideixi. A l’app el pots descriure amb una frase i la IA esbrina què era.
+  reset: Tornar a començar
+  surprise: Sorprèn-me
+  close: Tancar
+  previous: Animal anterior
+  next: Animal següent
+  also: També se’n diu
+  size: Arriba a fer
+  size_diver: Al costat d’un bussejador
+  size_hand: Al costat d’una mà
+  depth: Profunditat habitual
+  water: Aigua
+  range: On s’ha registrat al món
+  habitat: Hàbitat
+  life: Longevitat
+  life_years: Fins a {n} anys
+  seen: Més vistos
+  seen_rank: Número {n} de 2280
+  care: Compte
+  assessed: Avaluació del {y}.
+  wiki: Llegir-ne més a la Viquipèdia
+  ai_title: A l’app, només cal que el descriguis.
+  ai: “Una cosa plana i marró amb taques blaves que s’ha enterrat a la sorra.” {app} fa servir la IA per esbrinar què has vist a partir d’una frase així. Aquesta pàgina cerca per nom, color, mida i grup.
+  diet: Alimentació
+  looks: Els seus altres aspectes
+  names: En altres llengües
+  names_more: Mostrar-los tots ({n})
+  status: Com li van les coses
+  photo: Il·lustració basada en una foto de {x}
+  drawing: Il·lustració de {app}
+  in_app: N’has vist un? Registra’l a {app}.
+  link: Copy a link
+  copied: S’ha copiat
+  data: Dades de les espècies de Wikipedia, Wikidata, WoRMS i iNaturalist. Consulta la pàgina de llicències.
+  group:
+    fish: Peixos
+    shark_ray: Taurons i ratjades
+    nudibranch: Nudibranquis i llimacs de mar
+    octopus_squid: Pops, calamars i sípies
+    crustacean: Crancs, gambes i llagostes
+    mammal: Balenes, dofins i foques
+    reptile: Tortugues i serps de mar
+    cnidarian: Coralls, anemones i meduses
+    echinoderm: Estrelles i eriçons de mar
+    snail: Cargols de mar
+    bivalve: Cloïsses i vieires
+    worm: Cucs
+    sponge: Esponges
+    tunicate: Ascidis
+    flatworm: Cucs plans
+    bryozoan: Briozous
+    comb_jelly: Ctenòfors
+    chiton: Quitons
+  colour:
+    black: Negre
+    white: Blanc
+    grey: Gris
+    yellow: Groc
+    orange: Taronja
+    red: Vermell
+    pink: Rosa
+    purple: Lila
+    blue: Blau
+    green: Verd
+    brown: Marró
+  hab:
+    coral_reef: Escull de corall
+    rocky_reef: Escull rocós
+    sand: Sorra
+    intertidal: La vora del mar
+    open_water: Mar obert
+    estuary: Estuaris
+    seagrass: Praderies marines
+    rubble: Restes de corall
+    mud: Fang
+    mangrove: Manglars
+    wall: Parets
+    kelp: Laminàries
+    cave: Coves
+    wreck: Derelictes
+    deep_water: Aigües profundes
+  diets:
+    invertebrates: Invertebrats petits
+    fish: Peixos
+    algae: Algues
+    plankton: Plàncton
+    detritus: Restes orgàniques
+    filter_feeder: El que porti el corrent
+    sponges: Esponges
+    coral: Corall
+    omnivore: Gairebé de tot
+    seagrass: Plantes marines
+    carrion: Carronya
+    jellyfish: Meduses
+    parasites: Paràsits
+  danger:
+    territorial: Territorial
+    venomous_spines: Espines verinoses
+    may_bite: Pot mossegar
+    stings: Pica
+    sharp_spines: Espines punxegudes
+    venomous_barb: Fibló verinós
+    venomous_bite: Mossegada verinosa
+    large_shark: Deixa-li espai
+    venomous_dart: Dard verinós
+    stinging_bristles: Pèls urticants
+  iucn:
+    LC: Risc mínim
+    NT: Gairebé amenaçada
+    VU: Vulnerable
+    EN: En perill
+    CR: En perill crític
+    DD: Dades insuficients
+    EW: Extinta en estat salvatge
+    EX: Extinta
+  iucn_note:
+    LC: Molt estesa i, de moment, fora de perill.
+    NT: A prop d’estar amenaçada.
+    VU: Amb un risc alt d’extingir-se en estat salvatge.
+    EN: Amb un risc molt alt d’extingir-se en estat salvatge.
+    CR: Amb un risc extremament alt d’extingir-se en estat salvatge.
+    DD: Ningú no n’ha comptat prou per poder-ho dir.
+    EW: No en queda cap en estat salvatge.
+    EX: No en queda cap.
+  look:
+    male: Mascle
+    female: Femella
+    juvenile: Juvenil
+signalpage:
+  meta_title: 'Senyals manuals de busseig: 57 en vídeo'
+  meta_description: 'Aprèn 57 senyals de busseig amb vídeos curts sota l’aigua: D’acord, problema, poc aire, parada de seguretat, i també tauró, ratjada, tortuga i més.'
+  title: Digues-ho amb les *mans*.
+  lede: 57 senyals subaquàtics, en vídeo. Mira’n un, alenteix-lo, gira’l i pensa si el reconeixeries a 18 metres.
+  groups:
+    all: Els 57
+    basics: Bàsics
+    air: Aire
+    problems: Problemes
+    life: Vida marina
+  mirror: Vista del company
+  mirror_off: La teva vista
+  slow: Mitja velocitat
+  normal: Velocitat normal
+  practise: Practicar
+  practise_lede: Deu senyals. Digues què t’està dient el company.
+  start: Començar
+  score: '{n} de {x}'
+  score_all: Tots. Amb tu sí que bussejaríem.
+  score_most: Bé. Repassa els que has fallat.
+  score_few: Val la pena repassar-los abans d’entrar a l’aigua.
+  again: Tornar-hi
+  stop: Tornar a tots els senyals
+  question: Senyal {n} de {x}
+  note: Els senyals canvien segons el país, l’agència i el centre d’immersió. Acorda’ls sempre amb el company abans d’entrar a l’aigua.
+  in_app: També són a l’app, sense connexió, per repassar-los a la furgoneta de camí.
+support:
+  title: Ajuda
+  meta_title: Ajuda i contacte
+  meta_description: 'Ajuda amb {app}, el quadern d’immersions per a iPhone, iPad, Mac i Apple Watch. Pregunta, avisa d’un problema o proposa una idea: et respondrà una persona.'
+  intro: Envia un missatge i arribarà a la persona que fa {app}. Normalment tindràs resposta en un parell de dies.
+  form_title: Escriu-nos
+  kind_label: De què es tracta?
+  kind_question: Una pregunta
+  kind_idea: Una idea
+  kind_bug: Alguna cosa no funciona
+  message_label: El teu missatge
+  message_placeholder: Què ha passat, o què vols saber?
+  email_label: El teu correu
+  email_hint: Només el farem servir per respondre’t. Deixa-ho en blanc si no et cal resposta.
+  send: Enviar
+  sending: S’està enviant…
+  sent: Enviat. Gràcies.
+  failed: No s’ha pogut enviar. Escriu-nos a {email}.
+  too_short: Escriu una mica més, si et plau.
+  bad_email: Aquesta adreça de correu no sembla correcta.
+  email_us: T’estimes més el correu? Escriu a {email}.
+  topics_title: Respostes ràpides
+  topics:
+  - q: Com connecto l’ordinador de busseig?
+    a: Posa l’ordinador en mode Bluetooth o PC i, a {app}, ves a “Tu”, “Ordinadors de busseig”, i tria’l a la llista. Després de la primera vegada, un toc descarrega les immersions noves. Si no hi surt, comprova que el Bluetooth estigui activat i que l’app del fabricant no hi estigui ja connectada.
+  - q: Com hi passo les immersions de Garmin?
+    a: Al web de Garmin Connect, obre la immersió, ves al menú de l’engranatge i tria “Exportar original”. Obre el fitxer que obtinguis a {app}, o tria’l des d’“Importar i exportar”.
+  - q: Com hi porto el quadern que ja tinc?
+    a: Ves a “Tu”, “Importar i exportar”. {app} llegeix fitxers UDDF, Subsurface, FIT i CSV. Si el tens en paper, tria “Quadern en paper”, fotografia les pàgines i revisa cada immersió abans de desar-la.
+  - q: Com cancel·lo la subscripció?
+    a: A l’iPhone o l’iPad, obre Configuració, toca el teu nom i després Subscripcions, i tria {app}. Al Mac, obre l’App Store, fes clic al teu nom i després a Configuració del compte. Ho conserves tot fins al final del període que has pagat.
+  - q: He pagat la subscripció, però no hi surt
+    a: Comprova que has iniciat la sessió amb el mateix compte d’Apple amb què la vas comprar i amb el mateix compte de {app}. Després obre la pàgina de la subscripció des de “Tu” i toca “Restaurar les compres”. Si no funciona, escriu-nos.
+  - q: Com demano un reemborsament?
+    a: Apple gestiona tots els pagaments de l’App Store. Demana’l a reportaproblem.apple.com i Apple ho decidirà.
+  - q: Com ho exporto o ho elimino tot?
+    a: “Importar i exportar” desa totes les teves immersions en un fitxer. Per eliminar el compte i tot el que en tenim, ves a “Tu”, “Compte i sincronització”, i tria “Eliminar el compte”.
+  - q: Falta una espècie o hi ha una dada equivocada
+    a: Digues-nos-ho amb el formulari de dalt, o fes servir “No el trobes?” al selector d’animals de l’app. Una foto ajuda.
+  more_title: El que pregunta tothom
+legal:
+  updated: 'Última actualització: {date}'
+  on_page: En aquesta pàgina
+privacy:
+  title: Política de privacitat
+  meta_title: Política de privacitat
+  meta_description: Què guarda {app}, on ho guarda, qui més hi intervé i com pots veure, exportar o eliminar les dades. Sense anuncis ni rastrejadors, i no es ven res.
+  lede: '{app} és obra de {developer}, una sola persona al Regne Unit, que és responsable de la teva informació. En resum: el quadern és teu, no hi ha anuncis ni rastrejadors i no es ven mai res.'
+  sections:
+  - h: El teu compte
+    p:
+    - Et cal un compte perquè el quadern es pugui sincronitzar i recuperar. Inicies la sessió amb Apple, amb Google o amb la teva adreça de correu electrònic. Guardem l’adreça de correu, el nom si el comparteixes i quin inici de sessió has fet servir. Ho utilitzem per gestionar el teu compte i per respondre’t, mai per a màrqueting.
+  - h: El teu quadern
+    p:
+    - Les immersions, els punts, els noms de persones, els albiraments, les certificacions, l’equip i la configuració que introdueixes es guarden als teus dispositius i, perquè tots coincideixin i no es perdi res, als nostres servidors de Cloudflare. S’envien per una connexió xifrada i només es fan servir per tornar-te’ls.
+    - Les dades d’emergència i mèdiques es queden al dispositiu, tret que n’activis la sincronització. Les fotos que afegeixes als companys i les persones que enllaces amb els teus contactes es queden al dispositiu.
+  - h: Fotos i vídeos
+    p:
+    - 'Les teves fotos i els teus vídeos es queden amb tu. Tries si {app} hi enllaça a l’app Fotos d’Apple o si en guarda còpies al teu iCloud. No els rebem mai, amb una excepció: si marques fotos quan envies una immersió a algú, es guarden còpies petites als nostres servidors perquè es puguin recollir, i s’eliminen al cap de 30 dies.'
+    - Corregir colors, llegir un quadern en paper, escoltar un registre per veu, escriure la història d’una immersió i respondre preguntes sobre el quadern es fa tot al teu dispositiu.
+  - h: Enviar una immersió
+    p:
+    - Si envies una immersió amb un enllaç, qualsevol persona que tingui l’enllaç en pot veure les dades bàsiques (punt, hora, profunditat, animals i les fotos que hagis marcat) durant 30 dies. No s’hi inclouen les notes, la valoració ni les signatures. L’enviament a telèfons propers va directament d’un telèfon a l’altre.
+  - h: Albiraments i punts d’immersió
+    p:
+    - Per mostrar als bussejadors què hi ha a la zona, els albiraments es comparteixen sense el teu nom, arrodonits a una àrea d’uns 150 km de banda a banda i al mes, i només apareixen quan almenys dos bussejadors han comunicat la mateixa espècie allà. El nom i la posició d’un punt d’immersió nou apareixen per als altres quan dos bussejadors l’han registrat. Pots desactivar la compartició a “Tu”, “Privacitat”.
+  - h: Cerca intel·ligent
+    p:
+    - Quan descrius un animal amb les teves paraules, la descripció s’envia a través del nostre servidor a Anthropic, i el seu model Claude suggereix quina espècie podria ser. No s’envia amb el teu nom, compte ni ubicació, i Anthropic no la fa servir per entrenar els seus models. Les cerques normals per nom es fan al dispositiu.
+  - h: Ubicació
+    p:
+    - '{app} et demana la ubicació només per suggerir punts d’immersió, mostrar què hi ha a prop i obtenir les condicions. Si actives l’avís d’arribada, l’iPhone està pendent dels punts on ja has bussejat, i això no surt mai del dispositiu. Per obtenir el temps, les condicions de la mar i els mapes, s’envia una posició a Apple Weather, Apple Maps, NASA POWER o el Copernicus Marine Service, sense dir qui ets.'
+  - h: Salut, Cartera i altres funcions d’Apple
+    p:
+    - Amb el teu permís, {app} llegeix de l’app Salut d’Apple les immersions, la profunditat i la temperatura de l’aigua enregistrades per l’Apple Watch i, només si ho actives, hi desa les teves immersions com a entrenaments. La informació de salut no es fa servir mai per a res més ni es comparteix mai. Quan afegeixes una certificació a l’app Cartera d’Apple, les seves dades van al nostre servidor només el temps necessari per signar la targeta, i no es conserven.
+  - h: Còpies de seguretat per correu
+    p:
+    - Si actives les còpies de seguretat mensuals, es puja una còpia del teu quadern i se t’envia per correu un enllaç de descàrrega privat. Conservem les deu còpies més recents, i les eliminem totes si elimines el compte. Qualsevol persona que tingui l’enllaç pot descarregar aquella còpia, de manera que tracta el correu amb cura.
+  - h: Pagaments
+    p:
+    - Apple gestiona tots els pagaments. Rebem la confirmació que una subscripció està activa, s’ha renovat o s’ha reemborsat, però mai les dades de la targeta de pagament, el nom ni l’adreça.
+  - h: Informes d’error i estadístiques a l’app
+    p:
+    - Si l’app es tanca inesperadament, s’envia un informe a Sentry, a la Unió Europea, amb el tipus de dispositiu i què estava fent l’app. No conté res del teu quadern.
+    - '{app} també compta quines funcions es fan servir, de manera anònima, amb un servei propi a Cloudflare. No inclou mai res que hagis escrit, ni noms, ni llocs, ni res que t’identifiqui. Ho pots desactivar a “Tu”, “Privacitat”.'
+  - h: Aquest web
+    p:
+    - 'El web no instal·la galetes i no té anuncis ni rastrejadors. Comptem les visites amb el mateix servei propi: la pàgina, el lloc web d’on vens, el país i el tipus de dispositiu, sense desar res al teu dispositiu ni res que t’identifiqui. Els errors d’una pàgina es comuniquen a Sentry sense dades personals. Si tries un idioma, el navegador el recorda. Una foto que provis a la demostració de color no surt mai del teu dispositiu.'
+    opt_out: true
+  - h: Missatges que ens envies
+    p:
+    - Si ens escrius, fem servir el missatge i l’adreça de correu per respondre’t, i conservem la conversa al nostre correu per si tornes a escriure. Demana-ho i l’eliminarem.
+  - h: Qui més hi intervé
+    p:
+    - Cloudflare (servidors, emmagatzematge i enviament de correus), Apple (inici de sessió, pagaments, mapes, temps), Google (inici de sessió, si el tries), Sentry (informes d’error) i Anthropic (cerca intel·ligent) tracten informació per a nosaltres, només per fer aquestes tasques. Alguns són fora del Regne Unit i de la Unió Europea, amb les proteccions contractuals estàndard que exigeix la llei.
+  - h: Quant de temps conservem les coses
+    p:
+    - El quadern es conserva mentre tens un compte, també després que s’acabi una subscripció, perquè hi puguis tornar. Les immersions eliminades es poden recuperar durant 30 dies. Quan elimines el compte, tot el que hi està vinculat s’esborra dels nostres servidors de seguida, i de les còpies de seguretat de la base de dades en un termini de 30 dies.
+  - h: Els teus drets
+    p:
+    - Ho pots veure i corregir tot a l’app, exportar-ho tot des d’“Importar i exportar” i eliminar el compte des de “Compte i sincronització”. També ens pots demanar una còpia, una correcció o l’eliminació, o oposar-te a com es fa servir alguna dada, escrivint a {email}. Si la resposta no et satisfà, pots presentar una reclamació a la teva autoritat de protecció de dades, que al Regne Unit és la Information Commissioner’s Office.
+  - h: Menors
+    p:
+    - '{app} no s’adreça a menors de 13 anys i no en conservem informació conscientment. Si creus que ho fem, escriu-nos i l’eliminarem.'
+  - h: Canvis
+    p:
+    - Si aquesta política canvia, també canvia la data de la part superior. Si un canvi és important, l’app t’avisarà abans que entri en vigor.
+privacy_opt:
+  counted: Les visites d’aquest navegador es compten, de manera anònima.
+  not_counted: Les visites d’aquest navegador no es compten.
+  out: No comptar les meves visites
+  in: Tornar a comptar les meves visites
+terms:
+  title: Condicions del servei
+  meta_title: Condicions del servei
+  meta_description: 'Les condicions d’ús de {app}: el compte, la subscripció i la prova gratuïta, la seguretat en el busseig, el teu contingut i les responsabilitats de cadascú.'
+  lede: Aquestes són les condicions entre tu i {developer}, que fa {app}, per utilitzar l’app, el servei que hi ha al darrere i aquest web. Si els utilitzes, acceptes aquestes condicions.
+  sections:
+  - h: El busseig és responsabilitat teva
+    p:
+    - '{app} és un quadern d’immersions i una ajuda per planificar. No és un ordinador de busseig, ni un planificador de descompressió, ni un dispositiu mèdic, ni un servei d’emergències. El busseig et pot causar lesions o la mort. Busseja dins dels límits de la teva formació, fes servir un ordinador de busseig i taules vigents, comprova el gas i no et refiïs mai de {app} per a una decisió que afecti la teva seguretat.'
+    - Els temps sense descompressió, les xifres de gas, les previsions, els avisos sobre espècies, els números d’emergència i tota la resta de l’app poden ser erronis o estar desactualitzats. Comprova en una altra font tot el que sigui important. En una emergència, truca primer als serveis d’emergència locals.
+  - h: El teu compte
+    p:
+    - Cal que tinguis un compte i 13 anys o més. Si no has arribat a la majoria d’edat al lloc on vius, el pare, la mare o el tutor legal ha d’acceptar aquestes condicions per tu. Protegeix les dades d’inici de sessió i avisa’ns si creus que algú altre les ha fet servir.
+  - h: Prova i subscripció
+    p:
+    - Els comptes nous ho poden fer servir tot durant {days} dies sense donar dades de pagament. Després, una subscripció costa {yearly} l’any o {monthly} al mes, o el preu que mostri l’App Store per al teu país.
+    - Pagues amb el teu compte d’Apple quan confirmes la compra. La subscripció es renova automàticament al final de cada període, tret que desactivis la renovació com a mínim 24 hores abans, a la configuració del teu compte d’Apple. S’apliquen les normes d’Apple sobre reemborsaments, juntament amb qualsevol dret de desistiment que et doni la llei.
+    - Sense subscripció, el quadern és només de lectura. El pots continuar veient i exportant sencer. Si el preu puja, Apple te n’informarà abans i et demanarà que ho acceptis quan la llei ho exigeixi.
+  - h: La llicència per utilitzar l’app
+    p:
+    - Pots utilitzar {app} als dispositius Apple que tinguis en propietat o sota el teu control, tal com permeten les normes de l’App Store i el contracte de llicència estàndard d’Apple. No pots copiar, vendre ni desmuntar l’app, extreure dades del servei de manera automatitzada, ni fer-la servir d’una manera que perjudiqui altres persones o n’impedeixi el funcionament. Les parts de codi obert i les dades de l’app tenen les seves pròpies llicències, que s’indiquen a la pàgina de llicències.
+  - h: El que hi poses
+    p:
+    - El quadern, les fotos i les notes et pertanyen. Ens dones permís per emmagatzemar-los i tractar-los només en la mesura necessària per oferir-te el servei. Els albiraments i els noms de punts compartits de manera anònima, tal com descriu la política de privacitat, es poden combinar i mostrar a altres bussejadors de manera permanent.
+    - Comparteix només allò que tinguis dret a compartir, i sigues amable amb les persones que hi surten.
+  - h: Canvis i disponibilitat
+    p:
+    - Ens esforcem perquè {app} funcioni, però no podem prometre que estigui sempre disponible ni lliure d’errors. Les funcions poden canviar. Si mai tanquem el servei, t’avisarem amb una antelació raonable i et donarem temps per exportar el quadern.
+  - h: Finalització
+    p:
+    - Pots eliminar el compte en qualsevol moment. Podem suspendre un compte que incompleixi aquestes condicions o posi en risc el servei, i et deixarem exportar el quadern, tret que la llei ho impedeixi.
+  - h: De què som responsables
+    p:
+    - Res d’aquestes condicions no limita la nostra responsabilitat per mort o lesions causades per la nostra negligència, per frau, o per qualsevol altra cosa que la llei no ens permeti limitar, i els teus drets com a consumidor no en queden afectats. Més enllà d’això, només som responsables de les pèrdues que siguin una conseqüència previsible del nostre incompliment d’aquestes condicions, i no de pèrdues empresarials. En la mesura que ho permeti la llei, la nostra responsabilitat total envers tu es limita al que hagis pagat per {app} en els últims dotze mesos.
+  - h: La llei aplicable
+    p:
+    - S’aplica la llei d’Anglaterra i Gal·les. Si ets un consumidor d’un altre lloc, conserves les proteccions de la llei del lloc on vius i pots presentar una demanda als teus propis tribunals.
+  - h: Canvis en aquestes condicions
+    p:
+    - Podem actualitzar aquestes condicions. Si un canvi és important, t’ho direm a l’app abans que entri en vigor, i si no hi estàs d’acord pots deixar d’utilitzar {app} i exportar el quadern.
+  - h: Contacte
+    p:
+    - Escriu a {email}.
+licence:
+  title: Llicències
+  meta_title: Llicències
+  meta_description: La llicència d’ús de {app}, i el programari de codi obert, els tipus de lletra, les fotografies i les dades obertes que ajuden a fer-la.
+  lede: El contracte per utilitzar l’app i l’agraïment a les persones que hi han contribuït amb la seva feina.
+  app_title: Utilitzar {app}
+  app_body: Quan descarregues {app} de l’App Store, acceptes el contracte de llicència d’usuari final estàndard d’Apple, juntament amb les nostres {terms}. En resum, pots utilitzar l’app als dispositius Apple que tinguis en propietat o sota el teu control, i se’t concedeix sota llicència, no se’t ven.
+  app_link: Llegir el contracte estàndard d’Apple
+  software_title: Programari de codi obert
+  software_body: '{app} fa servir aquests projectes. Les seves llicències ens demanen que ho diguem, i ho fem amb molt de gust.'
+  source_offer: libdivecomputer i LibDCSwift s’utilitzen sota la LGPL. Per demanar-ne el codi font tal com es fa servir a l’app, o el que et calgui per tornar-los a enllaçar, escriu a {email}.
+  data_title: Dades obertes
+  photos_title: Fotografies i il·lustracions
+  photos_body: 'Les il·lustracions d’animals són pròpies de {app}, moltes basades en fotografies compartides amb llicències obertes. Tothom consta a: {credits}. Les fotografies de busseig d’aquest web són de Pexels, dels fotògrafs que s’indiquen a continuació.'
+  items:
+    libdivecomputer: Es comunica amb els ordinadors de busseig
+    libdcswift: Connecta libdivecomputer amb els dispositius Apple
+    sentry: Informes d’errors
+    font: El tipus de lletra de l’app i d’aquest web
+    osm: Punts d’immersió. © col·laboradors d’OpenStreetMap
+    worms: Noms científics i classificació
+    inaturalist: On i quan es veuen les espècies, i noms comuns
+    rls: Quines espècies registren els bussejadors d’esculls
+    wikidata: Noms en moltes llengües i estat de conservació
+    wikipedia: Dades d’espècies, reescrites i abreujades
+    naturalearth: Els contorns dels continents
+    copernicus: Temperatura del mar, onades i corrents. Generat amb informació de l’E.U. Copernicus Marine Service
+    nasa: El temps de les immersions més antigues, del projecte POWER del NASA Langley Research Center
+    appleweather: El temps de les immersions recents i les previsions
+credits:
+  title: Crèdits de les imatges
+  meta_title: Crèdits de les imatges
+  meta_description: Les persones que, amb les seves fotografies de llicència oberta, han ajudat {app} a il·lustrar la guia de vida marina.
+  lede: Les il·lustracions d’animals de {app} es van dibuixar a partir de fotografies de referència, moltes compartides per gent generosa amb llicències obertes. Aquí tens qui les va fer i els animals que hi surten.
+  search: Cercar fotògrafs o animals
+  count: 'Imatges: {n}'
+  loading: S’està carregant la llista…
+signals:
+  ok:
+    t: D’acord
+    d: Polze i índex en cercle, els altres dits estirats. Es pregunta i es respon igual.
+  okSurface:
+    t: D’acord en superfície
+    d: Els dos braços en cercle per damunt del cap, o una mà plana damunt del cap.
+  up:
+    t: Pujar
+    d: Polze cap amunt. Posa fi a la immersió; no vol dir que tot va bé.
+  down:
+    t: Baixar
+    d: Polze cap avall.
+  stop:
+    t: Atura’t
+    d: Mà plana alçada, amb el palmell cap enfora.
+  slowDown:
+    t: Més a poc a poc
+    d: Mà plana, palmell cap avall, amb moviments lents cap avall.
+  level:
+    t: Queda’t a aquesta cota
+    d: Mà plana, palmell cap avall, movent-se d’un costat a l’altre.
+  lookAtMe:
+    t: Mira
+    d: Dos dits assenyalen els teus ulls i després el que cal mirar.
+  stayTogether:
+    t: Mantinguem-nos junts
+    d: Els dos índexs junts, l’un al costat de l’altre.
+  direction:
+    t: Cap aquí
+    d: Mà plana que assenyala la direcció, amb els dits junts.
+  safetyStop:
+    t: Parada de seguretat
+    d: 'Mà plana, palmell cap avall, amb tres dits de l’altra mà alçats a sota: tres minuts aquí.'
+  followMe:
+    t: Segueix-me
+    d: Assenyala’t i després mou la mà endavant, cap on vas.
+  turnAround:
+    t: Mitja volta
+    d: Índex cap amunt, dibuixant un cercle a l’aigua.
+  comeHere:
+    t: Vine aquí
+    d: Palmell cap amunt, amb els dits fent el gest de venir cap a tu.
+  watchMe:
+    t: Mira’m a mi
+    d: Dos dits assenyalen els ulls del company i després els teus.
+  danger:
+    t: Perill
+    d: Puny tancat amb el braç estès; després assenyala el perill.
+  checkBuoyancy:
+    t: Controla la flotabilitat
+    d: Assenyala l’inflador del company i després balanceja suaument la mà plana amunt i avall, amb el palmell cap avall. Aquest senyal varia segons l’instructor.
+  armsStill:
+    t: No facis servir els braços
+    d: Plega els braços sobre el pit i no els moguis; després assenyala el company. Aquest senyal varia segons l’instructor.
+  checkAir:
+    t: Quant aire tens?
+    d: Dos dits piquen el palmell obert, o assenyala el manòmetre del company. Respon amb la pressió que et queda, amb els dits.
+  barLeft:
+    t: Pressió restant
+    d: 'Cada dit són 10 bar: set dits volen dir 70 bar. Per damunt de 100 bar, fes primer la T de 100 i després afegeix-hi les desenes.'
+  halfTank:
+    t: 100 bar
+    d: 'Una mà plana damunt de l’altra formant una T: mitja ampolla aproximadament, o 1500 psi. Sovint és el moment de girar cua.'
+  lowAir:
+    t: 50 bar
+    d: 'Un puny contra el pit: has arribat a la reserva, uns 700 psi. És hora de pujar amb el company.'
+  outOfAir:
+    t: Sense aire
+    d: Mà plana que fa el gest de tallar-se el coll. Ves al regulador de reserva del company.
+  shareAir:
+    t: Compartir aire
+    d: 'Els dits piquen la boca: necessito el teu regulador de reserva.'
+  problem:
+    t: Alguna cosa no va bé
+    d: Mà plana que balanceja d’un costat a l’altre; després assenyala el problema.
+  ears:
+    t: Problema d’orelles
+    d: 'Assenyala’t l’orella i després balanceja la mà plana: no pots compensar.'
+  unwell:
+    t: No em trobo bé
+    d: Amb els dits cap a tu, dibuixa un oval gran davant del cap i del cos.
+  cold:
+    t: Tinc fred
+    d: Braços encreuats, com si t’abracessis.
+  cramp:
+    t: Rampa
+    d: Agafa’t el múscul amb la rampa i assenyala’l.
+  distressSurface:
+    t: Ajuda (en superfície)
+    d: Mou un braç d’un costat a l’altre per damunt del cap.
+  shark:
+    t: Tauró
+    d: Mà plana i vertical al front, com una aleta.
+  hammerhead:
+    t: Tauró martell
+    d: Un puny a cada costat del cap.
+  ray:
+    t: Manta
+    d: Els dos braços oberts, batent a poc a poc com unes ales.
+  stingray:
+    t: Escurçana
+    d: Una mà plana que llisca damunt de l’altra, o un dit que marca punts al dors de la mà si és una ratjada de taques blaves.
+  turtle:
+    t: Tortuga
+    d: Una mà plana damunt de l’altra, amb els polzes remant com aletes.
+  dolphin:
+    t: Dofí
+    d: L’índex avança fent ones, com un dofí nedant.
+  seal:
+    t: Foca o lleó marí
+    d: Braços estirats endavant, aplaudint.
+  octopus:
+    t: Pop
+    d: Els dits pengen del puny i es belluguen.
+  squid:
+    t: Calamar
+    d: Com el pop, però amb els dits cap endavant, tal com neda un calamar.
+  moray:
+    t: Morena
+    d: La mà s’obre i es tanca com una boca.
+  crab:
+    t: Cranc
+    d: Les dues mans de costat, amb els dits i els polzes fent pinça.
+  lobster:
+    t: Llagosta o llamàntol
+    d: L’índex i el dit del mig de cada mà s’obren i es tanquen com unes tisores.
+  shrimp:
+    t: Gamba
+    d: Els índexs alçats a banda i banda del front, com unes antenes llargues.
+  nudibranch:
+    t: Nudibranqui
+    d: Dos dits drets al dors de l’altra mà, com les seves banyes.
+  seahorse:
+    t: Cavallet de mar
+    d: Les dues mans amunt i avall, com si anessis en un cavallet de joguina.
+  jellyfish:
+    t: Medusa
+    d: Una mà que batega, amb els dits obrint-se i tancant-se com tentacles.
+  lionfish:
+    t: Peix lleó
+    d: Els dits de les dues mans oberts i bellugant-se, com les seves espines.
+  scorpionfish:
+    t: Escórpora
+    d: Com el peix lleó, però amb les mans damunt del cap.
+  stonefish:
+    t: Peix pedra
+    d: Un puny damunt del palmell de l’altra mà.
+  barracuda:
+    t: Barracuda
+    d: Una mà plana que fa talls al llarg de l’altre braç.
+  pufferfish:
+    t: Peix globus
+    d: Les mans juntes i còncaves se separen i es tornen a ajuntar, com si s’inflés.
+  trumpetfish:
+    t: Peix trompeta
+    d: Mou els dits davant de la boca, com si toquessis la trompeta.
+  napoleonWrasse:
+    t: Peix napoleó
+    d: Un puny contra el front, com el seu gep.
+  triggerfish:
+    t: Peix ballesta
+    d: L’índex es doblega, com si premessis un gallet.
+  angelfish:
+    t: Peix àngel
+    d: Dibuixa una aurèola damunt del cap amb un dit.
+  tuna:
+    t: Tonyina
+    d: Una mà gira contra l’altra, com si obrissis una llauna i n’aixequessis la tapa.
+  crocodilefish:
+    t: Peix cocodril
+    d: Els palmells junts, obrint-se i tancant-se per la punta dels dits com unes mandíbules llargues.

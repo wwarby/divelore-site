@@ -5,7 +5,7 @@ scripts: [signals]
 {%- include i18n.html -%}{%- assign gw = t.signalpage -%}
 <section class="top" data-water style="--w1:#0D5CA6;--w2:#0B4F94;--depth:3">
   {% include swim.html name="octopus" class="s-doc" %}
-  <div class="wrap copy"><h1 class="h1">{% include stars.html text=gw.title %}</h1><p class="lede">{{ gw.lede }}</p>
+  <div class="wrap copy"><h1 class="h1" {% include fit.html text=gw.title %}>{% include stars.html text=gw.title %}</h1><p class="lede">{{ gw.lede }}</p>
     <p class="after"><button type="button" class="btn btn--sun btn--lg" data-practise>{% include icon.html name="play" size=20 %}{{ gw.practise }}</button><span class="small">{{ gw.practise_lede }}</span></p></div>
 </section>
 <section class="signals" data-water data-signals style="--w1:#0B4F94;--w2:#0A4788;--depth:9" data-mirror="{{ gw.mirror }}" data-mirror-off="{{ gw.mirror_off }}" data-slow="{{ gw.slow }}" data-normal="{{ gw.normal }}" data-question="{{ gw.question }}" data-score="{{ gw.score }}" data-all="{{ gw.score_all }}" data-most="{{ gw.score_most }}" data-few="{{ gw.score_few }}" data-again="{{ gw.again }}" data-right="{{ t.plan.quiz_right }}" data-wrong="{{ t.plan.quiz_wrong }}" data-next="{{ t.plan.quiz_next }}">

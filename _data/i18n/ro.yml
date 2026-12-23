@@ -1,0 +1,1342 @@
+meta:
+  locale: ro
+  title: '{app}: jurnal de scufundări și ghid marin pentru iPhone'
+  description: Jurnal de scufundări cu ghid de specii inclus. Notezi scufundarea în câteva secunde, afli ce ai văzut din 13.000 de specii și retrăiești totul.
+  og_title: '{app}. Fiecare scufundare. Tot ce ai văzut.'
+  og_description: Jurnalul de scufundări cu un ghid de 13.000 de specii înăuntru. Pentru iPhone, iPad, Mac și Apple Watch.
+  og_image_alt: O broască-țestoasă verde înotând sub suprafață, lângă cuvintele Fiecare scufundare. Tot ce ai văzut.
+nav:
+  skip: Sari la conținut
+  home: '{app}, pagina principală'
+  main: Principal
+  features: Funcții
+  sealife: Viață marină
+  signals: Semnale manuale
+  price: Preț
+  support: Asistență
+  menu: Meniu
+  close: Închide
+  depth_unit: m
+  depth_label: La ce adâncime ești
+store:
+  get: Descarcă {app}
+  long: Descarcă din App Store
+  soon: În curând în App Store
+  trial: '{days} zile gratuit, fără date de plată'
+  badge_alt: Descarcă {app} din App Store
+  language: Limbă
+hero:
+  line1: Fiecare scufundare.
+  line2: Tot ce ai văzut.
+  lede: Jurnalul de scufundări cu ghid de specii inclus. Înregistrezi o scufundare în câteva secunde, afli cum se numește ce a trecut pe lângă tine și păstrezi toată povestea pe iPhone, iPad, Mac și Apple Watch.
+  down: Începe coborârea
+  phone_alt: '{app} pe un iPhone, cu pagina peștelui-leu: dimensiunea, numele și scufundările în care a fost văzut'
+find:
+  title: Tu ce ai *văzut*?
+  lede: Galben cu dungi negre? Mic, roșu, cu o grămadă de picioare? Scrie exact cum ai povesti înapoi pe barcă.
+  label: Caută în ghidul de viață marină
+  placeholder: Încearcă „pește albastru cu galben”
+  tries:
+  - pește portocaliu
+  - pește albastru cu galben
+  - pisică de mare cu pete
+  - țestoasă
+  - limax roz
+  - rechin ciocan
+  count: 'Viețuitoare găsite: {n}'
+  count_one: O viețuitoare găsită
+  none: Nimic cu numele ăsta aici. Ghidul din aplicație știe mult mai multe.
+  note: 'Acestea sunt chiar ilustrațiile din aplicație. Pe acest site: {n}. În aplicație: peste 13.000 de specii.'
+  more: Explorează viața marină
+log:
+  title: Gata până *fierbe* apa de ceai.
+  lede: 'Tragi marcajul în jos pe parâmă. Atingi ce ai văzut. Atât: scufundarea e în jurnal, iar pentru restul e loc oricând ai chef.'
+  card: Scufundare nouă
+  depth: Adâncime maximă
+  depth_hint: Trage pe parâmă
+  time: Timp de fund
+  time_unit: min
+  less: Cu cinci minute mai puțin
+  more_time: Cu cinci minute mai mult
+  saw: Ce ai văzut?
+  save: Înregistrează
+  again: Încă una
+  site: Barracuda Point
+  place: Sipadan, Malaysia
+  number: Scufundarea {n}
+  species: 'Specii: {n}'
+  species_one: 1 specie
+  saved: E în jurnal.
+  book: Jurnalul tău
+  more: Tot ce știe jurnalul
+  extras:
+  - icon: mic
+    t: Sau povestește
+    d: Spune-i telefonului cum a fost și privește cum formularul se completează singur.
+  - icon: camera
+    t: Sau fotografiază
+    d: Îndreaptă camera spre vechiul jurnal pe hârtie și îți recuperezi scufundările, pagină cu pagină.
+  - icon: bt
+    t: Sau lasă computerul să scrie
+    d: Descarci din majoritatea computerelor de scufundare cu Bluetooth sau direct de pe Apple Watch Ultra.
+replay:
+  title: Apoi redai *scufundarea*.
+  lede: Profilul de adâncime din computerul tău, cu fiecare poză și fiecare viețuitoare prinse la minutul în care au apărut. Plimbă degetul de-a lungul lui.
+  label: Parcurge scufundarea
+  depth: Adâncime
+  time: Minut
+  temp: Apă
+  moments:
+  - t: În jos pe parâmă
+    d: Gaz de patruzeci de minute și nicio grabă.
+  - t: Epava se ivește din albastru
+    d: Prova e la 27 de metri.
+  - t: O țestoasă caret, netulburată
+    d: A mâncat burete șase minute și n-a băgat pe nimeni în seamă.
+  - t: Un Spanish shawl pe creasta recifului
+    d: Un nudibranh de trei centimetri. A stat toată barca la coadă.
+  - t: Oprire de siguranță
+    d: Trei minute la cinci metri, cu ochii în sus.
+  photo_alts:
+  - O manta în contralumină
+  - Prova unei epave pe nisip alb
+  - Un scafandru care fotografiază o țestoasă caret
+  - Un nudibranh mov cu portocaliu
+  - Raze de soare deasupra unui rechin
+  more: Vezi cum ajung scufundările în jurnal
+colour:
+  title: Pune *roșul* la loc.
+  lede: Apa înghite întâi culorile calde. Corectează culorile calculează ce a luat marea din fiecare poză și pune la loc. Originalul rămâne exact cum l-ai făcut.
+  before: Originală
+  after: Corectată
+  strength: Intensitate
+  compare: Trage ca să compari
+  pick: Încearcă altă poză
+  own: Încearcă o poză de-a ta
+  own_note: Poza ta rămâne pe acest dispozitiv. Nu se încarcă nimic.
+  alts:
+  - Corali pe un recif cu tentă verzuie
+  - O țestoasă care se odihnește la o stație de curățare
+  - O epavă pe fundul mării
+globe:
+  title: Lumea ta, mai mult *sub apă*.
+  lede: Fiecare luminiță de pe glob e un loc de scufundare real. Înregistrezi o scufundare și apare pe harta ta. Apoi apeși redare și vezi cum se perindă, în ordine, ani întregi de călătorii.
+  play: Redă o viață de scufundări
+  stop: Pauză
+  drag: Trage ca să rotești globul
+  stops:
+  - Stoney Cove, Anglia
+  - Dahab, Egipt
+  - Marsa Alam, Egipt
+  - Kona, Hawaii
+  - Sipadan, Malaysia
+  - Palau
+  counter: 'Scufundări: {n}'
+  credit: Locuri de scufundare © contribuitorii OpenStreetMap
+  more: Hărți, statistici și realizări
+torch:
+  title: Mereu mai e ceva *de găsit*.
+  lede: 'La treizeci de metri, lumina s-a dus. Plimbă lanterna în jur: aplicația ține lista cu ce ai văzut și îți arată, discret, ce n-ai văzut încă.'
+  hint_mouse: Mișcă lanterna cu mausul
+  hint_touch: Mișcă lanterna cu degetul
+  found: Ai găsit {n} din {x}
+  all: Pe toate. Asta e o realizare.
+  medal_note: Una dintre cele 246 de realizări, dintre care unele sunt ascunse
+  reveal: Aprinde lumina
+plan:
+  title: Totul gata înainte de *săritură*.
+  lede: Repeți semnalele în microbuz, verifici timpul fără decompresie pe barcă și faci verificarea coechipierului cu voce tare, pe punte.
+  quiz_title: Ce îți spune coechipierul?
+  quiz_right: Corect. {x}
+  quiz_wrong: Nu chiar. Acesta e „{x}”.
+  quiz_next: Semnalul următor
+  quiz_more: Toate cele 57 de semnale, video
+  planner_title: Cât poți sta la adâncime?
+  planner_depth: Adâncime
+  planner_gas: Gaz
+  planner_gases:
+  - Aer
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: timp fără decompresie
+  planner_deep: Prea adânc pentru acest amestec
+  planner_note: Pentru prima scufundare a zilei, ca ajutor la planificare. Respectă întotdeauna computerul de scufundare și limitele pregătirii tale.
+  check_title: Verificarea coechipierului, citită cu voce tare
+  check:
+  - Flotabilitate
+  - Lest
+  - Catarame
+  - Aer
+  - OK final
+  check_note: 'Mâinile ude nu ating telefonul: îți citește fiecare pas și te așteaptă.'
+  more: Tot ce-ți trebuie pentru o călătorie
+devices:
+  title: Un singur jurnal. *Toate dispozitivele Apple*.
+  lede: Nu e o aplicație de telefon întinsă ca să încapă. Pe iPad e loc să întinzi scufundarea pe masă, Mac-ul e un birou adevărat, iar Apple Watch Ultra își aduce singur scufundările acasă.
+  pick: Arată-mi
+  views:
+  - O scufundare
+  - O specie
+  - Statisticile tale
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Trei coloane, scurtături de la tastatură, tragi și plasezi.
+    ipad: Două pagini alăturate sau una înaltă. Îl rotești și se rearanjează.
+    iphone: Totul la un deget distanță, chiar și cu mâinile ude.
+    duo: Se deschide ca un jurnal cu două pagini.
+    watch: Jurnalul dintr-o privire și o verificare nitrox din coroana digitală.
+  alts:
+  - mac: '{app} pe un Mac: jurnalul, profilul de adâncime și vremea din ziua aceea, alăturate'
+    ipad: Aceeași scufundare pe un iPad
+    iphone: Aceeași scufundare pe un iPhone
+  - mac: Peștele-leu indian pe un Mac, cu dimensiunea, adâncimea, răspândirea și starea de conservare
+    ipad: Aceeași specie pe un iPad
+    iphone: Aceeași specie pe un iPhone
+  - mac: 'Statistici pe un Mac: timpul petrecut sub apă, recordurile și ce iese în evidență'
+    ipad: Lumea ta în statistici, pe un iPad
+    iphone: Anul trecut în revistă, pe un iPhone
+  more: Cum arată pe fiecare dispozitiv
+watch:
+  title: Jurnal
+  when: 214 · 9 dec.
+  tiles:
+  - v: '214'
+    l: Scufundări
+  - v: '173'
+    l: Specii
+  - v: 181 h
+    l: Sub apă
+  - v: 38 m
+    l: Ad. max.
+more:
+  title: Și încă *multe altele*.
+  lede: 'Alege ce te face curios. Sari peste rest: te așteaptă până ai nevoie de el.'
+  all: Vezi toate funcțiile ({n})
+  ask:
+    t: Întreabă-ți jurnalul
+    d: Întrebări simple, cu răspunsul găsit direct pe dispozitivul tău.
+    q:
+    - Când am văzut ultima oară un căluț-de-mare?
+    - Câte scufundări am cu Sam sub 30 de metri?
+    - Care a fost cea mai rece apă în care m-am scufundat?
+    a:
+    - La Blenny Bay, în scufundarea 212. Era un căluț-de-mare spinos, pe nisip, la 9 metri.
+    - Paisprezece. Cea mai adâncă a fost la epava Zenobia, la 38 de metri.
+    - '4 °C, la Stoney Cove, în februarie. Ai notat: „prima și ultima oară”.'
+  cards:
+    t: Carduri de arătat cu mândrie
+    d: Brevetele tale, fiecare cu decorul cursului, la îndemână la recepția centrului de scufundări. Le poți pune și în Portofel Apple.
+    names:
+    - Open Water
+    - Recif
+    - Salvare
+    - Epavă
+    - Noapte
+    - Adâncime
+    - Fotografie
+    - Cavernă
+    - Gheață
+    - Curent
+    - Freediver
+    - Divemaster
+  offline:
+    t: N-ai semnal? Nicio problemă.
+    d: Ghidul, jurnalul și înregistrarea scufundărilor merg și pe un liveaboard în mijlocul pustietății. Se pune la zi când revine semnalul.
+  buddies:
+    t: Trimite-o coechipierilor
+    d: O scufundare, în jurnalul tuturor. Trimite datele de bază și pozele oricui are {app}.
+  share:
+    t: Făcute ca să te lauzi
+    d: Transformă o scufundare sau o viețuitoare într-un card, un story sau un film scurt, creat pe dispozitivul tău.
+  emergency:
+    t: Ajutor, din două atingeri
+    d: Numerele de urgență pentru locul în care ești, asigurarea și datele tale, toate la îndemână și fără semnal.
+  gear:
+    t: Echipament cu revizia la zi
+    d: Numără scufundările fiecărui detentor și te anunță când îi vine rândul la revizie.
+  widgets:
+    t: Pe ecranul principal
+    d: Următoarea călătorie, ultima scufundare, semnalul zilei.
+  yours:
+    t: Al tău, oriunde l-ai lua
+    d: Exportă tot, tipărește un jurnal adevărat sau primește lunar un backup pe e-mail.
+price:
+  title: Un singur abonament. *Totul* inclus.
+  lede: Fără niveluri, fără colțuri încuiate, fără reclame. Încearcă totul timp de {days} zile înainte să te hotărăști.
+  yearly: Anual
+  monthly: Lunar
+  per_year: pe an
+  per_month: pe lună
+  yearly_note: Iese mai ieftin decât un an plătit lunar.
+  items:
+  - Toate funcțiile, pe iPhone, iPad, Mac și Apple Watch
+  - Scufundări, viețuitoare, poze și videoclipuri nelimitate
+  - Sincronizare între toate dispozitivele tale
+  - Tot ghidul de viață marină, și offline
+  - Fără reclame și nimic vândut nimănui
+  trial: Pentru probă îți trebuie un cont, dar nu și date de plată, așa că nu ai nimic de ținut minte să anulezi.
+  lapse: 'Dacă te oprești, jurnalul rămâne al tău: îl poți citi în continuare și poți exporta fiecare scufundare.'
+faq:
+  title: Înainte să sari în apă
+  items:
+  - q: Este {app} un computer de scufundare?
+    a: Nu. Este un jurnal. Păstrează scufundările după ce au avut loc și te ajută s-o planifici pe următoarea, dar nu înlocuiește niciodată computerul de scufundare, pregătirea sau judecata ta.
+  - q: Merge cu computerul meu de scufundare?
+    a: Foarte probabil. {app} descarcă prin Bluetooth din multe modele Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi și altele. Scufundările de pe ceasurile Garmin se importă ca fișiere, iar cele de pe Apple Watch Ultra vin singure.
+    link: features/dive-computers/#models
+  - q: Îmi pot aduce jurnalul vechi?
+    a: Da. Importă fișiere UDDF, Subsurface, FIT și foi de calcul (CSV) sau fotografiază paginile unui jurnal pe hârtie și verifică ce s-a citit înainte de salvare.
+  - q: Merge fără semnal?
+    a: Da. Înregistrarea, tot jurnalul și ghidul de specii merg offline, iar totul se sincronizează când revii. Doar lucrurile în timp real, cum ar fi prognozele și căutarea inteligentă, au nevoie de conexiune.
+  - q: Ce se întâmplă după cele {days} zile de probă?
+    a: Te poți abona cu {yearly} pe an sau {monthly} pe lună. Dacă nu o faci, jurnalul poate fi doar citit, dar îl poți exporta în întregime, oricând vrei.
+  - q: Unde ajung pozele mele?
+    a: În aplicația ta Poze de la Apple sau în iCloud-ul tău, cum alegi. Noi nu păstrăm copii. Dacă trimiți poze unui coechipier odată cu o scufundare, acele copii se șterg după 30 de zile.
+  - q: Există o versiune pentru Android?
+    a: Momentan nu. {app} este făcută pentru iPhone, iPad, Mac și Apple Watch.
+  more: Mai mult ajutor
+end:
+  title: Unde te *scufunzi* data viitoare?
+  lede: Ia cu tine un jurnal care ține minte cum trebuie.
+footer:
+  features: Funcții
+  explore: Explorează
+  help: Ajutor
+  legal: Informații legale
+  support: Asistență
+  privacy: Confidențialitate
+  terms: Termeni de utilizare
+  licence: Licențe
+  credits: Autorii imaginilor
+  about: Alte aplicații de {developer}
+  tagline: Făcută de un scafandru care uita mereu cum îl cheamă pe peștele ăla.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch și App Store sunt mărci comerciale ale Apple Inc. Celelalte nume aparțin proprietarilor lor, care nu au nicio legătură cu {app}.
+notfound:
+  title: Te-a dus curentul prea departe
+  body: Aici nu e nicio pagină, doar un pește-broască foarte convingător în rolul unei pietre. Urcă încet la suprafață și ia-o de la capăt.
+  back: Înapoi la suprafață
+chapters:
+  title: Tot ce *știe să facă*.
+  lede: Toate funcțiile ({n}), în opt capitole scurte. Caută ce te interesează sau plimbă-te în voie.
+  meta_title: Toate funcțiile
+  meta_description: 'Toate funcțiile {app}, jurnalul de scufundări pentru iPhone, iPad, Mac și Apple Watch: ghid marin, computere de scufundare, statistici, backupuri.'
+  search: Caută funcții
+  search_placeholder: Încearcă „nitrox”, „poze” sau „Siri”
+  none: Nu se potrivește nimic. Spune-ne pe pagina de asistență ce sperai să găsești.
+  all: Toate
+  count: 'Funcții: {n}'
+  next: Capitolul următor
+  open: Deschide capitolul
+  star: Cele importante
+  rest: Și detaliile
+  try_it: Încearcă aici
+  sealife_demo: Explorează 2.280 dintre viețuitoarele din ghid, direct în browser.
+  signals_demo: Toate cele 57 de semnale, video, cu un test ca să vezi ce ai reținut.
+  sea-life:
+    name: Viață marină
+    title: Află-i *numele*.
+    lede: Treisprezece mii de specii, desenate, descrise și gata de folosit offline, cu o căutare care te iartă că ții minte doar dungile.
+    meta_title: Ghid de viață marină și identificare pești
+    meta_description: Identifică ce ai văzut la scufundare din 13.000 de specii. Caută după culoare, descriere sau orice nume popular și ține-ți lista vieții.
+  logbook:
+    name: Jurnal
+    title: O scufundare *notată* ca lumea.
+    lede: Treizeci de secunde pe barcă sau o oră pe canapea. Primește câte detalii vrei să-i dai și nu te bate niciodată la cap pentru mai multe.
+    meta_title: Aplicație jurnal de scufundări
+    meta_description: Înregistrează o scufundare în câteva secunde, prin voce sau fotografiind jurnalul pe hârtie. Cu poze, gaz, vreme, călătorii și căutare.
+  dive-computers:
+    name: Computere de scufundare
+    title: Lasă computerul *să scrie*.
+    lede: Descarcă prin Bluetooth, direct de pe Apple Watch Ultra sau din fișierele rămase de la alte aplicații.
+    meta_title: Descarcă computerul de scufundare pe iPhone
+    meta_description: Descarcă scufundări prin Bluetooth din Shearwater, Suunto, Scubapro, Mares, Cressi și altele. Importă din Apple Watch Ultra, Garmin, Subsurface și UDDF.
+  stats-and-map:
+    name: Statistici și hartă
+    title: Vezi ce *se adună*.
+    lede: Pe unde ai fost, ce s-a schimbat la tine și câte o surpriză. Îți spune doar ce pot susține cifrele.
+    meta_title: Statistici de scufundare, hartă și realizări
+    meta_description: Vezi pe hartă fiecare loc de scufundare, redă-ți viața de scafandru, urmărește consumul de aer și recordurile și adună 246 de realizări.
+  planning:
+    name: Planificare
+    title: Tot ce vine *înainte* de pleosc.
+    lede: Călătoria, echipamentul, semnalele, gazul și prognoza, în ordinea în care ai nevoie de ele.
+    meta_title: Planificator de scufundări, semnale, verificări
+    meta_description: 'Planifică scufundări: timp fără decompresie, starea mării, 57 de semnale video, verificarea coechipierului, bagaje, revizii și numere de urgență.'
+  sharing:
+    name: Partajare și oameni
+    title: Scufundările sunt mai bune *povestite*.
+    lede: Carduri și filme care merită postate și o cale mai rapidă de a pune o scufundare în jurnalul tuturor.
+    meta_title: Partajează scufundări cu coechipierii
+    meta_description: Transformă o scufundare sau o specie în card, story ori video scurt, trimite scufundări în jurnalul coechipierilor și ține câte o pagină pentru fiecare.
+  devices:
+    name: Pe dispozitivele tale
+    title: Acasă pe *orice ecran Apple*.
+    lede: Gândită separat pentru fiecare, apoi legată cu widgeturi, Siri și restul mobilierului.
+    meta_title: Jurnal de scufundări pe iPad, Mac și Apple Watch
+    meta_description: '{app} e gândită pentru iPhone, iPad, Mac și Apple Watch, cu widgeturi, Siri, Spotlight, Activități live, Handoff și Sănătate integrate.'
+  your-data:
+    name: Datele tale
+    title: E jurnalul *tău*.
+    lede: Merge fără semnal, se sincronizează când poate și pleacă oriunde vrei, când spui tu.
+    meta_title: Jurnal de scufundări offline, cu backup
+    meta_description: Înregistrează scufundări fără semnal și sincronizează mai târziu. Pozele rămân în Poze sau iCloud. Export UDDF, CSV sau PDF și backup lunar pe e-mail.
+features:
+  guide:
+    t: Un ghid cu 13.000 de specii
+    d: Pești, rechini, pisici-de-mare, nudibranhi, corali, crabi și tot ce e între ei, aleși pentru că scafandrii chiar îi văd. Cele mai înregistrate 3.000 de specii au imaginile incluse, așa că le ai și pe o barcă fără semnal.
+  describe:
+    t: Descrie-l, chiar și prost
+    d: „O chestie plată și gri, îngropată în nisip, cu coada ca un bici.” Căutarea inteligentă îți citește descrierea și îți aduce variantele cele mai probabile, cu imagini. Tu o alegi pe cea văzută.
+  species-page:
+    t: O pagină pentru fiecare
+    d: Dimensiunea reală lângă un scafandru, la ce adâncime trăiește, unde se găsește în lume, ce mănâncă și dacă mușcă. Observațiile tale stau chiar sus.
+  looks:
+    t: Mascul, femelă și juvenil
+    d: Unii pești arată ca trei specii diferite într-o singură viață. Imaginile stau una lângă alta și poți înregistra exact înfățișarea văzută.
+  any-name:
+    t: Merge orice nume
+    d: Caută după numele popular, local sau științific, după un nume științific vechi sau după cum îi zice la magazinul de acvarii. Toate duc la aceeași viețuitoare.
+  colour-search:
+    t: Căutare după culoare
+    d: Alege culorile pe care ți le amintești, iar ghidul pune primele viețuitoarele cele mai probabile.
+  life-list:
+    t: Lista vieții tale
+    d: Fiecare specie pe care ai înregistrat-o vreodată, cu data și locul primei întâlniri și de câte ori ai mai văzut-o de atunci.
+  to-find:
+    t: De găsit
+    d: 'Cealaltă față a listei: viețuitoare comune din locurile în care te scufunzi, pe care nu le-ai înregistrat încă, arătate ca siluete discrete.'
+  nearby:
+    t: Văzute în apropiere
+    d: Ce au înregistrat alți scafandri în jurul tău. Observațiile sunt partajate anonim, rotunjite la o zonă mare și la o lună, și apar abia când două persoane confirmă.
+  seasons:
+    t: Luna potrivită
+    d: Când se vede de obicei o specie în fiecare loc, ca să rezervi la timp pentru mante, nu după ce au plecat.
+  wildlife:
+    t: Ce trăiește acolo
+    d: Alege orice loc din lume și vezi cele cincizeci de viețuitoare înregistrate cel mai des de scafandri acolo, cu cele văzute deja de tine bifate.
+  count:
+    t: O țestoasă sau 200 de baracude
+    d: Notezi câte ai văzut dintr-o atingere și adaugi propriile cuvinte când un număr nu e de ajuns.
+  hazards:
+    t: Atenție la ăsta
+    d: Spinii veninoși, înțepăturile, mușcăturile și firile arțăgoase sunt marcate clar pe pagină.
+  conservation:
+    t: Cum îi merge
+    d: Starea de conservare a fiecărei specii, de la preocupare minimă la critic periclitată, pe o scară pe care o citești dintr-o privire.
+  just-described:
+    t: Viețuitoare misterioase
+    d: Înregistrează o descriere când n-ai aflat niciodată ce era. {app} îți păstrează cuvintele și îți propune potriviri mai târziu.
+  ask-for-species:
+    t: Nu o găsești?
+    d: Trimite o cerere direct din lista de specii și vedem dacă o putem adăuga.
+  visual:
+    t: Pornește de la o poză
+    d: Folosește Inteligența vizuală de pe iPhone pe imaginea unei viețuitoare ca s-o cauți în ghid.
+  folklore:
+    t: Folclor
+    d: Încearcă să cauți o sirenă. Sau pe cineva care locuiește în Loch Ness.
+  quick-log:
+    t: Înregistrezi în câteva secunde
+    d: Tragi marcajul pe parâmă pentru adâncime, atingi durata, atingi ce ai văzut. Locurile, coechipierii și gazul tău obișnuit te așteaptă deja.
+  voice:
+    t: Mai bine povestești
+    d: „Douăzeci și doi de metri, cincizeci de minute, pe nitrox, cu Sam, am văzut un pește-broască.” Formularul se completează singur pe măsură ce vorbești și evidențiază ce a auzit, ca să poți verifica.
+  paper:
+    t: Fotografiază jurnalul pe hârtie
+    d: 'Îndreaptă camera spre o pagină: citește scrisul de mână, separă pagina în scufundări și ți le arată pe rând, ca să le aprobi. Tot ce nu e sigur e marcat cu galben.'
+  dive-page:
+    t: O pagină pentru fiecare scufundare
+    d: 'Profilul, pozele, viețuitoarele, vremea și notițele tale, sub un decor pe măsura scufundării: recif, epavă, noapte, gheață, kelp și altele.'
+  photos:
+    t: Pozele, acolo unde s-au făcut
+    d: Pozele se potrivesc cu scufundările după ora la care au fost făcute și se prind pe profilul de adâncime la minutul respectiv.
+  videos:
+    t: Și videoclipuri
+    d: Clipurile stau lângă poze și rulează direct în pagina scufundării.
+  colour:
+    t: Corectează culorile
+    d: Pune la loc nuanțele de roșu luate de apă, cu un glisor pentru intensitate. O singură poză sau toată scufundarea. Originalul nu se modifică niciodată.
+  weather:
+    t: Vremea, ținută minte
+    d: Completează cerul, temperatura aerului, apusul și luna pentru orice scufundare, chiar și din anii 1980.
+  gas:
+    t: Gaz și butelii
+    d: Aer, nitrox și trimix, mai multe butelii, presiune inițială și finală, iar consumul de aer ți-l calculează singură.
+  kinds:
+    t: Scuba, freediving și snorkeling
+    d: Fiecare tip e numerotat și numărat separat, iar sesiunile de freediving păstrează fiecare apnee.
+  trips:
+    t: Călătorii și cursuri
+    d: Scufundările se adună singure în călătorii, așa că două săptămâni în Marea Roșie se citesc ca un capitol, nu ca o listă.
+  site-suggestions:
+    t: Știe locul
+    d: 'Începe să scrii sau stai pe mal: mii de locuri de scufundare cu nume, plus toate cele înregistrate de tine.'
+  story:
+    t: O poveste din notițele tale
+    d: Pe dispozitivele cu Apple Intelligence, datele și mâzgălelile unei scufundări devin o relatare scurtă și plăcută. E scrisă pe dispozitivul tău.
+  ask:
+    t: Întreabă-ți jurnalul
+    d: „Când am văzut ultima oară un căluț-de-mare?” Întreabă cu vorbele tale pe dispozitivele cu Apple Intelligence. Răspunsul vine din scufundările tale și e găsit pe dispozitivul tău.
+  search-all:
+    t: O singură căutare pentru tot
+    d: Scufundări, locuri, oameni, viețuitoare, poze, semnale și configurări, dintr-un singur câmp.
+  recents:
+    t: Ține minte cu cine și unde
+    d: Ultimii coechipieri, ghizi, operatori și ultimele locuri sunt la o atingere distanță la fiecare scufundare.
+  merge:
+    t: Unește și separă
+    d: Două computere, o scufundare? Unește-le și păstrează ambele profiluri. Ai ieșit la suprafață la jumătate? Separă scufundarea în două. Ambele se pot anula.
+  stickers:
+    t: Fă un abțibild
+    d: Transformă o scufundare într-un mic desen cu Image Playground, pe dispozitivele care îl au.
+  bluetooth:
+    t: Descărcare prin Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon și altele. Asociezi o dată, apoi e o singură atingere după fiecare scufundare.
+  watch-ultra:
+    t: Apple Watch Ultra, automat
+    d: Scufundările înregistrate de ceas sosesc cu adâncime și temperatură, gata de adăugat. Fără cabluri, fără exporturi.
+  import:
+    t: Adu-ți jurnalul vechi
+    d: 'UDDF, Subsurface, FIT și foi de calcul: vin toate, în fundal, și nimic nu se importă de două ori.'
+  garmin:
+    t: Ceasuri Garmin
+    d: 'Exportă scufundarea din Garmin Connect ca fișier FIT și deschide-o în {app}: cu profil, gaze și apnee cu tot.'
+  background:
+    t: Continuă și fără tine
+    d: Descărcările lungi și importurile mari merg mai departe cât folosești altceva, cu progresul pe ecranul de blocare.
+  matching:
+    t: Fără dubluri
+    d: Descărcarea se potrivește cu scufundarea pe care ai notat-o deja de mână și completează doar ce lipsește.
+  several:
+    t: Două computere la o scufundare
+    d: Păstrează ambele seturi de date și comută graficul între ele.
+  open-in:
+    t: Deschide în {app}
+    d: Atinge un fișier cu scufundări în Mail, Fișiere sau Mesaje și intră direct în aplicație.
+  journey:
+    t: Redă-ți viața de scafandru
+    d: Apeși redare și harta călătorește de la prima la ultima scufundare, în timp ce contorul urcă.
+  findings:
+    t: Ce au observat cifrele
+    d: „Curentul puternic te costă cu 9% mai mult aer.” „Cu Alex vezi cele mai multe.” Fiecare concluzie spune pe câte scufundări se bazează și niciuna nu apare până nu sunt destule.
+  milestones:
+    t: 246 de realizări
+    d: Pentru apă rece, dimineți devreme, țări noi, scufundări împreună și ochi buni la lucruri mici. Niciodată pentru că ai mers mai adânc decât trebuia.
+  air-use:
+    t: Consum de aer
+    d: 'Cum se schimbă de-a lungul anilor și ce îl schimbă: curentul, frigul, adâncimea, compania.'
+  world:
+    t: Lumea ta
+    d: Fiecare țară și mare în care te-ai scufundat, comparate după vizibilitate, căldură, evaluări și specii noi.
+  year:
+    t: Anul tău
+    d: Fiecare zi sub apă ca un pătrățel, cele mai bune luni și ce a fost nou.
+  buddies-stats:
+    t: Tu și ei
+    d: Câte scufundări ai făcut cu fiecare, unde și ce ați văzut împreună.
+  site-pages:
+    t: O pagină pentru fiecare loc
+    d: Toate scufundările tale de acolo, ce ai văzut, cum e de obicei și cu cine ai fost.
+  your-sites:
+    t: Locuri de peste tot
+    d: Mii de locuri de scufundare cunoscute pe hartă, iar altele noi apar când le înregistrează mai mulți scafandri.
+  hidden-medals:
+    t: Medalii ascunse
+    d: Nu-ți stricăm surpriza.
+  teaser:
+    t: Ceva nou în zilele pe uscat
+    d: Când nu te-ai mai scufundat de ceva vreme, jurnalul se deschide cu un mic amănunt despre scufundările tale.
+  signals:
+    t: 57 de semnale manuale video
+    d: Făcute sub apă de un scafandru echipat ca la carte. Încetinește-le sau întoarce-le ca să vezi ce vede coechipierul.
+  planner:
+    t: Planificator de scufundări
+    d: Timpul fără decompresie, presiunea oxigenului și cel mai bun amestec pe măsură ce reglezi adâncimea, pe aer, pe nitrox, la altitudine sau în apă dulce. E pentru planificare și nu îți înlocuiește niciodată computerul.
+  trip-plan:
+    t: Următoarea călătorie, la un loc
+    d: Datele, numărătoarea inversă, cum e marea de obicei atunci, prognoza când se apropie și ce ai putea vedea.
+  practise:
+    t: Exersează semnalele
+    d: Telefonul joacă rolul coechipierului. Tu spui ce înseamnă.
+  buddy-check:
+    t: Verificarea coechipierului, vorbită
+    d: Citește fiecare pas cu voce tare și așteaptă să spui că e gata, ca mâinile ude să nu atingă telefonul.
+  conditions:
+    t: Marea și cerul
+    d: Temperatura apei, valurile, curenții și vântul din locul în care mergi, acum și într-un an obișnuit.
+  packing:
+    t: Listă de bagaje
+    d: O listă chibzuită de la care să pornești, cu echipamentul tău adăugat, bifat pe măsură ce intră în geantă.
+  emergency:
+    t: În caz de urgență
+    d: Numerele potrivite pentru locul în care ești, inclusiv liniile de urgență pentru scufundări, și ce să faci cât aștepți. Merge fără semnal, de oriunde din aplicație.
+  emergency-details:
+    t: Datele tale, la îndemână
+    d: Asigurarea, notițele medicale și pe cine să sune, pe o singură pagină pe care o poți arăta cuiva. Rămâne pe dispozitivul tău dacă nu alegi s-o sincronizezi.
+  gear:
+    t: Echipament și revizii
+    d: Fiecare detentor, computer și costum, cu scufundările numărate și un semn când vine vremea unei revizii sau a unei baterii.
+  renewals:
+    t: Nimic nu expiră pe neștiute
+    d: Un memento înainte să expire asigurarea, formularul medical sau brevetul.
+  cert-cards:
+    t: Carduri de brevet
+    d: Fața și spatele fiecărui card pe care îl ai, pe un decor potrivit cursului, destul de mare cât să se citească peste tejghea.
+  wallet:
+    t: Carduri în Portofel Apple
+    d: Adaugă un brevet în Portofel și îți ține la zi numărul de scufundări.
+  arrival:
+    t: Memento la sosire
+    d: Dacă îl activezi, {app} îți propune să începi o înregistrare când ajungi într-un loc în care te-ai mai scufundat. Locul în care ești nu părăsește niciodată dispozitivul.
+  share-studio:
+    t: Studioul de partajare
+    d: Transformă o scufundare, o călătorie sau o viețuitoare într-o imagine pentru o postare, un story sau un mesaj. Alegi ce apare și ce nu.
+  send-dive:
+    t: Trimite-o coechipierilor
+    d: Trimite datele de bază ale scufundării și pozele alese de tine tuturor celor care au fost acolo, în apropiere sau prin link. Ei le verifică și scufundarea intră în jurnalul lor. Au și ei nevoie de {app}.
+  buddy-swap:
+    t: Schimb de carduri
+    d: Țineți două telefoane unul lângă altul și apăreți fiecare în jurnalul celuilalt, cu poză cu tot.
+  share-video:
+    t: Un film scurt al scufundării
+    d: Profilul se desenează, viețuitoarele intră înotând, pe hartă cade un ac. Între zece și treizeci de secunde, creat pe dispozitivul tău.
+  species-cards:
+    t: Laudă-te cu o observație
+    d: Un card pentru viețuitoarea însăși, cu numele, dimensiunea și locul în care ai întâlnit-o.
+  people:
+    t: O pagină pentru fiecare om
+    d: Toate scufundările făcute împreună, de la prima la ultima. Adaugă o poză sau corectează un nume în toate scufundările deodată.
+  contacts:
+    t: Alege din contacte
+    d: Adaugă un coechipier din agenda ta fără să-i dai aplicației {app} acces la restul.
+  share-from-photos:
+    t: Din Poze în scufundare
+    d: Partajează imagini către {app} din aplicația Poze și își găsesc singure scufundarea, după oră.
+  community:
+    t: De folos altor scafandri
+    d: Observațiile tale îi ajută pe toți să vadă ce e prin zonă, fără numele tău, fără locul exact și fără dată. Dezactivează opțiunea dacă nu vrei.
+  iphone:
+    t: iPhone
+    d: 'Făcută pentru un singur deget pe o barcă în valuri, cu butoane mari și unul galben care înseamnă mereu: înregistrează o scufundare.'
+  ipad:
+    t: iPad
+    d: Lista într-o parte și scufundarea în cealaltă pe orizontală, o bară îngustă pe verticală și semnătură cu Apple Pencil.
+  mac:
+    t: Mac
+    d: 'O aplicație Mac adevărată: o fereastră, o bară laterală, scurtături de la tastatură, tragi și plasezi și un control în bara de meniu.'
+  watch-app:
+    t: Apple Watch
+    d: Jurnalul dintr-o privire, complicații pentru următoarea călătorie și o verificare a adâncimii pentru nitrox, din coroana digitală.
+  watch-site:
+    t: Locul, la încheietură
+    d: Ajungi într-un loc în care te-ai mai scufundat, iar ceasul îți poate arăta ce ai văzut acolo data trecută.
+  widgets:
+    t: Widgeturi
+    d: Următoarea călătorie, ultima scufundare, în această zi, următoarea realizare, specia și semnalul zilei, în toate dimensiunile, pe ecranul principal, pe ecranul de blocare, în StandBy și pe desktopul Mac.
+  live-activity:
+    t: Live în zilele cu scufundări
+    d: Intervalul de suprafață se cronometrează pe ecranul de blocare între scufundări.
+  siri:
+    t: Siri și Scurtături
+    d: Întreab-o când te-ai scufundat ultima oară și cu cine sau spune-i să înregistreze o scufundare.
+  spotlight:
+    t: În Spotlight
+    d: Scufundările, locurile și viețuitoarele tale apar când cauți pe iPhone sau pe Mac.
+  controls:
+    t: Centru de control
+    d: Înregistrează o scufundare sau deschide pagina de urgență din Centrul de control, de pe ecranul de blocare sau cu butonul de acțiune.
+  focus:
+    t: Concentrare pentru călătorii
+    d: Cât timp modul de concentrare pentru călătorie e activ, {app} se deschide la călătorie și lasă celelalte notificări pe mai târziu.
+  handoff:
+    t: Handoff
+    d: Începi pe telefon, termini pe Mac, exact de unde ai rămas.
+  health:
+    t: Sănătate de la Apple
+    d: Salvează scufundările ca antrenamente subacvatice, dacă vrei să se pună la socoteală. Funcția e dezactivată până o ceri tu.
+  translation:
+    t: Notițe în orice limbă
+    d: O notiță sau o descriere în altă limbă poate fi tradusă pe dispozitivul tău.
+  units:
+    t: Unitățile tale
+    d: Metri sau picioare, bar sau psi, Celsius sau Fahrenheit, kilograme sau livre. Combină-le cum îți place.
+  languages:
+    t: Viețuitoarele, în limba ta
+    d: Numele speciilor în zeci de limbi, inclusiv cum li se spune în țara în care le-ai văzut.
+  offline:
+    t: Merge fără semnal
+    d: Înregistrarea, jurnalul, pozele și ghidul de specii sunt toate pe dispozitivul tău. Prognozele în timp real și căutarea inteligentă așteaptă politicos până revii.
+  sync:
+    t: Mereu la zi
+    d: Editezi pe iPad, vezi pe telefon. Dacă două dispozitive modifică aceeași scufundare, se păstrează ambele modificări.
+  own-cloud:
+    t: Pozele rămân ale tale
+    d: Stau în aplicația ta Poze de la Apple sau în iCloud-ul tău, cum alegi. Noi nu le stocăm și nu ai de cumpărat spațiu.
+  backups:
+    t: Backupuri în mâinile tale
+    d: O copie completă salvată în orice dosar alegi, la câteva clipe după fiecare modificare.
+  email-backup:
+    t: Backup pe e-mail
+    d: O dată pe lună, dacă vrei, un link de unde descarci tot.
+  export:
+    t: Pleci oricând vrei
+    d: Exportă toate scufundările ca UDDF, pe care îl citesc și alte jurnale de scufundări, sau ca foaie de calcul.
+  printed:
+    t: Un jurnal tipărit
+    d: Așază toate scufundările, o călătorie sau un curs într-un jurnal adevărat, în format A4 sau Letter, cu poze și loc pentru semnături.
+  bin:
+    t: Te-ai răzgândit?
+    d: Scufundările șterse așteaptă treizeci de zile, pentru cazul în care te răzgândești.
+  read-only:
+    t: Nimic ținut ostatic
+    d: Dacă abonamentul se încheie, poți în continuare să deschizi fiecare scufundare și să le exporți pe toate.
+  privacy-first:
+    t: Fără reclame, fără urmărire
+    d: Nimic nu se vinde și nimeni nu se ține după tine. Statisticile de utilizare sunt anonime și le poți dezactiva.
+  big-logbooks:
+    t: Făcută pentru jurnale mari
+    d: Testată cu 5.000 de scufundări, pe dispozitive mai vechi.
+animals:
+  '137206': Broască-țestoasă verde
+  '220083': Idol maur
+  '159559': Pește-leu comun
+  '214557': Rechin de recif cu vârf alb
+  '217502': Murenă uriașă
+  '210788': Caracatiță de zi
+  '764917': Dragon albastru
+  '278243': Pisică-de-mare vultur cu pete albe
+  '278400': Pește-clovn ocellaris
+  '220001': Pește-înger împărat
+  '219683': Pește-chirurg galben
+  '220317': Calmar de recif
+  '212237': Căluț-de-mare comun
+  '1667027': Sepie îndoliată
+  '217529': Murenă-panglică
+  '217851': Pește-broască pictat
+  '1026118': Manta oceanică
+  '273264': Pește-mandarin
+  '135301': Meduză coamă-de-leu
+  '282248': Dragon-de-mare frunzos
+  '220297': Crevetă-mantis păun
+search_words:
+  fish: pește, pești, peștele, peștii, peștișor, peștișori, pește de recif
+  shark: rechin, rechini, rechinul, rechinii
+  ray: pisică de mare, pisici de mare, pisica de mare, pisicile de mare, pisică, pisici, vulpe de mare, vulpi de mare, batoid, batoizi
+  slug: limax, limacși, limaxul, limax de mare, limacși de mare, melc fără cochilie, melci fără cochilie, melc de mare fără cochilie
+  nudibranch: nudibranh, nudibranhi, nudibranhul, nudibranhii, nudibranhiat, nudibranhiate
+  crab: crab, crabi, crabul, crabii
+  shrimp: crevetă, crevete, creveta, creveți, creveții, crevetele
+  lobster: homar, homari, homarul, langustă, languste, langusta, rac, raci
+  octopus: caracatiță, caracatițe, caracatița, caracatițele
+  squid: calmar, calmari, calmarul, calamar, calamari
+  cuttlefish: sepie, sepii, sepia
+  jellyfish: meduză, meduze, meduza, meduzele
+  coral: coral, corali, coralul, coralii
+  anemone: anemonă, anemone, anemona, anemonă de mare, anemone de mare, actinie, actinii
+  starfish: stea de mare, stele de mare, steaua de mare, steluță de mare, stea, stele
+  urchin: arici de mare, ariciul de mare, aricii de mare, arici
+  snail: melc, melci, melcul, melcii, melc de mare, melci de mare
+  shell: cochilie, cochilii, cochilia, ghioc, ghiocuri
+  clam: scoică, scoici, scoica, scoicile, midie, midii, scoică uriașă, scoici uriașe, tridacna
+  worm: vierme, viermi, viermele, vierme de mare, viermi de mare
+  sponge: burete, bureți, buretele, burete de mare, bureți de mare, spongier, spongieri
+  turtle: țestoasă, țestoase, țestoasa, broască țestoasă, broaște țestoase, broasca țestoasă, țestoasă marină, țestoase marine, broască țestoasă marină, țestoasă de mare, broască, broaște
+  snake: șarpe, șerpi, șarpele, șarpe de mare, șerpi de mare, șarpe marin, șerpi marini
+  whale: balenă, balene, balena, balenele, cașalot, cașaloți
+  dolphin: delfin, delfini, delfinul, delfinii
+  seal: focă, foci, foca, leu de mare, lei de mare, leul de mare, otarie, otarii
+  eel: anghilă, anghile, anghila, țipar, țipari, țiparul, anghilă de mare
+  seahorse: căluț de mare, căluți de mare, căluțul de mare, căluț, căluți, cal de mare, cai de mare, hipocamp, hipocampi
+  manta: manta, mante, mantă, diavol de mare, diavoli de mare
+  stingray: pisică de mare cu ac, pisică de mare cu ghimpe, pisică de mare cu țeapă, pisici de mare cu ac, pisică cu ac
+  moray: murenă, murene, murena, murenele
+  barracuda: baracudă, baracude, baracuda, barracuda
+  lionfish: pește leu, pești leu, peștele leu, peștii leu
+  clownfish: pește clovn, pești clovn, peștele clovn, peștii clovn, clovn, clovni, nemo
+  butterflyfish: pește fluture, pești fluture, peștele fluture, peștii fluture, fluture, fluturi
+  parrotfish: pește papagal, pești papagal, peștele papagal, peștii papagal, papagal, papagali
+  pufferfish: pește balon, pești balon, peștele balon, peștii balon, balon, fugu
+  hammerhead: rechin ciocan, rechini ciocan, rechinul ciocan, rechinii ciocan, rechin cu cap de ciocan, cap de ciocan, ciocan
+  black: negru, neagră, negri, negre, închis, închisă, închis la culoare, întunecat, întunecată
+  white: alb, albă, albi, albe, albicios, albicioasă
+  grey: gri, cenușiu, cenușie, cenușii, argintiu, argintie, argintii, sur
+  yellow: galben, galbenă, galbeni, galbene, auriu, aurie, aurii, gălbui, gălbuie
+  orange: portocaliu, portocalie, portocalii, oranj
+  red: roșu, roșie, roșii, roșcat, roșcată, roșiatic, roșiatică, vișiniu, vișinie
+  pink: roz, rozaliu, rozalie, rozalii
+  purple: mov, violet, violetă, violeți, violete, purpuriu, purpurie, liliachiu, lila
+  blue: albastru, albastră, albaștri, albastre, bleu, bleumarin, azuriu, azurie, turcoaz, albăstrui, albăstruie
+  green: verde, verzi, verzui, verzuie
+  brown: maro, maroniu, maronie, maronii, brun, brună, bruni, brune, cafeniu, cafenie, bej
+  tiny: minuscul, minusculă, minusculi, minuscule, micuț, micuță, micuți, micuțe, foarte mic, foarte mică, foarte mici, pitic, pitică
+  small: mic, mică, mici, mititel, mititică
+  big: mare, mari, măricel, măricică
+  huge: uriaș, uriașă, uriași, uriașe, gigant, gigantă, gigantic, gigantică, enorm, enormă, enormi, enorme, imens, imensă, foarte mare, foarte mari
+  long: lung, lungă, lungi, lunguieț, lunguiață, alungit, alungită
+  thin: subțire, subțiri, subțirel, subțirică, zvelt, zveltă, îngust, îngustă
+  round: rotund, rotundă, rotunzi, rotunde, gras, grasă, grași, grase, dolofan, dolofană
+  flat: plat, plată, plați, plate, turtit, turtită, turtiți, turtite
+  striped: cu dungi, dungi, dungă, dungat, dungată, dungați, dungate, în dungi, vărgat, vărgată, cu linii, linii
+  spotted: cu pete, pete, pată, pătat, pătată, pătați, pătate, cu puncte, puncte, cu buline, buline, picățele, cu picățele
+  spiky: țepos, țepoasă, țepoși, țepoase, cu țepi, țepi, țeapă, spinos, spinoasă, cu spini, spini, ghimpi, cu ghimpi
+  transparent: transparent, transparentă, transparenți, transparente, străveziu, străvezie, translucid, translucidă
+  legs: picioare, picior, piciorușe, cu picioare
+  claws: clești, clește, cu clești, gheare, gheară
+  tentacles: tentacule, tentacul, cu tentacule
+  arms: brațe, braț, cu brațe
+  wings: aripi, aripă, cu aripi
+  skip: un, o, niște, unui, unei, cu, și, sau, de, din, în, pe, la, ca, care, el, ea, eu, am, a, era, este, avea, are, văzut, văzută, foarte, mult, multe, mulți, o grămadă de, arată ca, arăta ca, seamănă cu, semăna cu, animal, viețuitoare, ceva, chestie, de mare
+computers:
+  title: Al tău e *pe listă*?
+  lede: 'Computere de scufundare pe care le citește {app}: {n}. Producători: {m}. Dacă al tău nu e aici, merge în continuare orice computer a cărui aplicație poate exporta fișiere UDDF, FIT sau CSV.'
+  search: Găsește-ți computerul
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Computere de scufundare: {n}'
+  none: Încă nu e pe listă. Exportă un fișier UDDF, FIT sau CSV din aplicația lui sau scrie la asistență și cere-l.
+  bluetooth: Prin Bluetooth
+  garmin: Din fișierele exportate de Garmin Connect
+  apple: Din aplicația Sănătate, automat
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Explorează viața marină: 2.280 de viețuitoare'
+  meta_description: Caută 2.280 de viețuitoare marine ilustrate după nume, culoare sau descriere. Vezi dimensiunea, adâncimea, răspândirea, hrana și numele în alte limbi.
+  title: Fă cunoștință cu *localnicii*.
+  lede: Atinge o viețuitoare și privește cum înoată. E doar o mostră din ghidul {app}, care cunoaște peste 13.000 de specii.
+  search: Caută după nume sau descriere
+  placeholder: Pește portocaliu minuscul, pisică de mare, pește lung și subțire…
+  colours: Culori
+  groups_label: Tip
+  all: Toate
+  sort: Sortare
+  sorts:
+  - Cele mai des văzute
+  - De la A la Z
+  - Întâi cele mai mari
+  - Întâi cele mai mici
+  count: 'Viețuitoare: {n}'
+  none: Nimic de aici nu se potrivește. În aplicație poți descrie ce ai văzut într-o frază, iar AI-ul își dă seama ce era.
+  reset: Ia-o de la capăt
+  surprise: Surprinde-mă
+  close: Închide
+  previous: Viețuitoarea anterioară
+  next: Viețuitoarea următoare
+  also: Alte nume
+  size: Crește până la
+  size_diver: Lângă un scafandru
+  size_hand: Lângă o mână
+  depth: Adâncime obișnuită
+  water: Apă
+  range: Unde a fost înregistrată în lume
+  habitat: Habitat
+  life: Longevitate
+  life_years: 'Ani, cel mult: {n}'
+  seen: Cel mai des văzută
+  seen_rank: Locul {n} din 2.280
+  care: Atenție
+  assessed: Evaluată în {y}.
+  wiki: Citește mai mult pe Wikipedia
+  ai_title: În aplicație, doar descrie-l.
+  ai: „O chestie maro, plată, cu pete albastre, care s-a îngropat în nisip.” {app} folosește AI ca să afle ce ai văzut dintr-o frază ca asta. Pagina de față caută după nume, culoare, dimensiune și tip.
+  diet: Hrană
+  looks: Alte înfățișări
+  names: În alte limbi
+  names_more: Arată toate ({n})
+  status: Cum îi merge
+  photo: Ilustrație pe baza unei fotografii de {x}
+  drawing: Ilustrație de {app}
+  in_app: Ai văzut așa ceva? Înregistrează în {app}.
+  link: Copy a link
+  copied: Copiat
+  data: Informații despre specii din Wikipedia, Wikidata, WoRMS și iNaturalist. Vezi pagina de licențe.
+  group:
+    fish: Pești
+    shark_ray: Rechini și pisici-de-mare
+    nudibranch: Nudibranhi și limacși de mare
+    octopus_squid: Caracatițe, calmari și sepii
+    crustacean: Crabi, creveți și homari
+    mammal: Balene, delfini și foci
+    reptile: Țestoase și șerpi de mare
+    cnidarian: Corali, anemone și meduze
+    echinoderm: Stele și arici de mare
+    snail: Melci de mare
+    bivalve: Scoici
+    worm: Viermi
+    sponge: Bureți
+    tunicate: Ascidii
+    flatworm: Viermi plați
+    bryozoan: Briozoare
+    comb_jelly: Ctenofori
+    chiton: Chitoni
+  colour:
+    black: Negru
+    white: Alb
+    grey: Gri
+    yellow: Galben
+    orange: Portocaliu
+    red: Roșu
+    pink: Roz
+    purple: Mov
+    blue: Albastru
+    green: Verde
+    brown: Maro
+  hab:
+    coral_reef: Recif de corali
+    rocky_reef: Recif stâncos
+    sand: Nisip
+    intertidal: Țărm
+    open_water: Larg
+    estuary: Estuare
+    seagrass: Iarbă-de-mare
+    rubble: Sfărâmături de coral
+    mud: Mâl
+    mangrove: Mangrove
+    wall: Pereți
+    kelp: Kelp
+    cave: Peșteri
+    wreck: Epave
+    deep_water: Ape adânci
+  diets:
+    invertebrates: Nevertebrate mici
+    fish: Pești
+    algae: Alge
+    plankton: Plancton
+    detritus: Resturi
+    filter_feeder: Ce aduce curentul
+    sponges: Bureți
+    coral: Corali
+    omnivore: Aproape orice
+    seagrass: Iarbă-de-mare
+    carrion: Hoituri
+    jellyfish: Meduze
+    parasites: Paraziți
+  danger:
+    territorial: Își apără teritoriul
+    venomous_spines: Spini veninoși
+    may_bite: Poate mușca
+    stings: Urzică sau înțeapă
+    sharp_spines: Spini ascuțiți
+    venomous_barb: Ac veninos pe coadă
+    venomous_bite: Mușcătură veninoasă
+    large_shark: Păstrează distanța
+    venomous_dart: Săgeată veninoasă
+    stinging_bristles: Peri urticanți
+  iucn:
+    LC: Preocupare minimă
+    NT: Aproape amenințată
+    VU: Vulnerabilă
+    EN: Periclitată
+    CR: Critic periclitată
+    DD: Date insuficiente
+    EW: Dispărută în sălbăticie
+    EX: Dispărută
+  iucn_note:
+    LC: Răspândită și, deocamdată, în afara pericolului.
+    NT: Aproape de a fi amenințată.
+    VU: Risc ridicat de dispariție în sălbăticie.
+    EN: Risc foarte ridicat de dispariție în sălbăticie.
+    CR: Risc extrem de ridicat de dispariție în sălbăticie.
+    DD: Nimeni n-a numărat destule exemplare ca să știm.
+    EW: N-a mai rămas niciun exemplar în sălbăticie.
+    EX: N-a mai rămas niciun exemplar.
+  look:
+    male: Mascul
+    female: Femelă
+    juvenile: Juvenil
+signalpage:
+  meta_title: 'Semnale manuale în scufundări: 57 video'
+  meta_description: 'Învață 57 de semnale manuale pentru scufundări din clipuri filmate sub apă: OK, problemă, puțin aer, oprire de siguranță, rechin, țestoasă și altele.'
+  title: Spune-o cu *mâinile*.
+  lede: 57 de semnale subacvatice, video. Privește unul, încetinește-l, întoarce-l, apoi vezi dacă l-ai recunoaște la 18 metri.
+  groups:
+    all: Toate (57)
+    basics: De bază
+    air: Aer
+    problems: Probleme
+    life: Viață marină
+  mirror: Cum vede coechipierul
+  mirror_off: Cum vezi tu
+  slow: Viteză redusă
+  normal: Viteză normală
+  practise: Exersează
+  practise_lede: Zece semnale. Spune ce îți transmite coechipierul.
+  start: Începe
+  score: '{n} din {x}'
+  score_all: Toate. Ne-am scufunda cu tine.
+  score_most: Bine. Mai uită-te la cele ratate.
+  score_few: Merită încă o privire înainte să intri în apă.
+  again: Încă o dată
+  stop: Înapoi la toate semnalele
+  question: Semnalul {n} din {x}
+  note: Semnalele diferă între țări, agenții și centre de scufundări. Stabilește-le întotdeauna cu coechipierul înainte să intrați în apă.
+  in_app: Sunt și în aplicație, offline, pentru drumul cu microbuzul.
+support:
+  title: Asistență
+  meta_title: Asistență și contact
+  meta_description: Ajutor pentru {app}, jurnalul de scufundări pentru iPhone, iPad, Mac și Apple Watch. Întreabă, raportează o problemă sau propune o idee.
+  intro: Mesajul tău ajunge la omul care face {app}. De obicei primești răspuns în câteva zile.
+  form_title: Scrie-ne
+  kind_label: Despre ce e vorba?
+  kind_question: O întrebare
+  kind_idea: O idee
+  kind_bug: Ceva nu merge
+  message_label: Mesajul tău
+  message_placeholder: Ce s-a întâmplat sau ce ai vrea să știi?
+  email_label: E-mailul tău
+  email_hint: Îl folosim doar ca să îți răspundem. Lasă câmpul gol dacă nu ai nevoie de răspuns.
+  send: Trimite
+  sending: Se trimite…
+  sent: Trimis. Mulțumim.
+  failed: Nu s-a trimis. Scrie-ne, te rugăm, la {email}.
+  too_short: Mai scrie puțin, te rugăm.
+  bad_email: Adresa de e-mail nu pare corectă.
+  email_us: Preferi e-mailul? Scrie la {email}.
+  topics_title: Răspunsuri rapide
+  topics:
+  - q: Cum conectez computerul de scufundare?
+    a: Pune computerul în modul Bluetooth sau PC, apoi în {app} mergi la Tu, Computere de scufundare și alege-l din listă. După prima dată, o singură atingere descarcă scufundările noi. Dacă nu apare, verifică dacă Bluetooth e activat și dacă nu cumva aplicația producătorului e deja conectată la el.
+  - q: Cum îmi aduc scufundările din Garmin?
+    a: În Garmin Connect pe web, deschide scufundarea, alege meniul cu rotița și opțiunea de export al originalului (Export Original). Deschide fișierul primit în {app} sau alege-l din Import și export.
+  - q: Cum îmi aduc jurnalul vechi?
+    a: Mergi la Tu, Import și export. {app} citește fișiere UDDF, Subsurface, FIT și CSV. Pentru un jurnal pe hârtie, alege Jurnal pe hârtie, fotografiază paginile și verifică fiecare scufundare înainte să fie salvată.
+  - q: Cum îmi anulez abonamentul?
+    a: Pe iPhone sau iPad, deschide Configurări, atinge numele tău, apoi Abonamente și alege {app}. Pe Mac, deschide App Store, fă clic pe numele tău, apoi pe Configurări cont. Păstrezi totul până la sfârșitul perioadei plătite.
+  - q: M-am abonat, dar nu apare
+    a: Verifică dacă folosești același cont Apple cu care ai cumpărat și același cont {app}, apoi deschide pagina abonamentului din Tu și atinge Restaurează achizițiile. Dacă nu merge, scrie-ne.
+  - q: Cum obțin o rambursare?
+    a: Apple se ocupă de toate plățile din App Store. Trimite cererea la reportaproblem.apple.com, iar Apple va decide.
+  - q: Cum export sau șterg tot?
+    a: Import și export îți salvează toate scufundările într-un fișier. Ca să ștergi contul și tot ce păstrăm, mergi la Tu, Cont și sincronizare și alege Șterge contul.
+  - q: Lipsește o specie sau o informație e greșită
+    a: Spune-ne prin formularul de mai sus sau folosește „Nu o găsești?” din lista de specii a aplicației. O poză ajută.
+  more_title: Toată lumea întreabă
+legal:
+  updated: 'Ultima actualizare: {date}'
+  on_page: Pe această pagină
+privacy:
+  title: Politica de confidențialitate
+  meta_title: Politica de confidențialitate
+  meta_description: Ce păstrează {app}, unde, cine mai este implicat și cum poți vedea, exporta sau șterge datele. Fără reclame, fără urmărire, nimic vândut.
+  lede: '{app} este făcută de {developer}, o singură persoană din Regatul Unit, care răspunde de informațiile tale. Pe scurt: jurnalul îți aparține, nu există reclame sau instrumente de urmărire și nimic nu se vinde vreodată.'
+  sections:
+  - h: Contul tău
+    p:
+    - Ai nevoie de un cont pentru ca jurnalul să poată fi sincronizat și recuperat. Te autentifici cu Apple, cu Google sau cu adresa de e-mail. Păstrăm adresa ta de e-mail, numele, dacă îl comunici, și metoda de autentificare folosită. Le folosim ca să îți administrăm contul și să îți răspundem, niciodată pentru marketing.
+  - h: Jurnalul tău
+    p:
+    - Scufundările, locurile, numele persoanelor, observațiile, brevetele, echipamentul și configurările pe care le introduci se păstrează pe dispozitivele tale și, pentru ca dispozitivele să aibă aceleași date și să nu se piardă nimic, pe serverele noastre de la Cloudflare. Sunt trimise printr-o conexiune criptată și sunt folosite numai pentru a ți le reda.
+    - Datele de urgență și cele medicale rămân pe dispozitivul tău, dacă nu activezi sincronizarea lor. Pozele pe care le adaugi coechipierilor și persoanele pe care le asociezi cu contactele tale rămân pe dispozitivul tău.
+  - h: Poze și videoclipuri
+    p:
+    - 'Pozele și videoclipurile rămân la tine. Tu alegi dacă {app} face trimitere la ele în aplicația Poze de la Apple sau păstrează copii în propriul tău iCloud. Noi nu le primim niciodată, cu o singură excepție: dacă bifezi poze când trimiți cuiva o scufundare, copii de dimensiuni mici sunt păstrate pe serverele noastre ca să poată fi preluate și sunt șterse după 30 de zile.'
+    - Corectarea culorilor, citirea unui jurnal pe hârtie, ascultarea unui jurnal vocal, scrierea poveștii unei scufundări și răspunsurile la întrebări despre jurnal au loc toate pe dispozitivul tău.
+  - h: Trimiterea unei scufundări
+    p:
+    - Dacă trimiți o scufundare prin link, datele ei de bază (locul, ora, adâncimea, viețuitoarele și pozele bifate) pot fi văzute timp de 30 de zile de oricine are linkul. Notițele, evaluarea și semnăturile nu sunt incluse. Trimiterea către telefoane din apropiere se face direct de la un telefon la celălalt.
+  - h: Observații și locuri de scufundare
+    p:
+    - Pentru a le arăta scafandrilor ce se găsește în zonă, observațiile sunt partajate fără numele tău, rotunjite la o zonă de aproximativ 150 km lățime și la lună, și apar numai după ce cel puțin doi scafandri au raportat aceeași specie acolo. Numele și poziția unui loc de scufundare nou apar pentru ceilalți după ce l-au înregistrat doi scafandri. Poți dezactiva partajarea din Tu, Confidențialitate.
+  - h: Căutarea inteligentă
+    p:
+    - Când descrii o viețuitoare cu propriile cuvinte, descrierea este trimisă prin serverul nostru către Anthropic, al cărui model Claude sugerează ce specie ar putea fi. Nu este trimisă împreună cu numele, contul sau localizarea ta, iar Anthropic nu o folosește pentru antrenarea modelelor sale. Căutările obișnuite după nume au loc pe dispozitivul tău.
+  - h: Localizare
+    p:
+    - '{app} îți cere localizarea numai pentru a sugera locuri de scufundare, a arăta ce e în apropiere și a obține condițiile. Dacă activezi mementoul la sosire, iPhone-ul urmărește locurile în care te-ai mai scufundat, iar această informație nu părăsește niciodată dispozitivul. Pentru vreme, starea mării și hărți, o poziție este trimisă către Apple Weather, Hărți Apple, NASA POWER sau Copernicus Marine Service, fără a preciza cine ești.'
+  - h: Sănătate, Portofel și alte funcții Apple
+    p:
+    - Cu permisiunea ta, {app} citește din aplicația Sănătate de la Apple scufundările, adâncimea și temperatura apei înregistrate de Apple Watch și, numai dacă activezi această opțiune, îți salvează acolo scufundările ca antrenamente. Informațiile de sănătate nu sunt folosite niciodată în alt scop și nu sunt partajate niciodată. Când adaugi un brevet în Portofel Apple, datele lui ajung pe serverul nostru numai cât este nevoie pentru semnarea cardului și nu sunt păstrate.
+  - h: Backupuri pe e-mail
+    p:
+    - Dacă activezi backupurile lunare, o copie a jurnalului este încărcată și primești pe e-mail un link privat de descărcare. Păstrăm cele mai recente zece copii și le ștergem pe toate dacă îți ștergi contul. Oricine are linkul poate descărca acea copie, așa că ai grijă de e-mail.
+  - h: Plăți
+    p:
+    - Apple se ocupă de toate plățile. Primim confirmarea că un abonament este activ, reînnoit sau rambursat, dar niciodată datele cardului, numele sau adresa ta.
+  - h: Rapoarte de blocare și statistici în aplicație
+    p:
+    - Dacă aplicația se blochează, un raport este trimis către Sentry, în Uniunea Europeană, cu tipul dispozitivului și ce făcea aplicația. Nu conține nimic din jurnalul tău.
+    - '{app} numără și ce funcții sunt folosite, anonim, prin propriul nostru serviciu de la Cloudflare. Nu include niciodată ce ai scris, nume, locuri sau orice te-ar putea identifica. Poți dezactiva această opțiune din Tu, Confidențialitate.'
+  - h: Acest site
+    p:
+    - 'Site-ul nu setează cookie-uri și nu are reclame sau instrumente de urmărire. Numărăm vizitele cu același serviciu propriu: pagina, site-ul de pe care ai venit, țara și tipul dispozitivului, fără a stoca nimic pe dispozitivul tău și fără nimic care să te identifice. Erorile dintr-o pagină sunt raportate către Sentry fără date personale. Dacă alegi o limbă, browserul o reține. O poză încercată în demonstrația de culoare nu părăsește niciodată dispozitivul tău.'
+    opt_out: true
+  - h: Mesajele pe care ni le trimiți
+    p:
+    - Dacă ne scrii, folosim mesajul și adresa ta de e-mail ca să îți răspundem și păstrăm conversația în e-mailul nostru, pentru cazul în care ne scrii din nou. Dacă ne ceri, o ștergem.
+  - h: Cine mai este implicat
+    p:
+    - Cloudflare (servere, stocare și trimiterea e-mailurilor), Apple (autentificare, plăți, hărți, vreme), Google (autentificare, dacă o alegi), Sentry (rapoarte de erori) și Anthropic (căutarea inteligentă) prelucrează informații pentru noi, numai pentru a îndeplini aceste sarcini. Unele se află în afara Regatului Unit și a Uniunii Europene, cu garanțiile contractuale standard cerute de lege.
+  - h: Cât timp păstrăm datele
+    p:
+    - Jurnalul este păstrat cât timp ai un cont, inclusiv după încheierea abonamentului, ca să poți reveni la el. Scufundările șterse pot fi recuperate timp de 30 de zile. Când îți ștergi contul, tot ce este legat de el este eliminat imediat de pe serverele noastre și, în cel mult 30 de zile, din backupurile bazei de date.
+  - h: Drepturile tale
+    p:
+    - Poți vedea și corecta totul în aplicație, poți exporta totul din Import și export și îți poți șterge contul din Cont și sincronizare. Ne poți cere și o copie, o corectare sau ștergerea datelor ori te poți opune modului în care este folosit ceva, scriind la {email}. Dacă răspunsul nu te mulțumește, poți depune o plângere la autoritatea ta pentru protecția datelor, care în Regatul Unit este Information Commissioner's Office.
+  - h: Copii
+    p:
+    - '{app} nu se adresează copiilor sub 13 ani și nu păstrăm cu bună știință informații despre ei. Dacă tu crezi că păstrăm, scrie-ne și le vom șterge.'
+  - h: Modificări
+    p:
+    - Dacă această politică se modifică, se modifică și data de la început. Dacă o modificare este importantă, aplicația te va anunța înainte să intre în vigoare.
+privacy_opt:
+  counted: Vizitele din acest browser sunt numărate, anonim.
+  not_counted: Vizitele din acest browser nu sunt numărate.
+  out: Nu-mi număra vizitele
+  in: Numără-mi din nou vizitele
+terms:
+  title: Termeni de utilizare
+  meta_title: Termeni de utilizare
+  meta_description: 'Termenii de utilizare {app}: contul, abonamentul și proba gratuită, siguranța în scufundări, conținutul tău și de ce răspunde fiecare.'
+  lede: Aceștia sunt termenii dintre tine și {developer}, care face {app}, pentru folosirea aplicației, a serviciului din spatele ei și a acestui site. Prin folosirea lor, accepți acești termeni.
+  sections:
+  - h: Scufundarea este responsabilitatea ta
+    p:
+    - '{app} este un jurnal și un ajutor la planificare. Nu este un computer de scufundare, un planificator de decompresie, un dispozitiv medical sau un serviciu de urgență. Scufundarea te poate răni sau ucide. Scufundă-te în limitele pregătirii tale, folosește un computer de scufundare și tabele actuale, verifică-ți gazul și nu te baza niciodată pe {app} pentru o decizie care îți afectează siguranța.'
+    - Timpii fără decompresie, valorile pentru gaz, prognozele, avertismentele despre specii, numerele de urgență și orice altceva din aplicație pot fi greșite sau neactualizate. Verifică în altă parte tot ce contează. În caz de urgență, sună mai întâi serviciile locale de urgență.
+  - h: Contul tău
+    p:
+    - Ai nevoie de un cont și de vârsta de cel puțin 13 ani. Dacă nu ai împlinit vârsta majoratului acolo unde locuiești, un părinte sau un tutore trebuie să accepte acești termeni pentru tine. Păstrează-ți în siguranță datele de autentificare și anunță-ne dacă crezi că le-a folosit altcineva.
+  - h: Proba și abonamentul
+    p:
+    - Conturile noi pot folosi totul timp de {days} zile, fără date de plată. După aceea, abonamentul costă {yearly} pe an sau {monthly} pe lună ori prețul afișat de App Store pentru țara ta.
+    - Plătești prin contul tău Apple când confirmi achiziția. Abonamentul se reînnoiește automat la sfârșitul fiecărei perioade, dacă nu dezactivezi reînnoirea cu cel puțin 24 de ore înainte, din configurările contului Apple. Se aplică regulile Apple privind rambursările, precum și orice drept de retragere pe care ți-l acordă legea.
+    - Fără abonament, jurnalul poate fi doar citit. Îl poți vedea și exporta în continuare în întregime. Dacă prețul crește, Apple te va anunța înainte și îți va cere acordul acolo unde legea o impune.
+  - h: Licența de utilizare a aplicației
+    p:
+    - Poți folosi {app} pe dispozitivele Apple pe care le deții sau le controlezi, în condițiile permise de regulile App Store și de acordul de licență standard Apple. Nu ai voie să copiezi, să vinzi sau să dezasamblezi aplicația, să extragi automat date din serviciu sau să îl folosești într-un mod care dăunează altor persoane ori îl împiedică să funcționeze. Componentele open-source și datele din aplicație au propriile licențe, enumerate pe pagina de licențe.
+  - h: Ce introduci tu
+    p:
+    - Jurnalul, pozele și notițele îți aparțin. Ne dai permisiunea de a le stoca și prelucra numai atât cât este necesar pentru a-ți furniza serviciul. Observațiile și numele locurilor partajate anonim, așa cum descrie politica de confidențialitate, pot fi combinate și arătate altor scafandri pe termen nelimitat.
+    - Partajează numai ce ai dreptul să partajezi și poartă-te frumos cu oamenii care apar acolo.
+  - h: Modificări și disponibilitate
+    p:
+    - Ne străduim ca {app} să funcționeze, dar nu putem promite că va fi mereu disponibilă sau fără defecte. Funcțiile se pot schimba. Dacă vom închide vreodată serviciul, te vom anunța cu un preaviz rezonabil și îți vom lăsa timp să îți exporți jurnalul.
+  - h: Încetarea
+    p:
+    - Îți poți șterge contul oricând. Putem suspenda un cont care încalcă acești termeni sau pune serviciul în pericol și îți vom permite să îți exporți jurnalul, cu excepția cazului în care legea nu permite acest lucru.
+  - h: De ce răspundem noi
+    p:
+    - Nimic din acești termeni nu ne limitează răspunderea pentru deces sau vătămare cauzate de neglijența noastră, pentru fraudă sau pentru orice altceva ce legea nu ne permite să limităm, iar drepturile tale de consumator nu sunt afectate. În rest, răspundem numai pentru pierderile care au fost o consecință previzibilă a încălcării acestor termeni de către noi, nu și pentru pierderi comerciale. În măsura permisă de lege, răspunderea noastră totală față de tine este limitată la suma plătită de tine pentru {app} în ultimele douăsprezece luni.
+  - h: Legea aplicabilă
+    p:
+    - Se aplică legea din Anglia și Țara Galilor. Dacă ai calitatea de consumator în altă parte, păstrezi protecția legii din locul în care trăiești și poți introduce o acțiune la instanțele tale.
+  - h: Modificarea acestor termeni
+    p:
+    - Putem actualiza acești termeni. Dacă o modificare este importantă, te vom anunța în aplicație înainte să intre în vigoare, iar dacă nu ești de acord, poți înceta să folosești {app} și îți poți exporta jurnalul.
+  - h: Contact
+    p:
+    - Scrie la {email}.
+licence:
+  title: Licențe
+  meta_title: Licențe
+  meta_description: Licența de utilizare {app} și software-ul open-source, fonturile, fotografiile și datele deschise care ajută la realizarea aplicației.
+  lede: Acordul de utilizare a aplicației și mulțumiri celor a căror muncă se află în ea.
+  app_title: Folosirea {app}
+  app_body: 'Când descarci {app} din App Store, accepți acordul de licență standard Apple pentru utilizatorul final, împreună cu documentul nostru: {terms}. Pe scurt, poți folosi aplicația pe dispozitivele Apple pe care le deții sau le controlezi, iar aplicația îți este licențiată, nu vândută.'
+  app_link: Citește acordul standard Apple
+  software_title: Software open-source
+  software_body: '{app} folosește aceste proiecte. Licențele lor ne cer să spunem asta și o facem cu plăcere.'
+  source_offer: libdivecomputer și LibDCSwift sunt folosite sub licența LGPL. Pentru a cere codul lor sursă așa cum este folosit în aplicație sau ce ai nevoie pentru a le lega din nou (relink), scrie la {email}.
+  data_title: Date deschise
+  photos_title: Fotografii și ilustrații
+  photos_body: 'Ilustrațiile viețuitoarelor aparțin {app}, multe fiind bazate pe fotografii partajate sub licențe deschise. Toți autorii sunt numiți aici: {credits}. Fotografiile de scufundări de pe acest site provin de la Pexels și aparțin fotografilor de mai jos.'
+  items:
+    libdivecomputer: Comunică cu computerele de scufundare
+    libdcswift: Leagă libdivecomputer de dispozitivele Apple
+    sentry: Raportează blocările aplicației
+    font: Fontul folosit în aplicație și pe acest site
+    osm: Locuri de scufundare. © contribuitorii OpenStreetMap
+    worms: Nume științifice și clasificare
+    inaturalist: Unde și când sunt văzute speciile și numele lor populare
+    rls: Ce specii înregistrează scafandrii pe recif
+    wikidata: Nume în multe limbi și stare de conservare
+    wikipedia: Informații despre specii, rescrise și scurtate
+    naturalearth: Contururile continentelor
+    copernicus: Temperatura mării, valuri și curenți. Generat folosind informații de la E.U. Copernicus Marine Service
+    nasa: Vremea pentru scufundările mai vechi, din proiectul POWER al NASA Langley Research Center
+    appleweather: Vremea pentru scufundările recente și prognoze
+credits:
+  title: Autorii imaginilor
+  meta_title: Autorii imaginilor
+  meta_description: Autorii ale căror imagini cu licență deschisă au ajutat la ilustrarea ghidului de viață marină {app}.
+  lede: Ilustrațiile viețuitoarelor din {app} au fost desenate după fotografii de referință, multe partajate de oameni generoși sub licențe deschise. Iată autorii și viețuitoarele pe care le-au fotografiat.
+  search: Caută fotografi sau viețuitoare
+  count: 'Imagini: {n}'
+  loading: Se încarcă lista…
+signals:
+  ok:
+    t: OK
+    d: Degetul mare și arătătorul formează un cerc, celelalte degete sunt întinse. Se pune ca întrebare și se răspunde la fel.
+  okSurface:
+    t: OK la suprafață
+    d: Ambele brațe în cerc deasupra capului sau o palmă pe creștet.
+  up:
+    t: Urcă
+    d: Degetul mare în sus. Încheie scufundarea; nu înseamnă „bine”.
+  down:
+    t: Coboară
+    d: Degetul mare în jos.
+  stop:
+    t: Stop
+    d: Mâna întinsă ridicată, cu palma spre celălalt.
+  slowDown:
+    t: Mai încet
+    d: Mâna întinsă, cu palma în jos, apasă ușor de câteva ori spre fund.
+  level:
+    t: Rămâi la adâncimea asta
+    d: Mâna întinsă, cu palma în jos, se mișcă dintr-o parte în alta.
+  lookAtMe:
+    t: Privește
+    d: Două degete îndreptate spre ochii tăi, apoi spre ce e de privit.
+  stayTogether:
+    t: Rămânem împreună
+    d: Ambele arătătoare lipite unul lângă altul.
+  direction:
+    t: Mergem încolo
+    d: Mâna întinsă, cu degetele lipite, arată direcția.
+  safetyStop:
+    t: Oprire de siguranță
+    d: 'Mâna întinsă, cu palma în jos, iar sub ea trei degete ridicate de la cealaltă mână: trei minute aici.'
+  followMe:
+    t: Urmează-mă
+    d: Arată spre tine, apoi du mâna înainte, în direcția în care mergi.
+  turnAround:
+    t: Ne întoarcem
+    d: Arătătorul în sus desenează un cerc în apă.
+  comeHere:
+    t: Vino aici
+    d: Palma în sus, degetele cheamă spre tine.
+  watchMe:
+    t: Uită-te la mine
+    d: Două degete îndreptate spre ochii coechipierului, apoi spre ai tăi.
+  danger:
+    t: Pericol
+    d: Pumnul strâns, întins înainte, apoi arată spre pericol.
+  checkBuoyancy:
+    t: Verifică-ți flotabilitatea
+    d: Arată spre inflatorul coechipierului, apoi leagănă ușor în sus și în jos mâna întinsă, cu palma în jos. Semnalul diferă de la un instructor la altul.
+  armsStill:
+    t: Nu mai da din brațe
+    d: Încrucișează brațele pe piept și ține-le nemișcate, apoi arată spre coechipier. Semnalul diferă de la un instructor la altul.
+  checkAir:
+    t: Cât aer ai?
+    d: Două degete bat în palma deschisă sau arată spre manometrul coechipierului. Se răspunde cu presiunea, pe degete.
+  barLeft:
+    t: Presiune rămasă
+    d: Fiecare deget înseamnă 10 bar, deci șapte degete înseamnă 70 bar. Peste 100 bar, fă întâi T-ul pentru 100, apoi adaugă zecile.
+  halfTank:
+    t: 100 bar
+    d: 'O palmă așezată peste cealaltă în formă de T: cam jumătate de butelie sau 1.500 psi. Adesea, momentul întoarcerii.'
+  lowAir:
+    t: 50 bar
+    d: 'Pumnul lipit de piept: ai ajuns la rezervă, cam 700 psi. E timpul să urci împreună cu coechipierul.'
+  outOfAir:
+    t: Nu mai am aer
+    d: Mâna întinsă trece ca o lamă prin dreptul gâtului. Mergi la detentorul de rezervă al coechipierului.
+  shareAir:
+    t: Împarte aerul
+    d: 'Degetele bat ușor în dreptul gurii: am nevoie de detentorul tău de rezervă.'
+  problem:
+    t: Ceva nu e în regulă
+    d: Mâna întinsă se leagănă dintr-o parte în alta, apoi arată spre problemă.
+  ears:
+    t: Problemă la ureche
+    d: 'Arată spre ureche, apoi leagănă mâna întinsă: nu pot egaliza.'
+  unwell:
+    t: Nu mă simt bine
+    d: Cu degetele îndreptate spre tine, desenează un oval mare în fața capului și a corpului.
+  cold:
+    t: Mi-e frig
+    d: Brațele încrucișate, ca și cum te-ai îmbrățișa.
+  cramp:
+    t: Crampă
+    d: Strânge mușchiul cu crampă și arată spre el.
+  distressSurface:
+    t: Ajutor (la suprafață)
+    d: Flutură un braț dintr-o parte în alta, deasupra capului.
+  shark:
+    t: Rechin
+    d: Mâna întinsă, ținută vertical pe frunte, ca o înotătoare.
+  hammerhead:
+    t: Rechin-ciocan
+    d: Pumnii de o parte și de alta a capului.
+  ray:
+    t: Manta
+    d: Ambele brațe întinse lateral, bătând încet ca niște aripi.
+  stingray:
+    t: Pisică-de-mare
+    d: O palmă alunecă peste cealaltă sau un deget bate puncte pe dosul mâinii, pentru o pisică-de-mare cu pete albastre.
+  turtle:
+    t: Țestoasă
+    d: O palmă peste cealaltă, cu degetele mari vâslind ca niște înotătoare.
+  dolphin:
+    t: Delfin
+    d: Arătătorul unduiește înainte, ca un delfin care înoată.
+  seal:
+    t: Focă sau leu-de-mare
+    d: Brațele întinse în față, bătând din palme.
+  octopus:
+    t: Caracatiță
+    d: Degetele atârnă din pumn și se zvârcolesc.
+  squid:
+    t: Calmar
+    d: Ca la caracatiță, dar cu degetele înainte, așa cum înoată calmarul.
+  moray:
+    t: Murenă
+    d: Mâna se deschide și se închide ca o gură.
+  crab:
+    t: Crab
+    d: Ambele mâini întoarse lateral, cu degetele ciupind ca niște clești.
+  lobster:
+    t: Homar
+    d: Arătătorul și mijlociul de la ambele mâini se deschid și se închid ca o foarfecă.
+  shrimp:
+    t: Crevetă
+    d: Arătătoarele ridicate de o parte și de alta a frunții, ca niște antene lungi.
+  nudibranch:
+    t: Nudibranh
+    d: Două degete ridicate pe dosul celeilalte mâini, ca niște cornițe.
+  seahorse:
+    t: Căluț-de-mare
+    d: Ambele mâini se mișcă în sus și în jos, ca și cum ai călări un căluț de lemn.
+  jellyfish:
+    t: Meduză
+    d: O mână pulsează, cu degetele deschizându-se și închizându-se ca niște tentacule.
+  lionfish:
+    t: Pește-leu
+    d: Degetele ambelor mâini, răsfirate și în mișcare, ca spinii lui.
+  scorpionfish:
+    t: Pește-scorpion
+    d: Ca la peștele-leu, dar cu mâinile sprijinite pe creștet.
+  stonefish:
+    t: Pește-piatră
+    d: Un pumn așezat în palma celeilalte mâini.
+  barracuda:
+    t: Baracudă
+    d: O mână întinsă lovește ca o lamă de-a lungul celuilalt braț.
+  pufferfish:
+    t: Pește-balon
+    d: Mâinile făcute căuș se depărtează și se apropie, ca și cum s-ar umfla.
+  trumpetfish:
+    t: Pește-trompetă
+    d: Degetele se mișcă în dreptul gurii, ca și cum ai cânta la trompetă.
+  napoleonWrasse:
+    t: Pește-napoleon
+    d: Un pumn lipit de frunte, ca o cocoașă.
+  triggerfish:
+    t: Pește-trăgaci
+    d: Arătătorul se îndoaie, ca și cum ai apăsa pe trăgaci.
+  angelfish:
+    t: Pește-înger
+    d: Desenează cu un deget o aureolă deasupra capului.
+  tuna:
+    t: Ton
+    d: O mână se rotește peste cealaltă, ca și cum ai deschide o conservă și ai ridica capacul.
+  crocodilefish:
+    t: Pește-crocodil
+    d: Palmele lipite se deschid și se închid la vârful degetelor, ca niște fălci lungi.

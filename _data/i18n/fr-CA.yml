@@ -1,0 +1,1342 @@
+meta:
+  locale: fr_CA
+  title: '{app} : carnet de plongée et vie marine sur iPhone'
+  description: 'Le carnet de plongée avec un guide de la vie marine : 13 000 espèces à reconnaître et vos plongées à revivre sur iPhone, iPad, Mac et Apple Watch.'
+  og_title: '{app}. Chaque plongée. Tout ce que vous avez vu.'
+  og_description: Le carnet de plongée avec un guide de 13 000 espèces à l’intérieur. Pour iPhone, iPad, Mac et Apple Watch.
+  og_image_alt: Une tortue verte nage sous la surface, à côté des mots « Chaque plongée. Tout ce que vous avez vu. »
+nav:
+  skip: Aller au contenu
+  home: '{app}, accueil'
+  main: Principal
+  features: Fonctions
+  sealife: Vie marine
+  signals: Signes de plongée
+  price: Tarif
+  support: Assistance
+  menu: Menu
+  close: Fermer
+  depth_unit: m
+  depth_label: Votre profondeur
+store:
+  get: Télécharger {app}
+  long: Télécharger dans l’App Store
+  soon: Bientôt dans l’App Store
+  trial: '{days} jours gratuits, sans renseignements de paiement'
+  badge_alt: Télécharger {app} dans l’App Store
+  language: Langue
+hero:
+  line1: Chaque plongée.
+  line2: Tout ce que vous avez vu.
+  lede: Le carnet de plongée avec un guide de la vie marine à l’intérieur. Consignez une plongée en quelques secondes, mettez un nom sur ce qui est passé devant votre masque et gardez toute l’histoire sur votre iPhone, votre iPad, votre Mac et votre Apple Watch.
+  down: Commencer la descente
+  phone_alt: '{app} sur un iPhone, ouvert sur la page du poisson-lion, avec sa taille, ses noms et les plongées où il a été vu'
+find:
+  title: Et *vous*, qu’avez-vous vu?
+  lede: Jaune à rayures noires? Petit, rouge, plein de pattes? Tapez-le comme vous le raconteriez en remontant sur le bateau.
+  label: Chercher dans le guide de la vie marine
+  placeholder: Essayez « poisson bleu et jaune »
+  tries:
+  - poisson orange
+  - poisson bleu et jaune
+  - raie tachetée
+  - tortue
+  - limace rose
+  - requin-marteau
+  count: '{n} animaux correspondent'
+  count_one: 1 animal correspond
+  none: Rien à ce nom ici. Le guide de l’app en connaît beaucoup d’autres.
+  note: 'Ce sont les illustrations de l’app : {n} sur ce site, et plus de 13 000 espèces dans l’app.'
+  more: Explorer la vie marine
+log:
+  title: Au carnet avant que le café soit *prêt*.
+  lede: Faites glisser le repère le long de la corde. Touchez ce que vous avez vu. Voilà une plongée au carnet, et il y a de la place pour tout le reste quand vous en aurez envie.
+  card: Nouvelle plongée
+  depth: Profondeur max.
+  depth_hint: Glissez le long de la corde
+  time: Temps de fond
+  time_unit: min
+  less: Cinq minutes de moins
+  more_time: Cinq minutes de plus
+  saw: Qu’avez-vous vu?
+  save: Ajouter au carnet
+  again: En ajouter une autre
+  site: Barracuda Point
+  place: Sipadan, Malaisie
+  number: Plongée {n}
+  species: '{n} espèces'
+  species_one: 1 espèce
+  saved: C’est au carnet.
+  book: Votre carnet
+  more: Tout ce que fait le carnet
+  extras:
+  - icon: mic
+    t: Ou dites-le, tout simplement
+    d: Racontez votre plongée à votre téléphone et regardez la fiche se remplir toute seule.
+  - icon: camera
+    t: Ou prenez le carnet en photo
+    d: Visez un vieux carnet papier avec l’appareil photo et récupérez vos plongées, page après page.
+  - icon: bt
+    t: Ou laissez faire l’ordinateur
+    d: Téléchargez vos plongées depuis la plupart des ordinateurs Bluetooth, ou directement depuis l’Apple Watch Ultra.
+replay:
+  title: Et maintenant, *revivez* la plongée.
+  lede: Le profil de votre ordinateur, avec chaque photo et chaque animal épinglé à la minute exacte. Suivez-le du doigt.
+  label: Parcourir la plongée
+  depth: Profondeur
+  time: Minute
+  temp: Eau
+  moments:
+  - t: Le long du mouillage
+    d: Quarante minutes de gaz et aucun rendez-vous.
+  - t: L’épave se dessine dans le bleu
+    d: Sa proue est à 27 mètres.
+  - t: Tortue imbriquée, imperturbable
+    d: Elle a brouté de l’éponge pendant six minutes sans un regard pour personne.
+  - t: Une flabelline en haut du récif
+    d: Trois centimètres de long. Tout le bateau a fait la file.
+  - t: Palier de sécurité
+    d: Trois minutes à cinq mètres, le nez en l’air.
+  photo_alts:
+  - Une raie manta à contre-jour
+  - La proue d’une épave sur du sable blanc
+  - Un plongeur photographie une tortue imbriquée
+  - Un nudibranche violet et orange
+  - Des rayons de soleil au-dessus d’un requin
+  more: Toutes les façons d’ajouter une plongée
+colour:
+  title: Retrouvez le *rouge*.
+  lede: L’eau avale d’abord les couleurs chaudes. La correction des couleurs calcule ce que la mer a pris à chaque photo et le lui rend. L’original reste exactement tel que vous l’avez pris.
+  before: Telle quelle
+  after: Corrigée
+  strength: Intensité
+  compare: Glissez pour comparer
+  pick: Essayer une autre photo
+  own: Essayer avec la vôtre
+  own_note: Votre photo reste sur cet appareil. Rien n’est envoyé.
+  alts:
+  - Du corail sur un récif aux teintes vertes
+  - Une tortue au repos dans une station de nettoyage
+  - Une épave posée sur le fond
+globe:
+  title: Votre monde, surtout *sous l’eau*.
+  lede: Chaque lumière de ce globe est un vrai site de plongée. Ajoutez une plongée et elle rejoint votre propre carte. Puis lancez la lecture et regardez défiler des années de voyages, dans l’ordre.
+  play: Revoir une vie de plongées
+  stop: Pause
+  drag: Glissez pour faire tourner le globe
+  stops:
+  - Stoney Cove, Angleterre
+  - Dahab, Égypte
+  - Marsa Alam, Égypte
+  - Kona, Hawaï
+  - Sipadan, Malaisie
+  - Palaos
+  counter: '{n} plongées'
+  credit: Sites de plongée © les contributeurs d’OpenStreetMap
+  more: Carte, statistiques et étapes
+torch:
+  title: Il reste toujours quelque chose *à trouver*.
+  lede: 'Trente mètres de fond, et la lumière a disparu. Promenez votre lampe : l’app garde la liste de ce que vous avez vu et vous montre, discrètement, ce qui vous a échappé.'
+  hint_mouse: Déplacez votre lampe avec la souris
+  hint_touch: Déplacez votre lampe du doigt
+  found: '{n} sur {x} trouvés'
+  all: Tous trouvés. Voilà une étape franchie.
+  medal_note: Une étape parmi 246, dont certaines sont cachées
+  reveal: Allumer la lumière
+plan:
+  title: Tout est prêt avant le *saut droit*.
+  lede: Révisez les signes dans le minibus, regardez votre temps sans palier sur le bateau et faites la vérification entre binômes à voix haute sur le pont.
+  quiz_title: Que vous dit votre binôme?
+  quiz_right: Exact. {x}
+  quiz_wrong: Pas tout à fait. C’est « {x} ».
+  quiz_next: Signe suivant
+  quiz_more: Les 57 signes en vidéo
+  planner_title: Combien de temps pouvez-vous rester?
+  planner_depth: Profondeur
+  planner_gas: Gaz
+  planner_gases:
+  - Air
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: temps sans palier
+  planner_deep: Trop profond pour ce mélange
+  planner_note: Pour une première plongée de la journée, comme aide à la planification. Fiez-vous toujours à votre ordinateur et à votre formation.
+  check_title: La vérification avant la plongée, lue à voix haute
+  check:
+  - Gilet
+  - Lestage
+  - Attaches
+  - Air
+  - OK final
+  check_note: 'Les mains mouillées restent loin du téléphone : il lit chaque point et vous attend.'
+  more: Tout pour préparer un voyage
+devices:
+  title: Un seul carnet. *Tous vos appareils Apple*.
+  lede: Pas une app de téléphone étirée pour remplir l’écran. L’iPad a la place d’étaler une plongée à plat, le Mac offre un vrai bureau et l’Apple Watch Ultra rapporte ses plongées toute seule.
+  pick: Montrez-moi
+  views:
+  - Une plongée
+  - Une espèce
+  - Vos statistiques
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Trois colonnes, des raccourcis clavier et le glisser-déposer.
+    ipad: Deux pages côte à côte, ou une seule en hauteur. Tournez-le et tout se réorganise.
+    iphone: Tout sous un seul pouce, même mouillé.
+    duo: S’ouvre comme un carnet, sur une double page.
+    watch: Votre carnet en un coup d’œil, et un contrôle Nitrox en tournant la couronne.
+  alts:
+  - mac: '{app} sur un Mac : le carnet, le profil de plongée et la météo du jour côte à côte'
+    ipad: La même plongée sur un iPad
+    iphone: La même plongée sur un iPhone
+  - mac: Le poisson-lion de l’océan Indien sur un Mac, avec sa taille, sa profondeur, sa répartition et son statut de conservation
+    ipad: La même espèce sur un iPad
+    iphone: La même espèce sur un iPhone
+  - mac: 'Les statistiques sur un Mac : temps passé sous l’eau, records et faits marquants'
+    ipad: Votre monde en chiffres sur un iPad
+    iphone: Le bilan de l’année sur un iPhone
+  more: Comment l’app s’adapte à chaque appareil
+watch:
+  title: Carnet
+  when: 214 · 9 déc.
+  tiles:
+  - v: '214'
+    l: Plongées
+  - v: '173'
+    l: Espèces
+  - v: 181 h
+    l: Sous l’eau
+  - v: 38 m
+    l: La plus profonde
+more:
+  title: Et ce n’est *pas tout*.
+  lede: 'Choisissez ce qui vous intrigue. Laissez le reste : il sera là quand vous en aurez besoin.'
+  all: Parcourir les {n} fonctions
+  ask:
+    t: Interrogez votre carnet
+    d: Des questions toutes simples, des réponses trouvées sur votre appareil.
+    q:
+    - Quand ai-je vu un hippocampe pour la dernière fois?
+    - Combien de plongées avec Sam à plus de 30 mètres?
+    - Quelle est l’eau la plus froide où j’ai plongé?
+    a:
+    - À Blenny Bay, à la plongée 212. C’était un hippocampe épineux, sur le sable, à 9 mètres.
+    - Quatorze. La plus profonde était sur le Zenobia, à 38 mètres.
+    - '4 °C, à Stoney Cove, en février. Vous aviez écrit : « plus jamais ».'
+  cards:
+    t: Des certifications qu’on aime montrer
+    d: Vos certifications, chacune dans un décor assorti à la formation, prêtes à présenter au comptoir du centre de plongée. Elles vont aussi dans Portefeuille d’Apple.
+    names:
+    - Open Water
+    - Récif
+    - Sauvetage
+    - Épave
+    - Nuit
+    - Profonde
+    - Photo
+    - Caverne
+    - Sous glace
+    - Dérive
+    - Apnée
+    - Divemaster
+  offline:
+    t: Pas de réseau? Pas de problème.
+    d: Le guide, votre carnet et l’ajout de plongées fonctionnent en croisière plongée au milieu de nulle part. Tout se met à jour au retour du réseau.
+  buddies:
+    t: Envoyez la plongée à vos binômes
+    d: Une plongée, le carnet de tout le monde. Envoyez l’essentiel et les photos à toute personne qui a {app}.
+  share:
+    t: Fait pour se vanter un peu
+    d: Transformez une plongée ou un animal en carte à partager, en publication éphémère ou en petit film, créés sur votre appareil.
+  emergency:
+    t: De l’aide, en deux gestes
+    d: Les numéros d’urgence de l’endroit où vous êtes, votre assurance et vos informations, accessibles sans réseau.
+  gear:
+    t: Du matériel bien entretenu
+    d: L’app compte les plongées de chaque détendeur et vous prévient quand un entretien approche.
+  widgets:
+    t: Sur votre écran d’accueil
+    d: Votre prochain voyage, votre dernière plongée, le signe du jour.
+  yours:
+    t: À vous, à emporter
+    d: Exportez tout, imprimez un vrai carnet ou recevez une sauvegarde par courriel chaque mois.
+price:
+  title: Un seul abonnement. *Tout* est dedans.
+  lede: Pas de formules, pas de recoins verrouillés, pas de publicité. Essayez tout pendant {days} jours avant de vous décider.
+  yearly: Annuel
+  monthly: Mensuel
+  per_year: par an
+  per_month: par mois
+  yearly_note: Revient moins cher que douze mois payés un par un.
+  items:
+  - Toutes les fonctions, sur iPhone, iPad, Mac et Apple Watch
+  - Plongées, animaux, photos et vidéos sans limite
+  - La synchronisation entre tous vos appareils
+  - Tout le guide de la vie marine, même hors ligne
+  - Aucune publicité, et rien n’est vendu à personne
+  trial: L’essai demande un compte, mais pas de renseignements de paiement. Vous n’avez donc aucune résiliation à prévoir.
+  lapse: 'Si vous arrêtez, votre carnet reste à vous : vous pouvez toujours le lire et exporter chaque plongée.'
+faq:
+  title: Avant de vous jeter à l’eau
+  items:
+  - q: '{app} est-il un ordinateur de plongée?'
+    a: Non. C’est un carnet. Il garde la trace de vos plongées une fois faites et vous aide à préparer la suivante, mais il ne remplace jamais votre ordinateur de plongée, votre formation ni votre jugement.
+  - q: Est-ce que ça marche avec mon ordinateur de plongée?
+    a: Très probablement. {app} télécharge par Bluetooth les plongées de nombreux modèles de Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi et d’autres. Celles des montres Garmin s’importent sous forme de fichiers, et celles de l’Apple Watch Ultra arrivent toutes seules.
+    link: features/dive-computers/#models
+  - q: Puis-je reprendre mon ancien carnet?
+    a: Oui. Importez des fichiers UDDF, Subsurface, FIT ou tableur (CSV), ou photographiez les pages d’un carnet papier et vérifiez ce qui a été lu avant d’enregistrer.
+  - q: Est-ce que ça marche sans réseau?
+    a: Oui. L’ajout de plongées, tout votre carnet et le guide des espèces fonctionnent hors ligne, et tout se synchronise au retour du réseau. Seules les fonctions en direct, comme les prévisions et la recherche intelligente, demandent une connexion.
+  - q: Que se passe-t-il après les {days} jours d’essai?
+    a: Vous pouvez vous abonner pour {yearly} par an ou {monthly} par mois. Sinon, votre carnet passe en lecture seule et vous pouvez toujours l’exporter en entier, quand vous voulez.
+  - q: Où vont mes photos?
+    a: Dans votre propre app Photos d’Apple ou votre iCloud, au choix. Nous n’en gardons pas de copie. Si vous joignez des photos à une plongée envoyée à un binôme, ces copies sont supprimées au bout de 30 jours.
+  - q: Existe-t-il une version Android?
+    a: Pas pour le moment. {app} est conçu pour l’iPhone, l’iPad, le Mac et l’Apple Watch.
+  more: Plus d’aide
+end:
+  title: Où *plongerez-vous* la prochaine fois?
+  lede: Emportez un carnet qui s’en souviendra comme il faut.
+footer:
+  features: Fonctions
+  explore: Explorer
+  help: Aide
+  legal: Mentions légales
+  support: Assistance
+  privacy: Confidentialité
+  terms: Conditions d’utilisation
+  licence: Licences
+  credits: Crédits des images
+  about: Les autres apps de {developer}
+  tagline: Conçu par un plongeur qui oubliait toujours le nom du poisson.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch et App Store sont des marques d’Apple Inc. Les autres noms appartiennent à leurs propriétaires, qui n’ont aucun lien avec {app}.
+notfound:
+  title: Vous avez dérivé hors du site
+  body: Il n’y a pas de page ici, seulement un poisson-grenouille qui imite très bien le caillou. Remontez lentement et recommencez.
+  back: Retour à la surface
+chapters:
+  title: Tout ce que l’app *sait faire*.
+  lede: Les {n} fonctions, en huit courts chapitres. Cherchez celle qui vous intéresse, ou flânez.
+  meta_title: Toutes les fonctions
+  meta_description: 'Toutes les fonctions de {app}, le carnet de plongée pour iPhone, iPad, Mac et Apple Watch : vie marine, ordinateurs, statistiques, partage, sauvegardes.'
+  search: Chercher une fonction
+  search_placeholder: Essayez « nitrox », « photo » ou « Siri »
+  none: Rien ne correspond. Dites-nous ce que vous espériez trouver sur la page d’assistance.
+  all: Toutes
+  count: '{n} fonctions'
+  next: Chapitre suivant
+  open: Ouvrir ce chapitre
+  star: Les incontournables
+  rest: Et les détails
+  try_it: Essayez ici
+  sealife_demo: Explorez 2 280 animaux du guide, directement dans votre navigateur.
+  signals_demo: Les 57 signes en vidéo, avec un jeu-questionnaire pour voir ce que vous avez retenu.
+  sea-life:
+    name: Vie marine
+    title: Mettez un *nom* dessus.
+    lede: Treize mille espèces, dessinées, décrites et disponibles hors ligne, avec une recherche qui vous pardonne de n’avoir retenu que les rayures.
+    meta_title: Guide de la vie marine et des poissons pour plongeurs
+    meta_description: Identifiez poissons et animaux vus en plongée parmi 13 000 espèces, par couleur, description ou nom courant, et gardez la liste de vos observations.
+  logbook:
+    name: Carnet
+    title: Une plongée *consignée* comme il faut.
+    lede: Trente secondes sur le bateau ou une heure sur le divan. Le carnet accepte autant de détails que vous voulez, et n’en réclame jamais davantage.
+    meta_title: App carnet de plongée
+    meta_description: 'Remplissez votre carnet de plongée en quelques secondes : au doigt, à la voix ou en photographiant votre carnet papier. Photos, gaz, météo et voyages.'
+  dive-computers:
+    name: Ordinateurs de plongée
+    title: Laissez l’ordinateur *écrire* à votre place.
+    lede: Téléchargez vos plongées par Bluetooth, directement depuis l’Apple Watch Ultra, ou à partir des fichiers que les autres apps laissent derrière elles.
+    meta_title: Transférer son ordinateur de plongée sur iPhone
+    meta_description: Téléchargez vos plongées par Bluetooth depuis Shearwater, Suunto, Scubapro, Mares, Cressi, etc. Importation Apple Watch Ultra, Garmin, Subsurface et UDDF.
+  stats-and-map:
+    name: Stats et carte
+    title: Voyez ce que tout cela *raconte*.
+    lede: Les endroits où vous avez plongé, ce qui a changé, et une surprise de temps en temps. L’app ne dit que ce que les chiffres permettent d’affirmer.
+    meta_title: Statistiques de plongée, carte et étapes
+    meta_description: Tous vos sites de plongée sur une carte, votre vie de plongées à revivre, votre consommation d’air, vos records et 246 étapes en onze collections.
+  planning:
+    name: Préparatifs
+    title: Tout ce qui vient *avant* le plouf.
+    lede: Le voyage, le matériel, les signes, le gaz et les prévisions, dans l’ordre où vous en aurez besoin.
+    meta_title: Planifier une plongée, signes et vérifications
+    meta_description: 'Préparez vos plongées : temps sans palier, conditions de mer, 57 signes en vidéo, vérification entre binômes, bagages, entretien et numéros d’urgence.'
+  sharing:
+    name: Partage et binômes
+    title: Une plongée, ça se *raconte*.
+    lede: Des cartes et des films qui méritent d’être publiés, et un moyen plus rapide de mettre une plongée dans le carnet de tout le monde.
+    meta_title: Partager ses plongées avec ses binômes
+    meta_description: Transformez une plongée ou une espèce en carte, publication éphémère ou vidéo, envoyez vos plongées à vos binômes et gardez une page pour chacun.
+  devices:
+    name: Sur vos appareils
+    title: À l’aise sur *chaque écran Apple*.
+    lede: Conçu séparément pour chaque appareil, puis relié par les widgets, Siri et le reste de l’équipage.
+    meta_title: Carnet de plongée pour iPad, Mac et Apple Watch
+    meta_description: '{app} est conçu pour iPhone, iPad, Mac et Apple Watch, avec widgets, Siri, Spotlight, activités en direct, Handoff et Santé.'
+  your-data:
+    name: Vos données
+    title: C’est *votre* carnet.
+    lede: Il fonctionne sans réseau, se synchronise quand il peut, et s’en va dès que vous le décidez.
+    meta_title: Carnet de plongée hors ligne et sauvegardes
+    meta_description: Un carnet de plongée qui marche sans réseau. Photos dans votre app Photos ou votre iCloud, exportation UDDF, CSV ou PDF, sauvegarde mensuelle par courriel.
+features:
+  guide:
+    t: Un guide de 13 000 espèces
+    d: Poissons, requins, raies, limaces, coraux, crabes et tout ce qu’il y a entre les deux, choisis parce que les plongeurs les voient vraiment. Les images des 3 000 espèces les plus observées sont intégrées, donc disponibles sur un bateau sans réseau.
+  describe:
+    t: Décrivez-le, même mal
+    d: « Un truc plat et gris enfoui dans le sable, avec une queue comme un fouet. » La recherche intelligente lit votre description et propose ses meilleures pistes en images. À vous de choisir le bon.
+  species-page:
+    t: Une page pour chaque animal
+    d: Sa taille réelle à côté d’un plongeur, la profondeur où il vit, où on le trouve dans le monde, ce qu’il mange et s’il mord. Vos propres observations sont tout en haut.
+  looks:
+    t: Mâle, femelle et juvénile
+    d: Certains poissons ressemblent à trois espèces différentes au cours d’une même vie. Les images de chaque apparence sont côte à côte, et vous pouvez consigner celle que vous avez vue.
+  any-name:
+    t: Tous les noms conviennent
+    d: Cherchez par nom courant, nom local, nom scientifique, ancien nom scientifique ou nom de magasin d’aquariophilie. Tous mènent au même animal.
+  colour-search:
+    t: Recherche par couleur
+    d: Choisissez les couleurs dont vous vous souvenez et le guide place les animaux les plus probables en premier.
+  life-list:
+    t: Vos espèces observées
+    d: Toutes les espèces que vous avez consignées, avec la date et le lieu de la première rencontre, et le nombre de fois depuis.
+  to-find:
+    t: Reste à trouver
+    d: 'L’autre côté de la liste : les animaux courants des endroits où vous plongez et qui manquent encore à votre carnet, en silhouettes discrètes.'
+  nearby:
+    t: Vu à proximité
+    d: Ce que d’autres plongeurs ont observé autour de vous. Les observations sont partagées anonymement, arrondies à une vaste zone et à un mois, et apparaissent quand deux personnes ont signalé la même espèce.
+  seasons:
+    t: Le bon mois
+    d: La période où une espèce se montre en général à chaque endroit, pour réserver pendant les mantas plutôt qu’après.
+  wildlife:
+    t: Qui vit là-bas
+    d: Choisissez n’importe quel endroit du monde et découvrez les cinquante animaux que les plongeurs y observent le plus, avec ceux que vous avez déjà vus cochés.
+  count:
+    t: Une tortue ou deux cents carangues
+    d: Indiquez combien vous en avez vu d’un geste, et ajoutez vos propres mots quand un nombre ne suffit pas.
+  hazards:
+    t: Attention à celui-là
+    d: Épines venimeuses, piqûres, morsures et mauvais caractères sont clairement signalés sur la page.
+  conservation:
+    t: Comment il se porte
+    d: Le statut de conservation de chaque espèce, de préoccupation mineure à en danger critique, sur une échelle qui se lit d’un coup d’œil.
+  just-described:
+    t: Animaux mystères
+    d: Consignez une description quand vous n’avez jamais su ce que c’était. {app} garde vos mots et propose des correspondances plus tard.
+  ask-for-species:
+    t: Introuvable?
+    d: Envoyez une demande depuis la liste des animaux et nous verrons si nous pouvons l’ajouter.
+  visual:
+    t: Partez d’une photo
+    d: Utilisez l’intelligence visuelle de l’iPhone sur l’image d’un animal pour le chercher dans le guide.
+  folklore:
+    t: Folklore
+    d: Essayez de chercher une sirène. Ou une certaine résidente du Loch Ness.
+  quick-log:
+    t: Au carnet en quelques secondes
+    d: Faites glisser le repère le long de la corde pour la profondeur, touchez la durée, touchez ce que vous avez vu. Vos sites, vos binômes et votre gaz habituels sont déjà là.
+  voice:
+    t: Dites-le plutôt
+    d: « Vingt-deux mètres, cinquante minutes, au Nitrox avec Sam, vu un poisson-grenouille. » La fiche se remplit pendant que vous parlez, et ce qui a été compris s’allume pour que vous puissiez vérifier.
+  paper:
+    t: Photographiez votre carnet papier
+    d: 'Visez une page : l’app lit l’écriture, sépare les plongées et vous les montre une par une pour validation. Tout ce dont elle n’est pas sûre est signalé en jaune.'
+  dive-page:
+    t: Une page pour chaque plongée
+    d: 'Le profil, les photos, les animaux, la météo et vos notes, sous un décor assorti à la plongée : récif, épave, nuit, glace, varech et d’autres.'
+  photos:
+    t: Les photos au bon moment
+    d: Les images rejoignent la bonne plongée d’après l’heure de prise de vue, et s’épinglent sur le profil à cette minute-là.
+  videos:
+    t: Les vidéos aussi
+    d: Vos clips côtoient vos photos et se lisent directement dans la plongée.
+  colour:
+    t: Corriger les couleurs
+    d: Rend les rouges que l’eau a pris, avec un curseur pour doser l’effet. Une seule photo ou toute la plongée. L’original n’est jamais modifié.
+  weather:
+    t: La météo, en mémoire
+    d: L’app retrouve le ciel, la température de l’air, le coucher du soleil et la lune de n’importe quelle plongée, même des années 1980.
+  gas:
+    t: Gaz et bouteilles
+    d: Air, Nitrox et Trimix, plusieurs bouteilles, pressions de départ et de fin, et votre consommation d’air calculée pour vous.
+  kinds:
+    t: Bouteille, apnée et tuba
+    d: Chaque activité a sa propre numérotation et son propre compte, et les sorties apnée gardent chaque immersion.
+  trips:
+    t: Voyages et formations
+    d: 'Les plongées se regroupent toutes seules en voyages : deux semaines en mer Rouge se lisent comme un chapitre, pas comme une liste.'
+  site-suggestions:
+    t: L’app connaît le site
+    d: 'Commencez à taper, ou tenez-vous simplement au bord de l’eau : des milliers de sites de plongée connus, plus tous ceux de votre carnet.'
+  story:
+    t: Un récit à partir de vos notes
+    d: Sur les appareils dotés d’Apple Intelligence, transformez les données et les gribouillis d’une plongée en un court récit agréable à lire. Il est écrit sur votre appareil.
+  ask:
+    t: Interrogez votre carnet
+    d: « Quand ai-je vu un hippocampe pour la dernière fois? » Demandez avec vos mots, sur les appareils dotés d’Apple Intelligence. La réponse vient de vos propres plongées et se calcule sur votre appareil.
+  search-all:
+    t: Une seule recherche pour tout
+    d: Plongées, sites, personnes, animaux, photos, signes et réglages, dans un seul champ.
+  recents:
+    t: Le carnet retient qui et où
+    d: Vos derniers binômes, guides, centres de plongée et sites sont à portée de doigt à chaque plongée.
+  merge:
+    t: Fusionner et scinder
+    d: Deux ordinateurs, une seule plongée? Fusionnez-les et gardez les deux profils. Une remontée en surface au milieu? Scindez-la en deux. Tout peut s’annuler.
+  stickers:
+    t: Créer un autocollant
+    d: Transformez une plongée en petite image avec Image Playground, sur les appareils qui en disposent.
+  bluetooth:
+    t: Téléchargement par Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon et d’autres. Jumelez une fois, puis un seul geste après chaque plongée.
+  watch-ultra:
+    t: Apple Watch Ultra, sans rien faire
+    d: Les plongées enregistrées par votre montre arrivent avec leur profondeur et leur température, prêtes à ajouter. Ni câble, ni exportation.
+  import:
+    t: Reprenez votre ancien carnet
+    d: 'UDDF, Subsurface, FIT et feuilles de calcul : tout s’importe en arrière-plan, et rien n’est importé deux fois.'
+  garmin:
+    t: Montres Garmin
+    d: 'Exportez la plongée de Garmin Connect en fichier FIT et ouvrez-la dans {app} : profil, gaz et apnées compris.'
+  background:
+    t: Continue sans vous
+    d: Les longs téléchargements et les grosses importations se poursuivent pendant que vous faites autre chose, avec leur progression sur l’écran verrouillé.
+  matching:
+    t: Pas de doublons
+    d: Une plongée téléchargée est rapprochée de celle que vous aviez ajoutée à la main et ne complète que ce qui manque.
+  several:
+    t: Deux ordinateurs, une plongée
+    d: Gardez les deux relevés et passez de l’un à l’autre sur le graphique.
+  open-in:
+    t: Ouvrir dans {app}
+    d: Touchez un fichier de plongée dans Mail, Fichiers ou Messages et il rejoint directement l’app.
+  journey:
+    t: Revivez votre vie de plongées
+    d: 'Lancez la lecture : la carte voyage de votre première plongée à la dernière, et le compteur grimpe en chemin.'
+  findings:
+    t: Ce que les chiffres ont remarqué
+    d: « Un fort courant vous coûte 9 % d’air en plus. » « C’est avec Alex que vous en voyez le plus. » Chaque constat indique sur combien de plongées il repose, et aucun n’apparaît tant qu’il n’y en a pas assez.
+  milestones:
+    t: 246 étapes
+    d: Pour l’eau froide, les départs à l’aube, les nouveaux pays, les plongées partagées et l’œil pour les petites bêtes. Jamais pour une plongée plus profonde que de raison.
+  air-use:
+    t: Consommation d’air
+    d: 'Son évolution au fil des années, et ce qui la fait varier : courant, froid, profondeur, compagnie.'
+  world:
+    t: Votre monde
+    d: Chaque pays et chaque mer où vous avez plongé, comparés par visibilité, température, évaluations et nouvelles espèces.
+  year:
+    t: Votre année
+    d: Un carré par jour passé sous l’eau, vos meilleurs mois et toutes les nouveautés.
+  buddies-stats:
+    t: Vous et vos binômes
+    d: Le nombre de plongées faites avec chaque personne, les lieux, et ce que vous avez vu ensemble.
+  site-pages:
+    t: Une page pour chaque site
+    d: Toutes vos plongées à cet endroit, ce que vous y avez vu, les conditions habituelles, et avec qui.
+  your-sites:
+    t: Des sites du monde entier
+    d: Des milliers de sites de plongée connus sur la carte, et de nouveaux apparaissent quand plusieurs plongeurs les consignent.
+  hidden-medals:
+    t: Médailles cachées
+    d: Nous ne dirons rien.
+  teaser:
+    t: Du nouveau les jours au sec
+    d: Quand votre dernière plongée commence à dater, le carnet s’ouvre sur une petite anecdote tirée de vos propres plongées.
+  signals:
+    t: 57 signes de plongée en vidéo
+    d: Réalisés sous l’eau par un plongeur en vrai matériel. Ralentissez-les, ou inversez-les pour voir ce que voit votre binôme.
+  planner:
+    t: Un planificateur de plongée
+    d: Temps sans palier, pression d’oxygène et meilleur mélange pendant que vous faites glisser la profondeur, à l’air, au Nitrox, en altitude ou en eau douce. C’est une aide à la planification, qui ne remplace jamais votre ordinateur.
+  trip-plan:
+    t: Votre prochain voyage, tout en un
+    d: Les dates, le compte à rebours, l’état habituel de la mer à cette période, les prévisions à l’approche du départ et ce que vous pourriez voir.
+  practise:
+    t: Révisez les signes
+    d: Votre téléphone joue le binôme. À vous de dire ce que cela signifie.
+  buddy-check:
+    t: Une vérification qui parle
+    d: 'Avant la plongée, l’app lit chaque point à voix haute et attend que vous disiez que c’est fait : les mains mouillées ne touchent jamais le téléphone.'
+  conditions:
+    t: La mer et le ciel
+    d: Température de l’eau, vagues, courants et vent là où vous allez, maintenant et lors d’une année normale.
+  packing:
+    t: Liste de bagages
+    d: Une base raisonnable, complétée par votre propre matériel, à cocher au fur et à mesure que le sac se remplit.
+  emergency:
+    t: En cas d’urgence
+    d: Les bons numéros pour l’endroit où vous êtes, y compris les lignes d’urgence plongée, et ce qu’il faut faire en attendant. Fonctionne sans réseau, depuis n’importe où dans l’app.
+  emergency-details:
+    t: Vos informations, sous la main
+    d: Assurance, informations médicales et personne à prévenir, sur une seule page à montrer. Elle reste sur votre appareil, sauf si vous choisissez de la synchroniser.
+  gear:
+    t: Matériel et entretien
+    d: Chaque détendeur, ordinateur et combinaison avec son nombre de plongées, et un rappel quand il est temps de faire un entretien ou de changer une pile.
+  renewals:
+    t: Rien n’expire en douce
+    d: Un rappel avant l’expiration de votre assurance, de votre certificat médical ou de votre certification.
+  cert-cards:
+    t: Cartes de certification
+    d: Le recto et le verso de chacune de vos cartes, sur un décor assorti à la formation, assez grands pour se lire de l’autre côté d’un comptoir.
+  wallet:
+    t: Certifications dans Portefeuille
+    d: Ajoutez une certification à l’app Portefeuille d’Apple et votre nombre de plongées y reste à jour.
+  arrival:
+    t: Rappel à l’arrivée
+    d: Si vous l’activez, {app} propose de créer une nouvelle fiche quand vous arrivez sur un site où vous avez déjà plongé. Votre position ne quitte jamais votre appareil.
+  share-studio:
+    t: Le studio de partage
+    d: Transformez une plongée, un voyage ou un animal en image pour une publication, éphémère ou non, ou pour un message. Choisissez ce qui y figure, et ce qui n’y figure pas.
+  send-dive:
+    t: Envoyez la plongée à vos binômes
+    d: Partagez l’essentiel de la plongée et les photos de votre choix avec tous ceux qui étaient là, à proximité ou par lien. Ils la vérifient et elle rejoint leur carnet. Il leur faut {app} aussi.
+  buddy-swap:
+    t: Échange de cartes de plongeur
+    d: Rapprochez deux téléphones et chacun entre dans le carnet de l’autre, photo comprise.
+  share-video:
+    t: Un petit film de la plongée
+    d: Le profil se trace, les animaux entrent en scène, une épingle tombe sur la carte. De dix à trente secondes, le tout créé sur votre appareil.
+  species-cards:
+    t: Montrez votre observation
+    d: Une carte à partager consacrée à l’animal, avec ses noms, sa taille et le lieu de la rencontre.
+  people:
+    t: Une page pour chaque personne
+    d: Toutes vos plongées ensemble, de la première à la dernière. Ajoutez une photo, ou corrigez un nom sur toutes les plongées d’un coup.
+  contacts:
+    t: Choisissez dans vos contacts
+    d: Ajoutez un binôme depuis votre carnet d’adresses sans donner à {app} accès au reste.
+  share-from-photos:
+    t: De Photos à la plongée
+    d: 'Partagez des images vers {app} depuis l’app Photos : elles trouvent la bonne plongée grâce à leur heure.'
+  community:
+    t: Utile aux autres plongeurs
+    d: Vos observations aident à montrer à tous ce qu’on voit dans le coin, sans votre nom, ni le lieu exact, ni la date. Vous pouvez désactiver ce partage si vous préférez.
+  iphone:
+    t: iPhone
+    d: Pensé pour un seul pouce sur un bateau qui bouge, avec de grandes zones à toucher et un bouton jaune qui veut toujours dire « nouvelle plongée ».
+  ipad:
+    t: iPad
+    d: La liste d’un côté et la plongée de l’autre en paysage, une fine barre en portrait, et la signature à l’Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Une vraie app Mac : une fenêtre, une barre latérale, des raccourcis clavier, le glisser-déposer et une commande dans la barre des menus.'
+  watch-app:
+    t: Apple Watch
+    d: Votre carnet en un coup d’œil, des complications pour votre prochain voyage et une vérification de la profondeur au Nitrox en tournant la couronne.
+  watch-site:
+    t: Le site, au poignet
+    d: Arrivez sur un site où vous avez déjà plongé et votre montre peut vous montrer ce que vous y aviez vu la dernière fois.
+  widgets:
+    t: Widgets
+    d: Prochain voyage, dernière plongée, souvenir du jour, prochaine étape, espèce et signe du jour, dans toutes les tailles, sur l’écran d’accueil, l’écran verrouillé, le mode veille et le bureau du Mac.
+  live-activity:
+    t: En direct les jours de plongée
+    d: Votre intervalle de surface défile sur l’écran verrouillé entre deux plongées.
+  siri:
+    t: Siri et Raccourcis
+    d: Demandez quand vous avez plongé pour la dernière fois et avec qui, ou dictez l’ajout d’une plongée.
+  spotlight:
+    t: Dans Spotlight
+    d: Vos plongées, vos sites et vos animaux apparaissent quand vous cherchez sur votre iPhone ou votre Mac.
+  controls:
+    t: Centre de contrôle
+    d: Ajoutez une plongée ou ouvrez la page d’urgence depuis le centre de contrôle, l’écran verrouillé ou le bouton Action.
+  focus:
+    t: Un mode de concentration pour les voyages
+    d: Quand votre mode de concentration de voyage est activé, {app} s’ouvre sur le voyage et garde les autres notifications pour plus tard.
+  handoff:
+    t: Handoff
+    d: Commencez sur le téléphone, terminez sur le Mac, exactement là où vous en étiez.
+  health:
+    t: Santé d’Apple
+    d: Enregistrez vos plongées comme exercices sous-marins si vous voulez qu’elles comptent. C’est désactivé tant que vous ne le demandez pas.
+  translation:
+    t: Des notes dans toutes les langues
+    d: Une note ou une description dans une autre langue peut être traduite sur votre appareil.
+  units:
+    t: Vos unités
+    d: Mètres ou pieds, bar ou psi, Celsius ou Fahrenheit, kilogrammes ou livres. Mélangez-les comme il vous plaît.
+  languages:
+    t: Les animaux dans votre langue
+    d: Les noms d’espèces dans des dizaines de langues, y compris ceux qu’on leur donne dans le pays où vous les avez vues.
+  offline:
+    t: Fonctionne sans réseau
+    d: L’ajout de plongées, votre carnet, vos photos et le guide des espèces sont sur votre appareil. Les prévisions en direct et la recherche intelligente attendent poliment votre retour.
+  sync:
+    t: Toujours synchronisé
+    d: Modifiez sur l’iPad, retrouvez sur le téléphone. Si deux appareils changent la même plongée, les deux modifications sont conservées.
+  own-cloud:
+    t: Vos photos restent à vous
+    d: Elles vivent dans votre propre app Photos d’Apple ou votre iCloud, au choix. Nous ne les stockons pas, et il n’y a pas d’espace à acheter.
+  backups:
+    t: Des sauvegardes entre vos mains
+    d: Une copie complète enregistrée dans le dossier de votre choix, un instant après chaque modification.
+  email-backup:
+    t: Une sauvegarde par courriel
+    d: Une fois par mois, si vous le souhaitez, un lien pour tout télécharger.
+  export:
+    t: Partez quand vous voulez
+    d: Exportez toutes vos plongées en UDDF, un format que d’autres carnets savent lire, ou sous forme de feuille de calcul.
+  printed:
+    t: Un carnet imprimé
+    d: Mettez en page toutes vos plongées, un voyage ou une formation comme un vrai carnet, au format Lettre ou A4, avec des photos et de la place pour les signatures.
+  bin:
+    t: Vous changez d’avis?
+    d: Les plongées supprimées attendent trente jours, au cas où vous les regretteriez.
+  read-only:
+    t: Jamais pris en otage
+    d: Si votre abonnement s’arrête, vous pouvez toujours ouvrir chaque plongée et tout exporter.
+  privacy-first:
+    t: Ni publicité, ni pisteurs
+    d: Rien n’est vendu et personne ne vous suit à la trace. Les statistiques d’utilisation sont anonymes, et vous pouvez les désactiver.
+  big-logbooks:
+    t: Taillé pour les gros carnets
+    d: Testé avec 5 000 plongées, sur des appareils anciens.
+animals:
+  '137206': Tortue verte
+  '220083': Idole maure
+  '159559': Poisson-lion
+  '214557': Requin-corail
+  '217502': Murène géante
+  '210788': Pieuvre de jour
+  '764917': Dragon bleu
+  '278243': Raie léopard
+  '278400': Poisson-clown à trois bandes
+  '220001': Poisson-ange empereur
+  '219683': Chirurgien jaune
+  '220317': Calmar de récif
+  '212237': Hippocampe doré
+  '1667027': Mourning Cuttlefish
+  '217529': Murène ruban
+  '217851': Poisson-grenouille peint
+  '1026118': Raie manta océanique
+  '273264': Poisson-mandarin
+  '135301': Méduse à crinière de lion
+  '282248': Dragon des mers feuillu
+  '220297': Crevette-mante paon
+search_words:
+  fish: poisson, poissons
+  shark: requin, requins, squale, squales
+  ray: raie, raies
+  slug: limace, limaces, limace de mer, limaces de mer
+  nudibranch: nudibranche, nudibranches, nudi, nudis
+  crab: crabe, crabes
+  shrimp: crevette, crevettes
+  lobster: homard, homards, langouste, langoustes, langoustine, langoustines, cigale de mer
+  octopus: poulpe, poulpes, pieuvre, pieuvres
+  squid: calmar, calmars, calamar, calamars, encornet, encornets
+  cuttlefish: seiche, seiches
+  jellyfish: méduse, méduses
+  coral: corail, coraux, gorgone, gorgones
+  anemone: anémone, anémones, anémone de mer, anémones de mer
+  starfish: étoile de mer, étoiles de mer, étoile, étoiles
+  urchin: oursin, oursins
+  snail: escargot, escargots, escargot de mer, gastéropode, gastéropodes
+  shell: coquillage, coquillages, coquille, coquilles
+  clam: bénitier, bénitiers, palourde, palourdes
+  worm: ver, vers, ver marin, vers marins
+  sponge: éponge, éponges
+  turtle: tortue, tortues, tortue de mer, tortues de mer, tortue marine, tortues marines
+  snake: serpent, serpents, serpent de mer, serpents de mer, serpent marin, tricot rayé
+  whale: baleine, baleines
+  dolphin: dauphin, dauphins
+  seal: phoque, phoques, otarie, otaries, lion de mer, lions de mer, loup-marin, loups-marins, loup marin, loups marins
+  eel: anguille, anguilles, congre, congres, hétérocongre, hétérocongres
+  seahorse: hippocampe, hippocampes, cheval de mer, chevaux de mer
+  manta: manta, mantas, raie manta, raies manta
+  stingray: pastenague, pastenagues, raie pastenague, raies pastenagues
+  moray: murène, murènes
+  barracuda: barracuda, barracudas, bécune, bécunes
+  lionfish: rascasse volante, rascasses volantes, poisson-lion, poissons-lions, poisson lion, ptérois
+  clownfish: poisson-clown, poissons-clowns, poisson clown, poissons clowns, clown, nemo
+  butterflyfish: poisson-papillon, poissons-papillons, poisson papillon, poissons papillons, papillon
+  parrotfish: poisson-perroquet, poissons-perroquets, poisson perroquet, poissons perroquets, perroquet
+  pufferfish: poisson-globe, poissons-globes, poisson globe, poisson-ballon, poisson ballon, tétrodon, tétrodons, diodon
+  hammerhead: requin-marteau, requins-marteaux, requin marteau, requins marteaux, marteau, marteaux
+  black: noir, noire, noirs, noires, sombre, sombres, foncé, foncée, foncés, foncées
+  white: blanc, blanche, blancs, blanches
+  grey: gris, grise, grises, argenté, argentée, argentés, argentées, argent
+  yellow: jaune, jaunes, doré, dorée, dorés, dorées, or
+  orange: orange, oranges, orangé, orangée, orangés, orangées
+  red: rouge, rouges
+  pink: rose, roses
+  purple: violet, violette, violets, violettes, mauve, mauves, pourpre, pourpres
+  blue: bleu, bleue, bleus, bleues
+  green: vert, verte, verts, vertes
+  brown: marron, brun, brune, bruns, brunes, beige, beiges
+  tiny: minuscule, minuscules, tout petit, toute petite, tout petits, toutes petites
+  small: petit, petite, petits, petites
+  big: grand, grande, grands, grandes, gros, grosse, grosses
+  huge: énorme, énormes, géant, géante, géants, géantes, immense, immenses
+  long: long, longue, longs, longues, allongé, allongée
+  thin: fin, fine, fins, fines, mince, minces, maigre, effilé, effilée
+  round: rond, ronde, ronds, rondes, dodu, dodue
+  flat: plat, plate, plats, plates, aplati, aplatie
+  striped: rayé, rayée, rayés, rayées, rayure, rayures, zébré, zébrée, bande, bandes, ligné, lignée, lignés, lignées
+  spotted: tacheté, tachetée, tachetés, tachetées, tache, taches, pois, point, points, moucheté, mouchetée, picoté, picotée, picotés, picotées
+  spiky: épineux, épineuse, épineuses, épine, épines, piquant, piquante, piquants, piquantes
+  transparent: transparent, transparente, transparents, transparentes, translucide, translucides
+  legs: patte, pattes
+  claws: pince, pinces
+  tentacles: tentacule, tentacules
+  arms: bras
+  wings: aile, ailes
+  skip: un, une, des, le, la, les, l, l’, l', d, d’, d', avec, et, de, du, à, au, aux, en, dans, sur, il, elle, je, j’ai, j'ai, vu, vue, était, c’était, c'était, très, plein de, beaucoup de, qui, ressemble à, on dirait, comme, animal, animaux, truc, bête
+computers:
+  title: Le vôtre est-il *dans la liste*?
+  lede: '{app} lit {n} ordinateurs de plongée de {m} fabricants. Si le vôtre n’y est pas, tout ordinateur dont l’app exporte des fichiers UDDF, FIT ou CSV fonctionne quand même.'
+  search: Trouver votre ordinateur de plongée
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} ordinateurs de plongée'
+  none: Pas encore dans la liste. Exportez un fichier UDDF, FIT ou CSV depuis son app, ou écrivez à l’assistance pour le demander.
+  bluetooth: Par Bluetooth
+  garmin: À partir des fichiers exportés par Garmin Connect
+  apple: Depuis Santé d’Apple, sans rien faire
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Explorer la vie marine : 2 280 animaux marins'
+  meta_description: 'Cherchez parmi 2 280 animaux marins illustrés, par nom, couleur ou description : taille, profondeur, répartition, alimentation et noms étrangers.'
+  title: Rencontrez les *habitants*.
+  lede: Touchez un animal et regardez-le nager. C’est un avant-goût du guide intégré à {app}, qui connaît plus de 13 000 espèces.
+  search: Chercher par nom ou description
+  placeholder: Minuscule poisson orange, raie léopard, poisson long et fin…
+  colours: Couleurs
+  groups_label: Groupe
+  all: Tout
+  sort: Trier
+  sorts:
+  - Les plus observés
+  - De A à Z
+  - Les plus grands d’abord
+  - Les plus petits d’abord
+  count: '{n} animaux'
+  none: Rien ne correspond ici. Dans l’app, vous le décrivez en une phrase et l’IA trouve ce que c’était.
+  reset: Recommencer
+  surprise: Au hasard
+  close: Fermer
+  previous: Animal précédent
+  next: Animal suivant
+  also: Autres noms
+  size: Taille max.
+  size_diver: À côté d’un plongeur
+  size_hand: À côté d’une main
+  depth: Profondeur habituelle
+  water: Eau
+  range: Observé dans le monde
+  habitat: Habitat
+  life: Longévité
+  life_years: Jusqu’à {n} ans
+  seen: Le plus souvent observé
+  seen_rank: Numéro {n} sur 2 280
+  care: Prudence
+  assessed: 'Évaluation : {y}.'
+  wiki: En savoir plus sur Wikipédia
+  ai_title: Dans l’app, il suffit de le décrire.
+  ai: « Un truc plat et brun à taches bleues qui s’est enfoui dans le sable. » {app} utilise l’IA pour trouver ce que vous avez vu à partir d’une phrase comme celle-là. Cette page cherche par nom, couleur, taille et groupe.
+  diet: Mange
+  looks: Ses autres apparences
+  names: Dans d’autres langues
+  names_more: Tout afficher ({n})
+  status: Comment il se porte
+  photo: Illustration d’après une photo de {x}
+  drawing: Illustration de {app}
+  in_app: Vous en avez vu un? Ajoutez-le dans {app}.
+  link: Copy a link
+  copied: Copié
+  data: Données sur les espèces issues de Wikipédia, Wikidata, WoRMS et iNaturalist. Voir la page des licences.
+  group:
+    fish: Poissons
+    shark_ray: Requins et raies
+    nudibranch: Nudibranches et limaces de mer
+    octopus_squid: Pieuvres, calmars et seiches
+    crustacean: Crabes, crevettes et homards
+    mammal: Baleines, dauphins et phoques
+    reptile: Tortues et serpents marins
+    cnidarian: Coraux, anémones et méduses
+    echinoderm: Étoiles de mer et oursins
+    snail: Escargots de mer
+    bivalve: Bénitiers et pétoncles
+    worm: Vers
+    sponge: Éponges
+    tunicate: Ascidies
+    flatworm: Vers plats
+    bryozoan: Bryozoaires
+    comb_jelly: Cténophores
+    chiton: Chitons
+  colour:
+    black: Noir
+    white: Blanc
+    grey: Gris
+    yellow: Jaune
+    orange: Orange
+    red: Rouge
+    pink: Rose
+    purple: Violet
+    blue: Bleu
+    green: Vert
+    brown: Brun
+  hab:
+    coral_reef: Récif corallien
+    rocky_reef: Récif rocheux
+    sand: Sable
+    intertidal: Estran
+    open_water: Pleine eau
+    estuary: Estuaires
+    seagrass: Herbiers
+    rubble: Débris coralliens
+    mud: Vase
+    mangrove: Mangroves
+    wall: Tombants
+    kelp: Varech
+    cave: Grottes
+    wreck: Épaves
+    deep_water: Eaux profondes
+  diets:
+    invertebrates: Petits invertébrés
+    fish: Poissons
+    algae: Algues
+    plankton: Plancton
+    detritus: Restes
+    filter_feeder: Ce qui passe à portée
+    sponges: Éponges
+    coral: Corail
+    omnivore: Presque de tout
+    seagrass: Herbes marines
+    carrion: Charognes
+    jellyfish: Méduses
+    parasites: Parasites
+  danger:
+    territorial: Territorial
+    venomous_spines: Épines venimeuses
+    may_bite: Peut mordre
+    stings: Urticant
+    sharp_spines: Épines acérées
+    venomous_barb: Aiguillon venimeux
+    venomous_bite: Morsure venimeuse
+    large_shark: Gardez vos distances
+    venomous_dart: Dard venimeux
+    stinging_bristles: Soies urticantes
+  iucn:
+    LC: Préoccupation mineure
+    NT: Quasi menacée
+    VU: Vulnérable
+    EN: En danger
+    CR: En danger critique
+    DD: Données insuffisantes
+    EW: Éteinte à l’état sauvage
+    EX: Éteinte
+  iucn_note:
+    LC: Répandue, et sans souci pour l’instant.
+    NT: Près d’être menacée.
+    VU: Risque élevé d’extinction à l’état sauvage.
+    EN: Risque très élevé d’extinction à l’état sauvage.
+    CR: Risque extrêmement élevé d’extinction à l’état sauvage.
+    DD: Personne n’en a compté assez pour se prononcer.
+    EW: Il n’en reste aucune à l’état sauvage.
+    EX: Il n’en reste aucune.
+  look:
+    male: Mâle
+    female: Femelle
+    juvenile: Juvénile
+signalpage:
+  meta_title: 'Signes de plongée : 57 signes en vidéo'
+  meta_description: 'Apprenez 57 signes de plongée grâce à de courtes vidéos sous-marines : OK, problème, réserve, palier de sécurité, requin, raie, tortue et bien d’autres.'
+  title: Dites-le avec les *mains*.
+  lede: 57 signes sous-marins, en vidéo. Regardez-en un, ralentissez-le, inversez-le, puis voyez si vous le reconnaîtriez à 18 mètres.
+  groups:
+    all: Les 57
+    basics: Bases
+    air: Air
+    problems: Problèmes
+    life: Vie marine
+  mirror: Vue du binôme
+  mirror_off: Votre vue
+  slow: Ralenti
+  normal: Vitesse normale
+  practise: S’entraîner
+  practise_lede: Dix signes. Dites ce que votre binôme vous raconte.
+  start: Commencer
+  score: '{n} sur {x}'
+  score_all: Sans faute. On plongerait bien avec vous.
+  score_most: Bien. Revoyez ceux que vous avez manqués.
+  score_few: Une petite révision s’impose avant la mise à l’eau.
+  again: Recommencer
+  stop: Retour à tous les signes
+  question: Signe {n} sur {x}
+  note: Les signes varient selon les pays, les agences et les centres de plongée. Mettez-vous toujours d’accord avec votre binôme avant la mise à l’eau.
+  in_app: Ils sont aussi dans l’app, hors ligne, pour réviser dans le minibus à l’aller.
+support:
+  title: Assistance
+  meta_title: Assistance et contact
+  meta_description: 'Besoin d’aide avec {app}, le carnet de plongée pour iPhone, iPad, Mac et Apple Watch? Une question, un problème, une idée : une vraie personne répond.'
+  intro: Votre message arrive directement chez la personne qui conçoit {app}. La réponse vient en général d’ici deux ou trois jours.
+  form_title: Écrivez-nous
+  kind_label: De quoi s’agit-il?
+  kind_question: Une question
+  kind_idea: Une idée
+  kind_bug: Quelque chose ne marche pas
+  message_label: Votre message
+  message_placeholder: Que s’est-il passé, ou que voulez-vous savoir?
+  email_label: Votre courriel
+  email_hint: Sert uniquement à vous répondre. Laissez vide si vous n’attendez pas de réponse.
+  send: Envoyer
+  sending: Envoi…
+  sent: Message envoyé. Merci.
+  failed: L’envoi a échoué. Écrivez plutôt à {email}.
+  too_short: Écrivez-en un peu plus, s’il vous plaît.
+  bad_email: Cette adresse courriel semble incorrecte.
+  email_us: Vous préférez le courriel? Écrivez à {email}.
+  topics_title: Réponses rapides
+  topics:
+  - q: Comment connecter mon ordinateur de plongée?
+    a: Mettez l’ordinateur en mode Bluetooth ou PC, puis dans {app} ouvrez Vous, Ordinateurs de plongée, et choisissez-le dans la liste. Après la première fois, un seul geste télécharge les nouvelles plongées. S’il n’apparaît pas, vérifiez que le Bluetooth est activé et que l’app du fabricant n’y est pas déjà connectée.
+  - q: Comment importer mes plongées Garmin?
+    a: Dans Garmin Connect sur le web, ouvrez la plongée, puis le menu en forme de roue dentée, et choisissez l’exportation du fichier d’origine. Ouvrez le fichier obtenu dans {app}, ou choisissez-le depuis Importer et exporter.
+  - q: Comment reprendre mon ancien carnet?
+    a: Ouvrez Vous, Importer et exporter. {app} lit les fichiers UDDF, Subsurface, FIT et CSV. Pour un carnet papier, choisissez Carnet papier, photographiez les pages et vérifiez chaque plongée avant de l’enregistrer.
+  - q: Comment résilier mon abonnement?
+    a: Sur votre iPhone ou votre iPad, ouvrez Réglages, touchez votre nom, puis Abonnements, et choisissez {app}. Sur un Mac, ouvrez l’App Store, cliquez sur votre nom, puis sur Réglages du compte. Vous gardez tout jusqu’à la fin de la période payée.
+  - q: J’ai pris un abonnement, mais il n’apparaît pas
+    a: Vérifiez que vous utilisez le même compte Apple que lors de l’achat et le même compte {app}, puis ouvrez la page d’abonnement depuis Vous et touchez Restaurer les achats. Si cela ne suffit pas, écrivez-nous.
+  - q: Comment obtenir un remboursement?
+    a: Apple gère tous les paiements de l’App Store. Faites la demande sur reportaproblem.apple.com et Apple décidera.
+  - q: Comment tout exporter ou tout supprimer?
+    a: Importer et exporter enregistre toutes vos plongées dans un fichier. Pour supprimer votre compte et tout ce que nous conservons, ouvrez Vous, Compte et synchronisation, et choisissez Supprimer le compte.
+  - q: Il manque une espèce, ou une information est fausse
+    a: Dites-le-nous avec le formulaire ci-dessus, ou touchez « Introuvable? » dans la liste des animaux de l’app. Une photo aide beaucoup.
+  more_title: Questions fréquentes
+legal:
+  updated: 'Dernière mise à jour : {date}'
+  on_page: Sur cette page
+privacy:
+  title: Politique de confidentialité
+  meta_title: Politique de confidentialité
+  meta_description: Ce que {app} conserve, où, qui d’autre intervient, et comment consulter, exporter ou supprimer vos données. Ni publicité, ni pisteurs, rien n’est vendu.
+  lede: '{app} est conçu par {developer}, une seule personne établie au Royaume-Uni, responsable de vos informations. En bref : votre carnet est à vous, il n’y a ni publicité ni pisteurs, et rien n’est jamais vendu.'
+  sections:
+  - h: Votre compte
+    p:
+    - Un compte est nécessaire pour que votre carnet puisse se synchroniser et être récupéré. Vous vous connectez avec Apple, avec Google ou avec votre adresse courriel. Nous conservons votre adresse courriel, votre nom si vous le communiquez, et le mode de connexion utilisé. Nous nous en servons pour gérer votre compte et vous répondre, jamais à des fins de marketing.
+  - h: Votre carnet
+    p:
+    - Les plongées, les sites, les noms de personnes, les observations, les certifications, le matériel et les réglages que vous saisissez sont conservés sur vos appareils et, pour que vos appareils restent identiques et que rien ne soit perdu, sur nos serveurs chez Cloudflare. Ils sont transmis par une connexion chiffrée et servent uniquement à vous être restitués.
+    - Les informations médicales et d’urgence restent sur votre appareil, sauf si vous activez leur synchronisation. Les photos que vous ajoutez à vos binômes et les personnes que vous associez à vos contacts restent sur votre appareil.
+  - h: Photos et vidéos
+    p:
+    - 'Vos photos et vidéos restent chez vous. Vous choisissez si {app} crée un lien vers elles dans l’app Photos d’Apple ou en garde des copies dans votre propre iCloud. Nous ne les recevons jamais, à une exception près : si vous cochez des photos en envoyant une plongée à quelqu’un, de petites copies sont conservées sur nos serveurs afin de pouvoir être récupérées, puis supprimées au bout de 30 jours.'
+    - La correction des couleurs, la lecture d’un carnet papier, l’écoute d’une saisie vocale, l’écriture d’un récit de plongée et les réponses aux questions sur votre carnet se font entièrement sur votre appareil.
+  - h: Envoyer une plongée
+    p:
+    - Si vous envoyez une plongée par lien, l’essentiel de la plongée (site, heure, profondeur, animaux et photos que vous avez cochées) est visible par toute personne disposant du lien pendant 30 jours. Vos notes, votre évaluation et vos signatures n’y figurent pas. L’envoi à des téléphones proches se fait directement d’un téléphone à l’autre.
+  - h: Observations et sites de plongée
+    p:
+    - Pour montrer aux plongeurs ce qu’on peut voir dans une région, les observations sont partagées sans votre nom, arrondies à une zone d’environ 150 km de large et au mois, et n’apparaissent que lorsqu’au moins deux plongeurs y ont signalé la même espèce. Le nom et la position d’un nouveau site de plongée apparaissent aux autres une fois que deux plongeurs l’ont consigné. Vous pouvez désactiver ce partage dans Vous, Confidentialité.
+  - h: Recherche intelligente
+    p:
+    - Quand vous décrivez un animal avec vos propres mots, la description est transmise par notre serveur à Anthropic, dont le modèle Claude propose les espèces possibles. Elle n’est accompagnée ni de votre nom, ni de votre compte, ni de votre position, et Anthropic ne l’utilise pas pour entraîner ses modèles. Les recherches ordinaires par nom se font sur votre appareil.
+  - h: Position
+    p:
+    - '{app} demande votre position uniquement pour suggérer des sites de plongée, montrer ce qui se trouve à proximité et obtenir les conditions. Si vous activez le rappel à l’arrivée, votre iPhone surveille les sites où vous avez déjà plongé, et cette information ne quitte jamais l’appareil. Pour obtenir la météo, les conditions de mer et les cartes, une position est transmise à Apple Weather, à Plans d’Apple, à NASA POWER ou au Copernicus Marine Service, sans indiquer qui vous êtes.'
+  - h: Santé, Portefeuille et autres fonctions d’Apple
+    p:
+    - Avec votre autorisation, {app} lit dans l’app Santé d’Apple les plongées, la profondeur et la température de l’eau enregistrées par votre Apple Watch et, uniquement si vous l’activez, y enregistre vos plongées comme exercices. Les données de santé ne servent jamais à autre chose et ne sont jamais partagées. Quand vous ajoutez une certification à l’app Portefeuille d’Apple, ses informations passent par notre serveur juste le temps de signer la carte, et ne sont pas conservées.
+  - h: Sauvegardes par courriel
+    p:
+    - 'Si vous activez les sauvegardes mensuelles, une copie de votre carnet est envoyée sur nos serveurs et un lien de téléchargement privé vous est adressé par courriel. Nous conservons les dix copies les plus récentes, et les supprimons toutes si vous supprimez votre compte. Toute personne disposant du lien peut télécharger cette copie : traitez ce courriel avec précaution.'
+  - h: Paiements
+    p:
+    - Apple gère tous les paiements. Nous recevons la confirmation qu’un abonnement est actif, renouvelé ou remboursé, mais jamais les renseignements de votre carte, votre nom ni votre adresse.
+  - h: Rapports de plantage et statistiques dans l’app
+    p:
+    - Si l’app plante, un rapport est envoyé à Sentry, dans l’Union européenne, avec le type d’appareil et ce que l’app était en train de faire. Il ne contient rien de votre carnet.
+    - '{app} compte aussi les fonctions utilisées, de façon anonyme, au moyen de notre propre service hébergé chez Cloudflare. Cela ne comprend jamais ce que vous avez saisi, ni noms, ni lieux, ni quoi que ce soit qui vous identifie. Vous pouvez le désactiver dans Vous, Confidentialité.'
+  - h: Ce site web
+    p:
+    - 'Le site ne dépose aucun cookie et ne contient ni publicité ni pisteurs. Nous comptons les visites avec ce même service qui nous appartient : la page, le site d’où vous venez, le pays et le type d’appareil, sans rien stocker sur votre appareil et sans rien qui vous identifie. Les erreurs survenues sur une page sont signalées à Sentry sans renseignements personnels. Si vous choisissez une langue, votre navigateur s’en souvient. Une photo que vous essayez dans la démonstration des couleurs ne quitte jamais votre appareil.'
+    opt_out: true
+  - h: Les messages que vous nous envoyez
+    p:
+    - Si vous nous écrivez, nous utilisons votre message et votre adresse courriel pour vous répondre, et gardons la conversation dans notre messagerie au cas où vous nous réécririez. Demandez-le et nous la supprimerons.
+  - h: Qui d’autre intervient
+    p:
+    - Cloudflare (serveurs, stockage et envoi des courriels), Apple (connexion, paiements, cartes, météo), Google (connexion, si vous la choisissez), Sentry (rapports d’erreur) et Anthropic (recherche intelligente) traitent des informations pour notre compte, uniquement pour accomplir ces tâches. Certains se trouvent hors du Royaume-Uni et de l’Union européenne, sous les garanties contractuelles types exigées par la loi.
+  - h: Durée de conservation
+    p:
+    - Votre carnet est conservé tant que vous avez un compte, y compris après la fin d’un abonnement, pour que vous puissiez y revenir. Les plongées supprimées peuvent être récupérées pendant 30 jours. Quand vous supprimez votre compte, tout ce qui y est lié est retiré immédiatement de nos serveurs, et des sauvegardes de la base de données dans un délai de 30 jours.
+  - h: Vos droits
+    p:
+    - Vous pouvez tout consulter et corriger dans l’app, tout exporter depuis Importer et exporter, et supprimer votre compte depuis Compte et synchronisation. Vous pouvez aussi nous demander une copie, une correction ou une suppression, ou vous opposer à une utilisation, en écrivant à {email}. Si la réponse ne vous satisfait pas, vous pouvez déposer une plainte auprès de votre autorité de protection des données, qui est au Royaume-Uni l’Information Commissioner’s Office.
+  - h: Enfants
+    p:
+    - '{app} ne s’adresse pas aux enfants de moins de 13 ans et nous ne conservons pas sciemment d’informations à leur sujet. Si vous pensez que c’est le cas, écrivez-nous et nous les supprimerons.'
+  - h: Modifications
+    p:
+    - Si cette politique change, la date en haut de la page change aussi. Si une modification est importante, l’app vous en informera avant son entrée en vigueur.
+privacy_opt:
+  counted: Les visites de ce navigateur sont comptées, de façon anonyme.
+  not_counted: Les visites de ce navigateur ne sont pas comptées.
+  out: Ne pas compter mes visites
+  in: Compter à nouveau mes visites
+terms:
+  title: Conditions d’utilisation
+  meta_title: Conditions d’utilisation
+  meta_description: 'Les conditions d’utilisation de {app} : compte, abonnement et essai gratuit, sécurité en plongée, vos contenus et les responsabilités de chacun.'
+  lede: Voici les conditions convenues entre vous et {developer}, qui conçoit {app}, pour l’utilisation de l’app, du service sur lequel elle repose et de ce site web. En les utilisant, vous acceptez ces conditions.
+  sections:
+  - h: La plongée relève de votre responsabilité
+    p:
+    - '{app} est un carnet de plongée et une aide à la planification. Ce n’est ni un ordinateur de plongée, ni un planificateur de décompression, ni un dispositif médical, ni un service d’urgence. La plongée peut vous blesser ou vous tuer. Plongez dans les limites de votre formation, utilisez un ordinateur de plongée et des tables à jour, vérifiez votre gaz, et ne vous fiez jamais à {app} pour une décision qui touche à votre sécurité.'
+    - Les temps sans palier, les valeurs relatives aux gaz, les prévisions, les avertissements sur les espèces, les numéros d’urgence et tout le reste du contenu de l’app peuvent être erronés ou périmés. Vérifiez ailleurs tout ce qui compte. En cas d’urgence, appelez d’abord les services de secours locaux.
+  - h: Votre compte
+    p:
+    - Vous devez disposer d’un compte et avoir au moins 13 ans. Si vous n’avez pas atteint l’âge de la majorité là où vous vivez, un parent ou un tuteur doit accepter ces conditions pour vous. Protégez vos identifiants de connexion et prévenez-nous si vous pensez que quelqu’un d’autre les a utilisés.
+  - h: Essai et abonnement
+    p:
+    - Avec un nouveau compte, vous avez accès à tout pendant {days} jours sans avoir à fournir de renseignements de paiement. Ensuite, l’abonnement coûte {yearly} par an ou {monthly} par mois, ou le prix affiché par l’App Store pour votre pays.
+    - Vous payez avec votre compte Apple au moment où vous confirmez l’achat. L’abonnement se renouvelle automatiquement à la fin de chaque période, sauf si vous désactivez le renouvellement au moins 24 heures avant, dans les réglages de votre compte Apple. Les règles d’Apple sur les remboursements s’appliquent, ainsi que tout droit d’annulation ou de résiliation que la loi vous accorde.
+    - Sans abonnement, votre carnet est en lecture seule. Vous pouvez toujours le consulter et l’exporter en entier. Si le prix augmente, Apple vous en informera au préalable et vous demandera votre accord lorsque la loi l’exige.
+  - h: La licence d’utilisation de l’app
+    p:
+    - Vous pouvez utiliser {app} sur les appareils Apple que vous possédez ou contrôlez, dans les limites des règles de l’App Store et du contrat de licence standard d’Apple. Vous n’avez pas le droit de copier, de vendre, de décompiler ou de désassembler l’app, d’extraire automatiquement les données du service, ni d’utiliser l’app d’une manière qui empêche son fonctionnement ou nuise à d’autres personnes. Les composants à code source ouvert et les données de l’app ont leurs propres licences, énumérées sur la page des licences.
+  - h: Vos contenus
+    p:
+    - Votre carnet, vos photos et vos notes vous appartiennent. Vous nous autorisez à les stocker et à les traiter uniquement dans la mesure nécessaire pour vous fournir le service. Les observations et les noms de sites partagés anonymement, comme le décrit la politique de confidentialité, peuvent être regroupés et montrés à d’autres plongeurs de façon définitive.
+    - Ne partagez que ce que vous avez le droit de partager, et faites preuve de bienveillance envers les personnes qui y figurent.
+  - h: Modifications et disponibilité
+    p:
+    - Nous faisons tout notre possible pour que {app} fonctionne, mais nous ne pouvons pas promettre qu’il sera toujours disponible ou exempt de défauts. Des fonctions peuvent changer. Si nous devions un jour fermer le service, nous vous donnerions un préavis raisonnable et vous laisserions le temps d’exporter votre carnet.
+  - h: Mettre fin au contrat
+    p:
+    - Vous pouvez supprimer votre compte à tout moment. Nous pouvons suspendre un compte qui enfreint ces conditions ou met le service en danger, et nous vous laisserons exporter votre carnet, sauf si la loi l’interdit.
+  - h: Notre responsabilité
+    p:
+    - Rien dans ces conditions ne limite notre responsabilité en cas de décès ou de blessure causés par notre négligence, en cas de fraude, ou pour tout autre motif que la loi ne nous permet pas de limiter, et vos droits de consommateur ne sont pas affectés. Au-delà, nous ne sommes responsables que des pertes qui étaient une conséquence prévisible d’un manquement de notre part à ces conditions, et non des pertes liées à une activité professionnelle. Dans la mesure permise par la loi, notre responsabilité totale envers vous est limitée à ce que vous avez payé pour {app} au cours des douze derniers mois.
+  - h: Droit applicable
+    p:
+    - Le droit d’Angleterre et du pays de Galles s’applique. Si vous êtes un consommateur résidant ailleurs, vous conservez les protections de la loi de votre lieu de résidence et pouvez agir devant vos propres tribunaux.
+  - h: Modification de ces conditions
+    p:
+    - Nous pouvons mettre à jour ces conditions. Si une modification est importante, nous vous en informerons dans l’app avant son entrée en vigueur et, si vous ne l’acceptez pas, vous pouvez cesser d’utiliser {app} et exporter votre carnet.
+  - h: Nous contacter
+    p:
+    - Écrivez à {email}.
+licence:
+  title: Licences
+  meta_title: Licences
+  meta_description: La licence d’utilisation de {app}, et les logiciels libres, polices, photographies et données ouvertes qui contribuent à l’app.
+  lede: Le contrat d’utilisation de l’app, et nos remerciements aux personnes dont le travail s’y trouve.
+  app_title: Utiliser {app}
+  app_body: En téléchargeant {app} dans l’App Store, vous acceptez le contrat de licence utilisateur final standard d’Apple, ainsi que nos {terms}. En bref, vous pouvez utiliser l’app sur les appareils Apple que vous possédez ou contrôlez, et elle vous est concédée sous licence, non vendue.
+  app_link: Lire le contrat standard d’Apple
+  software_title: Logiciels à code source ouvert
+  software_body: '{app} utilise ces projets. Leurs licences nous obligent à le dire, et nous le faisons avec plaisir.'
+  source_offer: libdivecomputer et LibDCSwift sont utilisés sous licence LGPL. Pour demander leur code source tel qu’il est utilisé dans l’app, ou les éléments nécessaires pour refaire l’édition de liens, écrivez à {email}.
+  data_title: Données ouvertes
+  photos_title: Photographies et illustrations
+  photos_body: Les illustrations d’animaux sont celles de {app}, dont beaucoup d’après des photographies partagées sous licence ouverte. Tout le monde est cité dans les {credits}. Les photographies de plongée de ce site proviennent de Pexels et sont l’œuvre des photographes ci-dessous.
+  items:
+    libdivecomputer: Dialogue avec les ordinateurs de plongée
+    libdcswift: Relie libdivecomputer aux appareils Apple
+    sentry: Signale les plantages
+    font: La police utilisée dans l’app et sur ce site
+    osm: Sites de plongée. © les contributeurs d’OpenStreetMap
+    worms: Noms scientifiques et classification
+    inaturalist: Où et quand les espèces sont observées, et noms courants
+    rls: Les espèces relevées par les plongeurs de récif
+    wikidata: Noms dans de nombreuses langues, et statut de conservation
+    wikipedia: Informations sur les espèces, réécrites et abrégées
+    naturalearth: Les contours des continents
+    copernicus: 'Température de la mer, vagues et courants. Généré à l’aide de : E.U. Copernicus Marine Service Information'
+    nasa: Météo des plongées anciennes, issue du projet POWER du NASA Langley Research Center
+    appleweather: Météo des plongées récentes et prévisions
+credits:
+  title: Crédits des images
+  meta_title: Crédits des images
+  meta_description: Les photographes dont les images sous licence ouverte ont aidé {app} à illustrer son guide de la vie marine.
+  lede: Les illustrations d’animaux de {app} ont été dessinées d’après des photographies de référence, dont beaucoup sont partagées par des personnes généreuses sous licence ouverte. Voici les photographes, et les animaux qu’ils ont photographiés.
+  search: Chercher un photographe ou un animal
+  count: '{n} images'
+  loading: Chargement de la liste…
+signals:
+  ok:
+    t: OK
+    d: Pouce et index en cercle, les autres doigts tendus. C’est à la fois la question et la réponse.
+  okSurface:
+    t: OK en surface
+    d: Les deux bras en cercle au-dessus de la tête, ou une main à plat sur le sommet du crâne.
+  up:
+    t: On remonte
+    d: Pouce vers le haut. Met fin à la plongée; ne veut pas dire « c’est bien ».
+  down:
+    t: On descend
+    d: Pouce vers le bas.
+  stop:
+    t: Arrête
+    d: Main plate levée, paume vers l’avant.
+  slowDown:
+    t: Ralentis
+    d: Main à plat, paume vers le bas, qui s’abaisse lentement par petits gestes.
+  level:
+    t: Reste à cette profondeur
+    d: Main à plat, paume vers le bas, qui va d’un côté à l’autre.
+  lookAtMe:
+    t: Regarde
+    d: Deux doigts pointés vers vos yeux, puis vers ce qu’il faut regarder.
+  stayTogether:
+    t: On reste ensemble
+    d: Les deux index tendus côte à côte.
+  direction:
+    t: Par là
+    d: Main plate, doigts serrés, qui indique la direction.
+  safetyStop:
+    t: Palier de sécurité
+    d: 'Main à plat, paume vers le bas, et trois doigts de l’autre main dressés dessous : trois minutes ici.'
+  followMe:
+    t: Suis-moi
+    d: Désignez-vous, puis balayez de la main vers l’avant, dans la direction où vous allez.
+  turnAround:
+    t: Demi-tour
+    d: Index pointé vers le haut, qui trace un cercle dans l’eau.
+  comeHere:
+    t: Viens ici
+    d: Paume vers le haut, les doigts qui font signe d’approcher.
+  watchMe:
+    t: Regarde-moi
+    d: Deux doigts pointés vers les yeux de votre binôme, puis vers les vôtres.
+  danger:
+    t: Danger
+    d: Poing fermé, bras tendu, puis montrez le danger.
+  checkBuoyancy:
+    t: Vérifie ta flottabilité
+    d: Montrez l’inflateur de votre binôme, puis faites osciller doucement de haut en bas une main à plat, paume vers le bas. Ce signe varie selon les moniteurs.
+  armsStill:
+    t: Arrête d’utiliser tes bras
+    d: Croisez les bras sur la poitrine sans les bouger, puis désignez votre binôme. Ce signe varie selon les moniteurs.
+  checkAir:
+    t: Combien d’air?
+    d: Deux doigts qui tapotent votre paume ouverte, ou montrez le manomètre de votre binôme. On répond en indiquant sa pression avec les doigts.
+  barLeft:
+    t: Pression restante
+    d: 'Chaque doigt vaut 10 bar : sept doigts veulent dire 70 bar. Au-dessus de 100 bar, faites d’abord le T de 100, puis ajoutez les dizaines.'
+  halfTank:
+    t: 100 bar
+    d: 'Une main à plat posée sur l’autre pour former un T : environ la moitié de la bouteille, soit 1 500 psi. C’est souvent le moment de faire demi-tour.'
+  lowAir:
+    t: 50 bar
+    d: 'Poing fermé contre la poitrine : vous êtes sur réserve, environ 700 psi. Il est temps de remonter avec votre binôme.'
+  outOfAir:
+    t: Je n’ai plus d’air
+    d: Main à plat qui passe devant la gorge, comme pour la trancher. Allez prendre le détendeur de secours de votre binôme.
+  shareAir:
+    t: Donne-moi de l’air
+    d: 'Les doigts qui tapotent la bouche : j’ai besoin de ton détendeur de secours.'
+  problem:
+    t: Ça ne va pas
+    d: Main à plat qui oscille d’un côté à l’autre, puis montrez le problème.
+  ears:
+    t: Problème d’oreille
+    d: 'Montrez votre oreille, puis faites osciller votre main à plat : l’oreille ne passe pas.'
+  unwell:
+    t: Je ne me sens pas bien
+    d: Les doigts pointés vers vous, tracez un grand ovale devant votre tête et votre corps.
+  cold:
+    t: J’ai froid
+    d: Bras croisés, comme pour vous serrer contre vous-même.
+  cramp:
+    t: Crampe
+    d: Saisissez le muscle contracté et montrez-le.
+  distressSurface:
+    t: À l’aide (en surface)
+    d: Agitez un bras d’un côté à l’autre au-dessus de la tête.
+  shark:
+    t: Requin
+    d: Main à plat, dressée sur le front, comme un aileron.
+  hammerhead:
+    t: Requin-marteau
+    d: Un poing de chaque côté de la tête.
+  ray:
+    t: Raie manta
+    d: Les deux bras écartés, qui battent lentement comme des ailes.
+  stingray:
+    t: Raie pastenague
+    d: Une main à plat qui glisse sur l’autre, ou un doigt qui tapote des points sur le dos de la main pour une raie à points bleus.
+  turtle:
+    t: Tortue
+    d: Une main à plat sur l’autre, les pouces qui pagaient comme des nageoires.
+  dolphin:
+    t: Dauphin
+    d: Index qui ondule vers l’avant, comme un dauphin qui nage.
+  seal:
+    t: Phoque ou otarie
+    d: Bras tendus devant vous, en tapant des mains.
+  octopus:
+    t: Pieuvre
+    d: Les doigts qui pendent sous le poing et se tortillent.
+  squid:
+    t: Calmar
+    d: Comme la pieuvre, mais les doigts pointés vers l’avant, dans le sens où nage le calmar.
+  moray:
+    t: Murène
+    d: Main qui s’ouvre et se ferme comme une gueule.
+  crab:
+    t: Crabe
+    d: Les deux mains tournées sur le côté, doigts et pouces qui s’ouvrent et se ferment comme des pinces.
+  lobster:
+    t: Homard
+    d: L’index et le majeur de chaque main qui s’ouvrent et se ferment comme des ciseaux.
+  shrimp:
+    t: Crevette
+    d: Les index dressés de chaque côté du front, comme de longues antennes.
+  nudibranch:
+    t: Nudibranche
+    d: Deux doigts dressés sur le dos de l’autre main, comme ses petites cornes.
+  seahorse:
+    t: Hippocampe
+    d: Les deux mains qui montent et descendent, comme sur un cheval à bascule.
+  jellyfish:
+    t: Méduse
+    d: Une main qui bat, les doigts s’ouvrant et se fermant comme des tentacules.
+  lionfish:
+    t: Poisson-lion
+    d: Les doigts des deux mains écartés et frétillants, comme ses épines.
+  scorpionfish:
+    t: Poisson-scorpion
+    d: Comme le poisson-lion, mais les mains posées sur le dessus de la tête.
+  stonefish:
+    t: Poisson-pierre
+    d: Un poing posé sur la paume de l’autre main.
+  barracuda:
+    t: Barracuda
+    d: Une main à plat qui donne de petits coups le long de l’autre bras.
+  pufferfish:
+    t: Poisson-globe
+    d: Les mains en coupe l’une contre l’autre, qui s’écartent et reviennent, comme s’il gonflait.
+  trumpetfish:
+    t: Poisson-trompette
+    d: Les doigts qui bougent devant la bouche, comme pour jouer de la trompette.
+  napoleonWrasse:
+    t: Napoléon
+    d: Un poing contre le front, comme sa bosse.
+  triggerfish:
+    t: Baliste
+    d: L’index qui se plie, comme pour appuyer sur une gâchette.
+  angelfish:
+    t: Poisson-ange
+    d: Tracez une auréole au-dessus de votre tête avec un doigt.
+  tuna:
+    t: Thon
+    d: Une main qui tourne contre l’autre, comme pour ouvrir une boîte de conserve et soulever le couvercle.
+  crocodilefish:
+    t: Poisson-crocodile
+    d: Paumes jointes, qui s’ouvrent et se ferment du bout des doigts comme de longues mâchoires.

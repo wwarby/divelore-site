@@ -1,0 +1,1342 @@
+meta:
+  locale: sl
+  title: '{app}: potapljaški dnevnik in vodnik po morskem življenju'
+  description: Potapljaški dnevnik z vodnikom po 13.000 morskih vrstah. Vpišite potop v nekaj sekundah in ga podoživite na napravah iPhone, iPad, Mac in Apple Watch.
+  og_title: '{app}. Vsak potop. Vse, kar ste videli.'
+  og_description: Potapljaški dnevnik, v katerem se skriva vodnik po 13.000 vrstah. Za iPhone, iPad, Mac in Apple Watch.
+  og_image_alt: Orjaška črepaha plava pod gladino, ob njej piše Vsak potop. Vse, kar ste videli.
+nav:
+  skip: Skoči na vsebino
+  home: '{app}, domov'
+  main: Glavni meni
+  features: Funkcije
+  sealife: Morsko življenje
+  signals: Potapljaški znaki
+  price: Cena
+  support: Pomoč
+  menu: Meni
+  close: Zapri
+  depth_unit: m
+  depth_label: Kako globoko ste
+store:
+  get: Prenesi {app}
+  long: Prenesi iz trgovine App Store
+  soon: Kmalu v trgovini App Store
+  trial: '{days} dni brezplačno, brez podatkov za plačilo'
+  badge_alt: Prenesite {app} iz trgovine App Store
+  language: Jezik
+hero:
+  line1: Vsak potop.
+  line2: Vse, kar ste videli.
+  lede: Potapljaški dnevnik, v katerem se skriva vodnik po morskem življenju. Vpišite potop v nekaj sekundah, poimenujte, kar je priplavalo mimo, in imejte vso zgodbo na svojih napravah iPhone, iPad, Mac in Apple Watch.
+  down: Začnite spust
+  phone_alt: '{app} na iPhonu: stran o plamenki z velikostjo, imeni in potopi, na katerih je bila opažena'
+find:
+  title: Kaj pa ste videli *vi*?
+  lede: Rumeno s črnimi progami? Majhno, rdeče, s kopico nog? Napišite tako, kot bi povedali na čolnu.
+  label: Išči po vodniku po morskem življenju
+  placeholder: Poskusite »modra in rumena riba«
+  tries:
+  - oranžna riba
+  - modra in rumena riba
+  - pikast skat
+  - želva
+  - roza polžek
+  - kladvenica
+  count: 'Najdene živali: {n}'
+  count_one: Najdena je 1 žival
+  none: Pod tem imenom tu ni ničesar. Vodnik v aplikaciji jih pozna še veliko več.
+  note: To so ilustracije iz same aplikacije. Na tem spletnem mestu jih je {n}, v aplikaciji pa vas čaka več kot 13.000 vrst.
+  more: Razišči morsko življenje
+log:
+  title: Vpisano, še preden *zavre kava*.
+  lede: Povlecite oznako po vrvi navzdol. Tapnite, kar ste videli. In potop je v dnevniku, za vse ostalo pa je prostor, ko boste želeli.
+  card: Nov potop
+  depth: Največja globina
+  depth_hint: Povlecite po vrvi
+  time: Čas na dnu
+  time_unit: min
+  less: Pet minut manj
+  more_time: Pet minut več
+  saw: Kaj ste videli?
+  save: Vpiši
+  again: Vpiši še enega
+  site: Barracuda Point
+  place: Sipadan, Malezija
+  number: '{n}. potop'
+  species: 'Vrste: {n}'
+  species_one: 1 vrsta
+  saved: Je v dnevniku.
+  book: Vaš dnevnik
+  more: Vse, kar zmore dnevnik
+  extras:
+  - icon: mic
+    t: Ali pa kar povejte
+    d: Telefonu opišite potop in glejte, kako se obrazec izpolni sam.
+  - icon: camera
+    t: Ali pa fotografirajte
+    d: Usmerite kamero v stari papirnati dnevnik in dobite svoje potope nazaj, stran za stranjo.
+  - icon: bt
+    t: Ali pa prepustite računalniku
+    d: Prenesite potope z večine potapljaških računalnikov z Bluetoothom ali naravnost z ure Apple Watch Ultra.
+replay:
+  title: In potem *potop* zavrtite še enkrat.
+  lede: Globinski profil z vašega računalnika, z vsako fotografijo in živaljo pripeto na minuto, ko se je zgodilo. Podrsajte po njem s prstom.
+  label: Premikanje po potopu
+  depth: Globina
+  time: Minuta
+  temp: Voda
+  moments:
+  - t: Po vrvi navzdol
+    d: Plina za štirideset minut in nikamor se ne mudi.
+  - t: Iz modrine se prikaže razbitina
+    d: Premec leži na 27 metrih.
+  - t: Prava kareta, ki je nič ne gane
+    d: Šest minut je jedla spužvo in se ni zmenila za nikogar.
+  - t: Gološkrgar »španski šal« na vrhu grebena
+    d: Dolg tri centimetre. Ves čoln je čakal v vrsti.
+  - t: Varnostni postanek
+    d: Tri minute na petih metrih, s pogledom navzgor.
+  photo_alts:
+  - Manta proti soncu
+  - Premec razbitine na belem pesku
+  - Potapljač fotografira pravo kareto
+  - Vijolično-oranžen gološkrgar
+  - Sončni žarki nad morskim psom
+  more: Vsi načini, kako potop pride v dnevnik
+colour:
+  title: Vrnite *rdečo* na fotografije.
+  lede: Voda najprej pogoltne tople barve. Funkcija Popravi barve ugotovi, kaj je morje vzelo posamezni fotografiji, in ji to vrne. Izvirnik ostane natanko tak, kot ste ga posneli.
+  before: Posneto
+  after: Popravljeno
+  strength: Jakost
+  compare: Povlecite za primerjavo
+  pick: Poskusi drugo fotografijo
+  own: Poskusi s svojo
+  own_note: Vaša fotografija ostane na tej napravi. Nič se ne naloži v splet.
+  alts:
+  - Korale na zelenkastem grebenu
+  - Želva počiva na čistilni postaji
+  - Razbitina na morskem dnu
+globe:
+  title: Vaš svet, večinoma *pod vodo*.
+  lede: Vsaka lučka na tem globusu je prava potapljaška lokacija. Vpišite potop in pridružil se bo vašemu zemljevidu. Potem pritisnite na predvajanje in glejte, kako se leta potovanj zvrstijo po vrsti.
+  play: Predvajaj potapljaško življenje
+  stop: Premor
+  drag: Povlecite in zavrtite globus
+  stops:
+  - Stoney Cove, Anglija
+  - Dahab, Egipt
+  - Marsa Alam, Egipt
+  - Kona, Havaji
+  - Sipadan, Malezija
+  - Palau
+  counter: 'Potopi: {n}'
+  credit: Potapljaške lokacije © sodelavci OpenStreetMap
+  more: Zemljevidi, statistika in mejniki
+torch:
+  title: Vedno ostane še kaj *neodkritega*.
+  lede: 'Trideset metrov globoko in svetlobe ni več. Posvetite naokrog: aplikacija vodi seznam vsega, kar ste videli, in vam potiho pokaže, česa še niste.'
+  hint_mouse: Svetilko premikajte z miško
+  hint_touch: Svetilko premikajte s prstom
+  found: 'Najdeno: {n} od {x}'
+  all: Čisto vse. To je že mejnik.
+  medal_note: Eden od 246 mejnikov, nekateri so skriti
+  reveal: Prižgi luči
+plan:
+  title: Pripravljeni, še preden naredite *velik korak*.
+  lede: V kombiju ponovite znake, na čolnu preverite čas brez dekompresije, na palubi pa na glas opravite preverjanje sopotapljača.
+  quiz_title: Kaj vam pravi sopotapljač?
+  quiz_right: Tako je. {x}
+  quiz_wrong: Ne čisto. To je »{x}«.
+  quiz_next: Naslednji znak
+  quiz_more: Vseh 57 znakov na videu
+  planner_title: Kako dolgo lahko ostanete?
+  planner_depth: Globina
+  planner_gas: Plin
+  planner_gases:
+  - Zrak
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: čas brez dekompresije
+  planner_deep: Pregloboko za to mešanico
+  planner_note: Velja za prvi potop dneva, kot pomoč pri načrtovanju. Vedno se ravnajte po svojem računalniku in svoji usposobljenosti.
+  check_title: Preverjanje sopotapljača, prebrano na glas
+  check:
+  - Plovnost
+  - Uteži
+  - Zaponke
+  - Zrak
+  - Končni pregled
+  check_note: 'Mokrim rokam se telefona ni treba dotikati: vsak korak prebere in počaka na vas.'
+  more: Vse za načrtovanje potovanja
+devices:
+  title: En dnevnik. *Vse naprave Apple*.
+  lede: To ni raztegnjena aplikacija za telefon. Na iPadu je dovolj prostora, da potop razgrnete, Mac je prava pisalna miza, Apple Watch Ultra pa svoje potope prinese domov kar sam.
+  pick: Pokaži
+  views:
+  - Potop
+  - Vrsta
+  - Vaša statistika
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Trije stolpci, bližnjice na tipkovnici, povleci in spusti.
+    ipad: Dve strani druga ob drugi ali ena visoka. Obrnite ga in vse se preuredi.
+    iphone: Vse pod enim palcem, tudi z mokrimi rokami.
+    duo: Odpre se v dnevnik na dveh straneh.
+    watch: Vaš dnevnik na prvi pogled in preverjanje nitroxa z vrtenjem kronice.
+  alts:
+  - mac: '{app} na Macu: dnevnik, globinski profil in vreme tistega dne drug ob drugem'
+    ipad: Isti potop na iPadu
+    iphone: Isti potop na iPhonu
+  - mac: Indijska plamenka na Macu z velikostjo, globino, razširjenostjo in varstvenim statusom
+    ipad: Ista vrsta na iPadu
+    iphone: Ista vrsta na iPhonu
+  - mac: 'Statistika na Macu: čas pod vodo, rekordi in kar izstopa'
+    ipad: Vaš svet v številkah na iPadu
+    iphone: Pregled leta na iPhonu
+  more: Kako se prilagodi vsaki napravi
+watch:
+  title: Dnevnik
+  when: 214 · 9. dec.
+  tiles:
+  - v: '214'
+    l: Potopi
+  - v: '173'
+    l: Vrste
+  - v: 181 h
+    l: Pod vodo
+  - v: 38 m
+    l: Najgloblji
+more:
+  title: In še marsikaj *drugega*.
+  lede: Izberite, kar vas zanima. Ostalo preskočite, saj vas bo počakalo.
+  all: 'Vse funkcije: {n}'
+  ask:
+    t: Vprašajte svoj dnevnik
+    d: Preprosta vprašanja, odgovori nastanejo na vaši napravi.
+    q:
+    - Kdaj je bil moj zadnji morski konjiček?
+    - Koliko potopov s Samom pod 30 metri?
+    - Katera je bila najbolj mrzla voda doslej?
+    a:
+    - V zalivu Blenny Bay, na 212. potopu. Bil je bodičasti morski konjiček, na pesku na 9 metrih.
+    - Štirinajst. Najgloblji je bil na Zenobii, na 38 metrih.
+    - '4 °C, februarja v Stoney Covu. Zapisali ste: »nikoli več«.'
+  cards:
+    t: Izkaznice, ki jih je lepo pokazati
+    d: Vaši certifikati, oblečeni v prizor s tečaja in pri roki, ko stojite pred pultom potapljaškega centra. Dodate jih lahko tudi v Applovo Denarnico.
+    names:
+    - Open Water
+    - Greben
+    - Reševanje
+    - Razbitine
+    - Nočni potop
+    - Globoki potop
+    - Fotograf
+    - Kaverna
+    - Pod ledom
+    - Potop v toku
+    - Na dah
+    - Divemaster
+  offline:
+    t: Ni signala? Ni problema.
+    d: Vodnik, dnevnik in vpisovanje delujejo tudi na safariju sredi ničesar. Ko spet ujamete signal, se vse uskladi.
+  buddies:
+    t: Pošljite ga sopotapljačem
+    d: En potop, vsi dnevniki. Pošljite osnovne podatke in fotografije vsem, ki imajo {app}.
+  share:
+    t: Ustvarjeno za bahanje
+    d: Potop ali žival spremenite v kartico, zgodbo ali kratek film. Vse nastane na vaši napravi.
+  emergency:
+    t: Pomoč v dveh dotikih
+    d: Številke za klic v sili tam, kjer ste, vaše zavarovanje in vaši podatki. Vse to tudi brez signala.
+  gear:
+    t: Oprema, ki pride na servis
+    d: Šteje potope z vsakim regulatorjem in vam pove, kdaj je čas za servis.
+  widgets:
+    t: Na domačem zaslonu
+    d: Vaše naslednje potovanje, zadnji potop, znak dneva.
+  yours:
+    t: Vaše je, vzemite s sabo
+    d: Izvozite vse, natisnite pravi dnevnik ali vsak mesec prejmite varnostno kopijo po e-pošti.
+price:
+  title: Ena naročnina. V njej je *vse*.
+  lede: Brez paketov, brez zaklenjenih kotičkov, brez oglasov. Vse skupaj {days} dni preizkušajte in se šele potem odločite.
+  yearly: Letno
+  monthly: Mesečno
+  per_year: na leto
+  per_month: na mesec
+  yearly_note: Ceneje kot leto dni mesečnih plačil.
+  items:
+  - Vse funkcije na napravah iPhone, iPad, Mac in Apple Watch
+  - Neomejeno potopov, živali, fotografij in videov
+  - Sinhronizacija med vsemi vašimi napravami
+  - Ves vodnik po morskem življenju, tudi brez povezave
+  - Brez oglasov. Nikomur ne prodamo ničesar.
+  trial: Za preizkus potrebujete račun, ne pa podatkov za plačilo, zato vam ničesar ni treba pravočasno odpovedati.
+  lapse: 'Če nehate plačevati, dnevnik ostane vaš: še vedno ga lahko berete in izvozite vsak potop.'
+faq:
+  title: Preden skočite v vodo
+  items:
+  - q: Je {app} potapljaški računalnik?
+    a: Ne. Je dnevnik. Potope zabeleži, ko so že za vami, in pomaga načrtovati naslednjega, nikoli pa ne nadomesti vašega potapljaškega računalnika, vaše usposobljenosti ali vaše presoje.
+  - q: Ali bo deloval z mojim potapljaškim računalnikom?
+    a: Zelo verjetno. {app} prek Bluetootha prenaša potope s številnih modelov znamk Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi in drugih. Potopi z ur Garmin pridejo kot datoteke, potopi z ure Apple Watch Ultra pa kar sami.
+    link: features/dive-computers/#models
+  - q: Lahko prenesem svoj stari dnevnik?
+    a: Da. Uvozite datoteke UDDF, Subsurface, FIT in preglednice (CSV) ali fotografirajte strani papirnatega dnevnika in pred shranjevanjem preverite, kaj je aplikacija prebrala.
+  - q: Deluje tudi brez signala?
+    a: Da. Vpisovanje, ves dnevnik in vodnik po vrstah delujejo brez povezave, ko se vrnete, pa se vse sinhronizira. Povezavo potrebujejo le sprotne stvari, kot sta napoved in pametno iskanje.
+  - q: Kaj se zgodi, ko se {days}-dnevni preizkus izteče?
+    a: Naročite se lahko za {yearly} na leto ali {monthly} na mesec. Če se ne, dnevnik ostane na voljo samo za branje, izvozite pa ga lahko v celoti in kadar koli želite.
+  - q: Kam gredo moje fotografije?
+    a: V vaše Applove Fotografije ali vaš iCloud, kar izberete. Mi kopij ne hranimo. Če sopotapljaču skupaj s potopom pošljete fotografije, se te kopije po 30 dneh izbrišejo.
+  - q: Obstaja različica za Android?
+    a: Trenutno ne. {app} je narejen za iPhone, iPad, Mac in Apple Watch.
+  more: Več pomoči
+end:
+  title: Kje se boste *potopili* naslednjič?
+  lede: S sabo vzemite dnevnik, ki si bo to zares zapomnil.
+footer:
+  features: Funkcije
+  explore: Razišči
+  help: Pomoč
+  legal: Pravno
+  support: Podpora
+  privacy: Zasebnost
+  terms: Pogoji uporabe
+  licence: Licence
+  credits: Avtorji slik
+  about: 'Več od avtorja: {developer}'
+  tagline: Aplikacijo je naredil potapljač, ki je vedno znova pozabil, kako se reče tisti ribi.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch in App Store so blagovne znamke družbe Apple Inc. Druga imena pripadajo svojim lastnikom, ki z aplikacijo {app} niso povezani.
+notfound:
+  title: Tok vas je odnesel z lokacije
+  body: Tu ni nobene strani, samo zelo prepričljiva riba žaba, ki se dela, da je skala. Počasi se dvignite in začnite znova.
+  back: Nazaj na gladino
+chapters:
+  title: Vse, kar *zmore*.
+  lede: Vse funkcije ({n}) v osmih kratkih poglavjih. Poiščite tisto, ki vas zanima, ali pa se kar sprehodite.
+  meta_title: Vse funkcije
+  meta_description: 'Vse funkcije potapljaškega dnevnika {app}: vodnik po morskem življenju, prenos s potapljaškega računalnika, statistika, načrtovanje in varnostne kopije.'
+  search: Išči po funkcijah
+  search_placeholder: Poskusite »nitrox«, »fotografija« ali »Siri«
+  none: Ničesar takega ni. Na strani za pomoč nam povejte, kaj ste upali najti.
+  all: Vse
+  count: 'Funkcije: {n}'
+  next: Naslednje poglavje
+  open: Odpri to poglavje
+  star: Glavne zvezde
+  rest: In podrobnosti
+  try_it: Preizkusite tukaj
+  sealife_demo: Raziščite 2.280 živali iz vodnika, kar v brskalniku.
+  signals_demo: Vseh 57 znakov na videu in kviz, ki pokaže, kaj ste si zapomnili.
+  sea-life:
+    name: Morsko življenje
+    title: Dajte mu *ime*.
+    lede: Trinajst tisoč vrst, narisanih, opisanih in na voljo brez povezave, z iskanjem, ki vam ne zameri, če ste si zapomnili samo proge.
+    meta_title: Vodnik po morskem življenju in ribah za potapljače
+    meta_description: Prepoznajte ribe in druge morske živali med 13.000 vrstami. Iščite po barvi, opisu ali imenu in vodite življenjski seznam z datumi in kraji.
+  logbook:
+    name: Dnevnik
+    title: Potop, *zapisan*, kot se spodobi.
+    lede: Pol minute na čolnu ali ura na kavču. Sprejme toliko podrobnosti, kot jih želite dati, in nikoli ne sitnari za več.
+    meta_title: 'Potapljaški dnevnik: aplikacija za vpis potopov'
+    meta_description: 'Vpišite potop v nekaj sekundah: z oznako globine, z glasom ali s fotografijo papirnatega dnevnika. S fotografijami, plini, vremenom, potovanji in iskanjem.'
+  dive-computers:
+    name: Potapljaški računalniki
+    title: Naj *piše računalnik*.
+    lede: Prenesite potope prek Bluetootha, naravnost z ure Apple Watch Ultra ali iz datotek, ki jih pustijo za sabo druge aplikacije.
+    meta_title: Prenos s potapljaškega računalnika na iPhone
+    meta_description: Prenesite potope z računalnikov Shearwater, Suunto, Scubapro, Mares, Cressi in drugih prek Bluetootha ali jih uvozite iz Apple Watch Ultra, Garmin in UDDF.
+  stats-and-map:
+    name: Statistika in zemljevid
+    title: Poglejte, kaj se je *nabralo*.
+    lede: Kje vse ste bili, kako ste se spremenili in še kakšno presenečenje. Pove vam samo tisto, kar številke res podpirajo.
+    meta_title: Statistika potopov, zemljevid in mejniki
+    meta_description: Vse obiskane potapljaške lokacije na zemljevidu, predvajanje vašega potapljaškega življenja, poraba zraka, rekordi in 246 mejnikov v enajstih zbirkah.
+  planning:
+    name: Načrtovanje
+    title: Vse *pred* skokom v vodo.
+    lede: Potovanje, oprema, znaki, plin in napoved, v takem vrstnem redu, kot jih boste potrebovali.
+    meta_title: Načrtovanje potopa, potapljaški znaki in oprema
+    meta_description: 'Načrtujte potapljanje: časi brez dekompresije, razmere na morju, 57 znakov na videu, preverjanje sopotapljača, seznam za pakiranje, servis in nujne številke.'
+  sharing:
+    name: Deljenje in ljudje
+    title: Potopi so boljši, ko jih *poveste*.
+    lede: Kartice in filmi, vredni objave, in hitrejša pot, da en potop pride v dnevnike vseh.
+    meta_title: Delite potope in jih pošljite sopotapljačem
+    meta_description: Potop ali vrsto spremenite v kartico, zgodbo ali kratek video, pošljite potope sopotapljačem in imejte stran za vsakogar, s komer se potapljate.
+  devices:
+    name: Na vaših napravah
+    title: Doma na *vsakem Applovem zaslonu*.
+    lede: Oblikovano za vsako napravo posebej, nato pa povezano s pripomočki, Siri in vsem drugim hišnim pohištvom.
+    meta_title: Potapljaški dnevnik za iPad, Mac in Apple Watch
+    meta_description: '{app} je narejen za iPhone, iPad, Mac in Apple Watch: pripomočki, Siri, Spotlight, Sprotne dejavnosti, Handoff in Zdravje so že vgrajeni.'
+  your-data:
+    name: Vaši podatki
+    title: To je *vaš* dnevnik.
+    lede: Deluje brez signala, sinhronizira se, ko se lahko, in odide z vami, kadar koli rečete.
+    meta_title: Potapljaški dnevnik brez povezave, s kopijami
+    meta_description: Vpisujte potope brez signala in jih sinhronizirajte pozneje. Fotografije ostanejo v vašem iCloudu. Izvoz v UDDF, CSV ali PDF in mesečne varnostne kopije.
+features:
+  guide:
+    t: Vodnik po 13.000 vrstah
+    d: Ribe, morski psi, skati, polži, korale, raki in vse vmes, izbrani zato, ker jih potapljači res srečujejo. 3.000 najpogosteje vpisanih ima slike že vgrajene, zato so z vami tudi na čolnu brez signala.
+  describe:
+    t: Opišite, pa čeprav slabo
+    d: »Ploščata siva stvar, zakopana v pesek, rep kot bič.« Pametno iskanje prebere vaš opis in vrne najverjetnejše zadetke s slikami. Vi izberete tistega, ki ste ga videli.
+  species-page:
+    t: Stran za vsako žival
+    d: Prava velikost ob potapljaču, kako globoko živi, kje na svetu jo najdete, kaj jé in ali grize. Vaša opažanja so čisto na vrhu.
+  looks:
+    t: Samec, samica in mladič
+    d: Nekatere ribe so v enem življenju videti kot tri različne vrste. Slike vseh podob so druga ob drugi, vpišete pa lahko tisto, ki ste jo videli.
+  any-name:
+    t: Vsako ime je pravo
+    d: Iščite po splošnem, lokalnem ali znanstvenem imenu, po starem znanstvenem imenu ali po tistem, kar piše v akvaristični trgovini. Vsa vodijo do iste živali.
+  colour-search:
+    t: Iskanje po barvah
+    d: Izberite barve, ki se jih spomnite, in vodnik na vrh postavi najverjetnejše živali.
+  life-list:
+    t: Vaš življenjski seznam
+    d: Vse vrste, ki ste jih kdaj vpisali, s podatkom, kdaj in kje ste se prvič srečali in kolikokrat od takrat.
+  to-find:
+    t: Še neodkrito
+    d: 'Druga plat seznama: pogoste živali s krajev, kjer se potapljate, ki jih še niste vpisali, prikazane kot tihe silhuete.'
+  nearby:
+    t: Opaženo v bližini
+    d: Kaj so zabeležili drugi potapljači v vaši okolici. Opažanja se delijo anonimno, zaokrožena na veliko območje in mesec, prikažejo pa se šele, ko se strinjata dva.
+  seasons:
+    t: Pravi mesec
+    d: Kdaj se vrsta običajno pojavlja na posameznem kraju, da boste rezervirali za mante, ne pa za teden po njih.
+  wildlife:
+    t: Kdo živi tam
+    d: Izberite kateri koli kraj na svetu in poglejte petdeset živali, ki jih potapljači tam najpogosteje zabeležijo. Tiste, ki ste jih že videli, so odkljukane.
+  count:
+    t: Ena želva ali dvesto trnobokov
+    d: Z dotikom vpišite, koliko ste jih videli, in dodajte svoje besede, kadar številka ni dovolj.
+  hazards:
+    t: Tega raje pazite
+    d: Strupene bodice, ožigi, ugrizi in slaba volja so na strani jasno označeni.
+  conservation:
+    t: Kako ji gre
+    d: Varstveni status vsake vrste, od najmanj ogrožene do kritično ogrožene, na lestvici, ki jo razumete na prvi pogled.
+  just-described:
+    t: Skrivnostne živali
+    d: Če nikoli niste ugotovili, kaj je bilo, vpišite opis. {app} shrani vaše besede in pozneje predlaga možne vrste.
+  ask-for-species:
+    t: Je ne najdete?
+    d: Pošljite nam prošnjo kar iz izbirnika in pogledali bomo, ali jo lahko dodamo.
+  visual:
+    t: Začnite s fotografijo
+    d: Na sliki živali uporabite funkcijo Visual Intelligence na iPhonu in jo poiščite v vodniku.
+  folklore:
+    t: Ljudsko izročilo
+    d: Poskusite poiskati morsko deklico. Ali pa neko stanovalko jezera Loch Ness.
+  quick-log:
+    t: Vpis v nekaj sekundah
+    d: Povlecite oznako po vrvi do globine, tapnite čas, tapnite, kar ste videli. Vaše običajne lokacije, sopotapljači in plini že čakajo.
+  voice:
+    t: Raje povejte
+    d: »Dvaindvajset metrov, petdeset minut, na nitroxu s Samom, videla sva ribo žabo.« Obrazec se izpolnjuje, medtem ko govorite, in osvetli, kar je slišal, da lahko preverite.
+  paper:
+    t: Fotografirajte papirnati dnevnik
+    d: Usmerite kamero v stran in aplikacija prebere pisavo, stran razčleni na potope in vam vsakega pokaže v potrditev. Kar ni zanesljivo, je označeno z rumeno.
+  dive-page:
+    t: Stran za vsak potop
+    d: 'Profil, fotografije, živali, vreme in vaše opombe pod prizorom, ki se ujema s potopom: greben, razbitina, noč, led, kelp in drugi.'
+  photos:
+    t: Fotografije tam, kjer so nastale
+    d: Slike se s potopi povežejo po času posnetka in se na globinski profil pripnejo pri pravi minuti.
+  videos:
+    t: Tudi videi
+    d: Posnetki so ob fotografijah in se predvajajo kar v potopu.
+  colour:
+    t: Popravi barve
+    d: Vrne rdeče odtenke, ki jih je vzela voda, z drsnikom pa določite, koliko. Popravite eno fotografijo ali ves potop. Izvirnik se nikoli ne spremeni.
+  weather:
+    t: Vreme, ki ostane v spominu
+    d: Samo izpolni podatke o nebu, temperaturi zraka, sončnem zahodu in luni za kateri koli potop, tudi iz osemdesetih let.
+  gas:
+    t: Plini in jeklenke
+    d: Zrak, nitrox in trimix, več jeklenk, začetni in končni tlak ter poraba zraka, ki se izračuna sama.
+  kinds:
+    t: Z jeklenko, na dah in z dihalko
+    d: Vsaka zvrst ima svoje številčenje in svoj seštevek, potopi na dah pa ohranijo vsako zadrževanje diha.
+  trips:
+    t: Potovanja in tečaji
+    d: Potopi se sami združijo v potovanja, zato se štirinajst dni v Rdečem morju bere kot poglavje, ne kot seznam.
+  site-suggestions:
+    t: Lokacijo že pozna
+    d: 'Začnite tipkati ali se postavite na obalo: na voljo je na tisoče imenovanih potapljaških lokacij in vse, ki ste jih že vpisali.'
+  story:
+    t: Zgodba iz vaših opomb
+    d: Na napravah z Apple Intelligence iz podatkov in čačk o potopu nastane kratka, berljiva pripoved. Napiše se na vaši napravi.
+  ask:
+    t: Vprašajte svoj dnevnik
+    d: »Kdaj je bil moj zadnji morski konjiček?« Na napravah z Apple Intelligence vprašajte po domače. Odgovor nastane na vaši napravi, iz vaših potopov.
+  search-all:
+    t: Eno iskanje za vse
+    d: Potopi, lokacije, ljudje, živali, fotografije, znaki in nastavitve v enem samem polju.
+  recents:
+    t: Zapomni si, kdo in kje
+    d: Vaši zadnji sopotapljači, vodniki, potapljaški centri in lokacije so pri vsakem potopu oddaljeni en dotik.
+  merge:
+    t: Združi in razdvoji
+    d: Dva računalnika, en potop? Združite ju in obdržite oba profila. Ste se vmes dvignili na površje? Potop razdvojite. Oboje lahko razveljavite.
+  stickers:
+    t: Ustvari nalepko
+    d: Potop spremenite v sličico z Image Playground na napravah, ki ga imajo.
+  bluetooth:
+    t: Prenos prek Bluetootha
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon in drugi. Seznanite enkrat, potem je po vsakem potopu dovolj en dotik.
+  watch-ultra:
+    t: Apple Watch Ultra, samodejno
+    d: Potopi, ki jih zabeleži ura, pridejo z globino in temperaturo, pripravljeni za vpis. Brez kablov in brez izvažanja.
+  import:
+    t: Prinesite stari dnevnik
+    d: 'UDDF, Subsurface, FIT in preglednice: vse se prenese v ozadju in nič se ne uvozi dvakrat.'
+  garmin:
+    t: Ure Garmin
+    d: Potop iz Garmin Connect izvozite kot datoteko FIT in jo odprite v aplikaciji {app}, s profilom, plini in zadrževanji diha vred.
+  background:
+    t: Dela naprej tudi brez vas
+    d: Dolgi prenosi in veliki uvozi tečejo, medtem ko počnete kaj drugega, napredek pa vidite na zaklenjenem zaslonu.
+  matching:
+    t: Brez dvojnikov
+    d: Prenos se poveže s potopom, ki ste ga že vpisali ročno, in dopolni samo, kar manjka.
+  several:
+    t: Dva računalnika na enem potopu
+    d: Obdržite obe meritvi in na grafu preklapljajte med njima.
+  open-in:
+    t: Odpri v aplikaciji {app}
+    d: V Pošti, Datotekah ali Sporočilih tapnite datoteko s potopom in že je v dnevniku.
+  journey:
+    t: Predvajajte svoje potapljaško življenje
+    d: Pritisnite na predvajanje in zemljevid potuje od prvega potopa do zadnjega, število potopov pa medtem raste.
+  findings:
+    t: Kaj so opazile številke
+    d: »Zaradi močnega toka porabite 9 % več zraka.« »Največ vidite z Alexom.« Vsaka ugotovitev pove, na koliko potopih temelji, in se prikaže šele, ko jih je dovolj.
+  milestones:
+    t: 246 mejnikov
+    d: Za mrzlo vodo, zgodnja jutra, nove države, skupne potope in opaženi drobiž. Nikoli za to, da ste šli globlje, kot bi smeli.
+  air-use:
+    t: Poraba zraka
+    d: 'Kako se spreminja skozi leta in kaj vpliva nanjo: tok, mraz, globina, družba.'
+  world:
+    t: Vaš svet
+    d: Vse države in morja, kjer ste se potapljali, primerjani po vidljivosti, toploti, ocenah in novih vrstah.
+  year:
+    t: Vaše leto
+    d: Vsak dan pod vodo kot kvadratek, vaši najboljši meseci in kaj je bilo novega.
+  buddies-stats:
+    t: Vi in oni
+    d: Koliko skupnih potopov imate s kom, kje in kaj ste videli skupaj.
+  site-pages:
+    t: Stran za vsako lokacijo
+    d: Vsi vaši potopi tam, kaj ste videli, kakšno je običajno in s kom ste bili.
+  your-sites:
+    t: Lokacije od vsepovsod
+    d: Na zemljevidu je na tisoče znanih potapljaških lokacij, nove pa se prikažejo, ko jih vpiše več kot en potapljač.
+  hidden-medals:
+    t: Skrite medalje
+    d: Ne bomo vam pokvarili presenečenja.
+  teaser:
+    t: Nekaj novega za suhe dni
+    d: Kadar se dlje časa ne potapljate, vas dnevnik pričaka z drobnim dejstvom o vašem potapljanju.
+  signals:
+    t: 57 potapljaških znakov na videu
+    d: Pod vodo jih pokaže potapljač v pravi opremi. Upočasnite jih ali jih obrnite, da vidite, kar vidi sopotapljač.
+  planner:
+    t: Načrtovalnik potopov
+    d: 'Čas brez dekompresije, delni tlak kisika in najboljša mešanica, medtem ko vlečete globino: z zrakom, nitroxom, na nadmorski višini ali v sladki vodi. Namenjen je načrtovanju in nikoli ne nadomesti vašega računalnika.'
+  trip-plan:
+    t: Naslednje potovanje na enem mestu
+    d: Datumi, odštevanje, kakšno je morje takrat običajno, napoved, ko se približa, in kaj bi lahko videli.
+  practise:
+    t: Vadite znake
+    d: Telefon igra sopotapljača. Vi poveste, kaj pomenijo.
+  buddy-check:
+    t: Preverjanje, ki govori
+    d: Pri preverjanju sopotapljača vsak korak prebere na glas in počaka, da rečete, da je opravljen. Mokrim rokam se telefona ni treba dotakniti.
+  conditions:
+    t: Morje in nebo
+    d: Temperatura vode, valovi, tokovi in veter tam, kamor greste, zdaj in v običajnem letu.
+  packing:
+    t: Seznam za pakiranje
+    d: Pameten seznam za začetek, ki mu dodate svojo opremo in jo odkljukate, ko gre v torbo.
+  emergency:
+    t: V nujnem primeru
+    d: Prave številke za kraj, kjer ste, vključno s potapljaškimi linijami za nujne primere, in kaj storiti, medtem ko čakate. Deluje brez signala in od koder koli v aplikaciji.
+  emergency-details:
+    t: Vaši podatki pri roki
+    d: Zavarovanje, zdravstvene opombe in koga poklicati, na eni strani, ki jo lahko nekomu pokažete. Ostane na vaši napravi, razen če se odločite za sinhronizacijo.
+  gear:
+    t: Oprema in servis
+    d: Vsak regulator, računalnik in obleka s preštetimi potopi ter opomnik, ko je čas za servis ali baterijo.
+  renewals:
+    t: Nič ne poteče
+    d: Opomnik, preden potečejo zavarovanje, zdravstveni vprašalnik ali certifikat.
+  cert-cards:
+    t: Potapljaške izkaznice
+    d: Sprednja in hrbtna stran vsake vaše izkaznice, na prizoru, ki ustreza tečaju, in dovolj velika, da se prebere čez pult.
+  wallet:
+    t: Izkaznice v Denarnici
+    d: Dodajte certifikat v Applovo Denarnico in število potopov na njem bo vedno sveže.
+  arrival:
+    t: Opomnik ob prihodu
+    d: Če ga vklopite, vam {app} ponudi nov vpis, ko pridete na lokacijo, kjer ste se že potapljali. Podatek o tem, kje ste, nikoli ne zapusti vaše naprave.
+  share-studio:
+    t: Studio za deljenje
+    d: Potop, potovanje ali žival spremenite v sliko za objavo, zgodbo ali sporočilo. Izberite, kaj bo na njej in česa ne bo.
+  send-dive:
+    t: Pošljite ga sopotapljačem
+    d: Osnovne podatke potopa in izbrane fotografije delite z vsemi, ki so bili zraven, v bližini ali s povezavo. Potop pregledajo in že je v njihovem dnevniku. Tudi oni potrebujejo {app}.
+  buddy-swap:
+    t: Izmenjava kartic s sopotapljačem
+    d: Približajta telefona in že sta drug drugemu v dnevniku, s fotografijo vred.
+  share-video:
+    t: Kratek film o potopu
+    d: Profil se izriše, živali priplavajo, na zemljevid pade žebljiček. Od deset do trideset sekund, narejeno na vaši napravi.
+  species-cards:
+    t: Pohvalite se z opažanjem
+    d: Kartica za samo žival, z njenimi imeni, velikostjo in krajem, kjer sta se srečala.
+  people:
+    t: Stran za vsakogar
+    d: Vsi vajini skupni potopi, od prvega do zadnjega. Dodajte fotografijo ali popravite ime na vseh potopih hkrati.
+  contacts:
+    t: Izberite iz stikov
+    d: Dodajte sopotapljača iz svojega imenika, ne da bi aplikaciji {app} dali dostop do drugih stikov.
+  share-from-photos:
+    t: Iz Fotografij v potop
+    d: V aplikaciji Fotografije delite slike z aplikacijo {app} in po času same najdejo pravi potop.
+  community:
+    t: Koristno za druge potapljače
+    d: Vaša opažanja pomagajo vsem pokazati, kaj je v okolici, brez vašega imena, točnega kraja in datuma. Če vam to ni všeč, izklopite.
+  iphone:
+    t: iPhone
+    d: Narejeno za en palec na zibajočem se čolnu, z velikimi gumbi in enim rumenim, ki vedno pomeni vpis potopa.
+  ipad:
+    t: iPad
+    d: V ležečem položaju je na eni strani seznam in na drugi potop, v pokončnem ostane le ozka vrstica, podpisujete pa se s svinčnikom Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Prava aplikacija za Mac: eno okno, stranska vrstica, bližnjice na tipkovnici, povleci in spusti ter gumb v menijski vrstici.'
+  watch-app:
+    t: Apple Watch
+    d: Vaš dnevnik na prvi pogled, dodatki na številčnici za naslednje potovanje in preverjanje globine za nitrox z vrtenjem kronice.
+  watch-site:
+    t: Lokacija na zapestju
+    d: Ko pridete na lokacijo, kjer ste se že potapljali, vam ura lahko pokaže, kaj ste tam videli zadnjič.
+  widgets:
+    t: Pripomočki
+    d: Naslednje potovanje, zadnji potop, na današnji dan, naslednji mejnik, vrsta in znak dneva, v vseh velikostih, na domačem in zaklenjenem zaslonu, v načinu StandBy in na namizju Maca.
+  live-activity:
+    t: V živo na potapljaške dni
+    d: Med potopi se na zaklenjenem zaslonu odmerja vaš površinski interval.
+  siri:
+    t: Siri in Bližnjice
+    d: Vprašajte, kdaj ste se nazadnje potapljali in s kom, ali recite, naj vpiše potop.
+  spotlight:
+    t: V iskanju Spotlight
+    d: Vaši potopi, lokacije in živali se pokažejo, ko iščete po iPhonu ali Macu.
+  controls:
+    t: Nadzorno središče
+    d: Vpišite potop ali odprite stran za nujne primere iz Nadzornega središča, z zaklenjenega zaslona ali z gumbom za dejanja.
+  focus:
+    t: Zbranost za potapljaška potovanja
+    d: Ko je vklopljena Zbranost za potovanje, se {app} odpre na potovanju, druga obvestila pa prihrani za pozneje.
+  handoff:
+    t: Handoff
+    d: Začnite na telefonu in končajte na Macu, natanko tam, kjer ste ostali.
+  health:
+    t: Applovo Zdravje
+    d: Potope lahko shranite kot podvodne vadbe, če želite, da štejejo. Izklopljeno je, dokler tega ne vklopite.
+  translation:
+    t: Opombe v katerem koli jeziku
+    d: Opombo ali opis v drugem jeziku lahko prevedete na svoji napravi.
+  units:
+    t: Vaše enote
+    d: Metri ali čevlji, bar ali psi, Celzij ali Fahrenheit, kilogrami ali funti. Mešajte jih po želji.
+  languages:
+    t: Živali v vašem jeziku
+    d: Imena vrst v desetinah jezikov, tudi tako, kot jim pravijo v državi, kjer ste jih videli.
+  offline:
+    t: Deluje brez signala
+    d: Vpisovanje, dnevnik, fotografije in vodnik po vrstah so na vaši napravi. Sprotna napoved in pametno iskanje vljudno počakata, da se vrnete.
+  sync:
+    t: Vedno usklajeno
+    d: Uredite na iPadu in poglejte na telefonu. Če isti potop spremenite na dveh napravah, se ohranita obe spremembi.
+  own-cloud:
+    t: Vaše fotografije ostanejo vaše
+    d: Živijo v vaših Applovih Fotografijah ali v vašem iCloudu, kar izberete. Mi jih ne hranimo in prostora za shranjevanje vam ni treba kupiti.
+  backups:
+    t: Varnostne kopije v vaših rokah
+    d: Celotna kopija se shrani v mapo, ki jo izberete, le trenutek po vsaki spremembi.
+  email-backup:
+    t: Varnostna kopija po e-pošti
+    d: Če želite, enkrat na mesec prejmete povezavo za prenos vsega.
+  export:
+    t: Odidete, kadar želite
+    d: Vse potope izvozite kot UDDF, ki ga berejo drugi potapljaški dnevniki, ali kot preglednico.
+  printed:
+    t: Natisnjen dnevnik
+    d: Vse potope, potovanje ali tečaj postavite v pravi dnevnik formata A4 ali Letter, s fotografijami in prostorom za podpise.
+  bin:
+    t: Če si premislite
+    d: Izbrisani potopi počakajo trideset dni, če bi si premislili.
+  read-only:
+    t: Dnevnik ni talec
+    d: Ko se naročnina konča, lahko še vedno odprete vsak potop in izvozite vse skupaj.
+  privacy-first:
+    t: Brez oglasov, brez sledilnikov
+    d: Nič se ne prodaja in nihče vam ne sledi. Statistika uporabe je anonimna in jo lahko izklopite.
+  big-logbooks:
+    t: Za debele dnevnike
+    d: Preizkušeno s 5.000 potopi, tudi na starejših napravah.
+animals:
+  '137206': Orjaška črepaha
+  '220083': Mavrski idol
+  '159559': Velika plamenka
+  '214557': Belokonični grebenski morski pes
+  '217502': Orjaška murena
+  '210788': Dnevna hobotnica
+  '764917': Modri zmaj
+  '278243': Belopikasti orlovski skat
+  '278400': Riba klovn
+  '220001': Cesarska angelska riba
+  '219683': Rumeni kirurg
+  '220317': Velikoplavuti grebenski ligenj
+  '212237': Navadni morski konjiček
+  '1667027': Žalujoča sipa
+  '217529': Trakasta murena
+  '217851': Pisana riba žaba
+  '1026118': Orjaška manta
+  '273264': Mandarinska riba
+  '135301': Klobučnjak levja griva
+  '282248': Listnati morski zmaj
+  '220297': Pavja morska bogomolka
+search_words:
+  fish: riba, ribe, ribo, rib, ribica, ribice, ribico
+  shark: morski pes, morski psi, morskega psa, morske pse, morskih psov, pes, psi, psa, morski volk
+  ray: skat, skati, skata, skate, skatov, raža, raže, morski golob
+  slug: polžek, polžki, polžka, polžke, morski polžek, morski polžki, goli polž, goli polži, polž brez hišice, lazar, lazarji, morski zajček, morski zajčki, morski zajec
+  nudibranch: gološkrgar, gološkrgarji, gološkrgarja, gološkrgarje, gološkrgarjev, nudibranh, nudibranhi
+  crab: rakovica, rakovice, rakovico, rak, raki, raka, rake, rakov, rakec, samotarec, rak samotarec
+  shrimp: kozica, kozice, kozico, kozic, škamp, škampi, škampa, škampe, gambor, gambori
+  lobster: jastog, jastogi, jastoga, jastoge, rarog, rarogi
+  octopus: hobotnica, hobotnice, hobotnico, hobotnic
+  squid: ligenj, lignji, lignja, lignje, lignjev
+  cuttlefish: sipa, sipe, sipo, sip
+  jellyfish: meduza, meduze, meduzo, meduz, klobučnjak, klobučnjaki, klobučnjaka, klobučnjake, ožigalkar, ožigalkarji
+  coral: korala, korale, koralo, koral, koralnjak
+  anemone: vetrnica, vetrnice, vetrnico, morska vetrnica, morske vetrnice, morsko vetrnico, anemona, anemone
+  starfish: morska zvezda, morske zvezde, morsko zvezdo, morskih zvezd, zvezda, zvezde, zvezdo
+  urchin: morski ježek, morski ježki, morskega ježka, morske ježke, ježek, ježki, ježka, ježke, morski jež, jež
+  snail: polž, polži, polža, polže, polžev, morski polž, morski polži, morskega polža
+  shell: lupina, lupine, lupino, hišica, hišice, hišico, školjčna lupina, polžja hišica
+  clam: školjka, školjke, školjko, školjk, klapavica, klapavice, pokrovača, pokrovače, leščur
+  worm: črv, črvi, črva, črve, mnogoščetinec, mnogoščetinci, cevkar, cevkarji
+  sponge: spužva, spužve, spužvo, spužev, morska spužva, morske spužve
+  turtle: želva, želve, želvo, želv, morska želva, morske želve, morsko želvo, kareta, karete, kareto, črepaha, črepahe
+  snake: kača, kače, kačo, kač, morska kača, morske kače, morsko kačo
+  whale: kit, kiti, kita, kite, kitov
+  dolphin: delfin, delfini, delfina, delfine, delfinov, pliskavka, pliskavke, pliskavko
+  seal: tjulenj, tjulnji, tjulnja, tjulnje, morski lev, morski levi, morskega leva, morski medved, medvedjica, sredozemska medvedjica
+  eel: jegulja, jegulje, jeguljo, ugor, ugorji
+  seahorse: morski konjiček, morski konjički, morskega konjička, morske konjičke, konjiček, konjički, konjička
+  manta: manta, mante, manto, mant
+  stingray: morski bič, morski biči, morskega biča, morske biče, bič, skat bičar, bičasti skat
+  moray: murena, murene, mureno, muren
+  barracuda: barakuda, barakude, barakudo, barakud, baraka
+  lionfish: plamenka, plamenke, plamenko, plamenk, riba plamenka
+  clownfish: klovn, klovni, klovna, klovne, riba klovn, ribe klovni, nemo
+  butterflyfish: riba metulj, ribe metulji, metulj, metulji, metuljčnica, metuljčnice, metuljasta riba
+  parrotfish: riba papiga, ribe papige, papiga, papige, papigovka, papigovke, papagajka, papagajke
+  pufferfish: napihovalka, napihovalke, napihovalko, riba napihovalka, ribe napihovalke, fugu
+  hammerhead: kladvenica, kladvenice, kladvenico, kladvenic, morski pes kladvenica, kladvar
+  black: črn, črna, črno, črni, črne, črnega, črnih, črnimi, črnim, temen, temna, temno, temni, temne, temnimi
+  white: bel, bela, belo, beli, bele, belega, belih, belimi, belim
+  grey: siv, siva, sivo, sivi, sive, sivimi, sivim, srebrn, srebrna, srebrno, srebrni, srebrne, srebrnimi, srebrnkast, srebrnkasta
+  yellow: rumen, rumena, rumeno, rumeni, rumene, rumenih, rumenimi, rumenim, zlat, zlata, zlato, zlati, zlate, zlatimi
+  orange: oranžen, oranžna, oranžno, oranžni, oranžne, oranžnih, oranžnimi, oranžnim
+  red: rdeč, rdeča, rdeče, rdeči, rdečo, rdečih, rdečimi, rdečim, rdečkast, rdečkasta
+  pink: roza, rožnat, rožnata, rožnato, rožnati, rožnate, rožnatimi, pink
+  purple: vijoličen, vijolična, vijolično, vijolični, vijolične, vijoličnimi, vijoličast, vijoličasta, vijoličasto, vijola, lila, škrlaten, škrlatna
+  blue: moder, modra, modro, modri, modre, modrega, modrih, modrimi, modrim, plav, plava, turkizen, turkizna, turkizno, turkizni
+  green: zelen, zelena, zeleno, zeleni, zelene, zelenih, zelenimi, zelenim
+  brown: rjav, rjava, rjavo, rjavi, rjave, rjavih, rjavimi, rjavim, bež, peščen, peščena
+  tiny: droben, drobna, drobno, drobni, drobne, drobcen, drobcena, drobceno, drobceni, drobcene, čisto majhen, čisto majhna, čisto majhno, zelo majhen, zelo majhna, zelo majhno
+  small: majhen, majhna, majhno, majhni, majhne, mali, mala, malo, male, manjši, manjša, manjše
+  big: velik, velika, veliko, veliki, velike, večji, večja, večje
+  huge: ogromen, ogromna, ogromno, ogromni, ogromne, orjaški, orjaška, orjaško, orjaške, velikanski, velikanska, velikansko, zelo velik, zelo velika, zelo veliko, gromozanski, gromozanska
+  long: dolg, dolga, dolgo, dolgi, dolge, podolgovat, podolgovata, podolgovato
+  thin: tanek, tanka, tanko, tanki, tanke, vitek, vitka, vitko, vitki, vitke, ozek, ozka, ozko, suh, suha
+  round: okrogel, okrogla, okroglo, okrogli, okrogle, debel, debela, debelo, debeli, debele
+  flat: ploščat, ploščata, ploščato, ploščati, ploščate, sploščen, sploščena, sploščeno, ploska, plosk
+  striped: progast, progasta, progasto, progasti, progaste, proga, proge, progami, črtast, črtasta, črtasto, črtasti, črtaste, črta, črte, črtami, pasovi, pasast, pasasta
+  spotted: pikast, pikasta, pikasto, pikasti, pikaste, pika, pike, pikami, pikice, pikicami, lisast, lisasta, lisasto, lise, lisami, pegast, pegasta, pegasti, pege, pegami, marogast, marogasta
+  spiky: bodičast, bodičasta, bodičasto, bodičasti, bodičaste, bodeč, bodeča, bodeče, bodica, bodice, bodicami, trnast, trnasta, trni, trnje
+  transparent: prozoren, prozorna, prozorno, prozorni, prozorne, prosojen, prosojna, prosojno, prosojni, prosojne
+  legs: veliko nog, kopica nog, s kopico nog, noge, nog, noga, nogami, nogice, nožice
+  claws: klešče, klešč, kleščami, škarje, škarjami
+  tentacles: lovke, lovk, lovka, lovkami, tentakli
+  arms: kraki, krakov, krak, kraka, krake, roke, rokami, lovilke
+  wings: krila, kril, krilo, krili
+  skip: in, z, s, na, v, je, sem, smo, bil, bila, bilo, bili, videl, videla, videli, neka, nek, neko, ena, en, eno, zelo, precej, kopica, s kopico, kopico, kot, podoben, podobna, podobno, izgleda, videti, žival, živali, stvar, nekaj, ki, ima, morski, morska, morsko, pa, tudi, po, ob
+computers:
+  title: Je vaš *na seznamu*?
+  lede: '{app} bere podatke s številnih potapljaških računalnikov (modeli: {n}, proizvajalci: {m}). Če vašega ni tu, še vedno deluje vsak računalnik, katerega aplikacija zna izvoziti datoteke UDDF, FIT ali CSV.'
+  search: Poiščite svoj potapljaški računalnik
+  placeholder: Perdix, Descent, OSTC …
+  count: 'Potapljaški računalniki: {n}'
+  none: Tega še ni na seznamu. Iz njegove aplikacije izvozite datoteko UDDF, FIT ali CSV ali pa nam pišite in ga predlagajte.
+  bluetooth: Prek Bluetootha
+  garmin: Iz datotek, ki jih izvozi Garmin Connect
+  apple: Iz Applovega Zdravja, samodejno
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Morsko življenje: 2.280 morskih živali v slikah'
+  meta_description: Iščite med 2.280 ilustriranimi morskimi živalmi po imenu, barvi ali opisu. Pri vsaki velikost, globina, razširjenost, prehrana in imena v drugih jezikih.
+  title: Spoznajte *domačine*.
+  lede: Tapnite žival in glejte, kako plava. To je le pokušina vodnika v aplikaciji {app}, ki pozna več kot 13.000 vrst.
+  search: Išči po imenu ali opisu
+  placeholder: Majhna oranžna riba, orlovski skat, dolga tanka riba …
+  colours: Barve
+  groups_label: Skupina
+  all: Vse
+  sort: Razvrsti
+  sorts:
+  - Najpogosteje opažene
+  - Od A do Ž
+  - Najprej največje
+  - Najprej najmanjše
+  count: 'Živali: {n}'
+  none: Tu ni ničesar, kar bi ustrezalo. V aplikaciji jo lahko opišete z enim stavkom in umetna inteligenca ugotovi, kaj je bilo.
+  reset: Začni znova
+  surprise: Preseneti me
+  close: Zapri
+  previous: Prejšnja žival
+  next: Naslednja žival
+  also: Tudi
+  size: Zraste do
+  size_diver: Ob potapljaču
+  size_hand: Ob dlani
+  depth: Običajna globina
+  water: Voda
+  range: Zabeležena po svetu
+  habitat: Življenjski prostor
+  life: Življenjska doba
+  life_years: 'Največ let: {n}'
+  seen: Najpogosteje opažena
+  seen_rank: '{n}. mesto od 2.280'
+  care: Previdno
+  assessed: Ocenjeno leta {y}.
+  wiki: Več na Wikipediji
+  ai_title: V aplikaciji jo preprosto opišite.
+  ai: »Ploščata rjava stvar z modrimi pikami, ki se je zakopala v pesek.« {app} iz takega stavka z umetno inteligenco ugotovi, kaj ste videli. Na tej strani lahko iščete po imenu, barvi, velikosti in skupini.
+  diet: Prehrana
+  looks: Druge podobe
+  names: V drugih jezikih
+  names_more: Pokaži vse ({n})
+  status: Kako ji gre
+  photo: 'Ilustracija po fotografiji, avtor: {x}'
+  drawing: 'Ilustracija: {app}'
+  in_app: Ste jo videli? Vpišite jo v {app}.
+  link: Copy a link
+  copied: Kopirano
+  data: Podatki o vrstah so iz virov Wikipedia, Wikidata, WoRMS in iNaturalist. Glejte stran z licencami.
+  group:
+    fish: Ribe
+    shark_ray: Morski psi in skati
+    nudibranch: Gološkrgarji in morski zajčki
+    octopus_squid: Hobotnice, lignji in sipe
+    crustacean: Rakovice, kozice in jastogi
+    mammal: Kiti, delfini in tjulnji
+    reptile: Želve in morske kače
+    cnidarian: Korale, vetrnice in meduze
+    echinoderm: Morske zvezde in ježki
+    snail: Morski polži
+    bivalve: Školjke
+    worm: Črvi
+    sponge: Spužve
+    tunicate: Kozolnjaki
+    flatworm: Ploski črvi
+    bryozoan: Mahovnjaki
+    comb_jelly: Rebrače
+    chiton: Hitoni
+  colour:
+    black: Črna
+    white: Bela
+    grey: Siva
+    yellow: Rumena
+    orange: Oranžna
+    red: Rdeča
+    pink: Roza
+    purple: Vijolična
+    blue: Modra
+    green: Zelena
+    brown: Rjava
+  hab:
+    coral_reef: Koralni greben
+    rocky_reef: Skalnati greben
+    sand: Pesek
+    intertidal: Obrežni pas
+    open_water: Odprto morje
+    estuary: Rečna ustja
+    seagrass: Morska trava
+    rubble: Koralni drobir
+    mud: Mulj
+    mangrove: Mangrove
+    wall: Stene
+    kelp: Kelp
+    cave: Jame
+    wreck: Razbitine
+    deep_water: Globoka voda
+  diets:
+    invertebrates: Mali nevretenčarji
+    fish: Ribe
+    algae: Alge
+    plankton: Plankton
+    detritus: Ostanki
+    filter_feeder: Kar prinese tok
+    sponges: Spužve
+    coral: Korale
+    omnivore: Skoraj vse
+    seagrass: Morska trava
+    carrion: Mrhovina
+    jellyfish: Meduze
+    parasites: Zajedavci
+  danger:
+    territorial: Brani svoj teritorij
+    venomous_spines: Strupene bodice
+    may_bite: Lahko ugrizne
+    stings: Ožiga
+    sharp_spines: Ostre bodice
+    venomous_barb: Strupeno želo
+    venomous_bite: Strupen ugriz
+    large_shark: Ohranite razdaljo
+    venomous_dart: Strupena puščica
+    stinging_bristles: Pekoče ščetine
+  iucn:
+    LC: Najmanj ogrožena
+    NT: Skoraj ogrožena
+    VU: Ranljiva
+    EN: Ogrožena
+    CR: Kritično ogrožena
+    DD: Premalo podatkov
+    EW: Izumrla v naravi
+    EX: Izumrla
+  iucn_note:
+    LC: Razširjena in za zdaj brez težav.
+    NT: Blizu tega, da postane ogrožena.
+    VU: Tveganje, da izumre v naravi, je veliko.
+    EN: Tveganje, da izumre v naravi, je zelo veliko.
+    CR: Tveganje, da izumre v naravi, je izjemno veliko.
+    DD: Nihče jih ni preštel dovolj, da bi lahko sodili.
+    EW: V naravi ni ostala nobena.
+    EX: Ni ostala nobena.
+  look:
+    male: Samec
+    female: Samica
+    juvenile: Mladič
+signalpage:
+  meta_title: 'Potapljaški znaki z rokami: 57 znakov na videu'
+  meta_description: 'Naučite se 57 potapljaških znakov s kratkimi podvodnimi videi: V redu, težava, malo zraka, varnostni postanek ter znaki za morske pse, skate in želve.'
+  title: Povejte z *rokami*.
+  lede: 57 podvodnih znakov na videu. Poglejte znak, upočasnite ga, obrnite ga in preverite, ali bi ga prepoznali na 18 metrih.
+  groups:
+    all: Vseh 57
+    basics: Osnove
+    air: Zrak
+    problems: Težave
+    life: Morsko življenje
+  mirror: Pogled sopotapljača
+  mirror_off: Vaš pogled
+  slow: Polovična hitrost
+  normal: Polna hitrost
+  practise: Vaja
+  practise_lede: Deset znakov. Povejte, kaj vam sporoča sopotapljač.
+  start: Začni
+  score: '{n} od {x}'
+  score_all: Čisto vsi. Z vami bi se takoj potopili.
+  score_most: Dobro. Ponovite še tiste, ki so vam ušli.
+  score_few: Pred skokom v vodo jih je vredno še enkrat pogledati.
+  again: Še enkrat
+  stop: Nazaj na vse znake
+  question: '{n}. znak od {x}'
+  note: Znaki se razlikujejo med državami, organizacijami in potapljaškimi centri. Pred potopom se o njih vedno dogovorite s sopotapljačem.
+  in_app: So tudi v aplikaciji, brez povezave, za v kombi na poti do vode.
+support:
+  title: Pomoč
+  meta_title: Pomoč in stik
+  meta_description: Pomoč za {app}, potapljaški dnevnik za iPhone, iPad, Mac in Apple Watch. Vprašajte, prijavite težavo ali predlagajte zamisel. Odgovoril vam bo človek.
+  intro: Vaše sporočilo prejme človek, ki izdeluje {app}. Odgovor običajno dobite v nekaj dneh.
+  form_title: Pišite nam
+  kind_label: Za kaj gre?
+  kind_question: Vprašanje
+  kind_idea: Zamisel
+  kind_bug: Nekaj ne deluje
+  message_label: Vaše sporočilo
+  message_placeholder: Kaj se je zgodilo oziroma kaj bi radi vedeli?
+  email_label: Vaš e-poštni naslov
+  email_hint: Uporabimo ga samo za odgovor. Če odgovora ne potrebujete, pustite prazno.
+  send: Pošlji
+  sending: Pošiljanje …
+  sent: Poslano. Hvala.
+  failed: Sporočilo ni bilo poslano. Pišite nam na {email}.
+  too_short: Napišite, prosim, še malo več.
+  bad_email: Ta e-poštni naslov ni videti pravilen.
+  email_us: Raje pišete e-pošto? Naslov je {email}.
+  topics_title: Hitri odgovori
+  topics:
+  - q: Kako povežem svoj potapljaški računalnik?
+    a: Na računalniku vklopite način Bluetooth ali PC, nato v aplikaciji {app} odprite Vi › Potapljaški računalniki in ga izberite s seznama. Po prvem povezovanju nove potope prenesete z enim dotikom. Če se ne prikaže, preverite, ali je Bluetooth vklopljen in ali ni računalnik že povezan z aplikacijo proizvajalca.
+  - q: Kako prenesem potope z ure Garmin?
+    a: V spletni različici Garmin Connect odprite potop, izberite meni z zobnikom in nato možnost za izvoz izvirnika (Export Original). Dobljeno datoteko odprite v aplikaciji {app} ali jo izberite v razdelku Uvoz in izvoz.
+  - q: Kako prenesem svoj stari dnevnik?
+    a: Odprite Vi › Uvoz in izvoz. {app} bere datoteke UDDF, Subsurface, FIT in CSV. Za papirnati dnevnik izberite Papirnati dnevnik, fotografirajte strani in preverite vsak potop, preden se shrani.
+  - q: Kako odpovem naročnino?
+    a: Na iPhonu ali iPadu odprite Nastavitve, tapnite svoje ime, nato Naročnine in izberite {app}. Na Macu odprite App Store, kliknite svoje ime in nato Nastavitve računa. Vse vam ostane na voljo do konca obdobja, ki ste ga plačali.
+  - q: Naročnina je plačana, a se ne pokaže
+    a: Preverite, ali ste prijavljeni v isti račun Apple, s katerim ste jo kupili, in v isti račun {app}. Nato v razdelku Vi odprite stran z naročnino in tapnite Obnovi nakupe. Če to ne pomaga, nam pišite.
+  - q: Kako dobim vračilo denarja?
+    a: Vsa plačila v trgovini App Store ureja Apple. Zahtevek oddajte na reportaproblem.apple.com, o njem pa odloči Apple.
+  - q: Kako izvozim ali izbrišem vse?
+    a: Uvoz in izvoz shrani vse vaše potope v datoteko. Če želite izbrisati račun in vse, kar hranimo, odprite Vi › Račun in sinhronizacija in izberite Izbriši račun.
+  - q: Vrsta manjka ali je podatek napačen
+    a: Sporočite nam prek zgornjega obrazca ali v izbirniku živali v aplikaciji uporabite možnost »Je ne najdete?«. Fotografija zelo pomaga.
+  more_title: To vprašajo vsi
+legal:
+  updated: 'Zadnja posodobitev: {date}'
+  on_page: Na tej strani
+privacy:
+  title: Pravilnik o zasebnosti
+  meta_title: Pravilnik o zasebnosti
+  meta_description: Kaj {app} hrani, kje to hrani, kdo še sodeluje ter kako podatke pogledate, izvozite ali izbrišete. Brez oglasov, brez sledilnikov, nič se ne prodaja.
+  lede: '{app} izdeluje {developer}, posameznik iz Združenega kraljestva, ki je odgovoren za vaše podatke. Na kratko: vaš dnevnik je vaš, oglasov in sledilnikov ni, prodano pa ni nikoli nič.'
+  sections:
+  - h: Vaš račun
+    p:
+    - Račun potrebujete, da se dnevnik lahko sinhronizira in obnovi. Prijavite se z računom Apple, z računom Google ali z e-poštnim naslovom. Hranimo vaš e-poštni naslov, vaše ime, če ga delite z nami, in podatek o tem, kateri način prijave ste uporabili. Uporabljamo jih za vodenje vašega računa in za odgovore vam, nikoli za trženje.
+  - h: Vaš dnevnik
+    p:
+    - Potopi, lokacije, imena ljudi, opažanja, certifikati, oprema in nastavitve, ki jih vnesete, so shranjeni na vaših napravah in na naših strežnikih pri ponudniku Cloudflare, da so vaše naprave usklajene in se nič ne izgubi. Pošiljajo se prek šifrirane povezave in se uporabljajo samo zato, da vam jih vrnemo.
+    - Podatki za nujne primere in zdravstveni podatki ostanejo na vaši napravi, razen če zanje vklopite sinhronizacijo. Fotografije, ki jih dodate sopotapljačem, in ljudje, ki jih povežete s svojimi stiki, ostanejo na vaši napravi.
+  - h: Fotografije in videi
+    p:
+    - 'Vaše fotografije in videi ostanejo pri vas. Izberete, ali se {app} nanje povezuje v Applovih Fotografijah ali hrani kopije v vašem iCloudu. Mi jih nikoli ne prejmemo, z eno izjemo: če pri pošiljanju potopa označite fotografije, so njihove pomanjšane kopije shranjene na naših strežnikih, da jih prejemnik lahko prevzame, po 30 dneh pa se izbrišejo.'
+    - Popravljanje barv, branje papirnatega dnevnika, poslušanje glasovnega vpisa, pisanje zgodbe o potopu in odgovarjanje na vprašanja o dnevniku v celoti potekajo na vaši napravi.
+  - h: Pošiljanje potopa
+    p:
+    - Če potop pošljete s povezavo, lahko osnovne podatke potopa (lokacijo, čas, globino, živali in označene fotografije) 30 dni vidi vsak, ki ima povezavo. Vaše opombe, ocena in podpisi niso vključeni. Pošiljanje telefonom v bližini poteka neposredno z enega telefona na drugega.
+  - h: Opažanja in potapljaške lokacije
+    p:
+    - Da potapljačem pokažemo, kaj je v okolici, se opažanja delijo brez vašega imena, zaokrožena na območje širine približno 150 km in na mesec, prikažejo pa se šele, ko sta na tem območju isto vrsto sporočila vsaj dva potapljača. Ime in položaj nove potapljaške lokacije se drugim prikažeta, ko jo vpišeta dva potapljača. Deljenje lahko izklopite v razdelku Vi › Zasebnost.
+  - h: Pametno iskanje
+    p:
+    - Ko žival opišete s svojimi besedami, se opis prek našega strežnika pošlje družbi Anthropic, katere model Claude predlaga, za katere vrste bi lahko šlo. Opis se ne pošlje skupaj z vašim imenom, računom ali lokacijo in Anthropic ga ne uporablja za učenje svojih modelov. Običajno iskanje po imenu poteka na vaši napravi.
+  - h: Lokacija
+    p:
+    - '{app} vas za dostop do lokacije prosi samo zato, da predlaga potapljaške lokacije, pokaže, kaj je v bližini, in pridobi razmere. Če vklopite opomnik ob prihodu, vaš iPhone spremlja, ali ste prišli na lokacije, kjer ste se že potapljali, in ta podatek nikoli ne zapusti naprave. Za pridobitev vremena, razmer na morju in zemljevidov se položaj pošlje storitvam Apple Weather, Apple Maps, NASA POWER ali Copernicus Marine Service, brez podatka o tem, kdo ste.'
+  - h: Zdravje, Denarnica in druge Applove funkcije
+    p:
+    - Z vašim dovoljenjem {app} iz Applovega Zdravja bere potope, globino in temperaturo vode, ki jih je zabeležila vaša ura Apple Watch, in tja shranjuje vaše potope kot vadbe, vendar samo, če to vklopite. Zdravstveni podatki se nikoli ne uporabljajo za nič drugega in se nikoli ne delijo. Ko dodate certifikat v Applovo Denarnico, se njegovi podatki pošljejo na naš strežnik samo za toliko časa, da se izkaznica podpiše, in se ne shranijo.
+  - h: Varnostne kopije po e-pošti
+    p:
+    - Če vklopite mesečne varnostne kopije, se kopija vašega dnevnika naloži na strežnik, vi pa po e-pošti prejmete zasebno povezavo za prenos. Hranimo deset najnovejših kopij in jih vse izbrišemo, če izbrišete račun. Kopijo lahko prenese vsak, ki ima povezavo, zato s tem e-poštnim sporočilom ravnajte previdno.
+  - h: Plačila
+    p:
+    - Vsa plačila ureja Apple. Prejmemo potrditev, da je naročnina aktivna, podaljšana ali povrnjena, nikoli pa podatkov o vaši kartici, imena ali naslova.
+  - h: Poročila o sesutjih in statistika v aplikaciji
+    p:
+    - Če se aplikacija sesuje, se poročilo pošlje storitvi Sentry v Evropski uniji, z vrsto naprave in podatkom o tem, kaj je aplikacija počela. Ne vsebuje ničesar iz vašega dnevnika.
+    - '{app} z našo lastno storitvijo pri ponudniku Cloudflare tudi anonimno šteje, katere funkcije se uporabljajo. Štetje nikoli ne vključuje ničesar, kar ste napisali, imen, krajev ali česar koli, kar bi vas določalo. Izklopite ga lahko v razdelku Vi › Zasebnost.'
+  - h: To spletno mesto
+    p:
+    - 'Spletno mesto ne nastavlja piškotkov ter nima oglasov in sledilnikov. Obiske štejemo z isto lastno storitvijo: stran, spletno mesto, s katerega ste prišli, državo in vrsto naprave. Pri tem se na vašo napravo ne shrani nič in nič vas ne določa. Napake na strani se sporočijo storitvi Sentry brez osebnih podatkov. Če izberete jezik, si ga zapomni vaš brskalnik. Fotografija, ki jo preizkusite v predstavitvi popravljanja barv, nikoli ne zapusti vaše naprave.'
+    opt_out: true
+  - h: Sporočila, ki nam jih pošljete
+    p:
+    - Če nam pišete, vaše sporočilo in e-poštni naslov uporabimo, da vam odgovorimo, pogovor pa ohranimo v svoji e-pošti, če bi nam še kdaj pisali. Na vašo prošnjo ga izbrišemo.
+  - h: Kdo še sodeluje
+    p:
+    - Podatke za nas obdelujejo Cloudflare (strežniki, shranjevanje in pošiljanje e-pošte), Apple (prijava, plačila, zemljevidi, vreme), Google (prijava, če jo izberete), Sentry (poročila o napakah) in Anthropic (pametno iskanje), in sicer samo za opravljanje teh nalog. Nekateri so zunaj Združenega kraljestva in Evropske unije, pri čemer veljajo standardna pogodbena varovala, ki jih zahteva zakon.
+  - h: Kako dolgo hranimo podatke
+    p:
+    - Vaš dnevnik hranimo, dokler imate račun, tudi po koncu naročnine, da se lahko vrnete k njemu. Izbrisane potope lahko obnovite 30 dni. Ko izbrišete račun, se vse, kar je povezano z njim, takoj odstrani z naših strežnikov, iz varnostnih kopij podatkovne zbirke pa v 30 dneh.
+  - h: Vaše pravice
+    p:
+    - V aplikaciji lahko vse pogledate in popravite, vse izvozite v razdelku Uvoz in izvoz ter izbrišete račun v razdelku Račun in sinhronizacija. Na naslovu {email} lahko tudi zahtevate kopijo, popravek ali izbris ali ugovarjate načinu uporabe podatkov. Če z odgovorom niste zadovoljni, se lahko pritožite pri svojem organu za varstvo podatkov. V Združenem kraljestvu je to Information Commissioner's Office.
+  - h: Otroci
+    p:
+    - '{app} ni namenjen otrokom, mlajšim od 13 let, in podatkov o njih zavestno ne hranimo. Če menite, da jih, nam pišite in jih bomo izbrisali.'
+  - h: Spremembe
+    p:
+    - Če se ta pravilnik spremeni, se spremeni tudi datum na vrhu. Če je sprememba pomembna, vas aplikacija o njej obvesti, preden začne veljati.
+privacy_opt:
+  counted: Obiski tega brskalnika se štejejo, anonimno.
+  not_counted: Obiski tega brskalnika se ne štejejo.
+  out: Ne štej mojih obiskov
+  in: Znova štej moje obiske
+terms:
+  title: Pogoji uporabe
+  meta_title: Pogoji uporabe
+  meta_description: 'Pogoji za uporabo aplikacije {app}: vaš račun, naročnina in brezplačni preizkus, varnost pri potapljanju, vaša vsebina in odgovornosti obeh strani.'
+  lede: To so pogoji med vami in izdelovalcem aplikacije {app} ({developer}) za uporabo aplikacije, storitve v ozadju in tega spletnega mesta. Z uporabo se strinjate s temi pogoji.
+  sections:
+  - h: Za potapljanje odgovarjate sami
+    p:
+    - '{app} je dnevnik in pripomoček za načrtovanje. Ni potapljaški računalnik, načrtovalnik dekompresije, medicinski pripomoček ali služba za nujne primere. Potapljanje vas lahko poškoduje ali ubije. Potapljajte se v okviru svoje usposobljenosti, uporabljajte potapljaški računalnik in veljavne tabele, preverite svoj plin in se pri odločitvah, ki vplivajo na vašo varnost, nikoli ne zanašajte na {app}.'
+    - Časi brez dekompresije, podatki o plinih, napovedi, opozorila o vrstah, številke za nujne primere in vse drugo v aplikaciji je lahko napačno ali zastarelo. Vse, kar je pomembno, preverite še drugje. V nujnem primeru najprej pokličite lokalno službo za klic v sili.
+  - h: Vaš račun
+    p:
+    - Potrebujete račun in imeti morate vsaj 13 let. Če v svoji državi še niste polnoletni, mora s temi pogoji v vašem imenu soglašati starš ali skrbnik. Podatke za prijavo varujte in nam sporočite, če menite, da jih je uporabil kdo drug.
+  - h: Preizkus in naročnina
+    p:
+    - Z novim računom lahko {days} dni uporabljate vse, ne da bi navedli podatke za plačilo. Po tem naročnina stane {yearly} na leto ali {monthly} na mesec oziroma toliko, kolikor App Store prikaže za vašo državo.
+    - Plačate prek svojega računa Apple, ko potrdite nakup. Naročnina se ob koncu vsakega obdobja samodejno podaljša, razen če podaljševanje izklopite najmanj 24 ur pred tem v nastavitvah svojega računa Apple. Veljajo Applova pravila o vračilih in morebitna pravica do odstopa, ki vam jo daje zakon.
+    - Brez naročnine je dnevnik na voljo samo za branje. Še vedno ga lahko v celoti pregledujete in izvozite. Če se cena zviša, vas Apple o tem vnaprej obvesti in vas prosi za soglasje, kadar to zahteva zakon.
+  - h: Licenca za uporabo aplikacije
+    p:
+    - Aplikacijo {app} lahko uporabljate na napravah Apple, ki so v vaši lasti ali pod vašim nadzorom, kot dovoljujejo pravila trgovine App Store in Applova standardna licenčna pogodba. Aplikacije ne smete kopirati, prodajati ali razstavljati, samodejno zajemati podatkov iz storitve ali storitve uporabljati tako, da škodujete drugim ali ovirate njeno delovanje. Za odprtokodne dele in podatke v aplikaciji veljajo njihove lastne licence, ki so navedene na strani z licencami.
+  - h: Kar vnesete
+    p:
+    - Vaš dnevnik, fotografije in opombe pripadajo vam. Dovolite nam, da jih shranjujemo in obdelujemo samo toliko, kolikor je potrebno, da storitev deluje za vas. Opažanja in imena lokacij, ki se delijo anonimno, kot opisuje pravilnik o zasebnosti, se lahko združijo in trajno prikazujejo drugim potapljačem.
+    - Delite samo tisto, kar imate pravico deliti, in bodite prijazni do ljudi, ki so na posnetkih in v zapisih.
+  - h: Spremembe in razpoložljivost
+    p:
+    - Zelo se trudimo, da {app} deluje, vendar ne moremo obljubiti, da bo vedno na voljo ali brez napak. Funkcije se lahko spremenijo. Če bomo storitev kdaj ukinili, vas bomo o tem obvestili v razumnem roku in vam dali čas, da izvozite svoj dnevnik.
+  - h: Prenehanje
+    p:
+    - Svoj račun lahko kadar koli izbrišete. Račun, ki krši te pogoje ali ogroža storitev, lahko začasno onemogočimo, pri tem pa vam omogočimo izvoz dnevnika, razen če zakon to preprečuje.
+  - h: Za kaj odgovarjamo mi
+    p:
+    - Nič v teh pogojih ne omejuje naše odgovornosti za smrt ali poškodbo, ki jo povzroči naša malomarnost, za goljufijo ali za kar koli drugega, česar po zakonu ne smemo omejiti, in ne vpliva na vaše pravice potrošnika. Poleg tega odgovarjamo samo za izgube, ki so bile predvidljiva posledica naše kršitve teh pogojev, ne pa za poslovne izgube. Kolikor dopušča zakon, je naša skupna odgovornost do vas omejena na znesek, ki ste ga za {app} plačali v zadnjih dvanajstih mesecih.
+  - h: Pravo, ki velja
+    p:
+    - Velja pravo Anglije in Walesa. Če ste potrošnik drugje, ohranite varstvo, ki vam ga daje pravo kraja, kjer živite, in lahko zahtevek vložite pri domačem sodišču.
+  - h: Spremembe teh pogojev
+    p:
+    - Te pogoje lahko posodobimo. Če je sprememba pomembna, vas bomo v aplikaciji obvestili, preden začne veljati. Če se z njo ne strinjate, lahko {app} prenehate uporabljati in izvozite svoj dnevnik.
+  - h: Stik
+    p:
+    - Pišite na {email}.
+licence:
+  title: Licence
+  meta_title: Licence
+  meta_description: Licenca za uporabo aplikacije {app} ter odprtokodna programska oprema, pisave, fotografije in odprti podatki, ki pomagajo pri njenem nastajanju.
+  lede: Pogodba za uporabo aplikacije in zahvala ljudem, katerih delo je v njej.
+  app_title: Uporaba aplikacije {app}
+  app_body: 'Ko {app} prenesete iz trgovine App Store, se strinjate z Applovo standardno licenčno pogodbo za končnega uporabnika (End User Licence Agreement) in z dokumentom {terms}. Na kratko: aplikacijo lahko uporabljate na napravah Apple, ki so v vaši lasti ali pod vašim nadzorom, zanjo pa prejmete licenco in je ne kupite.'
+  app_link: Preberite Applovo standardno pogodbo
+  software_title: Odprtokodna programska oprema
+  software_body: '{app} uporablja te projekte. Njihove licence zahtevajo, da to povemo, in to z veseljem storimo.'
+  source_offer: libdivecomputer in LibDCSwift se uporabljata pod licenco LGPL. Če želite njuno izvorno kodo, kot je uporabljena v aplikaciji, ali vse potrebno za ponovno povezovanje z njima, pišite na {email}.
+  data_title: Odprti podatki
+  photos_title: Fotografije in ilustracije
+  photos_body: Ilustracije živali so lastno delo aplikacije {app}, mnoge pa temeljijo na fotografijah, deljenih pod odprtimi licencami. Vsi avtorji so navedeni na strani {credits}. Potapljaške fotografije na tem spletnem mestu so s spletišča Pexels, njihovi avtorji so navedeni spodaj.
+  items:
+    libdivecomputer: Komunicira s potapljaškimi računalniki
+    libdcswift: Povezuje libdivecomputer z napravami Apple
+    sentry: Poroča o sesutjih
+    font: Pisava v aplikaciji in na tem spletnem mestu
+    osm: Potapljaške lokacije. © sodelavci OpenStreetMap
+    worms: Znanstvena imena in razvrstitev
+    inaturalist: Kje in kdaj so vrste opažene ter njihova splošna imena
+    rls: Katere vrste beležijo potapljači na grebenih
+    wikidata: Imena v številnih jezikih in varstveni status
+    wikipedia: Podatki o vrstah, preoblikovani in skrajšani
+    naturalearth: Obrisi celin
+    copernicus: Temperatura morja, valovi in tokovi. Pripravljeno z uporabo informacij storitve E.U. Copernicus Marine Service
+    nasa: Vreme za starejše potope, iz projekta POWER raziskovalnega središča NASA Langley Research Center
+    appleweather: Vreme za novejše potope in napovedi
+credits:
+  title: Avtorji slik
+  meta_title: Avtorji slik
+  meta_description: Fotografi, katerih slike z odprtimi licencami so pomagale ilustrirati vodnik po morskem življenju v aplikaciji {app}.
+  lede: Ilustracije živali v aplikaciji {app} so narisane po referenčnih fotografijah, od katerih so jih veliko pod odprtimi licencami delili radodarni ljudje. To so fotografi in živali, ki so jih fotografirali.
+  search: Išči fotografe ali živali
+  count: 'Slike: {n}'
+  loading: Nalaganje seznama …
+signals:
+  ok:
+    t: V redu
+    d: Palec in kazalec skleneta krog, drugi prsti so iztegnjeni. Znak je vprašanje in hkrati odgovor nanj.
+  okSurface:
+    t: V redu na površju
+    d: Obe roki v krogu nad glavo ali ena dlan plosko na temenu.
+  up:
+    t: Gor
+    d: Palec kaže navzgor. Konča potop in ne pomeni »super«.
+  down:
+    t: Dol
+    d: Palec kaže navzdol.
+  stop:
+    t: Stoj
+    d: Dvignjena iztegnjena dlan, obrnjena naprej.
+  slowDown:
+    t: Počasneje
+    d: Iztegnjena dlan, obrnjena navzdol, počasi pritiska proti dnu.
+  level:
+    t: Ostani na tej globini
+    d: Iztegnjena dlan, obrnjena navzdol, se premika levo in desno.
+  lookAtMe:
+    t: Glej
+    d: Dva prsta pokažeta na oči, nato na tisto, kar je treba pogledati.
+  stayTogether:
+    t: Ostanimo skupaj
+    d: Oba kazalca, stisnjena drug ob drugega.
+  direction:
+    t: V to smer
+    d: Iztegnjena dlan s skupaj stisnjenimi prsti kaže smer.
+  safetyStop:
+    t: Varnostni postanek
+    d: 'Iztegnjena dlan, obrnjena navzdol, pod njo pa trije dvignjeni prsti druge roke: tri minute tukaj.'
+  followMe:
+    t: Za mano
+    d: Pokažite nase, nato z roko zamahnite naprej, v smer plavanja.
+  turnAround:
+    t: Obrnemo
+    d: Kazalec kaže navzgor in v vodi riše krog.
+  comeHere:
+    t: Pridi sem
+    d: Dlan je obrnjena navzgor, prsti vabijo proti vam.
+  watchMe:
+    t: Glej mene
+    d: Dva prsta pokažeta na sopotapljačeve oči, nato na vaše.
+  danger:
+    t: Nevarnost
+    d: Iztegnjena roka s stisnjeno pestjo, nato pokažite na nevarnost.
+  checkBuoyancy:
+    t: Preveri plovnost
+    d: Pokažite na sopotapljačev inflator, nato iztegnjeno dlan, obrnjeno navzdol, nežno zibajte gor in dol. Ta znak se med inštruktorji razlikuje.
+  armsStill:
+    t: Ne mahaj z rokami
+    d: Prekrižajte roke na prsih in jih držite pri miru, nato pokažite na sopotapljača. Ta znak se med inštruktorji razlikuje.
+  checkAir:
+    t: Koliko zraka imaš?
+    d: Dva prsta tapkata po odprti dlani ali pa pokažite na sopotapljačev manometer. Odgovorite s prsti, ki povedo tlak.
+  barLeft:
+    t: Preostali bari
+    d: Vsak prst je 10 bar, torej sedem prstov pomeni 70 bar. Nad 100 bar najprej pokažite T za 100, nato dodajte desetice.
+  halfTank:
+    t: 100 bar
+    d: 'Ena iztegnjena dlan leži na drugi v obliki črke T: približno pol jeklenke ali 1.500 psi. Pogosto je to trenutek za obrat.'
+  lowAir:
+    t: 50 bar
+    d: 'Pest na prsih: prišli ste do rezerve, približno 700 psi. Čas je za dvig skupaj s sopotapljačem.'
+  outOfAir:
+    t: Brez zraka
+    d: Iztegnjena dlan reže čez grlo. Pojdite do sopotapljačevega rezervnega regulatorja.
+  shareAir:
+    t: Deli zrak z mano
+    d: 'Prsti tapkajo po ustih: potrebujem tvoj rezervni regulator.'
+  problem:
+    t: Nekaj je narobe
+    d: Iztegnjena dlan se ziba levo in desno, nato pokaže na težavo.
+  ears:
+    t: Težava z ušesi
+    d: 'Pokažite na uho, nato zazibajte iztegnjeno dlan: ne morem izenačiti tlaka.'
+  unwell:
+    t: Slabo se počutim
+    d: S prsti, obrnjenimi proti sebi, pred glavo in telesom narišite velik oval.
+  cold:
+    t: Zebe me
+    d: Prekrižane roke, kot bi objeli samega sebe.
+  cramp:
+    t: Krč
+    d: Primite mišico, ki jo je zgrabil krč, in pokažite nanjo.
+  distressSurface:
+    t: Na pomoč (na površju)
+    d: Z eno roko mahajte nad glavo z ene strani na drugo.
+  shark:
+    t: Morski pes
+    d: Iztegnjena dlan pokonci na čelu, kot plavut.
+  hammerhead:
+    t: Kladvenica
+    d: Pesti na obeh straneh glave.
+  ray:
+    t: Manta
+    d: Obe roki sta razširjeni in počasi mahata kot krila.
+  stingray:
+    t: Morski bič
+    d: Ena iztegnjena dlan drsi po drugi, za modropikastega skata pa prst tapka pike po hrbtni strani dlani.
+  turtle:
+    t: Želva
+    d: Ena dlan leži na drugi, palca veslata kot plavuti.
+  dolphin:
+    t: Delfin
+    d: Kazalec valovi naprej, kot plava delfin.
+  seal:
+    t: Tjulenj ali morski lev
+    d: Roki sta iztegnjeni naprej in ploskata.
+  octopus:
+    t: Hobotnica
+    d: Prsti visijo iz pesti in migajo.
+  squid:
+    t: Ligenj
+    d: Kot hobotnica, le da prsti kažejo naprej, tako kot ligenj plava.
+  moray:
+    t: Murena
+    d: Dlan se odpira in zapira kot usta.
+  crab:
+    t: Rakovica
+    d: Obe dlani sta obrnjeni postrani, prsti in palca ščipajo kot klešče.
+  lobster:
+    t: Jastog
+    d: Kazalec in sredinec obeh rok se odpirata in zapirata kot škarje.
+  shrimp:
+    t: Kozica
+    d: Kazalca pokonci na obeh straneh čela, kot dolge tipalke.
+  nudibranch:
+    t: Gološkrgar
+    d: Dva prsta stojita na hrbtni strani druge dlani, kot njegovi rožički.
+  seahorse:
+    t: Morski konjiček
+    d: Obe roki gresta gor in dol, kot bi jahali lesenega konjička.
+  jellyfish:
+    t: Meduza
+    d: Ena dlan utripa, prsti se odpirajo in zapirajo kot lovke.
+  lionfish:
+    t: Plamenka
+    d: Prsti obeh rok so razprti in migajo, kot njene bodice.
+  scorpionfish:
+    t: Škarpena
+    d: Kot plamenka, le da dlani počivata na vrhu glave.
+  stonefish:
+    t: Riba kamen
+    d: Pest položite na dlan druge roke.
+  barracuda:
+    t: Barakuda
+    d: Ena iztegnjena dlan seka vzdolž druge roke.
+  pufferfish:
+    t: Napihovalka
+    d: Dlani, sklenjeni v kroglo, se razmikata in primikata, kot bi se napihovali.
+  trumpetfish:
+    t: Riba trobenta
+    d: Prsti se premikajo pred usti, kot bi igrali trobento.
+  napoleonWrasse:
+    t: Napoleonka
+    d: Pest na čelu, kot njena grba.
+  triggerfish:
+    t: Riba sprožilec
+    d: Kazalec se krči, kot bi pritiskali na sprožilec.
+  angelfish:
+    t: Angelska riba
+    d: Z enim prstom nad glavo narišite svetniški sij.
+  tuna:
+    t: Tun
+    d: Ena dlan se vrti ob drugi, kot bi odpirali konzervo in dvignili pokrov.
+  crocodilefish:
+    t: Krokodilja riba
+    d: Dlani skupaj, pri konicah prstov se odpirata in zapirata kot dolge čeljusti.

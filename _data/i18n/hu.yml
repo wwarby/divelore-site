@@ -1,0 +1,1342 @@
+meta:
+  locale: hu
+  title: '{app}: merülési napló és tengeri állathatározó iPhone-ra'
+  description: Merülési napló beépített állathatározóval. Rögzítsd pillanatok alatt a merülést, és nevezd meg 13 000 fajból, amit láttál. iPhone, iPad, Mac, Apple Watch.
+  og_title: '{app}. Minden merülés. Minden, amit láttál.'
+  og_description: Merülési napló, benne 13 000 faj határozójával. iPhone-ra, iPadre, Macre és Apple Watchra.
+  og_image_alt: 'Zöld tengeri teknős úszik a felszín alatt, mellette a felirat: Minden merülés. Minden, amit láttál.'
+nav:
+  skip: Ugrás a tartalomra
+  home: '{app}, kezdőlap'
+  main: Főmenü
+  features: Funkciók
+  sealife: Élővilág
+  signals: Kézjelek
+  price: Ár
+  support: Segítség
+  menu: Menü
+  close: Bezárás
+  depth_unit: m
+  depth_label: Ilyen mélyen jársz
+store:
+  get: '{app} letöltése'
+  long: Letöltés az App Store-ból
+  soon: Hamarosan az App Store-ban
+  trial: '{days} nap ingyen, fizetési adatok nélkül'
+  badge_alt: A {app} letöltése az App Store-ból
+  language: Nyelv
+hero:
+  line1: Minden merülés.
+  line2: Minden, amit láttál.
+  lede: Merülési napló, benne egy tengeri állathatározóval. Rögzítsd a merülést pillanatok alatt, tudd meg, mi úszott el melletted, és őrizd meg az egész történetet iPhone-on, iPaden, Macen és Apple Watchon.
+  down: Kezdd meg a süllyedést
+  phone_alt: 'A {app} egy iPhone-on: a tűzhal oldala a méretével, a neveivel és azokkal a merülésekkel, amelyeken felbukkant'
+find:
+  title: És *te* mit láttál?
+  lede: Sárga volt, fekete csíkokkal? Kicsi, piros és csupa láb? Írd be úgy, ahogy a hajón mesélnéd.
+  label: Keresés az állathatározóban
+  placeholder: 'Például: „kék és sárga hal”'
+  tries:
+  - narancssárga hal
+  - kék és sárga hal
+  - pettyes rája
+  - teknős
+  - rózsaszín meztelencsiga
+  - pörölycápa
+  count: '{n} állat illik rá'
+  count_one: 1 állat illik rá
+  none: Ilyen nevű itt nincs. Az app határozója sokkal többet ismer.
+  note: 'Ezek az app saját illusztrációi: ezen az oldalon {n}, az appban több mint 13 000 faj.'
+  more: Irány a tengeri élővilág
+log:
+  title: Kész, mire *felforr* a teavíz.
+  lede: Húzd le a jelölőt a kötélen. Koppints arra, amit láttál. Ennyi, a merülés be van írva, és a többinek is van helye, ha ráérsz.
+  card: Új merülés
+  depth: Max. mélység
+  depth_hint: Húzd a kötélen
+  time: Fenékidő
+  time_unit: perc
+  less: Öt perccel kevesebb
+  more_time: Öt perccel több
+  saw: Mit láttál?
+  save: Rögzítés
+  again: Még egy merülés
+  site: Barracuda Point
+  place: Sipadan, Malajzia
+  number: '{n}. merülés'
+  species: '{n} faj'
+  species_one: 1 faj
+  saved: Beírva.
+  book: A naplód
+  more: Minden, amit a napló tud
+  extras:
+  - icon: mic
+    t: Vagy csak mondd el
+    d: Mesélj a telefonnak a merülésről, és nézd, ahogy az űrlap magától kitöltődik.
+  - icon: camera
+    t: Vagy fotózd le
+    d: Fordítsd a kamerát a régi papírnaplóra, és oldalról oldalra visszakapod a merüléseidet.
+  - icon: bt
+    t: Vagy bízd a komputerre
+    d: Töltsd le a merülést a legtöbb Bluetooth-os búvárkomputerről vagy egyenesen az Apple Watch Ultráról.
+replay:
+  title: Aztán játszd *vissza* a merülést.
+  lede: A komputered mélységprofilja, rajta minden fotó és állat, pont annál a percnél, amikor történt. Húzd végig rajta az ujjad.
+  label: Mozgás a merülésben
+  depth: Mélység
+  time: Perc
+  temp: Víz
+  moments:
+  - t: Le a kötél mentén
+    d: Gáz negyven percre, sietni sehova.
+  - t: A kékségből előbukkan a roncs
+    d: Az orra 27 méteren van.
+  - t: Cserepesteknős, rendíthetetlenül
+    d: Hat percig szivacsot evett, és ügyet sem vetett senkire.
+  - t: Lila csupaszcsiga a zátony tetején
+    d: Három centi. Az egész hajó sorban állt érte.
+  - t: Biztonsági megálló
+    d: Három perc öt méteren, fölfelé bámulva.
+  photo_alts:
+  - Manta a nap előtt
+  - Hajóroncs orra a fehér homokon
+  - Búvár cserepesteknőst fotóz
+  - Lila-narancssárga csupaszcsiga
+  - Napsugarak egy cápa fölött
+  more: Így kerül még merülés a naplóba
+colour:
+  title: Hozd vissza a *pirosat*.
+  lede: A víz először a meleg színeket nyeli el. A Színjavítás kiszámolja, mit vett el a tenger az egyes fotókból, és visszaadja. Az eredeti pontosan olyan marad, amilyennek készült.
+  before: Eredeti
+  after: Javított
+  strength: Erősség
+  compare: Húzd el az összehasonlításhoz
+  pick: Próbáld másik fotón
+  own: Próbáld a sajátodon
+  own_note: A fotód ezen az eszközön marad. Semmit sem töltünk fel.
+  alts:
+  - Korallok egy zöldes árnyalatú zátonyon
+  - Teknős pihen egy tisztítóállomáson
+  - Roncs a tengerfenéken
+globe:
+  title: A te világod, többnyire *víz alatt*.
+  lede: Ezen a földgömbön minden fény egy valódi merülőhely. Rögzíts egy merülést, és felkerül a saját térképedre. Aztán indítsd el, és nézd végig sorban az évek búvárútjait.
+  play: Egy búvárélet lejátszása
+  stop: Szünet
+  drag: Húzással forgathatod a földgömböt
+  stops:
+  - Stoney Cove, Anglia
+  - Dahab, Egyiptom
+  - Marsa Alam, Egyiptom
+  - Kona, Hawaii
+  - Sipadan, Malajzia
+  - Palau
+  counter: '{n} merülés'
+  credit: Merülőhelyek © az OpenStreetMap közreműködői
+  more: Térkép, statisztika és mérföldkövek
+torch:
+  title: Mindig van, ami *felfedezésre vár*.
+  lede: 'Harminc méteren elfogy a fény. Világíts körbe a lámpáddal: az app számontartja, mit láttál már, és csendben megmutatja, mit nem.'
+  hint_mouse: A lámpát az egérrel mozgathatod
+  hint_touch: A lámpát az ujjaddal mozgathatod
+  found: 'Megvan: {n} / {x}'
+  all: Mind megvan. Ez egy mérföldkő.
+  medal_note: Egy a 246 mérföldkőből, amelyek közül néhány rejtett
+  reveal: Villanyt fel
+plan:
+  title: Légy kész a *nagy lépés* előtt.
+  lede: Ismételd át a kézjeleket a kisbuszban, nézd meg a nullidőt a hajón, és menj végig hangosan a társellenőrzésen a fedélzeten.
+  quiz_title: Mit mutat a merülőtársad?
+  quiz_right: Eltaláltad. {x}
+  quiz_wrong: 'Nem egészen. Ez a jel: „{x}”.'
+  quiz_next: Következő jel
+  quiz_more: Mind az 57 kézjel videón
+  planner_title: Meddig maradhatsz?
+  planner_depth: Mélység
+  planner_gas: Gáz
+  planner_gases:
+  - Levegő
+  - EAN32
+  - EAN36
+  planner_unit: perc
+  planner_label: nullidő
+  planner_deep: Ehhez a keverékhez túl mély
+  planner_note: A nap első merülésére vonatkozik, a tervezéshez ad segítséget. Mindig a komputered és a képzésed szerint merülj.
+  check_title: Társellenőrzés, felolvasva
+  check:
+  - Mellény
+  - Ólom
+  - Csatok
+  - Levegő
+  - Végső OK
+  check_note: 'Vizes kézzel nem kell a telefonhoz nyúlnod: felolvas minden lépést, és megvár.'
+  more: Minden, ami egy búvárút tervezéséhez kell
+devices:
+  title: Egyetlen napló. *Minden Apple-eszközön*.
+  lede: Nem egy széthúzott telefonos app. Az iPaden kényelmesen kiterítheted a merülést, a Macen rendes íróasztalod van, az Apple Watch Ultra pedig magától hazahozza a merüléseit.
+  pick: Mutasd
+  views:
+  - Egy merülés
+  - Egy faj
+  - A statisztikád
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Három oszlop, billentyűparancsok, húzd és ejtsd.
+    ipad: Két oldal egymás mellett vagy egy magas. Fordítsd el, és átrendeződik.
+    iphone: Minden elérhető egy hüvelykujjal, vizes kézzel is.
+    duo: Kinyitva kétoldalas napló.
+    watch: A naplód egy pillantásra, és nitroxellenőrzés a koronán.
+  alts:
+  - mac: 'A {app} egy Macen: egymás mellett a napló, a mélységprofil és az aznapi időjárás'
+    ipad: Ugyanaz a merülés egy iPaden
+    iphone: Ugyanaz a merülés egy iPhone-on
+  - mac: 'Az indiai tűzhal egy Macen: méret, mélység, elterjedés és természetvédelmi helyzet'
+    ipad: Ugyanaz a faj egy iPaden
+    iphone: Ugyanaz a faj egy iPhone-on
+  - mac: 'Statisztika egy Macen: víz alatt töltött idő, rekordok és ami kitűnik közülük'
+    ipad: A te világod számokban egy iPaden
+    iphone: Évi visszatekintés egy iPhone-on
+  more: Hogyan igazodik az egyes eszközökhöz
+watch:
+  title: Napló
+  when: 214 · dec. 9.
+  tiles:
+  - v: '214'
+    l: Merülés
+  - v: '173'
+    l: Faj
+  - v: 181 óra
+    l: Víz alatt
+  - v: 38 m
+    l: Legmélyebb
+more:
+  title: És még *rengeteg* minden.
+  lede: 'Nézd meg, ami érdekel. A többit hagyd nyugodtan: ott lesz, amikor kell.'
+  all: Az összes funkció ({n})
+  ask:
+    t: Kérdezd a naplódat
+    d: Egyszerű kérdések, a válasz az eszközödön születik.
+    q:
+    - Mikor láttam utoljára csikóhalat?
+    - Hányszor merültem Sammel 30 méter alá?
+    - Mi volt a leghidegebb víz, amiben merültem?
+    a:
+    - Blenny Bayben, a 212. merülésen. Tüskés csikóhal volt, a homokon, 9 méteren.
+    - Tizennégyszer. A legmélyebb a Zenobia volt, 38 méterrel.
+    - '4 °C, Stoney Cove-ban, februárban. Ezt írtad mellé: „soha többé”.'
+  cards:
+    t: Kártyák, amelyeket jó elővenni
+    d: A minősítéseid a tanfolyamhoz illő köntösben, készenlétben a búvárközpont pultjánál. Az Apple Tárcába is betehetők.
+    names:
+    - Open Water
+    - Zátony
+    - Rescue
+    - Roncs
+    - Éjszakai
+    - Mély
+    - Fotós
+    - Üreg
+    - Jég
+    - Sodródó
+    - Szabadtüdős
+    - Divemaster
+  offline:
+    t: Nincs térerő? Nem baj.
+    d: Az állathatározó, a naplód és a rögzítés a semmi közepén, egy szafarihajón is működik. Szinkronizálni ráér, ha újra van kapcsolat.
+  buddies:
+    t: Küldd el a társaidnak
+    d: Egy merülés, mindenki naplójában. Küldd el a főbb adatokat és a fotókat bárkinek, akinek megvan a {app}.
+  share:
+    t: Dicsekvésre tervezve
+    d: Csinálj egy merülésből vagy állatból kártyát, sztorit vagy rövidfilmet, közvetlenül az eszközödön.
+  emergency:
+    t: Segítség két koppintásra
+    d: A helyi segélyhívó számok, a biztosításod és az adataid, térerő nélkül is kéznél.
+  gear:
+    t: Felszerelés, ami szervizbe is jut
+    d: Minden automatánál számolja a merüléseket, és szól, ha esedékes a szerviz.
+  widgets:
+    t: A Főképernyődön
+    d: A következő utad, a legutóbbi merülésed, a nap kézjele.
+  yours:
+    t: A tiéd, vidd magaddal
+    d: Exportálj mindent, nyomtass igazi naplót, vagy kérj havonta biztonsági mentést e-mailben.
+price:
+  title: Egy előfizetés. *Minden* benne van.
+  lede: Nincsenek csomagok, lezárt sarkok és reklámok. Próbáld ki az egészet {days} napig, és csak utána dönts.
+  yearly: Éves
+  monthly: Havi
+  per_year: évente
+  per_month: havonta
+  yearly_note: Olcsóbb, mint egy éven át havonta fizetni.
+  items:
+  - Minden funkció iPhone-on, iPaden, Macen és Apple Watchon
+  - Korlátlan számú merülés, állat, fotó és videó
+  - Szinkronizálás az összes eszközöd között
+  - A teljes tengeri állathatározó, offline is
+  - Nincs reklám, és semmit sem adunk el senkinek
+  trial: A próbához fiók kell, fizetési adat nem, így azt sem kell észben tartanod, hogy lemondd.
+  lapse: 'Ha abbahagyod, a naplód a tiéd marad: továbbra is olvashatod, és minden merülést exportálhatsz.'
+faq:
+  title: Mielőtt vízbe ugrasz
+  items:
+  - q: Búvárkomputer a {app}?
+    a: Nem. Ez egy napló. A már megtörtént merüléseket rögzíti, és segít megtervezni a következőt, de sosem helyettesíti a búvárkomputeredet, a képzésedet vagy a józan ítélőképességedet.
+  - q: Működik a búvárkomputeremmel?
+    a: Nagy valószínűséggel igen. A {app} Bluetooth-on tölt le a Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi és mások sok modelljéről. A Garmin órák merülései fájlként jönnek át, az Apple Watch Ultráé pedig maguktól.
+    link: features/dive-computers/#models
+  - q: Áthozhatom a régi naplómat?
+    a: Igen. Importálhatsz UDDF-, Subsurface-, FIT- és táblázatfájlt (CSV), vagy lefotózhatod a papírnapló oldalait, és mentés előtt ellenőrizheted, mit olvasott ki belőlük az app.
+  - q: Térerő nélkül is működik?
+    a: Igen. A rögzítés, a teljes naplód és a fajhatározó offline is működik, és minden szinkronizálódik, ha újra van kapcsolat. Csak az élő dolgokhoz, például az előrejelzéshez és az okoskereséshez kell internet.
+  - q: Mi történik a {days} napos próbaidőszak után?
+    a: Előfizethetsz évi {yearly} vagy havi {monthly} áron. Ha nem teszed, a naplód csak olvasható lesz, de továbbra is bármikor exportálhatod az egészet.
+  - q: Hová kerülnek a fotóim?
+    a: A saját Apple Fotók könyvtáradba vagy az iCloudodba, ahogy választod. Mi nem tartunk meg másolatot. Ha egy merüléssel fotókat is küldesz a társadnak, azokat a másolatokat 30 nap után töröljük.
+  - q: Van androidos változat?
+    a: Jelenleg nincs. A {app} iPhone-ra, iPadre, Macre és Apple Watchra készül.
+  more: További segítség
+end:
+  title: Hol *merülsz* legközelebb?
+  lede: Vigyél magaddal egy naplót, amelyik rendesen emlékszik rá.
+footer:
+  features: Funkciók
+  explore: Felfedezés
+  help: Segítség
+  legal: Jogi tudnivalók
+  support: Kapcsolat
+  privacy: Adatvédelem
+  terms: Szolgáltatási feltételek
+  licence: Licencek
+  credits: Képek forrása
+  about: '{developer} további munkái'
+  tagline: Egy búvár készítette, aki mindig elfelejtette, hogy hívják azt a halat.
+  copyright: © {year} {developer}
+  trademark: Az Apple, az iPhone, az iPad, a Mac, az Apple Watch és az App Store az Apple Inc. védjegye. A többi név a tulajdonosáé, akiknek nincs kapcsolatuk a {app} appal.
+notfound:
+  title: Elsodródtál az oldalról
+  body: Itt nincs semmilyen oldal, csak egy igen tehetséges békahal, amelyik sziklának tetteti magát. Emelkedj lassan, és kezdd újra.
+  back: Vissza a felszínre
+chapters:
+  title: Minden, amit *tud*.
+  lede: Az összes funkció, szám szerint {n}, nyolc rövid fejezetben. Keresd meg, ami érdekel, vagy csak nézz szét.
+  meta_title: Minden funkció
+  meta_description: 'A {app} merülési napló minden funkciója iPhone-ra, iPadre és Macre: tengeri állathatározó, búvárkomputer letöltése, statisztika, tervezés, mentés.'
+  search: Keresés a funkciók között
+  search_placeholder: Például „nitrox”, „fotó” vagy „Siri”
+  none: Erre nincs találat. Írd meg a segítségoldalon, mit kerestél.
+  all: Mind
+  count: '{n} funkció'
+  next: Következő fejezet
+  open: Fejezet megnyitása
+  star: A nagyágyúk
+  rest: És a részletek
+  try_it: Próbáld ki itt
+  sealife_demo: Fedezz fel 2280 állatot a határozóból, itt a böngésződben.
+  signals_demo: Mind az 57 kézjel videón, kvízzel, hogy kiderüljön, mi maradt meg.
+  sea-life:
+    name: Élővilág
+    title: Add meg a *nevét*.
+    lede: Tizenháromezer faj rajzzal és leírással, offline is, és egy kereső, amelyik azt is megbocsátja, ha csak a csíkokra emlékszel.
+    meta_title: Tengeri állathatározó és halhatározó búvároknak
+    meta_description: Határozd meg 13 000 faj közül, mit láttál merüléskor. Keress szín, leírás vagy bármely név alapján, és vezess életlistát dátummal, hellyel, darabszámmal.
+  logbook:
+    name: Napló
+    title: Egy merülés, rendesen *leírva*.
+    lede: Fél perc a hajón vagy egy óra a kanapén. Annyi részletet fogad, amennyit adni akarsz, és sosem nyaggat többért.
+    meta_title: Merülési napló app búvároknak
+    meta_description: 'Rögzítsd a merülést pillanatok alatt: húzd be a mélységet, mondd el, vagy fotózd le a papírnaplót. Fotók, gázok, időjárás, búvárutak és kereső egy helyen.'
+  dive-computers:
+    name: Búvárkomputerek
+    title: Hadd *írjon* a komputered.
+    lede: Letöltés Bluetooth-on, egyenesen az Apple Watch Ultráról vagy a más appokból kimentett fájlokból.
+    meta_title: Búvárkomputer letöltése iPhone-ra
+    meta_description: 'Merülések letöltése Bluetooth-on: Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi és mások. Import Apple Watch Ultráról, Garminról, Subsurface, UDDF.'
+  stats-and-map:
+    name: Statisztika és térkép
+    title: Nézd meg, mi *jött ki belőle*.
+    lede: Merre jártál, mennyit változtál, és közben egy-két meglepetés. Csak azt mondja, amit a számok is alátámasztanak.
+    meta_title: Merülési statisztika, térkép és mérföldkövek
+    meta_description: Lásd térképen az összes merülőhelyed, játszd le a búváréletedet, kövesd a légfogyasztást és a rekordokat, és szerezz meg 246 mérföldkövet.
+  planning:
+    name: Tervezés
+    title: Minden, ami a csobbanás *előtt* kell.
+    lede: Az út, a felszerelés, a kézjelek, a gáz és az előrejelzés, abban a sorrendben, ahogy szükséged lesz rájuk.
+    meta_title: Merüléstervező, kézjelek és társellenőrzés
+    meta_description: 'Tervezz búvárutat: nullidő, tengeri körülmények, 57 kézjel videón, felolvasott társellenőrzés, csomaglista, felszerelés szervize és segélyhívó számok.'
+  sharing:
+    name: Megosztás és társak
+    title: A merülés *elmesélve* az igazi.
+    lede: Kártyák és kisfilmek, amelyeket érdemes kitenni, és egy gyorsabb út, hogy egy merülés mindenki naplójába bekerüljön.
+    meta_title: Merülések megosztása és küldése merülőtársaknak
+    meta_description: Csinálj egy merülésből vagy fajból megosztókártyát, sztorit vagy rövid videót, küldd el a társaid naplójába, és legyen oldala mindenkinek, akivel merültél.
+  devices:
+    name: Az eszközeiden
+    title: Otthon van *minden Apple-kijelzőn*.
+    lede: Mindegyikre külön megtervezve, aztán összekötve widgetekkel, Sirivel és a többi berendezési tárggyal.
+    meta_title: Merülési napló iPadre, Macre és Apple Watchra
+    meta_description: 'A {app} iPhone-ra, iPadre, Macre és Apple Watchra készült: widgetek, Siri, Spotlight, Élő tevékenységek, Handoff és Egészség.'
+  your-data:
+    name: Az adataid
+    title: Ez a *te* naplód.
+    lede: Térerő nélkül is működik, szinkronizál, amikor tud, és veled megy, amikor csak akarod.
+    meta_title: Offline merülési napló szinkronizálással és mentéssel
+    meta_description: Rögzíts merülést térerő nélkül, szinkronizálj később. A fotóid a saját Fotók appodban vagy iCloudodban maradnak. UDDF-, CSV-, PDF-export, havi mentés.
+features:
+  guide:
+    t: Határozó 13 000 fajhoz
+    d: Halak, cápák, ráják, csigák, korallok, rákok és minden, ami közöttük van, aszerint válogatva, amit a búvárok tényleg látnak. A 3000 leggyakrabban rögzített faj képe be van építve, így a hajón, térerő nélkül is ott van.
+  describe:
+    t: Írd le, akár rosszul
+    d: „Lapos, szürke izé a homokba ásva, ostorszerű farokkal.” Az okoskeresés elolvassa a leírásodat, és képekkel együtt hozza a legjobb tippjeit. Te választod ki, melyiket láttad.
+  species-page:
+    t: Minden állatnak saját oldal
+    d: A valódi mérete egy búvár mellett, milyen mélyen él, hol fordul elő a világban, mit eszik, és harap-e. A saját megfigyeléseid legfelül vannak.
+  looks:
+    t: Hím, nőstény és fiatal
+    d: Van hal, amelyik élete során három különböző fajnak is beillik. A változatok képei egymás mellett vannak, és azt rögzítheted, amelyiket láttad.
+  any-name:
+    t: Bármelyik név jó
+    d: Keress a köznapi, a helyi vagy a tudományos nevén, egy régi tudományos nevén vagy azon, ahogy az akvaristáknál hívják. Mind ugyanahhoz az állathoz vezet.
+  colour-search:
+    t: Keresés szín szerint
+    d: Válaszd ki a színeket, amelyekre emlékszel, és a határozó előre sorolja a legvalószínűbb állatokat.
+  life-list:
+    t: Az életlistád
+    d: 'Minden faj, amelyet valaha rögzítettél: mikor és hol találkoztatok először, és azóta hányszor.'
+  to-find:
+    t: Még felfedezésre vár
+    d: 'A lista másik oldala: gyakori állatok onnan, ahol merülni szoktál, amelyeket még nem rögzítettél. Csendes sziluettként várnak.'
+  nearby:
+    t: A közelben látták
+    d: Amit más búvárok a környékeden rögzítettek. A megfigyeléseket névtelenül osztjuk meg, nagy területre és hónapra kerekítve, és csak akkor jelennek meg, ha két ember is ugyanazt látta.
+  seasons:
+    t: A megfelelő hónap
+    d: Mikor szokott egy faj felbukkanni az egyes helyeken, hogy a mantákhoz foglalj, ne a hűlt helyükhöz.
+  wildlife:
+    t: Ki lakik ott
+    d: Válassz egy helyet bárhol a világon, és nézd meg az ötven állatot, amelyet a búvárok ott a legtöbbször rögzítenek. Amit már láttál, azt pipa jelzi.
+  count:
+    t: Egy teknős vagy kétszáz makréla
+    d: Egy koppintással rögzítsd, hányat láttál, és írd hozzá a magadét, ha a szám nem elég.
+  hazards:
+    t: Azzal vigyázz
+    d: A mérges tüskék, a csípés, a harapás és a rossz természet jól láthatóan szerepel az oldalon.
+  conservation:
+    t: Hogy áll a sora
+    d: Minden faj természetvédelmi helyzete a nem fenyegetettől a súlyosan veszélyeztetettig, egy pillantásra leolvasható skálán.
+  just-described:
+    t: Rejtélyes állatok
+    d: Ha sosem derült ki, mi volt az, rögzítsd a leírását. A {app} megőrzi a szavaidat, és később javasol hozzá fajokat.
+  ask-for-species:
+    t: Nem találod?
+    d: Küldj kérést az állatválasztóból, és utánanézünk, felvehetjük-e.
+  visual:
+    t: Indulj ki egy fotóból
+    d: Vizsgáld meg az állat képét az iPhone vizuális intelligenciájával, és keresd meg a határozóban.
+  folklore:
+    t: Mendemondák
+    d: Keress rá a sellőre. Vagy a Loch Ness egy bizonyos lakójára.
+  quick-log:
+    t: Pillanatok alatt rögzítve
+    d: Húzd le a jelölőt a kötélen a mélységhez, koppints az időre, koppints arra, amit láttál. A szokásos helyeid, társaid és gázaid már várnak.
+  voice:
+    t: Inkább mondd el
+    d: „Huszonkét méter, ötven perc, nitroxszal, Sammel, láttunk egy békahalat.” Az űrlap beszéd közben magától kitöltődik, és kiemeli, amit hallott, hogy ellenőrizhesd.
+  paper:
+    t: Fotózd le a papírnaplódat
+    d: 'Fordítsd a kamerát egy oldalra: az app elolvassa a kézírást, merülésekre bontja az oldalt, és mindegyiket megmutatja jóváhagyásra. Amiben nem biztos, azt sárgával jelöli.'
+  dive-page:
+    t: Minden merülésnek saját oldal
+    d: 'A profil, a fotók, az állatok, az időjárás és a jegyzeteid, a merüléshez illő háttér előtt: zátony, roncs, éjszaka, jég, kelperdő és egyebek.'
+  photos:
+    t: Fotók ott, ahol készültek
+    d: A képeket a készítésük ideje alapján párosítja a merülésekhez, és az adott percnél tűzi a mélységprofilra.
+  videos:
+    t: Videók is
+    d: A klipek a fotóid mellett vannak, és ott helyben, a merülés oldalán játszhatók le.
+  colour:
+    t: Színjavítás
+    d: Visszahozza a pirosakat, amelyeket a víz elvett, a mértékét pedig csúszkával állítod. Egy fotón vagy egy egész merülésen. Az eredeti sosem változik.
+  weather:
+    t: Az időjárásra is emlékszik
+    d: Bármelyik merüléshez beírja az eget, a levegő hőmérsékletét, a naplementét és a holdat, még a nyolcvanas évekből is.
+  gas:
+    t: Gázok és palackok
+    d: Levegő, nitrox és trimix, több palack, kezdő- és végnyomás, a légfogyasztásodat pedig kiszámolja helyetted.
+  kinds:
+    t: Készülékes, szabadtüdős, sznorkelezés
+    d: Mindegyik fajta külön számozást és számlálót kap, a szabadtüdős merülés pedig minden lélegzet-visszatartást megőriz.
+  trips:
+    t: Utak és tanfolyamok
+    d: A merülések maguktól utakba rendeződnek, így két hét a Vörös-tengeren egy fejezet lesz, nem egy lista.
+  site-suggestions:
+    t: Ismeri a helyet
+    d: 'Kezdj el gépelni, vagy állj ki a partra: több ezer merülőhely név szerint, meg az összes, amelyet valaha rögzítettél.'
+  story:
+    t: Történet a jegyzeteidből
+    d: Az Apple Intelligence-t támogató eszközökön a merülés adataiból és a firkáidból rövid, olvasmányos beszámoló lesz. Az eszközödön íródik.
+  ask:
+    t: Kérdezd a naplódat
+    d: „Mikor láttam utoljára csikóhalat?” Kérdezz hétköznapi szavakkal az Apple Intelligence-t támogató eszközökön. A válasz a saját merüléseidből, az eszközödön születik.
+  search-all:
+    t: Egy kereső mindenhez
+    d: Merülések, helyek, emberek, állatok, fotók, kézjelek és beállítások, egyetlen keresőmezőből.
+  recents:
+    t: Tudja, kivel és hol
+    d: A legutóbbi társaid, vezetőid, búvárközpontjaid és merülőhelyeid minden merülésnél egy koppintásra vannak.
+  merge:
+    t: Egyesítés és szétválasztás
+    d: Két komputer, egy merülés? Egyesítsd őket, és mindkét profil megmarad. Félúton feljöttél? Válaszd ketté. Mindkettő visszavonható.
+  stickers:
+    t: Készíts matricát
+    d: Csinálj a merülésből egy kis képet az Image Playgrounddal, azokon az eszközökön, amelyeken elérhető.
+  bluetooth:
+    t: Letöltés Bluetooth-on
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon és mások. Egyszer kell párosítani, utána merülésenként egy koppintás.
+  watch-ultra:
+    t: Apple Watch Ultra, magától
+    d: Az órádon rögzített merülések mélységgel és hőmérséklettel érkeznek, csak hozzá kell adnod őket. Se kábel, se exportálás.
+  import:
+    t: Hozd a régi naplódat
+    d: 'UDDF, Subsurface, FIT és táblázat: mind átjön a háttérben, és semmi sem kerül be kétszer.'
+  garmin:
+    t: Garmin órák
+    d: 'Exportáld a merülést a Garmin Connectből FIT-fájlként, és nyisd meg a {app} appban: profillal, gázokkal és lélegzet-visszatartásokkal együtt.'
+  background:
+    t: Nélküled is folytatja
+    d: A hosszú letöltések és nagy importálások akkor is mennek tovább, ha közben mást csinálsz. Az állásukat a Zárolási képernyőn látod.
+  matching:
+    t: Nincs dupla merülés
+    d: A letöltést ahhoz a merüléshez párosítja, amelyet kézzel már rögzítettél, és csak azt tölti ki, ami hiányzik.
+  several:
+    t: Két komputer egy merülésen
+    d: Tartsd meg mindkettő adatait, és válts közöttük a grafikonon.
+  open-in:
+    t: 'Megnyitás itt: {app}'
+    d: Koppints egy merülésfájlra a Mail, a Fájlok vagy az Üzenetek appban, és már bent is van.
+  journey:
+    t: Játszd le a búváréletedet
+    d: Indítsd el, és a térkép végigutazik az első merülésedtől az utolsóig, miközben a számláló egyre feljebb kúszik.
+  findings:
+    t: Amit a számok észrevettek
+    d: „Erős áramlásban 9%-kal több levegőt fogyasztasz.” „Alexszel látod a legtöbbet.” Minden érdekességnél ott áll, hány merülésen alapul, és amíg nincs elég, egy sem jelenik meg.
+  milestones:
+    t: 246 mérföldkő
+    d: Hideg vízért, korai kelésért, új országokért, közös merülésekért és az apróságok észrevételéért. Azért soha, mert mélyebbre mentél, mint kellene.
+  air-use:
+    t: Légfogyasztás
+    d: 'Hogyan változik az évek során, és mi változtatja: áramlás, hideg, mélység, társaság.'
+  world:
+    t: A te világod
+    d: Minden ország és tenger, ahol merültél, összevetve látótávolság, vízhőfok, értékelés és új fajok szerint.
+  year:
+    t: Az éved
+    d: Minden víz alatt töltött nap egy négyzet, mellette a legjobb hónapjaid, és az, ami új volt.
+  buddies-stats:
+    t: Te meg ők
+    d: Kivel hány közös merülésed volt, hol, és mit láttatok együtt.
+  site-pages:
+    t: Minden helynek saját oldal
+    d: Az összes ottani merülésed, amit láttál, milyen szokott lenni, és kivel voltál.
+  your-sites:
+    t: Merülőhelyek mindenhonnan
+    d: Több ezer ismert merülőhely a térképen, és új is felkerül, ha egynél több búvár rögzíti.
+  hidden-medals:
+    t: Rejtett érmek
+    d: Nem lőjük le a poént.
+  teaser:
+    t: Újdonság a száraz napokra
+    d: Ha egy ideje nem merültél, a napló egy apró érdekességgel nyit a saját merüléseidről.
+  signals:
+    t: 57 kézjel videón
+    d: Víz alatt mutatja be egy búvár, rendes felszerelésben. Lassítsd le, vagy tükrözd, és lásd úgy, ahogy a társad látja.
+  planner:
+    t: Merüléstervező
+    d: Nullidő, oxigénnyomás és a legjobb keverék, miközben a mélységet húzod, levegővel vagy nitroxszal, magaslati és édesvízi merüléshez is. Tervezéshez való, a komputeredet sosem helyettesíti.
+  trip-plan:
+    t: A következő utad, egy helyen
+    d: Dátumok, visszaszámlálás, milyen ilyenkor a tenger, előrejelzés, ha már közel van, és amit láthatsz.
+  practise:
+    t: Gyakorold a kézjeleket
+    d: A telefonod játssza a merülőtársat. Te mondod meg, mit mutat.
+  buddy-check:
+    t: Társellenőrzés, ami beszél
+    d: Hangosan felolvas minden lépést, és megvárja, amíg azt mondod, kész, így vizes kézzel nem kell a telefonhoz érned.
+  conditions:
+    t: Tenger és ég
+    d: Vízhőmérséklet, hullámok, áramlás és szél ott, ahová mész, most és egy átlagos évben.
+  packing:
+    t: Csomaglista
+    d: Értelmes kiinduló lista, kiegészítve a saját felszereléseddel. Pipáld ki, ami már a táskában van.
+  emergency:
+    t: Vészhelyzetben
+    d: A megfelelő számok ott, ahol vagy, a búvár-segélyvonalakkal együtt, és hogy mit tegyél, amíg vársz. Térerő nélkül is működik, az app bármely pontjáról.
+  emergency-details:
+    t: Az adataid, kéznél
+    d: Biztosítás, egészségügyi tudnivalók és hogy kit kell hívni, egyetlen oldalon, amelyet megmutathatsz valakinek. Az eszközödön marad, hacsak nem kéred a szinkronizálását.
+  gear:
+    t: Felszerelés és szerviz
+    d: Minden automata, komputer és ruha a merülései számával, és egy finom figyelmeztetés, ha szerviz vagy elemcsere esedékes.
+  renewals:
+    t: Semmi sem jár le észrevétlenül
+    d: Emlékeztető, mielőtt lejár a biztosításod, az egészségügyi nyilatkozatod vagy egy minősítésed.
+  cert-cards:
+    t: Minősítő kártyák
+    d: Minden kártyád eleje és hátulja, a tanfolyamhoz illő háttérrel, akkorában, hogy a pult túloldaláról is olvasható.
+  wallet:
+    t: Kártyák az Apple Tárcában
+    d: Add hozzá egy minősítésedet a Tárcához, és a merüléseid száma mindig friss lesz rajta.
+  arrival:
+    t: Érkezési emlékeztető
+    d: Ha bekapcsolod, a {app} felajánlja a rögzítést, amikor olyan helyre érsz, ahol már merültél. Az, hogy hol vagy, sosem hagyja el az eszközödet.
+  share-studio:
+    t: A megosztóstúdió
+    d: Csinálj egy merülésből, egy útból vagy egy állatból képet bejegyzéshez, sztorihoz vagy üzenethez. Te döntöd el, mi legyen rajta, és mi ne.
+  send-dive:
+    t: Küldd el a társaidnak
+    d: Oszd meg a merülés főbb adatait és a kiválasztott fotókat azokkal, akik ott voltak, a közelben vagy linkkel. Átnézik, és bekerül a naplójukba. Nekik is kell hozzá a {app}.
+  buddy-swap:
+    t: Névjegycsere a társaddal
+    d: Tartsátok össze a két telefont, és már benne is vagytok egymás naplójában, fotóval együtt.
+  share-video:
+    t: Rövidfilm a merülésről
+    d: Kirajzolódik a profil, beúsznak az állatok, a térképre gombostű kerül. Tíz-harminc másodperc, az eszközödön készül.
+  species-cards:
+    t: Dicsekedj a megfigyeléssel
+    d: 'Egy kártya magáról az állatról: a nevei, a mérete, és hogy hol találkoztatok.'
+  people:
+    t: Mindenkinek saját oldal
+    d: Az összes közös merülésetek, az elsőtől az utolsóig. Adj hozzá fotót, vagy javíts ki egy nevet egyszerre minden merülésen.
+  contacts:
+    t: Válassz a kontaktjaid közül
+    d: Adj hozzá társat a címjegyzékedből úgy, hogy a {app} a többi kontaktodhoz nem fér hozzá.
+  share-from-photos:
+    t: A Fotókból a merüléshez
+    d: Oszd meg a képeket a Fotók appból a {app} appal, és az idejük alapján megtalálják a megfelelő merülést.
+  community:
+    t: Más búvároknak is hasznos
+    d: A megfigyeléseid segítenek megmutatni mindenkinek, mi él a környéken, a neved, a pontos hely és a dátum nélkül. Ha nem szeretnéd, kapcsold ki.
+  iphone:
+    t: iPhone
+    d: Egy hüvelykujjra tervezve, billegő hajóra, nagy gombokkal, köztük egy sárgával, amelyik mindig a merülés rögzítését jelenti.
+  ipad:
+    t: iPad
+    d: Fekvő tájolásban egyik oldalon a lista, a másikon a merülés, állóban egy keskeny sáv, az aláírás pedig Apple Pencillel megy.
+  mac:
+    t: Mac
+    d: 'Igazi Mac-app: egy ablak, oldalsáv, billentyűparancsok, húzd és ejtsd, és vezérlő a menüsorban.'
+  watch-app:
+    t: Apple Watch
+    d: A naplód egy pillantásra, komplikáció a következő utadhoz, és nitroxos mélységellenőrzés, amelyet a koronával tekersz.
+  watch-site:
+    t: A merülőhely a csuklódon
+    d: Ha olyan helyre érkezel, ahol már merültél, az órád megmutathatja, mit láttál ott legutóbb.
+  widgets:
+    t: Widgetek
+    d: Következő út, legutóbbi merülés, ezen a napon, következő mérföldkő, a nap faja és kézjele, minden méretben, a Főképernyőn, a Zárolási képernyőn, Készenlét módban és a Mac íróasztalán.
+  live-activity:
+    t: Élőben a merülős napokon
+    d: Két merülés között a felszíni időd a Zárolási képernyőn számol.
+  siri:
+    t: Siri és Parancsok
+    d: Kérdezd meg, mikor merültél utoljára és kivel, vagy szólj neki, hogy rögzítsen egy merülést.
+  spotlight:
+    t: A Spotlightban
+    d: A merüléseid, a helyeid és az állataid előjönnek, amikor az iPhone-odon vagy a Maceden keresel.
+  controls:
+    t: Vezérlőközpont
+    d: Rögzíts merülést, vagy nyisd meg a vészhelyzeti oldalt a Vezérlőközpontból, a Zárolási képernyőről vagy a Műveletgombbal.
+  focus:
+    t: Fókusz a búvárutakhoz
+    d: Amíg az úti Fókusz be van kapcsolva, a {app} az utadnál nyílik meg, a többi értesítést pedig későbbre teszi.
+  handoff:
+    t: Handoff
+    d: Kezdd el a telefonon, fejezd be a Macen, pont ott, ahol abbahagytad.
+  health:
+    t: Apple Egészség
+    d: Mentsd a merüléseket víz alatti edzésként, ha szeretnéd, hogy beleszámítsanak. Amíg nem kéred, ki van kapcsolva.
+  translation:
+    t: Jegyzetek bármilyen nyelven
+    d: Az idegen nyelvű jegyzet vagy leírás az eszközödön lefordítható.
+  units:
+    t: A te mértékegységeid
+    d: Méter vagy láb, bar vagy psi, Celsius vagy Fahrenheit, kilogramm vagy font. Keverd, ahogy tetszik.
+  languages:
+    t: Állatok a saját nyelveden
+    d: Fajnevek több tucat nyelven, azon is, ahogy abban az országban hívják őket, ahol láttad.
+  offline:
+    t: Térerő nélkül is működik
+    d: A rögzítés, a naplód, a fotók és a fajhatározó mind az eszközödön van. Az élő előrejelzés és az okoskeresés udvariasan megvárja, amíg visszatérsz.
+  sync:
+    t: Mindig szinkronban
+    d: Szerkeszd az iPaden, és ott lesz a telefonon. Ha két eszköz ugyanazt a merülést módosítja, mindkét változtatás megmarad.
+  own-cloud:
+    t: A fotóid a tieid maradnak
+    d: A saját Apple Fotók könyvtáradban vagy az iCloudodban vannak, ahogy választod. Mi nem tároljuk őket, és tárhelyet sem kell venned.
+  backups:
+    t: Mentések a te kezedben
+    d: Teljes másolat egy általad választott mappába, minden változtatás után néhány pillanattal.
+  email-backup:
+    t: Biztonsági mentés e-mailben
+    d: Ha kéred, havonta egyszer kapsz egy linket, amellyel mindent letölthetsz.
+  export:
+    t: Bármikor továbbállhatsz
+    d: Exportáld az összes merülést UDDF-ben, amelyet más merülési naplók is olvasnak, vagy táblázatként.
+  printed:
+    t: Nyomtatott napló
+    d: Tördeld igazi naplóvá az összes merülésedet, egy utat vagy egy tanfolyamot A4-es vagy Letter méretben, fotókkal és hellyel az aláírásoknak.
+  bin:
+    t: Ha meggondolnád magad
+    d: A törölt merülések harminc napig várnak, hátha mégis kellenek.
+  read-only:
+    t: Nem ejt túszul
+    d: Ha lejár az előfizetésed, továbbra is megnyithatsz minden merülést, és az egészet exportálhatod.
+  privacy-first:
+    t: Se reklám, se követés
+    d: Semmit sem adunk el, és senki sem jár a nyomodban. A használati statisztika névtelen, és ki is kapcsolhatod.
+  big-logbooks:
+    t: Vastag naplókra méretezve
+    d: 5000 merüléssel tesztelve, régebbi eszközökön.
+animals:
+  '137206': Zöld tengeri teknős
+  '220083': Mór bálványhal
+  '159559': Indiai tűzhal
+  '214557': Fehérvégű szirticápa
+  '217502': Óriásmuréna
+  '210788': Nagy kék polip
+  '764917': Kék sárkánycsiga
+  '278243': Fehérpettyes sasrája
+  '278400': Ocellaris bohóchal
+  '220001': Imperátor császárhal
+  '219683': Sárga doktorhal
+  '220317': Nagyúszójú szirtikalmár
+  '212237': Közönséges csikóhal
+  '1667027': Mourning cuttlefish
+  '217529': Szalagmuréna
+  '217851': Festett békahal
+  '1026118': Óceáni manta
+  '273264': Mandarinhal
+  '135301': Oroszlánsörény-medúza
+  '282248': Leveles tengeri sárkány
+  '220297': Pávasáskarák
+search_words:
+  fish: hal, halak, halat, halacska
+  shark: cápa, cápák, cápát
+  ray: rája, ráják, ráját
+  slug: meztelencsiga, meztelencsigák, meztelencsigát, tengeri meztelencsiga, tengeri csiga
+  nudibranch: csupaszcsiga, csupaszcsigák, csupaszcsigát, csupaszkopoltyús, csupaszkopoltyús csiga, nudi, nudibranch
+  crab: rák, rákok, rákot, tarisznyarák, tarisznyarákok, remeterák
+  shrimp: garnéla, garnélák, garnélarák, garnélát
+  lobster: homár, homárok, homárt, languszta, languszták, langusztát
+  octopus: polip, polipok, polipot, oktopusz
+  squid: kalmár, kalmárok, kalmárt, tintahal, tintahalak
+  cuttlefish: szépia, szépiák, szépiát, tintahal, tintahalak
+  jellyfish: medúza, medúzák, medúzát
+  coral: korall, korallok, korallt
+  anemone: anemóna, anemónák, anemónát, tengeri rózsa, tengeri rózsák, tengerirózsa, virágállat
+  starfish: tengeri csillag, tengeri csillagok, tengericsillag, tengericsillagok
+  urchin: tengeri sün, tengeri sünök, tengerisün, sün, süni
+  snail: csiga, csigák, csigát
+  shell: csigaház, kagylóhéj, héj
+  clam: kagyló, kagylók, kagylót, óriáskagyló
+  worm: féreg, férgek, férget, kukac, giliszta
+  sponge: szivacs, szivacsok, szivacsot
+  turtle: teknős, teknősök, teknőst, teknősbéka, teki
+  snake: kígyó, kígyók, kígyót, tengeri kígyó, tengerikígyó
+  whale: bálna, bálnák, bálnát, cet, cetek
+  dolphin: delfin, delfinek, delfint
+  seal: fóka, fókák, fókát, oroszlánfóka, oroszlánfókák
+  eel: angolna, angolnák, angolnát
+  seahorse: csikóhal, csikóhalak, csikóhalat, tengeri csikó
+  manta: manta, manták, mantát, mantarája, ördögrája
+  stingray: tüskésrája, tüskésráják, tüskés rája
+  moray: muréna, murénák, murénát
+  barracuda: barrakuda, barrakudák, barrakudát, barracuda, nyílcsuka
+  lionfish: tűzhal, tűzhalak, tűzhalat, oroszlánhal
+  clownfish: bohóchal, bohóchalak, bohóchalat, kalózhal, némó, nemo
+  butterflyfish: pillangóhal, pillangóhalak, pillangóhalat, lepkehal
+  parrotfish: papagájhal, papagájhalak, papagájhalat
+  pufferfish: gömbhal, gömbhalak, gömbhalat, fugu
+  hammerhead: pörölycápa, pörölycápák, pörölycápát, kalapácsfejű cápa
+  black: fekete, feketés, sötét
+  white: fehér, fehéres
+  grey: szürke, szürkés, ezüst, ezüstös
+  yellow: sárga, sárgás, arany, aranyszínű, citromsárga
+  orange: narancssárga, narancs, narancsszínű
+  red: piros, vörös, pirosas, vöröses
+  pink: rózsaszín, rózsaszínű, pink
+  purple: lila, lilás, ibolya, ibolyaszínű, bíbor
+  blue: kék, kékes, türkiz
+  green: zöld, zöldes
+  brown: barna, barnás, bézs, drapp
+  tiny: apró, pici, pirinyó, icipici
+  small: kicsi, kis
+  big: nagy, jó nagy
+  huge: óriási, óriás, hatalmas
+  long: hosszú, hosszúkás
+  thin: vékony, karcsú, keskeny
+  round: kerek, gömbölyű, kövér, dagi
+  flat: lapos
+  striped: csíkos, csíkok, csíkokkal, csík
+  spotted: pettyes, pettyek, pettyekkel, foltos, foltok, foltokkal, pöttyös, pöttyök, pöttyökkel
+  spiky: tüskés, tüskék, tüskékkel, szúrós
+  transparent: átlátszó, áttetsző, üvegszerű
+  legs: láb, lábak, lábakkal, lába, lábú
+  claws: olló, ollók, ollókkal, ollója
+  tentacles: tapogató, tapogatók, tapogatókkal, csáp, csápok, csápokkal, csápos
+  arms: kar, karok, karokkal, karja, karú
+  wings: szárny, szárnyak, szárnyakkal, szárnyas, szárnya
+  skip: a, az, egy, és, is, meg, vagy, volt, van, láttam, láttunk, nagyon, sok, rengeteg, csupa, olyan, mint, mintha, valami, ami, amelyik, hogy, benne, rajta, izé, állat, állatok, színű
+computers:
+  title: A tiéd is *rajta van a listán*?
+  lede: A {app} {n} búvárkomputert ismer, összesen {m} gyártótól. Ha a tiéd nincs köztük, akkor is használható bármelyik, amelynek az appja UDDF-, FIT- vagy CSV-fájlt tud exportálni.
+  search: Keresd meg a búvárkomputeredet
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} búvárkomputer'
+  none: Még nincs a listán. Exportálj UDDF-, FIT- vagy CSV-fájlt a saját appjából, vagy írj nekünk, és kérd a felvételét.
+  bluetooth: Bluetooth-on
+  garmin: A Garmin Connectből exportált fájlokból
+  apple: Az Apple Egészségből, magától
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Tengeri élővilág: 2280 tengeri állat képekkel'
+  meta_description: Keress 2280 rajzolt tengeri állat között név, szín vagy leírás alapján. Nézd meg a méretét, mélységét, elterjedését, táplálékát és idegen nyelvű neveit.
+  title: Ismerd meg a *helyieket*.
+  lede: Koppints egy állatra, és nézd, hogyan úszik. Ez csak ízelítő a {app} határozójából, amely több mint 13 000 fajt ismer.
+  search: Keresés név vagy leírás alapján
+  placeholder: Apró narancssárga hal, sasrája, hosszú vékony hal…
+  colours: Színek
+  groups_label: Csoport
+  all: Minden
+  sort: Rendezés
+  sorts:
+  - Leggyakrabban látott
+  - A–Z
+  - Legnagyobb elöl
+  - Legkisebb elöl
+  count: '{n} állat'
+  none: Itt erre semmi sem illik. Az appban egy mondattal is leírhatod, és az AI kideríti, mi volt az.
+  reset: Kezdd újra
+  surprise: Lepj meg
+  close: Bezárás
+  previous: Előző állat
+  next: Következő állat
+  also: Más néven
+  size: Legnagyobb mérete
+  size_diver: Egy búvár mellett
+  size_hand: Egy kéz mellett
+  depth: Szokásos mélység
+  water: Víz
+  range: Itt rögzítették a világban
+  habitat: Élőhely
+  life: Élettartam
+  life_years: Legfeljebb {n} év
+  seen: Leggyakrabban ekkor látják
+  seen_rank: '{n}. a 2280-ból'
+  care: Vigyázz vele
+  assessed: 'Értékelés éve: {y}.'
+  wiki: Tovább a Wikipédiára
+  ai_title: Az appban elég leírnod.
+  ai: „Lapos, barna izé kék pöttyökkel, beásta magát a homokba.” A {app} egy ilyen mondatból AI segítségével találja ki, mit láttál. Ez az oldal név, szín, méret és csoport szerint keres.
+  diet: Táplálék
+  looks: Más megjelenései
+  names: Más nyelveken
+  names_more: Az összes ({n})
+  status: Hogy áll a sora
+  photo: 'Illusztráció a következő személy fotója alapján: {x}'
+  drawing: 'Illusztráció: {app}'
+  in_app: Láttál ilyet? Rögzítsd a {app} appban.
+  link: Copy a link
+  copied: Másolva
+  data: A fajok adatai a Wikipédiából, a Wikidatából, a WoRMS-ból és az iNaturalistről származnak. Lásd a Licencek oldalt.
+  group:
+    fish: Halak
+    shark_ray: Cápák és ráják
+    nudibranch: Csupaszcsigák és tengeri meztelencsigák
+    octopus_squid: Polipok, kalmárok és szépiák
+    crustacean: Rákok, garnélák és homárok
+    mammal: Bálnák, delfinek és fókák
+    reptile: Teknősök és tengeri kígyók
+    cnidarian: Korallok, anemónák és medúzák
+    echinoderm: Tengeri csillagok és sünök
+    snail: Tengeri csigák
+    bivalve: Kagylók és fésűkagylók
+    worm: Férgek
+    sponge: Szivacsok
+    tunicate: Zsákállatok
+    flatworm: Laposférgek
+    bryozoan: Mohaállatok
+    comb_jelly: Bordásmedúzák
+    chiton: Bogárcsigák
+  colour:
+    black: Fekete
+    white: Fehér
+    grey: Szürke
+    yellow: Sárga
+    orange: Narancssárga
+    red: Piros
+    pink: Rózsaszín
+    purple: Lila
+    blue: Kék
+    green: Zöld
+    brown: Barna
+  hab:
+    coral_reef: Korallzátony
+    rocky_reef: Sziklazátony
+    sand: Homok
+    intertidal: Partvidék
+    open_water: Nyílt víz
+    estuary: Folyótorkolatok
+    seagrass: Tengerifű
+    rubble: Törmelék
+    mud: Iszap
+    mangrove: Mangrove
+    wall: Falak
+    kelp: Kelperdő
+    cave: Barlangok
+    wreck: Roncsok
+    deep_water: Mélytenger
+  diets:
+    invertebrates: Kis gerinctelenek
+    fish: Halak
+    algae: Algák
+    plankton: Plankton
+    detritus: Maradékok
+    filter_feeder: Amit arra sodor a víz
+    sponges: Szivacsok
+    coral: Korall
+    omnivore: Szinte bármi
+    seagrass: Tengerifű
+    carrion: Dög
+    jellyfish: Medúzák
+    parasites: Élősködők
+  danger:
+    territorial: Védi a területét
+    venomous_spines: Mérges tüskék
+    may_bite: Haraphat
+    stings: Csíp
+    sharp_spines: Éles tüskék
+    venomous_barb: Mérges faroktüske
+    venomous_bite: Mérges harapás
+    large_shark: Hagyj neki helyet
+    venomous_dart: Mérges nyíl
+    stinging_bristles: Csípő sörték
+  iucn:
+    LC: Nem fenyegetett
+    NT: Mérsékelten fenyegetett
+    VU: Sebezhető
+    EN: Veszélyeztetett
+    CR: Súlyosan veszélyeztetett
+    DD: Adathiányos
+    EW: Vadon kihalt
+    EX: Kihalt
+  iucn_note:
+    LC: Elterjedt, és egyelőre nincs bajban.
+    NT: Közel áll ahhoz, hogy fenyegetett legyen.
+    VU: Nagy a veszélye, hogy a vadonban kihal.
+    EN: Nagyon nagy a veszélye, hogy a vadonban kihal.
+    CR: Rendkívül nagy a veszélye, hogy a vadonban kihal.
+    DD: Senki sem számolt meg belőle eleget ahhoz, hogy tudni lehessen.
+    EW: A vadonban egy sem maradt.
+    EX: Egy sem maradt.
+  look:
+    male: Hím
+    female: Nőstény
+    juvenile: Fiatal
+signalpage:
+  meta_title: 'Búvár kézjelek: 57 jel videón'
+  meta_description: 'Tanuld meg a búvárok 57 kézjelét rövid víz alatti videókból: OK, baj van, kevés a levegőm, biztonsági megálló, és jelek cápára, rájára, teknősre és másra.'
+  title: Mondd el a *kezeddel*.
+  lede: 57 víz alatti jel, videón. Nézd meg, lassítsd le, tükrözd, aztán lássuk, 18 méteren is megismernéd-e.
+  groups:
+    all: Mind az 57
+    basics: Alapok
+    air: Levegő
+    problems: Gondok
+    life: Élővilág
+  mirror: Ahogy a társad látja
+  mirror_off: Ahogy te látod
+  slow: Fél sebesség
+  normal: Teljes sebesség
+  practise: Gyakorlás
+  practise_lede: Tíz jel. Mondd meg, mit mutat a merülőtársad.
+  start: Indítás
+  score: '{n} / {x}'
+  score_all: Mind megvan. Veled lemennénk.
+  score_most: Szép. Nézd át azokat, amelyek nem sikerültek.
+  score_few: Érdemes még egyszer átnézni, mielőtt vízbe mész.
+  again: Még egyszer
+  stop: Vissza az összes jelhez
+  question: 'Jel: {n} / {x}'
+  note: A jelek országonként, szervezetenként és búvárközpontonként eltérhetnek. Mindig egyeztesd őket a merülőtársaddal, mielőtt vízbe mentek.
+  in_app: Az appban is ott vannak, offline, hogy a kisbuszban odafelé is átnézhesd őket.
+support:
+  title: Segítség
+  meta_title: Segítség és kapcsolat
+  meta_description: Segítség a {app} merülési naplóhoz iPhone-on, iPaden, Macen és Apple Watchon. Kérdezz, jelents hibát vagy küldj ötletet, és egy ember fog válaszolni.
+  intro: Az üzeneted egyenesen ahhoz megy, aki a {app} appot készíti. Általában pár napon belül kapsz választ.
+  form_title: Írj nekünk
+  kind_label: Miről van szó?
+  kind_question: Kérdés
+  kind_idea: Ötlet
+  kind_bug: Valami nem működik
+  message_label: Az üzeneted
+  message_placeholder: Mi történt, vagy mit szeretnél tudni?
+  email_label: Az e-mail-címed
+  email_hint: Csak a válaszhoz használjuk. Hagyd üresen, ha nem kérsz választ.
+  send: Küldés
+  sending: Küldés…
+  sent: Elküldve. Köszönjük.
+  failed: 'Nem sikerült elküldeni. Kérjük, írj inkább ide: {email}.'
+  too_short: Kérjük, írj egy kicsit többet.
+  bad_email: Ez az e-mail-cím nem tűnik jónak.
+  email_us: 'Inkább e-mailt írnál? A címünk: {email}.'
+  topics_title: Gyors válaszok
+  topics:
+  - q: Hogyan csatlakoztatom a búvárkomputeremet?
+    a: Kapcsold a komputert Bluetooth vagy PC módba, majd a {app} appban nyisd meg az Én › Búvárkomputerek oldalt, és válaszd ki a listából. Az első alkalom után egy koppintás letölti az új merüléseket. Ha nem jelenik meg, ellenőrizd, hogy be van-e kapcsolva a Bluetooth, és hogy a gyártó saját appja nem csatlakozik-e már hozzá.
+  - q: Hogyan hozom át a Garmin-merüléseimet?
+    a: A Garmin Connect webes felületén nyisd meg a merülést, majd a fogaskerék menüben válaszd az eredeti fájl exportálását (Export Original). A kapott fájlt nyisd meg a {app} appban, vagy válaszd ki az Importálás és exportálás oldalon.
+  - q: Hogyan hozom át a régi naplómat?
+    a: Nyisd meg az Én › Importálás és exportálás oldalt. A {app} UDDF-, Subsurface-, FIT- és CSV-fájlt olvas. Papírnaplóhoz válaszd a Papírnapló lehetőséget, fotózd le az oldalakat, és mentés előtt ellenőrizd az egyes merüléseket.
+  - q: Hogyan mondom le az előfizetésemet?
+    a: iPhone-on vagy iPaden nyisd meg a Beállításokat, koppints a nevedre, majd az Előfizetésekre, és válaszd a {app} appot. Macen nyisd meg az App Store-t, kattints a nevedre, majd a Fiókbeállításokra. A kifizetett időszak végéig minden megmarad.
+  - q: Előfizettem, de nem látszik
+    a: Ellenőrizd, hogy ugyanazzal az Apple-fiókkal vagy-e bejelentkezve, amellyel vásároltál, és ugyanazzal a {app}-fiókkal, majd nyisd meg az Én oldalról az előfizetés oldalát, és koppints a Vásárlások visszaállítása gombra. Ha ez sem segít, írj nekünk.
+  - q: Hogyan kérek visszatérítést?
+    a: Az App Store minden fizetését az Apple kezeli. A visszatérítést a reportaproblem.apple.com oldalon kérheted, és az Apple dönt róla.
+  - q: Hogyan exportálok vagy törlök mindent?
+    a: Az Importálás és exportálás oldalon minden merülésedet fájlba mentheted. A fiókod és minden nálunk tárolt adat törléséhez nyisd meg az Én › Fiók és szinkronizálás oldalt, és válaszd a Fiók törlése lehetőséget.
+  - q: Hiányzik egy faj, vagy hibás egy adat
+    a: Írd meg a fenti űrlapon, vagy használd a „Nem találod?” lehetőséget az app állatválasztójában. Egy fotó sokat segít.
+  more_title: Amit mindenki megkérdez
+legal:
+  updated: 'Utolsó frissítés: {date}'
+  on_page: Ezen az oldalon
+privacy:
+  title: Adatvédelmi irányelvek
+  meta_title: Adatvédelmi irányelvek
+  meta_description: Mit tárol a {app}, hol tárolja, kik vesznek még részt benne, és hogyan nézheted meg, exportálhatod vagy törölheted. Nincs reklám, követés és adateladás.
+  lede: 'A {app} készítője {developer}, egyetlen ember az Egyesült Királyságban, aki felelős az adataidért. Röviden: a naplód a tiéd, nincsenek reklámok és nyomkövetők, és soha semmit nem adunk el.'
+  sections:
+  - h: A fiókod
+    p:
+    - Fiókra azért van szükség, hogy a naplód szinkronizálható és helyreállítható legyen. Bejelentkezhetsz az Apple-lel, a Google-lel vagy az e-mail-címeddel. Tároljuk az e-mail-címedet, a nevedet, ha megadod, és azt, hogy melyik bejelentkezést használtad. Ezeket a fiókod működtetéséhez és a neked küldött válaszokhoz használjuk, marketingre soha.
+  - h: A naplód
+    p:
+    - Az általad megadott merüléseket, merülőhelyeket, személyneveket, megfigyeléseket, minősítéseket, felszerelést és beállításokat az eszközeiden, valamint a Cloudflare-nél lévő szervereinken tároljuk, hogy az eszközeid egyezzenek, és semmi ne vesszen el. Az adatok titkosított kapcsolaton utaznak, és csak arra használjuk őket, hogy visszaadjuk neked.
+    - A vészhelyzeti és egészségügyi adatok az eszközödön maradnak, hacsak be nem kapcsolod a szinkronizálásukat. A merülőtársakhoz adott fotók és a kontaktjaidhoz kapcsolt személyek az eszközödön maradnak.
+  - h: Fotók és videók
+    p:
+    - 'A fotóid és videóid nálad maradnak. Te döntöd el, hogy a {app} az Apple Fotókban lévő képekre hivatkozzon, vagy másolatot tartson a saját iCloudodban. Mi soha nem kapjuk meg őket, egyetlen kivétellel: ha egy merülés küldésekor fotókat is bejelölsz, kis méretű másolatokat tárolunk a szervereinken, hogy a címzett letölthesse őket, és ezeket 30 nap után töröljük.'
+    - A színek javítása, a papírnapló beolvasása, az elmondott merülés meghallgatása, a merülés történetének megírása és a naplóddal kapcsolatos kérdések megválaszolása mind az eszközödön történik.
+  - h: Merülés küldése
+    p:
+    - Ha linkkel küldesz el egy merülést, a főbb adatait (hely, idő, mélység, az állatok és a bejelölt fotók) 30 napig bárki láthatja, akinél ott a link. A jegyzeteid, az értékelésed és az aláírások nincsenek benne. A közeli telefonokra küldött merülés közvetlenül az egyik telefonról a másikra megy.
+  - h: Megfigyelések és merülőhelyek
+    p:
+    - Hogy a búvárok lássák, mi él a környéken, a megfigyeléseket a neved nélkül osztjuk meg, nagyjából 150 km átmérőjű területre és hónapra kerekítve, és csak akkor jelennek meg, ha legalább két búvár jelezte ott ugyanazt a fajt. Egy új merülőhely neve és helyzete akkor válik láthatóvá mások számára, ha már két búvár rögzítette. A megosztást az Én › Adatvédelem oldalon kapcsolhatod ki.
+  - h: Okoskeresés
+    p:
+    - Ha a saját szavaiddal írsz le egy állatot, a leírást a szerverünkön keresztül elküldjük az Anthropicnak, amelynek Claude modellje javaslatot tesz arra, melyik faj lehet. A leírást a neved, a fiókod és a helyzeted nélkül küldjük el, és az Anthropic nem használja a modelljei tanítására. A szokásos, név szerinti keresés az eszközödön történik.
+  - h: Helymeghatározás
+    p:
+    - A {app} csak azért kéri a helyzetedet, hogy merülőhelyeket javasoljon, megmutassa, mi van a közelben, és lekérje a körülményeket. Ha bekapcsolod az érkezési emlékeztetőt, az iPhone-od figyeli azokat a helyeket, ahol már merültél, és ez az információ soha nem hagyja el az eszközt. Az időjárás, a tengeri körülmények és a térképek lekéréséhez egy helyzetet küldünk az Apple Időjárásnak, az Apple Térképeknek, a NASA POWER-nek vagy a Copernicus Marine Service-nek, anélkül, hogy megmondanánk, ki vagy.
+  - h: Egészség, Tárca és más Apple-funkciók
+    p:
+    - Az engedélyeddel a {app} kiolvassa az Apple Egészségből az Apple Watch által rögzített merüléseket, mélységet és vízhőmérsékletet, és kizárólag akkor menti oda edzésként a merüléseidet, ha ezt bekapcsolod. Az egészségügyi adatokat soha semmi másra nem használjuk, és soha nem osztjuk meg. Ha egy minősítést hozzáadsz az Apple Tárcához, az adatai csak annyi időre kerülnek a szerverünkre, amíg a kártyát aláírjuk, és nem őrizzük meg őket.
+  - h: Biztonsági mentés e-mailben
+    p:
+    - Ha bekapcsolod a havi biztonsági mentést, feltöltjük a naplód egy másolatát, és e-mailben privát letöltési linket küldünk neked. A tíz legutóbbi másolatot őrizzük meg, és mindet töröljük, ha törlöd a fiókodat. Aki ismeri a linket, le tudja tölteni a másolatot, ezért bánj óvatosan az e-maillel.
+  - h: Fizetés
+    p:
+    - Minden fizetést az Apple kezel. Mi csak visszaigazolást kapunk arról, hogy egy előfizetés aktív, megújult vagy visszatérítették, de a kártyaadataidat, a nevedet és a címedet soha.
+  - h: Hibajelentések és statisztika az appban
+    p:
+    - Ha az app összeomlik, jelentést küld az Európai Unióban működő Sentrynek az eszköz típusáról és arról, mit csinált éppen az app. A jelentés semmit sem tartalmaz a naplódból.
+    - A {app} azt is számolja, névtelenül, hogy mely funkciókat használják, a saját, Cloudflare-en futó szolgáltatásunkkal. Ebben soha nincs benne semmi, amit beírtál, sem nevek, helyek vagy bármi, ami azonosítana téged. Az Én › Adatvédelem oldalon kikapcsolhatod.
+  - h: Ez a webhely
+    p:
+    - 'A webhely nem helyez el cookie-kat, és nincsenek rajta reklámok vagy nyomkövetők. A látogatásokat ugyanazzal a saját szolgáltatásunkkal számoljuk: az oldalt, a webhelyet, ahonnan jöttél, az országot és az eszköz típusát. Az eszközödön semmit sem tárolunk ehhez, és semmi sem azonosít téged. Az oldalak hibáit személyes adatok nélkül jelentjük a Sentrynek. Ha nyelvet választasz, a böngésződ megjegyzi. A színjavítás bemutatójában kipróbált fotó soha nem hagyja el az eszközödet.'
+    opt_out: true
+  - h: Az üzenetek, amelyeket küldesz
+    p:
+    - Ha írsz nekünk, az üzenetedet és az e-mail-címedet a válaszhoz használjuk, a levelezést pedig megőrizzük a postafiókunkban, arra az esetre, ha újra írnál. Kérésedre töröljük.
+  - h: Kik vesznek még részt benne
+    p:
+    - A Cloudflare (szerverek, tárolás és e-mailek küldése), az Apple (bejelentkezés, fizetés, térképek, időjárás), a Google (bejelentkezés, ha ezt választod), a Sentry (hibajelentések) és az Anthropic (okoskeresés) dolgoz fel adatokat a megbízásunkból, kizárólag ezekhez a feladatokhoz. Némelyikük az Egyesült Királyságon és az Európai Unión kívül van, a jogszabályok által előírt általános szerződési garanciák mellett.
+  - h: Meddig őrizzük meg az adatokat
+    p:
+    - A naplódat addig őrizzük, amíg van fiókod, az előfizetés lejárta után is, hogy visszatérhess hozzá. A törölt merülések 30 napig állíthatók vissza. Ha törlöd a fiókodat, minden hozzá kapcsolódó adatot azonnal eltávolítunk a szervereinkről, az adatbázis biztonsági mentéseiből pedig 30 napon belül.
+  - h: A jogaid
+    p:
+    - 'Az appban mindent megnézhetsz és kijavíthatsz, az Importálás és exportálás oldalon mindent exportálhatsz, a fiókodat pedig a Fiók és szinkronizálás oldalon törölheted. Másolatot, helyesbítést vagy törlést tőlünk is kérhetsz, illetve tiltakozhatsz valamely adat felhasználása ellen, ha írsz erre a címre: {email}. Ha nem vagy elégedett a válasszal, panaszt tehetsz az adatvédelmi hatóságodnál, amely az Egyesült Királyságban az Information Commissioner''s Office.'
+  - h: Gyermekek
+    p:
+    - A {app} nem 13 éven aluli gyermekeknek készült, és tudatosan nem tárolunk róluk adatot. Ha úgy gondolod, hogy mégis, írj nekünk, és töröljük.
+  - h: Változások
+    p:
+    - Ha ezek az irányelvek változnak, az oldal tetején lévő dátum is változik. Ha a változás lényeges, az app szól, mielőtt hatályba lép.
+privacy_opt:
+  counted: Ennek a böngészőnek a látogatásait névtelenül számoljuk.
+  not_counted: Ennek a böngészőnek a látogatásait nem számoljuk.
+  out: Ne számoljátok a látogatásaimat
+  in: Számoljátok újra a látogatásaimat
+terms:
+  title: Szolgáltatási feltételek
+  meta_title: Szolgáltatási feltételek
+  meta_description: 'A {app} használatának feltételei: a fiókod, az előfizetés és az ingyenes próbaidőszak, a merülés biztonsága, a tartalmaid, és hogy ki miért felel.'
+  lede: Ezek a feltételek közted és {developer}, a {app} készítője között jönnek létre az app, a mögötte álló szolgáltatás és e webhely használatára. A használatukkal elfogadod ezeket a feltételeket.
+  sections:
+  - h: A merülés a te felelősséged
+    p:
+    - A {app} merülési napló és tervezési segédeszköz. Nem búvárkomputer, nem dekompressziós tervező, nem orvostechnikai eszköz és nem segélyszolgálat. A merülés sérülést vagy halált okozhat. Merülj a képzettségeden belül, használj búvárkomputert és érvényes táblázatokat, ellenőrizd a gázodat, és soha ne hagyatkozz a {app} appra olyan döntésben, amely a biztonságodat érinti.
+    - A nullidők (dekompressziómentes határidők), a gázadatok, az előrejelzések, a fajokra vonatkozó figyelmeztetések, a segélyhívó számok és minden más az appban lehet hibás vagy elavult. Ami fontos, azt ellenőrizd máshol is. Vészhelyzetben először a helyi segélyszolgálatot hívd.
+  - h: A fiókod
+    p:
+    - Szükséged van egy fiókra, és legalább 13 évesnek kell lenned. Ha a lakóhelyeden még nem vagy nagykorú, egy szülőnek vagy gyámnak kell elfogadnia helyetted ezeket a feltételeket. Vigyázz a bejelentkezési adataidra, és szólj, ha úgy gondolod, hogy más is használta őket.
+  - h: Próbaidőszak és előfizetés
+    p:
+    - Az új fiókok {days} napig mindent használhatnak fizetési adatok megadása nélkül. Ezután az előfizetés ára évi {yearly} vagy havi {monthly}, illetve az az ár, amelyet az App Store a te országodban mutat.
+    - A vásárlás megerősítésekor az Apple-fiókodon keresztül fizetsz. Az előfizetés minden időszak végén automatikusan megújul, hacsak a megújítást legalább 24 órával előtte ki nem kapcsolod az Apple-fiókod beállításaiban. A visszatérítésre az Apple szabályai vonatkoznak, a jogszabályban biztosított elállási jogoddal együtt.
+    - Előfizetés nélkül a naplód csak olvasható. Továbbra is láthatod és exportálhatod az egészet. Ha az ár emelkedik, az Apple előre értesít, és ahol a jogszabály előírja, a beleegyezésedet is kéri.
+  - h: Az app használatára szóló licenc
+    p:
+    - A {app} a saját tulajdonodban vagy felügyeleted alatt lévő Apple-eszközökön használható, az App Store szabályai és az Apple általános licencszerződése szerint. Nem másolhatod, nem adhatod el és nem fejtheted vissza az appot, nem gyűjthetsz automatizáltan adatokat a szolgáltatásból, és nem használhatod úgy, hogy azzal másoknak ártasz vagy a működését megakadályozod. Az appban lévő nyílt forráskódú részekre és adatokra a saját licencük vonatkozik, ezeket a Licencek oldal sorolja fel.
+  - h: Amit te teszel bele
+    p:
+    - A naplód, a fotóid és a jegyzeteid a tieid. Csak annyiban engedélyezed a tárolásukat és feldolgozásukat, amennyi a szolgáltatás számodra történő működtetéséhez szükséges. Az adatvédelmi irányelvekben leírtak szerint névtelenül megosztott megfigyelések és merülőhelynevek összesíthetők és véglegesen megmutathatók más búvároknak.
+    - Csak olyasmit ossz meg, amihez jogod van, és légy tekintettel azokra, akik szerepelnek benne.
+  - h: Változások és elérhetőség
+    p:
+    - Sokat dolgozunk azon, hogy a {app} működjön, de nem ígérhetjük, hogy mindig elérhető vagy hibátlan lesz. A funkciók változhatnak. Ha valaha megszüntetjük a szolgáltatást, ésszerű időben előre szólunk, és időt adunk a naplód exportálására.
+  - h: A használat befejezése
+    p:
+    - A fiókodat bármikor törölheted. Felfüggeszthetjük azt a fiókot, amely megszegi ezeket a feltételeket vagy veszélyezteti a szolgáltatást, de lehetővé tesszük a naplód exportálását, hacsak a jogszabály ezt nem tiltja.
+  - h: Amiért mi felelünk
+    p:
+    - E feltételek semmiben sem korlátozzák a felelősségünket a gondatlanságunkból eredő halálért vagy sérülésért, a csalásért, sem bármi másért, aminek a korlátozását a jogszabály nem engedi, és nem érintik a fogyasztói jogaidat. Ezen túl csak azokért a veszteségekért felelünk, amelyek előre láthatóan abból erednek, hogy megszegtük ezeket a feltételeket, az üzleti veszteségekért pedig nem. A jogszabály által megengedett mértékig a feléd fennálló teljes felelősségünk arra az összegre korlátozódik, amelyet az utóbbi tizenkét hónapban a {app} appért fizettél.
+  - h: Az alkalmazandó jog
+    p:
+    - Anglia és Wales joga az irányadó. Ha fogyasztóként máshol élsz, megilletnek a lakóhelyed jogszabályai szerinti védelmek, és a saját bíróságaid előtt is érvényesítheted az igényedet.
+  - h: A feltételek módosítása
+    p:
+    - Ezeket a feltételeket módosíthatjuk. Ha a változás lényeges, az appban szólunk, mielőtt hatályba lép, és ha nem értesz egyet vele, abbahagyhatod a {app} használatát, és exportálhatod a naplódat.
+  - h: Kapcsolatfelvétel
+    p:
+    - 'Írj erre a címre: {email}.'
+licence:
+  title: Licencek
+  meta_title: Licencek
+  meta_description: A {app} használatának licence, valamint a nyílt forráskódú szoftverek, betűtípusok, fényképek és nyílt adatok, amelyek segítségével készült.
+  lede: Az app használatára vonatkozó megállapodás, és köszönet azoknak, akiknek a munkája benne van.
+  app_title: A {app} használata
+  app_body: 'Amikor letöltöd a {app} appot az App Store-ból, elfogadod az Apple általános végfelhasználói licencszerződését és a mi feltételeinket is: {terms}. Röviden: az appot a saját tulajdonodban vagy felügyeleted alatt lévő Apple-eszközökön használhatod, és nem megvásárolod, hanem licencet kapsz rá.'
+  app_link: Az Apple általános szerződésének elolvasása
+  software_title: Nyílt forráskódú szoftverek
+  software_body: A {app} ezeket a projekteket használja. A licencük előírja, hogy ezt megemlítsük, és örömmel tesszük.
+  source_offer: 'A libdivecomputer és a LibDCSwift használata az LGPL licenc alapján történik. Ha szeretnéd megkapni az appban használt forráskódjukat, vagy azt, ami az újralinkelésükhöz szükséges, írj erre a címre: {email}.'
+  data_title: Nyílt adatok
+  photos_title: Fényképek és illusztrációk
+  photos_body: 'Az állatok illusztrációi a {app} saját képei, sok közülük nyílt licenccel megosztott fénykép alapján készült. Mindenki neve szerepel itt: {credits}. A webhely búvárfotói a Pexelsről származnak, az alább felsorolt fotósoktól.'
+  items:
+    libdivecomputer: Kommunikál a búvárkomputerekkel
+    libdcswift: Összeköti a libdivecomputert az Apple-eszközökkel
+    sentry: Jelenti az összeomlásokat
+    font: Az appban és ezen a webhelyen használt betűtípus
+    osm: Merülőhelyek. © az OpenStreetMap közreműködői
+    worms: Tudományos nevek és rendszertani besorolás
+    inaturalist: Hol és mikor látják a fajokat, valamint köznapi nevek
+    rls: Mely fajokat rögzítik a zátonyokon merülő búvárok
+    wikidata: Nevek sok nyelven és természetvédelmi helyzet
+    wikipedia: A fajok adatai, átírva és lerövidítve
+    naturalearth: A kontinensek körvonalai
+    copernicus: Tengervíz-hőmérséklet, hullámok és áramlások. Az E.U. Copernicus Marine Service Information felhasználásával készült
+    nasa: Időjárás a régebbi merülésekhez, a NASA Langley Research Center POWER projektjéből
+    appleweather: Időjárás a közelmúlt merüléseihez és az előrejelzésekhez
+credits:
+  title: Képek forrása
+  meta_title: Képek forrása
+  meta_description: Azok a fotósok, akiknek a nyílt licencű képei segítettek illusztrálni a {app} tengeri állathatározóját.
+  lede: A {app} állatillusztrációi referenciafotók alapján készültek, amelyek közül sokat nagylelkű emberek osztottak meg nyílt licenccel. Itt vannak a fotósok és az állatok, amelyeket lefényképeztek.
+  search: Keresés a fotósok és állatok között
+  count: '{n} kép'
+  loading: Lista betöltése…
+signals:
+  ok:
+    t: OK
+    d: A hüvelyk- és a mutatóujjad kört formál, a többi ujjad egyenes. Kérdés is lehet, és ugyanígy kell rá válaszolni.
+  okSurface:
+    t: OK a felszínen
+    d: Mindkét karoddal kört formálsz a fejed fölött, vagy az egyik tenyeredet laposan a fejed tetejére teszed.
+  up:
+    t: Emelkedjünk
+    d: Felfelé mutató hüvelykujj. A merülés végét jelenti, nem azt, hogy minden rendben.
+  down:
+    t: Süllyedjünk
+    d: Lefelé mutató hüvelykujj.
+  stop:
+    t: Állj
+    d: Feltartott, nyitott kéz, a tenyér kifelé néz.
+  slowDown:
+    t: Lassíts
+    d: Nyitott kéz, tenyérrel lefelé, lassan lefelé paskolva.
+  level:
+    t: Maradj ezen a mélységen
+    d: Nyitott kéz, tenyérrel lefelé, jobbra-balra mozgatva.
+  lookAtMe:
+    t: Nézd
+    d: Két ujjal a szemedre mutatsz, aztán arra, amit nézni kell.
+  stayTogether:
+    t: Maradjunk együtt
+    d: A két mutatóujjadat egymás mellé teszed.
+  direction:
+    t: Erre menjünk
+    d: Nyitott, zárt ujjú kézzel mutatod az irányt.
+  safetyStop:
+    t: Biztonsági megálló
+    d: 'Nyitott kéz, tenyérrel lefelé, alatta a másik kezed három feltartott ujja: három perc itt.'
+  followMe:
+    t: Kövess engem
+    d: Magadra mutatsz, aztán előrelendíted a kezed arra, amerre mész.
+  turnAround:
+    t: Forduljunk vissza
+    d: Felfelé mutató mutatóujjal kört rajzolsz a vízbe.
+  comeHere:
+    t: Gyere ide
+    d: Tenyérrel felfelé, az ujjaiddal magad felé hívogatsz.
+  watchMe:
+    t: Nézz rám
+    d: Két ujjal a társad szemére mutatsz, aztán a sajátodra.
+  danger:
+    t: Veszély
+    d: Kinyújtott karral ökölbe szorítod a kezed, aztán a veszélyre mutatsz.
+  checkBuoyancy:
+    t: Figyelj a lebegésedre
+    d: A társad inflátorára mutatsz, aztán a nyitott kezedet tenyérrel lefelé finoman fel-le billegteted. Ez a jel oktatónként eltérhet.
+  armsStill:
+    t: Ne használd a karod
+    d: Összefonod a karod a mellkasodon, mozdulatlanul tartod, aztán a társadra mutatsz. Ez a jel oktatónként eltérhet.
+  checkAir:
+    t: Mennyi a levegőd?
+    d: Két ujjal a nyitott tenyeredre koppintasz, vagy a társad nyomásmérőjére mutatsz. A válasz a nyomás, ujjakkal mutatva.
+  barLeft:
+    t: Ennyi bar maradt
+    d: Minden ujj 10 bar, tehát hét ujj 70 bar. 100 bar fölött először a 100-at jelentő T-t mutatod, aztán hozzáadod a tízeseket.
+  halfTank:
+    t: 100 bar
+    d: 'Az egyik nyitott kezedet keresztbe teszed a másikon, így T betűt kapsz: nagyjából fél palack, vagyis 1500 psi. Gyakran ilyenkor kell visszafordulni.'
+  lowAir:
+    t: 50 bar
+    d: 'Ököl a mellkasodon: elérted a tartalékot, ez nagyjából 700 psi. Ideje a társaddal együtt elindulni felfelé.'
+  outOfAir:
+    t: Elfogyott a levegőm
+    d: Nyitott kézzel elhúzod a torkod előtt. Menj a társad tartalék automatájához.
+  shareAir:
+    t: Levegőt kérek
+    d: 'Az ujjaiddal a szádra koppintasz: kell a tartalék automatád.'
+  problem:
+    t: Valami nincs rendben
+    d: Nyitott kezedet jobbra-balra billegteted, aztán a problémára mutatsz.
+  ears:
+    t: Baj van a fülemmel
+    d: 'A füledre mutatsz, aztán billegteted a nyitott kezed: nem tudsz kiegyenlíteni.'
+  unwell:
+    t: Nem érzem jól magam
+    d: Az ujjaiddal magad felé mutatva nagy oválist rajzolsz a fejed és a tested elé.
+  cold:
+    t: Fázom
+    d: Keresztbe tett karral átöleled magad.
+  cramp:
+    t: Görcs
+    d: Megfogod a begörcsölt izmot, és rámutatsz.
+  distressSurface:
+    t: Segítség (a felszínen)
+    d: Az egyik karoddal jobbra-balra integetsz a fejed fölött.
+  shark:
+    t: Cápa
+    d: Nyitott kezedet függőlegesen a homlokodhoz tartod, mint egy uszonyt.
+  hammerhead:
+    t: Pörölycápa
+    d: Egy-egy ököl a fejed két oldalán.
+  ray:
+    t: Manta
+    d: Két karodat oldalra nyújtod, és lassan, szárnyként mozgatod.
+  stingray:
+    t: Tüskésrája
+    d: Az egyik nyitott kezed a másik fölött siklik, vagy kékpettyes rájánál egy ujjal pöttyöket koppintasz a kézfejedre.
+  turtle:
+    t: Teknős
+    d: Egyik kezed laposan a másikon, a hüvelykujjaid uszonyként eveznek.
+  dolphin:
+    t: Delfin
+    d: A mutatóujjad hullámozva halad előre, ahogy a delfin úszik.
+  seal:
+    t: Fóka vagy oroszlánfóka
+    d: Előrenyújtott karral tapsolsz.
+  octopus:
+    t: Polip
+    d: Az ujjaid lelógnak az öklödből, és tekeregnek.
+  squid:
+    t: Kalmár
+    d: Mint a polip, de az ujjaid előre mutatnak, ahogy a kalmár úszik.
+  moray:
+    t: Muréna
+    d: A kezed szájként nyílik és csukódik.
+  crab:
+    t: Rák
+    d: Két kezedet oldalra fordítod, az ujjaid és a hüvelykujjaid ollóként csippentenek.
+  lobster:
+    t: Languszta
+    d: Mindkét kezed mutató- és középső ujja ollóként nyílik és csukódik.
+  shrimp:
+    t: Garnéla
+    d: A két mutatóujjad felfelé áll a homlokod két oldalán, mint a hosszú csápok.
+  nudibranch:
+    t: Csupaszcsiga
+    d: Két ujjad feláll a másik kézfejeden, mint a csiga szarvai.
+  seahorse:
+    t: Csikóhal
+    d: Két kezed fel-le mozog, mintha vesszőparipán lovagolnál.
+  jellyfish:
+    t: Medúza
+    d: Egyik kezed lüktet, az ujjaid tapogatóként nyílnak és csukódnak.
+  lionfish:
+    t: Tűzhal
+    d: Mindkét kezed ujjait széttárod és mozgatod, mint a tüskéit.
+  scorpionfish:
+    t: Skorpióhal
+    d: Mint a tűzhal, de a kezed a fejed tetején pihen.
+  stonefish:
+    t: Kőhal
+    d: Egyik öklödet a másik tenyeredre teszed.
+  barracuda:
+    t: Barrakuda
+    d: Egyik nyitott kezeddel végigvagdosol a másik karodon.
+  pufferfish:
+    t: Gömbhal
+    d: Összezárt, homorú tenyereidet széthúzod, majd összezárod, mintha felfújná magát.
+  trumpetfish:
+    t: Trombitahal
+    d: Az ujjaid a szád előtt mozognak, mintha trombitálnál.
+  napoleonWrasse:
+    t: Napóleonhal
+    d: Ököl a homlokodon, mint a hal púpja.
+  triggerfish:
+    t: Íjhal
+    d: Behajlítod a mutatóujjad, mintha meghúznád a ravaszt (angolul triggerfish, „ravaszhal”).
+  angelfish:
+    t: Császárhal
+    d: Egy ujjal glóriát rajzolsz a fejed fölé (angolul angelfish, „angyalhal”).
+  tuna:
+    t: Tonhal
+    d: Egyik kezedet elforgatod a másikon, mintha konzervet nyitnál, és leemelnéd a tetejét.
+  crocodilefish:
+    t: Krokodilhal
+    d: Összetett tenyereid az ujjbegyeknél nyílnak és csukódnak, mint egy hosszú állkapocs.

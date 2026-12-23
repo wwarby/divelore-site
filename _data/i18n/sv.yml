@@ -1,0 +1,1342 @@
+meta:
+  locale: sv
+  title: '{app}: dykloggbok och guide till havslivet för iPhone'
+  description: Dykloggbok med inbyggd artguide. Logga dyk på några sekunder och hitta namnet bland 13 000 arter. För iPhone, iPad, Mac och Apple Watch.
+  og_title: '{app}. Varje dyk. Allt du såg.'
+  og_description: Dykloggboken med en guide till 13 000 arter inbyggd. För iPhone, iPad, Mac och Apple Watch.
+  og_image_alt: En grön havssköldpadda simmar under ytan bredvid orden Varje dyk. Allt du såg.
+nav:
+  skip: Hoppa till innehållet
+  home: '{app}, startsida'
+  main: Huvudmeny
+  features: Funktioner
+  sealife: Havsliv
+  signals: Handtecken
+  price: Pris
+  support: Support
+  menu: Meny
+  close: Stäng
+  depth_unit: m
+  depth_label: Så djupt är du
+store:
+  get: Hämta {app}
+  long: Hämta i App Store
+  soon: Kommer snart till App Store
+  trial: '{days} dagar gratis, inga betaluppgifter'
+  badge_alt: Hämta {app} i App Store
+  language: Språk
+hero:
+  line1: Varje dyk.
+  line2: Allt du såg.
+  lede: Dykloggboken med en artguide inbyggd. Logga ett dyk på några sekunder, ta reda på vad det var som simmade förbi och spara hela historien på iPhone, iPad, Mac och Apple Watch.
+  down: Börja nedstigningen
+  phone_alt: '{app} på en iPhone med sidan om drakfisken: storlek, namn och dyken där den setts'
+find:
+  title: Vad såg *du*?
+  lede: Gul med svarta ränder? Liten, röd och massor av ben? Skriv det som du skulle säga det på båten efteråt.
+  label: Sök i guiden till havslivet
+  placeholder: Prova ”blå och gul fisk”
+  tries:
+  - orange fisk
+  - blå och gul fisk
+  - prickig rocka
+  - sköldpadda
+  - rosa nakensnäcka
+  - hammarhaj
+  count: '{n} djur matchar'
+  count_one: 1 djur matchar
+  none: Inget med det namnet här. Guiden i appen kan många fler.
+  note: 'Det här är appens egna illustrationer: {n} här på webbplatsen och över 13 000 arter i appen.'
+  more: Utforska havslivet
+log:
+  title: Loggat innan kaffet är *klart*.
+  lede: Dra markören nerför linan. Tryck på det du såg. Där har du ett dyk i loggboken, och det finns plats för allt det andra när du vill.
+  card: Nytt dyk
+  depth: Maxdjup
+  depth_hint: Dra längs linan
+  time: Bottentid
+  time_unit: min
+  less: Fem minuter mindre
+  more_time: Fem minuter mer
+  saw: Vad såg du?
+  save: Logga dyket
+  again: Logga ett till
+  site: Barracuda Point
+  place: Sipadan, Malaysia
+  number: Dyk {n}
+  species: '{n} arter'
+  species_one: 1 art
+  saved: Nu står det i loggboken.
+  book: Din loggbok
+  more: Allt loggboken kan
+  extras:
+  - icon: mic
+    t: Eller berätta bara
+    d: Berätta om dyket för telefonen och se formuläret fylla i sig självt.
+  - icon: camera
+    t: Eller fota av
+    d: Rikta kameran mot en gammal pappersloggbok och få tillbaka dina dyk, sida för sida.
+  - icon: bt
+    t: Eller låt dykdatorn göra det
+    d: Hämta från de flesta dykdatorer med Bluetooth, eller direkt från Apple Watch Ultra.
+replay:
+  title: Spela sedan upp *dyket* igen.
+  lede: Dykdatorns djupprofil, med varje bild och djur fäst vid minuten då det hände. Dra fingret längs den.
+  label: Flytta dig genom dyket
+  depth: Djup
+  time: Minut
+  temp: Vatten
+  moments:
+  - t: Ner längs linan
+    d: Gas för fyrtio minuter och ingen brådska alls.
+  - t: Vraket tonar fram ur det blå
+    d: Fören ligger på 27 meter.
+  - t: Karettsköldpadda, helt oberörd
+    d: Den åt svampdjur i sex minuter och struntade i alla.
+  - t: Spanish shawl uppe på revet
+    d: Tre centimeter lång. Hela båten köade.
+  - t: Säkerhetsstopp
+    d: Tre minuter på fem meter, med blicken uppåt.
+  photo_alts:
+  - En manta i motljus mot solen
+  - Fören på ett vrak på vit sand
+  - En dykare fotograferar en karettsköldpadda
+  - En lila och orange nakensnäcka
+  - Solstrålar ovanför en haj
+  more: Alla sätt att få in dina dyk
+colour:
+  title: Ta tillbaka det *röda*.
+  lede: Vattnet slukar de varma färgerna först. Korrigera färg räknar ut vad havet tog från varje bild och lämnar tillbaka det. Originalet förblir precis som du tog det.
+  before: Före
+  after: Efter
+  strength: Styrka
+  compare: Dra för att jämföra
+  pick: Prova en annan bild
+  own: Prova en egen bild
+  own_note: Bilden stannar på den här enheten. Inget laddas upp.
+  alts:
+  - Koraller på ett rev med grön färgton
+  - En sköldpadda vilar vid en putsstation
+  - Ett vrak på havsbotten
+globe:
+  title: Din värld, mest *under ytan*.
+  lede: Varje ljus på jordgloben är en riktig dykplats. Logga ett dyk så hamnar det på din egen karta. Tryck sedan på play och se år av resor passera i tur och ordning.
+  play: Spela upp ett dykarliv
+  stop: Pausa
+  drag: Dra för att snurra på jordgloben
+  stops:
+  - Stoney Cove, England
+  - Dahab, Egypten
+  - Marsa Alam, Egypten
+  - Kona, Hawaii
+  - Sipadan, Malaysia
+  - Palau
+  counter: '{n} dyk'
+  credit: Dykplatser © OpenStreetMaps bidragsgivare
+  more: Karta, statistik och milstolpar
+torch:
+  title: Det finns alltid något *kvar att hitta*.
+  lede: 'Trettio meter ner och ljuset är borta. Lys omkring dig med lampan: appen håller reda på vad du har sett och visar diskret vad du har missat.'
+  hint_mouse: Rikta lampan med musen
+  hint_touch: Rikta lampan med ett finger
+  found: '{n} av {x} hittade'
+  all: Alla hittade. Det är en milstolpe.
+  medal_note: En av 246 milstolpar, varav några är dolda
+  reveal: Tänd ljuset
+plan:
+  title: Redo före det *stora klivet*.
+  lede: Friska upp handtecknen i minibussen, kolla nolltiden på båten och få parkontrollen uppläst på däck.
+  quiz_title: Vad säger din parkamrat?
+  quiz_right: Rätt. {x}
+  quiz_wrong: Inte riktigt. Det var ”{x}”.
+  quiz_next: Nästa tecken
+  quiz_more: Alla 57 handtecken på video
+  planner_title: Hur länge kan du stanna?
+  planner_depth: Djup
+  planner_gas: Gas
+  planner_gases:
+  - Luft
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: nolltid
+  planner_deep: För djupt för den här gasen
+  planner_note: Gäller dagens första dyk och är till för planering. Följ alltid din dykdator och din utbildning.
+  check_title: Parkontrollen, uppläst
+  check:
+  - Väst
+  - Vikter
+  - Remmar och spännen
+  - Luft
+  - Slutkontroll
+  check_note: 'Blöta händer slipper röra telefonen: den läser upp varje steg och väntar på dig.'
+  more: Allt för att planera resan
+devices:
+  title: En loggbok. *Alla Apple-enheter*.
+  lede: Inte en uttänjd telefonapp. På iPad får hela dyket plats utbrett, på Mac får du ett riktigt skrivbord och Apple Watch Ultra tar hem sina dyk på egen hand.
+  pick: Visa mig
+  views:
+  - Ett dyk
+  - En art
+  - Din statistik
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Tre kolumner, kortkommandon och dra och släpp.
+    ipad: Två sidor bredvid varandra eller en hög. Vrid på den så möblerar den om.
+    iphone: Allt inom räckhåll för tummen, även med blöta händer.
+    duo: Fälls ut till en loggbok med två sidor.
+    watch: Loggboken i en snabb blick, och en nitroxkoll på kronan.
+  alts:
+  - mac: '{app} på en Mac: loggboken, djupprofilen och dagens väder sida vid sida'
+    ipad: Samma dyk på en iPad
+    iphone: Samma dyk på en iPhone
+  - mac: Den indiska drakfisken på en Mac, med storlek, djup, utbredning och bevarandestatus
+    ipad: Samma art på en iPad
+    iphone: Samma art på en iPhone
+  - mac: 'Statistik på en Mac: tid under ytan, rekord och det som sticker ut'
+    ipad: Din värld i siffror på en iPad
+    iphone: Årets återblick på en iPhone
+  more: Så passar den varje enhet
+watch:
+  title: Loggbok
+  when: 214 · 9 dec
+  tiles:
+  - v: '214'
+    l: Dyk
+  - v: '173'
+    l: Arter
+  - v: 181 h
+    l: Under ytan
+  - v: 38 m
+    l: Djupast
+more:
+  title: Och en hel del *till*.
+  lede: 'Välj det du är nyfiken på. Hoppa över resten: det finns kvar när du behöver det.'
+  all: Se alla {n} funktioner
+  ask:
+    t: Fråga loggboken
+    d: Vanliga frågor på vanlig svenska, besvarade på din enhet.
+    q:
+    - När såg jag en sjöhäst senast?
+    - Hur många dyk under 30 meter har jag gjort med Sam?
+    - Vilket är det kallaste vatten jag har dykt i?
+    a:
+    - Vid Blenny Bay, på dyk 212. Det var en taggig sjöhäst, på sandbotten på 9 meter.
+    - Fjorton. Det djupaste var Zenobia, på 38 meter.
+    - '4 °C, i Stoney Cove i februari. Du skrev: ”aldrig mer”.'
+  cards:
+    t: Certkort värda att visa upp
+    d: Dina certifikat, klädda efter kursen och redo vid dykcentrets disk. De får plats i Apple Plånbok också.
+    names:
+    - Open Water
+    - Rev
+    - Rescue
+    - Vrak
+    - Natt
+    - Djup
+    - Fotograf
+    - Kavern
+    - Is
+    - Ström
+    - Fridykare
+    - Divemaster
+  offline:
+    t: Ingen täckning? Inga problem.
+    d: Guiden, loggboken och själva loggandet fungerar på en liveaboard mitt ute i ingenstans. Resten kommer ikapp när du gör det.
+  buddies:
+    t: Skicka till parkamraterna
+    d: Ett dyk, allas loggböcker. Skicka grunddata och bilder till alla som har {app}.
+  share:
+    t: Gjort för att visas upp
+    d: Gör ett kort, en story eller en liten film av ett dyk eller ett djur, direkt på din enhet.
+  emergency:
+    t: Hjälp på två tryck
+    d: Nödnummer för platsen där du är, din försäkring och dina uppgifter. Allt finns där utan täckning.
+  gear:
+    t: Utrustning som får service
+    d: Appen räknar dyken på varje regulator och säger till när det är dags.
+  widgets:
+    t: På hemskärmen
+    d: Nästa resa, senaste dyket och dagens handtecken.
+  yours:
+    t: Ditt att ta med dig
+    d: Exportera allt, skriv ut en riktig loggbok eller få en säkerhetskopia via e-post varje månad.
+price:
+  title: En prenumeration. *Allt* ingår.
+  lede: Inga nivåer, inga låsta hörn, ingen reklam. Prova alltihop i {days} dagar innan du bestämmer dig.
+  yearly: Årsvis
+  monthly: Månadsvis
+  per_year: per år
+  per_month: per månad
+  yearly_note: Blir billigare än att betala månadsvis i ett år.
+  items:
+  - Alla funktioner, på iPhone, iPad, Mac och Apple Watch
+  - Obegränsat med dyk, djur, bilder och videor
+  - Synkronisering mellan alla dina enheter
+  - Hela guiden till havslivet, även offline
+  - Ingen reklam, och inget säljs till någon
+  trial: Provperioden kräver ett konto men inga betaluppgifter, så du behöver inte komma ihåg att säga upp något.
+  lapse: 'Om du slutar är loggboken fortfarande din: du kan läsa den och exportera varje dyk.'
+faq:
+  title: Innan du hoppar i
+  items:
+  - q: Är {app} en dykdator?
+    a: Nej. Det är en loggbok. Den sparar dyken efteråt och hjälper dig att planera nästa, men den ersätter aldrig din dykdator, din utbildning eller ditt omdöme.
+  - q: Fungerar min dykdator med appen?
+    a: Med stor sannolikhet. {app} hämtar dyk via Bluetooth från många modeller från Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi med flera. Dyk från Garmin-klockor kommer in som filer, och dyk från Apple Watch Ultra kommer in av sig själva.
+    link: features/dive-computers/#models
+  - q: Kan jag ta med min gamla loggbok?
+    a: Ja. Importera UDDF-, Subsurface-, FIT- och kalkylarksfiler (CSV), eller fotografera sidorna i en pappersloggbok och kontrollera vad appen läste innan du sparar.
+  - q: Fungerar den utan täckning?
+    a: Ja. Loggandet, hela loggboken och artguiden fungerar offline, och allt synkroniseras när du är tillbaka. Bara sådant som sker i realtid, som prognoser och smart sökning, kräver uppkoppling.
+  - q: Vad händer efter provperioden på {days} dagar?
+    a: Du kan prenumerera för {yearly} per år eller {monthly} per månad. Om du låter bli blir loggboken skrivskyddad, men du kan fortfarande exportera allt, när du vill.
+  - q: Var hamnar mina bilder?
+    a: I dina egna Apple Bilder eller i ditt iCloud, du väljer själv. Vi sparar inga kopior. Om du skickar bilder med ett dyk till en parkamrat raderas de kopiorna efter 30 dagar.
+  - q: Finns det en Android-version?
+    a: Inte just nu. {app} är gjord för iPhone, iPad, Mac och Apple Watch.
+  more: Mer hjälp
+end:
+  title: Var ska du *dyka* härnäst?
+  lede: Ta med en loggbok som minns det ordentligt.
+footer:
+  features: Funktioner
+  explore: Utforska
+  help: Hjälp
+  legal: Juridiskt
+  support: Support
+  privacy: Integritet
+  terms: Användarvillkor
+  licence: Licenser
+  credits: Bildkällor
+  about: Mer från {developer}
+  tagline: Gjord av en dykare som jämt glömde vad fisken hette.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch och App Store är varumärken som tillhör Apple Inc. Övriga namn tillhör sina respektive ägare, som inte har någon koppling till {app}.
+notfound:
+  title: Du har drivit bort från dykplatsen
+  body: Här finns ingen sida, bara en väldigt duktig grodfisk som låtsas vara en sten. Stig långsamt till ytan och börja om.
+  back: Tillbaka till ytan
+chapters:
+  title: Allt den *kan*.
+  lede: Alla {n} funktioner i åtta korta kapitel. Sök efter den du bryr dig om, eller strosa runt.
+  meta_title: Alla funktioner
+  meta_description: 'Alla funktioner i dykloggboken {app} för iPhone, iPad, Mac och Apple Watch: artguide, dykdatorer, statistik, planering, delning och säkerhetskopior.'
+  search: Sök bland funktionerna
+  search_placeholder: Prova ”nitrox”, ”bild” eller ”Siri”
+  none: Inget matchar det. Berätta på supportsidan vad du hoppades på.
+  all: Alla
+  count: '{n} funktioner'
+  next: Nästa kapitel
+  open: Öppna kapitlet
+  star: De stora
+  rest: Och detaljerna
+  try_it: Prova här
+  sealife_demo: Utforska 2 280 av guidens djur direkt i webbläsaren.
+  signals_demo: Alla 57 handtecken på video, med ett quiz som visar vad som fastnade.
+  sea-life:
+    name: Havsliv
+    title: Sätt *namn* på det.
+    lede: Trettontusen arter, tecknade, beskrivna och redo offline, med en sökning som förlåter att du bara minns ränderna.
+    meta_title: 'Artguide för dykare: fiskar och annat havsliv'
+    meta_description: Ta reda på vad du såg på dyket bland 13 000 arter. Sök på färg, beskrivning eller namn och samla allt i en artlista med datum, platser och antal.
+  logbook:
+    name: Loggbok
+    title: Ett dyk, *nedskrivet* ordentligt.
+    lede: Trettio sekunder på båten eller en timme i soffan. Den tar emot så mycket du vill berätta och tjatar aldrig om mer.
+    meta_title: Dykloggbok som app
+    meta_description: 'Logga dyk på några sekunder: dra en djupmarkör, berätta med rösten eller fota pappersloggboken. Med bilder, gas, väder, resor och sökning.'
+  dive-computers:
+    name: Dykdatorer
+    title: Låt dykdatorn *sköta skrivandet*.
+    lede: Hämta via Bluetooth, direkt från Apple Watch Ultra eller från filerna som andra appar lämnar efter sig.
+    meta_title: Hämta dyk från dykdatorn till iPhone
+    meta_description: Hämta dyk via Bluetooth från Shearwater, Suunto, Scubapro, Mares, Cressi med flera. Importera från Apple Watch Ultra, Garmin, Subsurface och UDDF.
+  stats-and-map:
+    name: Statistik och karta
+    title: Se vad allt *blir tillsammans*.
+    lede: Var du har varit, hur du har förändrats och en och annan överraskning. Den säger bara det som siffrorna har täckning för.
+    meta_title: Dykstatistik, karta och milstolpar
+    meta_description: Se alla dykplatser du besökt på en karta, spela upp ditt dykarliv, följ luftförbrukning och rekord och nå 246 milstolpar i elva samlingar.
+  planning:
+    name: Planering
+    title: Allt *före* plasket.
+    lede: Resan, utrustningen, tecknen, gasen och prognosen, i den ordning du behöver dem.
+    meta_title: Dykplanerare, handtecken och parkontroll
+    meta_description: 'Planera dykresan: nolltider, sjöförhållanden, 57 handtecken på video, uppläst parkontroll, packlista, service av utrustning och nödnummer.'
+  sharing:
+    name: Delning och folk
+    title: Dyk blir bättre när de *berättas*.
+    lede: Kort och filmer värda att lägga ut, och ett snabbare sätt att få in ett dyk i allas loggböcker.
+    meta_title: Dela dyk och byt dykarkort med parkamrater
+    meta_description: Gör ett delningskort, en story eller en kort video av ett dyk eller en art, skicka dyk till parkamraternas loggböcker och ha en sida för var och en.
+  devices:
+    name: På dina enheter
+    title: Hemma på *varje Apple-skärm*.
+    lede: Formgiven för varje enhet för sig och sedan hopkopplad med widgetar, Siri och resten av möblemanget.
+    meta_title: Dyklogg för iPad, Mac och Apple Watch
+    meta_description: '{app} är formgiven för iPhone, iPad, Mac och Apple Watch, med widgetar, Siri, Spotlight, liveaktiviteter, Handoff och Hälsa inbyggt.'
+  your-data:
+    name: Dina data
+    title: Det är *din* loggbok.
+    lede: Den fungerar utan täckning, synkroniserar när den kan och följer med dig härifrån när du vill.
+    meta_title: Dyklogg offline med synk och säkerhetskopior
+    meta_description: Logga dyk utan täckning och synka senare. Bilderna stannar i Apple Bilder eller iCloud. Exportera till UDDF, CSV eller PDF och få kopior via e-post.
+features:
+  guide:
+    t: En guide till 13 000 arter
+    d: Fiskar, hajar, rockor, nakensnäckor, koraller, krabbor och allt däremellan, utvalda för att dykare faktiskt ser dem. De 3 000 mest loggade har sina bilder inbyggda, så att de finns där på en båt utan täckning.
+  describe:
+    t: Beskriv det, om än dåligt
+    d: ”Platt grå sak nergrävd i sanden, svans som en piska.” Smart sökning läser din beskrivning och ger dig sina bästa gissningar med bilder. Du väljer den du såg.
+  species-page:
+    t: En sida för varje djur
+    d: Verklig storlek bredvid en dykare, hur djupt det lever, var i världen det finns, vad det äter och om det bits. Dina egna observationer ligger överst.
+  looks:
+    t: Hane, hona och ungdjur
+    d: Vissa fiskar hinner se ut som tre olika arter under ett liv. Bilder av varje utseende ligger sida vid sida, och du kan logga det du såg.
+  any-name:
+    t: Vilket namn som helst duger
+    d: Sök på vardagligt namn, lokalt namn, vetenskapligt namn, ett gammalt vetenskapligt namn eller det som akvarieaffären säger. Alla leder till samma djur.
+  colour-search:
+    t: Sök på färg
+    d: Välj färgerna du minns, så visar guiden de troligaste djuren först.
+  life-list:
+    t: Din artlista
+    d: Alla arter du någonsin har loggat, med när och var ni möttes första gången och hur ofta sedan dess.
+  to-find:
+    t: Kvar att hitta
+    d: 'Listans andra sida: vanliga djur från platserna där du dyker som du inte har loggat än, som stillsamma silhuetter.'
+  nearby:
+    t: Sett i närheten
+    d: Vad andra dykare har loggat i trakten där du är. Observationer delas anonymt, avrundade till ett stort område och en månad, och visas först när två personer är överens.
+  seasons:
+    t: Rätt månad
+    d: När en art brukar synas på varje plats, så att du kan boka till mantorna i stället för strax efter dem.
+  wildlife:
+    t: Vad som lever där
+    d: Välj en plats var som helst i världen och se de femtio djur som dykare loggar mest där, med en bock vid dem du redan har sett.
+  count:
+    t: En sköldpadda eller tvåhundra taggmakrillar
+    d: Logga hur många du såg med ett tryck, och lägg till egna ord när en siffra inte räcker.
+  hazards:
+    t: Se upp för den där
+    d: Giftiga taggar, stick, bett och dåligt humör är tydligt utmärkta på sidan.
+  conservation:
+    t: Hur det går för arten
+    d: Varje arts bevarandestatus, från livskraftig till akut hotad, på en skala du läser av i en blick.
+  just-described:
+    t: Mystiska djur
+    d: Logga en beskrivning när du aldrig kom på vad det var. {app} sparar dina ord och föreslår arter längre fram.
+  ask-for-species:
+    t: Hittar du den inte?
+    d: Skicka ett önskemål direkt från artväljaren, så ser vi om vi kan lägga till den.
+  visual:
+    t: Börja med en bild
+    d: Använd Visuell intelligens på iPhone på en bild av ett djur för att leta efter det i guiden.
+  folklore:
+    t: Folktro
+    d: Prova att söka efter en sjöjungfru. Eller en viss invånare i Loch Ness.
+  quick-log:
+    t: Logga på några sekunder
+    d: Dra markören nerför linan till rätt djup, tryck på tiden, tryck på det du såg. Dina vanliga dykplatser, parkamrater och gaser står redan och väntar.
+  voice:
+    t: Säg det i stället
+    d: ”Tjugotvå meter, femtio minuter, på nitrox med Sam, såg en grodfisk.” Formuläret fyller i sig självt medan du pratar och lyser upp det som hördes, så att du kan kontrollera.
+  paper:
+    t: Fota din pappersloggbok
+    d: Rikta kameran mot en sida, så läser appen handstilen, delar upp sidan i dyk och visar dig vart och ett för godkännande. Allt den är osäker på markeras med gult.
+  dive-page:
+    t: En sida för varje dyk
+    d: 'Profilen, bilderna, djuren, vädret och dina anteckningar, under en scen som passar dyket: rev, vrak, natt, is, kelp med mera.'
+  photos:
+    t: Bilderna där de togs
+    d: Bilder paras ihop med dyk efter när de togs och fästs på djupprofilen vid rätt minut.
+  videos:
+    t: Videor också
+    d: Klippen ligger bredvid bilderna och spelas upp direkt i dyket.
+  colour:
+    t: Korrigera färg
+    d: Ger tillbaka det röda som vattnet tog, med ett reglage för hur mycket. Ta en bild eller ett helt dyk. Originalet ändras aldrig.
+  weather:
+    t: Vädret, ihågkommet
+    d: Himlen, lufttemperaturen, solnedgången och månen fylls i för alla dyk, till och med de från 1980-talet.
+  gas:
+    t: Gas och flaskor
+    d: Luft, nitrox och trimix, flera flaskor, starttryck och sluttryck, och luftförbrukningen uträknad åt dig.
+  kinds:
+    t: Apparatdykning, fridykning och snorkling
+    d: Varje sort numreras och räknas för sig, och fridyken sparar varje andhållning.
+  trips:
+    t: Resor och kurser
+    d: Dyken samlar sig till resor på egen hand, så att två veckor i Röda havet blir ett kapitel och inte en lista.
+  site-suggestions:
+    t: Den kan dykplatsen
+    d: 'Börja skriva eller ställ dig på stranden: tusentals namngivna dykplatser, plus alla du har loggat.'
+  story:
+    t: En berättelse ur dina anteckningar
+    d: På enheter med Apple Intelligence blir dykets fakta och ditt klotter en kort, läsbar berättelse. Den skrivs på din enhet.
+  ask:
+    t: Fråga loggboken
+    d: ”När såg jag en sjöhäst senast?” Fråga med vanliga ord på enheter med Apple Intelligence. Svaret kommer från dina egna dyk och tas fram på din enhet.
+  search-all:
+    t: En sökning för allt
+    d: Dyk, dykplatser, personer, djur, bilder, handtecken och inställningar, från en enda sökruta.
+  recents:
+    t: Den minns vem och var
+    d: Dina senaste parkamrater, dykguider, dykcenter och dykplatser är ett tryck bort på varje dyk.
+  merge:
+    t: Slå ihop och dela upp
+    d: Två dykdatorer, ett dyk? Slå ihop dem och behåll båda profilerna. Uppe vid ytan halvvägs? Dela upp det i två. Båda går att ångra.
+  stickers:
+    t: Gör ett klistermärke
+    d: Gör en liten bild av ett dyk med Image Playground, på enheter som har det.
+  bluetooth:
+    t: Hämta via Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon med flera. Parkoppla en gång, sedan räcker ett tryck efter varje dyk.
+  watch-ultra:
+    t: Apple Watch Ultra, automatiskt
+    d: Dyk som klockan har registrerat dyker upp med djup och temperatur, redo att läggas till. Inga kablar, ingen export.
+  import:
+    t: Ta med din gamla loggbok
+    d: UDDF, Subsurface, FIT och kalkylark följer med, i bakgrunden, och inget importeras två gånger.
+  garmin:
+    t: Garmin-klockor
+    d: 'Exportera dyket från Garmin Connect som en FIT-fil och öppna den i {app}: profil, gaser och andhållningar kommer med.'
+  background:
+    t: Jobbar vidare utan dig
+    d: Långa hämtningar och stora importer fortsätter medan du gör annat, med förloppet på låsskärmen.
+  matching:
+    t: Inga dubbletter
+    d: En hämtning paras ihop med dyket du redan har loggat för hand och fyller bara i det som saknas.
+  several:
+    t: Två dykdatorer på samma dyk
+    d: Behåll båda mätningarna och växla diagrammet mellan dem.
+  open-in:
+    t: Öppna i {app}
+    d: Tryck på en dykfil i Mail, Filer eller Meddelanden, så åker den rakt in.
+  journey:
+    t: Spela upp ditt dykarliv
+    d: Tryck på play, så reser kartan från ditt första dyk till ditt senaste medan räknaren tickar uppåt.
+  findings:
+    t: Vad siffrorna lade märke till
+    d: ”Stark ström kostar dig 9 % mer luft.” ”Du ser mest med Alex.” Varje insikt talar om hur många dyk den bygger på, och ingen visas förrän de är tillräckligt många.
+  milestones:
+    t: 246 milstolpar
+    d: För kallt vatten, tidiga morgnar, nya länder, dyk tillsammans och för att du ser det lilla. Aldrig för att gå djupare än du borde.
+  air-use:
+    t: Luftförbrukning
+    d: 'Hur den förändras genom åren och vad som påverkar den: ström, kyla, djup och sällskap.'
+  world:
+    t: Din värld
+    d: Alla länder och hav du har dykt i, jämförda efter sikt, värme, betyg och nya arter.
+  year:
+    t: Ditt år
+    d: Varje dag under ytan som en ruta, dina bästa månader och allt som var nytt.
+  buddies-stats:
+    t: Du och de andra
+    d: Hur många dyk du har gjort med var och en, var, och vad ni såg tillsammans.
+  site-pages:
+    t: En sida för varje dykplats
+    d: Alla dina dyk där, vad du har sett, hur det brukar vara och vilka du dök med.
+  your-sites:
+    t: Dykplatser överallt ifrån
+    d: Tusentals kända dykplatser på kartan, och nya dyker upp när mer än en dykare har loggat dem.
+  hidden-medals:
+    t: Dolda medaljer
+    d: Vi tänker inte avslöja dem.
+  teaser:
+    t: Något nytt för dagar på land
+    d: När det var ett tag sedan du dök öppnas loggboken med en liten detalj om din egen dykning.
+  signals:
+    t: 57 handtecken på video
+    d: Visade under vattnet av en dykare i riktig utrustning. Sakta ner dem eller spegelvänd dem för att se dem som din parkamrat gör.
+  planner:
+    t: En dykplanerare
+    d: Nolltid, syretryck och bästa blandning medan du drar i djupet, för luft och nitrox, på hög höjd eller i sötvatten. Den är till för planering och ersätter aldrig din dykdator.
+  trip-plan:
+    t: Nästa resa, på ett ställe
+    d: Datum, nedräkning, hur havet brukar vara då, prognosen när det närmar sig och vad du kan få se.
+  practise:
+    t: Öva på handtecknen
+    d: Telefonen spelar parkamrat. Du säger vad tecknen betyder.
+  buddy-check:
+    t: En parkontroll som pratar
+    d: Läser upp varje steg och väntar tills du säger att det är klart, så att blöta händer aldrig rör telefonen.
+  conditions:
+    t: Hav och himmel
+    d: Vattentemperatur, vågor, strömmar och vind dit du ska, nu och under ett vanligt år.
+  packing:
+    t: Packlista
+    d: En vettig lista att utgå från, med din egen utrustning tillagd, som du bockar av när sakerna åker ner i väskan.
+  emergency:
+    t: I ett nödläge
+    d: Rätt nummer för platsen där du är, även jourlinjerna för dykolyckor, och vad du ska göra medan du väntar. Fungerar utan täckning, var du än är i appen.
+  emergency-details:
+    t: Dina uppgifter till hands
+    d: Försäkring, medicinska uppgifter och vem som ska kontaktas, på en sida du kan visa upp. Den stannar på din enhet om du inte väljer att synkronisera den.
+  gear:
+    t: Utrustning och service
+    d: Varje regulator, dykdator och dräkt med sina dyk räknade, och en påminnelse när det är dags för service eller batteribyte.
+  renewals:
+    t: Inget går ut i smyg
+    d: En påminnelse innan försäkringen, hälsodeklarationen eller certifieringen går ut.
+  cert-cards:
+    t: Certkort
+    d: Fram- och baksidan av alla kort du har, mot en scen som passar kursen och tillräckligt stora för att läsas över en disk.
+  wallet:
+    t: Certkort i Apple Plånbok
+    d: Lägg till ett certifikat i Plånbok, så håller kortet antalet dyk uppdaterat.
+  arrival:
+    t: Påminnelse vid ankomst
+    d: Om du slår på den erbjuder {app} dig att börja logga när du kommer till en plats där du har dykt förut. Var du är lämnar aldrig din enhet.
+  share-studio:
+    t: Delningsstudion
+    d: Gör en bild av ett dyk, en resa eller ett djur, till ett inlägg, en story eller ett meddelande. Välj vad som ska vara med och vad som inte ska det.
+  send-dive:
+    t: Skicka till parkamraterna
+    d: Dela dykets grunddata och bilderna du väljer med alla som var med, i närheten eller via länk. De granskar dyket och sparar det i sin loggbok. De behöver också ha {app}.
+  buddy-swap:
+    t: Byt dykarkort med en parkamrat
+    d: Håll ihop två telefoner, så finns ni i varandras loggböcker, med bild och allt.
+  share-video:
+    t: En kort film av dyket
+    d: Profilen ritas upp, djuren simmar in och kartan får sin nål. Tio till trettio sekunder, gjord på din enhet.
+  species-cards:
+    t: Visa upp en observation
+    d: Ett delningskort för själva djuret, med dess namn, storlek och var ni möttes.
+  people:
+    t: En sida för varje person
+    d: Alla dyk ni har gjort ihop, från första till senaste. Lägg till en bild eller rätta ett namn på alla dyk samtidigt.
+  contacts:
+    t: Välj bland dina kontakter
+    d: Lägg till en parkamrat från adressboken utan att ge {app} tillgång till resten av den.
+  share-from-photos:
+    t: Från Bilder till dyket
+    d: Dela bilder till {app} från appen Bilder, så hittar de rätt dyk utifrån tiden.
+  community:
+    t: Till nytta för andra dykare
+    d: Dina observationer hjälper till att visa alla vad som finns i närheten, utan ditt namn, den exakta platsen eller datumet. Stäng av det om du inte vill vara med.
+  iphone:
+    t: iPhone
+    d: Byggd för en tumme på en gungande båt, med stora knappar och en gul som alltid betyder logga ett dyk.
+  ipad:
+    t: iPad
+    d: Listan på ena sidan och dyket på den andra i liggande läge, en smal ikonrad i stående, och signering med Apple Pencil.
+  mac:
+    t: Mac
+    d: 'En riktig Mac-app: ett fönster, ett sidofält, kortkommandon, dra och släpp och ett reglage i menyraden.'
+  watch-app:
+    t: Apple Watch
+    d: Loggboken i en snabb blick, komplikationer för nästa resa och en djupkoll för nitrox som du vrider fram med kronan.
+  watch-site:
+    t: Dykplatsen på handleden
+    d: När du kommer till en plats där du har dykt kan klockan visa vad du såg där senast.
+  widgets:
+    t: Widgetar
+    d: Nästa resa, senaste dyket, den här dagen, nästa milstolpe, dagens art och dagens handtecken, i alla storlekar, på hemskärmen, låsskärmen, i StandBy och på skrivbordet på Mac.
+  live-activity:
+    t: Live under dykdagar
+    d: Ytintervallet räknas upp på låsskärmen mellan dyken.
+  siri:
+    t: Siri och Genvägar
+    d: Fråga när du dök senast och med vem, eller be Siri logga ett dyk.
+  spotlight:
+    t: I Spotlight
+    d: Dina dyk, dykplatser och djur dyker upp när du söker på din iPhone eller Mac.
+  controls:
+    t: Kontrollcenter
+    d: Logga ett dyk eller öppna nödlägessidan från Kontrollcenter, låsskärmen eller åtgärdsknappen.
+  focus:
+    t: Ett Fokus för dykresor
+    d: När ditt resefokus är på öppnas {app} på resan och sparar andra notiser till senare.
+  handoff:
+    t: Handoff
+    d: Börja på telefonen och avsluta på datorn, precis där du slutade.
+  health:
+    t: Apple Hälsa
+    d: Spara dyken som undervattensträning om du vill att de ska räknas. Det är avstängt tills du slår på det.
+  translation:
+    t: Anteckningar på alla språk
+    d: En anteckning eller beskrivning på ett annat språk kan översättas på din enhet.
+  units:
+    t: Dina enheter
+    d: Meter eller fot, bar eller psi, Celsius eller Fahrenheit, kilo eller pund. Blanda som du vill.
+  languages:
+    t: Djuren på ditt språk
+    d: Artnamn på dussintals språk, även vad de heter i landet där du såg dem.
+  offline:
+    t: Fungerar utan täckning
+    d: Loggandet, loggboken, bilderna och artguiden finns på din enhet. Aktuella prognoser och smart sökning väntar artigt tills du är tillbaka.
+  sync:
+    t: Alltid i takt
+    d: Redigera på iPad, se det på telefonen. Om två enheter ändrar samma dyk behålls båda ändringarna.
+  own-cloud:
+    t: Dina bilder förblir dina
+    d: De ligger i dina egna Apple Bilder eller i ditt iCloud, du väljer. Vi lagrar dem inte, och det finns inget lagringsutrymme att köpa.
+  backups:
+    t: Säkerhetskopior i dina händer
+    d: En fullständig kopia sparas i valfri mapp, strax efter varje ändring.
+  email-backup:
+    t: En säkerhetskopia via e-post
+    d: En gång i månaden, om du vill, en länk för att hämta allt.
+  export:
+    t: Lämna när du vill
+    d: Exportera varje dyk som UDDF, som andra dykloggar kan läsa, eller som kalkylark.
+  printed:
+    t: En utskriven loggbok
+    d: Lägg upp alla dina dyk, en resa eller en kurs som en riktig loggbok i A4 eller Letter, med bilder och plats för signaturer.
+  bin:
+    t: Om du ångrar dig
+    d: Raderade dyk väntar i trettio dagar ifall du ändrar dig.
+  read-only:
+    t: Aldrig som gisslan
+    d: Om prenumerationen tar slut kan du fortfarande öppna varje dyk och exportera alltihop.
+  privacy-first:
+    t: Ingen reklam, inga spårare
+    d: Inget säljs och ingen följer efter dig. Användningsstatistiken är anonym och du kan stänga av den.
+  big-logbooks:
+    t: Byggd för tjocka loggböcker
+    d: Testad med 5 000 dyk, på äldre enheter.
+animals:
+  '137206': Grön havssköldpadda
+  '220083': Moorish idol
+  '159559': Drakfisk
+  '214557': Vitspetsad revhaj
+  '217502': Jättemuräna
+  '210788': Day octopus
+  '764917': Blue dragon
+  '278243': Fläckig örnrocka
+  '278400': Clownfisk
+  '220001': Kejsarfisk
+  '219683': Gul kirurgfisk
+  '220317': Bigfin reef squid
+  '212237': Vanlig sjöhäst
+  '1667027': Mourning cuttlefish
+  '217529': Bandmuräna
+  '217851': Målad grodfisk
+  '1026118': Oceanisk manta
+  '273264': Mandarinfisk
+  '135301': Röd brännmanet
+  '282248': Flikfisk
+  '220297': Påfågelsmantisräka
+search_words:
+  fish: fisk, fiskar, fisken, fiskarna
+  shark: haj, hajar, hajen, revhaj, revhajar
+  ray: rocka, rockor, rockan, örnrocka, örnrockor
+  slug: havssnigel, havssniglar, snigel, sniglar, snigeln
+  nudibranch: nakensnäcka, nakensnäckor, nakensnäckan, nudibranch, nudi
+  crab: krabba, krabbor, krabban
+  shrimp: räka, räkor, räkan
+  lobster: hummer, humrar, hummern, languster, langust
+  octopus: bläckfisk, bläckfiskar, bläckfisken, åttaarmad bläckfisk, octopus
+  squid: kalmar, kalmarer, tioarmad bläckfisk, squid
+  cuttlefish: sepia, sepior, sepiabläckfisk, sepiabläckfiskar, cuttlefish
+  jellyfish: manet, maneter, maneten, brännmanet, brännmaneter, öronmanet
+  coral: korall, koraller, korallen
+  anemone: anemon, anemoner, havsanemon, havsanemoner, sjöanemon
+  starfish: sjöstjärna, sjöstjärnor, sjöstjärnan
+  urchin: sjöborre, sjöborrar, sjöborren
+  snail: snäcka, snäckor, snäckan, havssnäcka
+  shell: skal, snäckskal, musselskal
+  clam: mussla, musslor, musslan, jättemussla
+  worm: mask, maskar, masken, havsborstmask
+  sponge: svampdjur, svamp, svampar, tvättsvamp
+  turtle: sköldpadda, sköldpaddor, sköldpaddan, havssköldpadda, havssköldpaddor
+  snake: orm, ormar, ormen, havsorm, havsormar
+  whale: val, valar, valen
+  dolphin: delfin, delfiner, delfinen
+  seal: säl, sälar, sälen, sjölejon
+  eel: ål, ålar, ålen, trädgårdsål, trädgårdsålar
+  seahorse: sjöhäst, sjöhästar, sjöhästen
+  manta: manta, mantor, mantan, mantarocka, mantarockor, djävulsrocka
+  stingray: stingrocka, stingrockor, stingrockan, spjutrocka, spjutrockor
+  moray: muräna, muränor, muränan
+  barracuda: barracuda, barracudor, barrakuda, barrakudor
+  lionfish: drakfisk, drakfiskar, drakfisken, lejonfisk, lejonfiskar
+  clownfish: clownfisk, clownfiskar, clownfisken, anemonfisk, anemonfiskar, nemo
+  butterflyfish: fjärilsfisk, fjärilsfiskar, fjärilsfisken
+  parrotfish: papegojfisk, papegojfiskar, papegojfisken
+  pufferfish: blåsfisk, blåsfiskar, blåsfisken, kofferfisk, igelkottsfisk
+  hammerhead: hammarhaj, hammarhajar, hammarhajen, hammare
+  black: svart, svarta, mörk, mörkt, mörka
+  white: vit, vitt, vita
+  grey: grå, grått, gråa, silver, silvrig, silvriga
+  yellow: gul, gult, gula, guld, gyllene
+  orange: orange, oranget, orangea, brandgul, brandgula
+  red: röd, rött, röda
+  pink: rosa, skär, skära
+  purple: lila, violett, violetta
+  blue: blå, blått, blåa
+  green: grön, grönt, gröna
+  brown: brun, brunt, bruna, beige
+  tiny: pytteliten, pyttelitet, pyttesmå, jätteliten, jättesmå, minimal
+  small: liten, litet, lilla, små
+  big: stor, stort, stora
+  huge: jättestor, jättestort, jättestora, enorm, enorma, gigantisk, gigantiska
+  long: lång, långt, långa
+  thin: smal, smalt, smala, tunn, tunt, tunna
+  round: rund, runt, runda, tjock, tjocka
+  flat: platt, platta
+  striped: randig, randigt, randiga, rand, ränder
+  spotted: prickig, prickigt, prickiga, prick, prickar, fläckig, fläckigt, fläckiga, fläckar
+  spiky: taggig, taggigt, taggiga, tagg, taggar, piggar
+  transparent: genomskinlig, genomskinligt, genomskinliga, transparent, transparenta
+  legs: ben, benen
+  claws: klo, klor, klorna
+  tentacles: tentakel, tentakler, tentaklerna
+  arms: arm, armar, armarna
+  wings: vinge, vingar, vingarna
+  skip: en, ett, den, det, de, med, och, av, i, på, som, jag, vi, såg, var, är, hade, har, mycket, väldigt, många, massor av, ser ut som, såg ut som, liknar, typ, djur, djuret
+computers:
+  title: Finns din *på listan*?
+  lede: '{app} läser {n} dykdatorer från {m} tillverkare. Om din saknas fungerar ändå alla dykdatorer vars app kan exportera UDDF-, FIT- eller CSV-filer.'
+  search: Hitta din dykdator
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} dykdatorer'
+  none: Inte på listan än. Exportera en UDDF-, FIT- eller CSV-fil från dykdatorns egen app, eller skriv till supporten och be om den.
+  bluetooth: Via Bluetooth
+  garmin: Från filerna som Garmin Connect exporterar
+  apple: Från Apple Hälsa, av sig självt
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Utforska havslivet: 2 280 havsdjur'
+  meta_description: Sök bland 2 280 tecknade havsdjur på namn, färg eller beskrivning. Se storlek, djup, utbredning, föda och vad de heter på andra språk.
+  title: Möt *lokalbefolkningen*.
+  lede: Tryck på ett djur och se det simma. Det här är ett smakprov på guiden i {app}, som kan över 13 000 arter.
+  search: Sök på namn eller beskrivning
+  placeholder: Pytteliten orange fisk, örnrocka, lång smal fisk…
+  colours: Färger
+  groups_label: Sort
+  all: Allt
+  sort: Sortera
+  sorts:
+  - Ses oftast
+  - A till Ö
+  - Störst först
+  - Minst först
+  count: '{n} djur'
+  none: Inget här matchar det. I appen kan du beskriva djuret i en mening, så räknar AI ut vad det var.
+  reset: Börja om
+  surprise: Överraska mig
+  close: Stäng
+  previous: Föregående djur
+  next: Nästa djur
+  also: Kallas också
+  size: Blir upp till
+  size_diver: Bredvid en dykare
+  size_hand: Bredvid en hand
+  depth: Vanligt djup
+  water: Vatten
+  range: Observationer runt om i världen
+  habitat: Livsmiljö
+  life: Livslängd
+  life_years: Upp till {n} år
+  seen: Hur ofta den ses
+  seen_rank: Nummer {n} av 2 280
+  care: Var försiktig
+  assessed: Bedömd {y}.
+  wiki: Läs mer på Wikipedia
+  ai_title: I appen beskriver du det bara.
+  ai: ”Platt brun sak med blå prickar som grävde ner sig i sanden.” {app} använder AI för att räkna ut vad du såg från en sådan mening. Den här sidan söker på namn, färg, storlek och sort.
+  diet: Äter
+  looks: Andra utseenden
+  names: På andra språk
+  names_more: Visa alla {n}
+  status: Hur det går för arten
+  photo: Illustration baserad på ett foto av {x}
+  drawing: Illustration av {app}
+  in_app: Har du sett en? Logga den i {app}.
+  link: Copy a link
+  copied: Kopierat
+  data: Artfakta från Wikipedia, Wikidata, WoRMS och iNaturalist. Se sidan Licenser.
+  group:
+    fish: Fiskar
+    shark_ray: Hajar och rockor
+    nudibranch: Nakensnäckor och havssniglar
+    octopus_squid: Bläckfiskar
+    crustacean: Krabbor, räkor och humrar
+    mammal: Valar, delfiner och sälar
+    reptile: Sköldpaddor och havsormar
+    cnidarian: Koraller, anemoner och maneter
+    echinoderm: Sjöstjärnor och sjöborrar
+    snail: Havssnäckor
+    bivalve: Musslor
+    worm: Maskar
+    sponge: Svampdjur
+    tunicate: Sjöpungar
+    flatworm: Plattmaskar
+    bryozoan: Mossdjur
+    comb_jelly: Kammaneter
+    chiton: Ledsnäckor
+  colour:
+    black: Svart
+    white: Vit
+    grey: Grå
+    yellow: Gul
+    orange: Orange
+    red: Röd
+    pink: Rosa
+    purple: Lila
+    blue: Blå
+    green: Grön
+    brown: Brun
+  hab:
+    coral_reef: Korallrev
+    rocky_reef: Klipprev
+    sand: Sand
+    intertidal: Strandzonen
+    open_water: Öppet vatten
+    estuary: Flodmynningar
+    seagrass: Sjögräs
+    rubble: Korallgrus
+    mud: Dy
+    mangrove: Mangrove
+    wall: Väggar
+    kelp: Kelp
+    cave: Grottor
+    wreck: Vrak
+    deep_water: Djupt vatten
+  diets:
+    invertebrates: Små ryggradslösa djur
+    fish: Fisk
+    algae: Alger
+    plankton: Plankton
+    detritus: Rester
+    filter_feeder: Det som driver förbi
+    sponges: Svampdjur
+    coral: Koraller
+    omnivore: Nästan vad som helst
+    seagrass: Sjögräs
+    carrion: As
+    jellyfish: Maneter
+    parasites: Parasiter
+  danger:
+    territorial: Försvarar sitt revir
+    venomous_spines: Giftiga taggar
+    may_bite: Kan bitas
+    stings: Bränns
+    sharp_spines: Vassa taggar
+    venomous_barb: Giftig svanstagg
+    venomous_bite: Giftigt bett
+    large_shark: Håll avstånd
+    venomous_dart: Giftig harpunpil
+    stinging_bristles: Brännande borst
+  iucn:
+    LC: Livskraftig
+    NT: Nära hotad
+    VU: Sårbar
+    EN: Starkt hotad
+    CR: Akut hotad
+    DD: Kunskapsbrist
+    EW: Utdöd i vilt tillstånd
+    EX: Utdöd
+  iucn_note:
+    LC: Utbredd och inte i fara för tillfället.
+    NT: Nära att räknas som hotad.
+    VU: Löper hög risk att dö ut i det vilda.
+    EN: Löper mycket hög risk att dö ut i det vilda.
+    CR: Löper extremt hög risk att dö ut i det vilda.
+    DD: Ingen har räknat tillräckligt många för att veta.
+    EW: Det finns inga kvar i det vilda.
+    EX: Det finns inga kvar.
+  look:
+    male: Hane
+    female: Hona
+    juvenile: Ungdjur
+signalpage:
+  meta_title: 'Handtecken för dykare: 57 på video'
+  meta_description: 'Lär dig 57 handtecken för dykning med korta undervattensvideor: OK, något är fel, lite luft kvar, säkerhetsstopp, haj, rocka, sköldpadda med flera.'
+  title: Säg det med *händerna*.
+  lede: 57 dyktecken på video. Titta på ett, sakta ner det, spegelvänd det och se sedan om du skulle känna igen det på 18 meter.
+  groups:
+    all: Alla 57
+    basics: Grunderna
+    air: Luft
+    problems: Problem
+    life: Havsliv
+  mirror: Parkamratens vy
+  mirror_off: Din vy
+  slow: Halv fart
+  normal: Full fart
+  practise: Öva
+  practise_lede: Tio tecken. Säg vad din parkamrat menar.
+  start: Starta
+  score: '{n} av {x}'
+  score_all: Alla rätt. Dig dyker vi gärna med.
+  score_most: Bra. Gå igenom dem du missade.
+  score_few: Värt en titt till innan du hoppar i.
+  again: Kör igen
+  stop: Tillbaka till alla tecken
+  question: Tecken {n} av {x}
+  note: Handtecken varierar mellan länder, utbildningsorganisationer och dykcenter. Gå alltid igenom dem med din parkamrat innan ni hoppar i.
+  in_app: De finns i appen också, offline, till minibussen på väg dit.
+support:
+  title: Support
+  meta_title: Support och kontakt
+  meta_description: Hjälp med {app}, dykloggboken för iPhone, iPad, Mac och Apple Watch. Ställ en fråga, rapportera ett fel eller föreslå något, så svarar en människa.
+  intro: Skicka ett meddelande, så går det till personen som gör {app}. Du får oftast svar inom ett par dagar.
+  form_title: Skriv till oss
+  kind_label: Vad gäller det?
+  kind_question: En fråga
+  kind_idea: En idé
+  kind_bug: Något är trasigt
+  message_label: Ditt meddelande
+  message_placeholder: Vad hände, eller vad vill du veta?
+  email_label: Din e-postadress
+  email_hint: Används bara för att svara dig. Lämna tomt om du inte behöver något svar.
+  send: Skicka
+  sending: Skickar…
+  sent: Skickat. Tack.
+  failed: Det gick inte att skicka. Mejla {email} i stället.
+  too_short: Skriv gärna lite mer.
+  bad_email: E-postadressen ser inte rätt ut.
+  email_us: Hellre e-post? Skriv till {email}.
+  topics_title: Snabba svar
+  topics:
+  - q: Hur ansluter jag min dykdator?
+    a: Ställ dykdatorn i Bluetooth- eller PC-läge, gå sedan i {app} till Du, Dykdatorer och välj den i listan. Efter första gången räcker ett tryck för att hämta nya dyk. Om den inte syns kontrollerar du att Bluetooth är på och att tillverkarens egen app inte redan är ansluten till den.
+  - q: Hur får jag in mina dyk från Garmin?
+    a: Öppna dyket i Garmin Connect på webben, välj kugghjulsmenyn och Exportera original. Öppna filen du får i {app}, eller välj den från Importera och exportera.
+  - q: Hur får jag in min gamla loggbok?
+    a: Gå till Du, Importera och exportera. {app} läser UDDF-, Subsurface-, FIT- och CSV-filer. För en pappersloggbok väljer du Pappersloggbok, fotograferar sidorna och kontrollerar varje dyk innan det sparas.
+  - q: Hur säger jag upp min prenumeration?
+    a: Öppna Inställningar på din iPhone eller iPad, tryck på ditt namn, sedan på Prenumerationer och välj {app}. På en Mac öppnar du App Store, klickar på ditt namn och sedan på Kontoinställningar. Du behåller allt till slutet av den tid du har betalat för.
+  - q: Jag prenumererar, men det syns inte
+    a: Kontrollera att du är inloggad på samma Apple-konto som du köpte prenumerationen med och på samma {app}-konto. Öppna sedan prenumerationssidan från Du och tryck på Återställ köp. Skriv till oss om det inte hjälper.
+  - q: Hur får jag pengarna tillbaka?
+    a: Apple hanterar alla betalningar i App Store. Begär återbetalning på reportaproblem.apple.com, så beslutar Apple.
+  - q: Hur exporterar eller raderar jag allt?
+    a: Importera och exportera sparar alla dina dyk som en fil. Om du vill radera kontot och allt vi har sparat går du till Du, Konto och synkronisering och väljer Radera konto.
+  - q: En art saknas, eller en uppgift är fel
+    a: Berätta för oss i formuläret ovan, eller använd Hittar du den inte? i appens artväljare. En bild hjälper.
+  more_title: Det alla undrar
+legal:
+  updated: Senast uppdaterad {date}
+  on_page: På den här sidan
+privacy:
+  title: Integritetspolicy
+  meta_title: Integritetspolicy
+  meta_description: Vad {app} sparar, var det sparas, vilka andra som är inblandade och hur du ser, exporterar eller raderar det. Ingen reklam, inga spårare, inget säljs.
+  lede: '{app} görs av {developer}, en enskild person i Storbritannien, som är ansvarig för dina uppgifter. Kortversionen: loggboken är din, det finns ingen reklam och inga spårare, och inget säljs någonsin.'
+  sections:
+  - h: Ditt konto
+    p:
+    - Du behöver ett konto för att loggboken ska kunna synkroniseras och återställas. Du loggar in med Apple, med Google eller med din e-postadress. Vi sparar din e-postadress, ditt namn om du delar det och vilket inloggningssätt du använde. Vi använder uppgifterna för att driva ditt konto och svara dig, aldrig för marknadsföring.
+  - h: Din loggbok
+    p:
+    - Dyk, dykplatser, personers namn, observationer, certifieringar, utrustning och inställningar som du anger sparas på dina enheter och, för att enheterna ska stämma överens och inget ska gå förlorat, på våra servrar hos Cloudflare. De skickas via en krypterad anslutning och används bara för att ge dem tillbaka till dig.
+    - Nödlägesuppgifter och medicinska uppgifter stannar på din enhet om du inte slår på synkronisering för dem. Bilder som du lägger till på parkamrater, och personer som du länkar till dina kontakter, stannar på din enhet.
+  - h: Bilder och videor
+    p:
+    - 'Dina bilder och videor stannar hos dig. Du väljer om {app} ska länka till dem i Apple Bilder eller spara kopior i ditt eget iCloud. Vi tar aldrig emot dem, med ett undantag: om du bockar för bilder när du skickar ett dyk till någon sparas små kopior på våra servrar så att de kan hämtas, och de raderas efter 30 dagar.'
+    - Att korrigera färger, läsa en pappersloggbok, lyssna på en röstlogg, skriva en berättelse om ett dyk och svara på frågor om din loggbok sker helt på din enhet.
+  - h: Skicka ett dyk
+    p:
+    - Om du skickar ett dyk via länk kan dykets grunddata (dykplats, tid, djup, djuren och bilderna du bockade för) ses av alla som har länken i 30 dagar. Dina anteckningar, ditt betyg och signaturer ingår inte. När du skickar till telefoner i närheten går dyket direkt från den ena telefonen till den andra.
+  - h: Observationer och dykplatser
+    p:
+    - För att visa dykare vad som finns i närheten delas observationer utan ditt namn, avrundade till ett område på omkring 150 km i diameter och till månaden, och de visas först när minst två dykare har rapporterat samma art där. En ny dykplats namn och position visas för andra när två dykare har loggat den. Du kan stänga av delningen i Du, Integritet.
+  - h: Smart sökning
+    p:
+    - När du beskriver ett djur med egna ord skickas beskrivningen via vår server till Anthropic, vars modell Claude föreslår vilken art det kan vara. Den skickas inte med ditt namn, ditt konto eller din plats, och Anthropic använder den inte för att träna sina modeller. Vanliga namnsökningar sker på din enhet.
+  - h: Plats
+    p:
+    - '{app} ber om din plats bara för att föreslå dykplatser, visa vad som finns i närheten och hämta förhållanden. Om du slår på påminnelsen vid ankomst håller din iPhone utkik efter platser där du har dykt förut, och det lämnar aldrig enheten. För att hämta väder, sjöförhållanden och kartor skickas en position till Apple Väder, Apple Kartor, NASA POWER eller Copernicus Marine Service, utan att det framgår vem du är.'
+  - h: Hälsa, Plånbok och andra Apple-funktioner
+    p:
+    - Med din tillåtelse läser {app} dyk, djup och vattentemperatur som din Apple Watch har registrerat från Apple Hälsa och sparar, bara om du slår på det, dina dyk där som träningspass. Hälsouppgifter används aldrig till något annat och delas aldrig. När du lägger till ett certifikat i Apple Plånbok skickas dess uppgifter till vår server bara så länge som krävs för att signera kortet, och de sparas inte.
+  - h: Säkerhetskopior via e-post
+    p:
+    - Om du slår på månatliga säkerhetskopior laddas en kopia av loggboken upp och en privat hämtningslänk skickas till dig via e-post. Vi sparar de tio senaste kopiorna och raderar alla om du raderar ditt konto. Alla som har länken kan hämta kopian, så var försiktig med mejlet.
+  - h: Betalningar
+    p:
+    - Apple hanterar alla betalningar. Vi får bekräftelse på att en prenumeration är aktiv, förnyad eller återbetald, men aldrig dina kortuppgifter, ditt namn eller din adress.
+  - h: Kraschrapporter och statistik i appen
+    p:
+    - Om appen kraschar skickas en rapport till Sentry, inom Europeiska unionen, med vilken typ av enhet det gäller och vad appen höll på med. Den innehåller inget från din loggbok.
+    - '{app} räknar också vilka funktioner som används, anonymt, med vår egen tjänst hos Cloudflare. Där ingår aldrig något du har skrivit, namn, platser eller något som identifierar dig. Du kan stänga av det i Du, Integritet.'
+  - h: Den här webbplatsen
+    p:
+    - 'Webbplatsen använder inga kakor och har ingen reklam och inga spårare. Vi räknar besök med samma egna tjänst: sidan, webbplatsen du kom från, landet och typen av enhet, utan att något lagras på din enhet och utan något som identifierar dig. Fel på en sida rapporteras till Sentry utan personuppgifter. Om du väljer språk kommer din webbläsare ihåg det. En bild som du provar i färgdemon lämnar aldrig din enhet.'
+    opt_out: true
+  - h: Meddelanden du skickar till oss
+    p:
+    - Om du skriver till oss använder vi ditt meddelande och din e-postadress för att svara dig, och sparar konversationen i vår e-post ifall du skriver igen. Säg till, så raderar vi den.
+  - h: Vilka andra som är inblandade
+    p:
+    - Cloudflare (servrar, lagring och utskick av e-post), Apple (inloggning, betalningar, kartor, väder), Google (inloggning, om du väljer det), Sentry (felrapporter) och Anthropic (smart sökning) behandlar uppgifter åt oss, bara för att utföra dessa uppdrag. Vissa finns utanför Storbritannien och Europeiska unionen och omfattas då av de standardavtalsskydd som lagen kräver.
+  - h: Hur länge vi sparar uppgifter
+    p:
+    - Loggboken sparas så länge du har ett konto, även efter att en prenumeration har upphört, så att du kan komma tillbaka till den. Raderade dyk kan återställas i 30 dagar. När du raderar ditt konto tas allt som är kopplat till det bort från våra servrar omedelbart, och från säkerhetskopior av databasen inom 30 dagar.
+  - h: Dina rättigheter
+    p:
+    - Du kan se och rätta allt i appen, exportera allt från Importera och exportera och radera ditt konto från Konto och synkronisering. Du kan också begära en kopia, rättelse eller radering, eller invända mot hur något används, genom att skriva till {email}. Om du inte är nöjd med svaret kan du klaga hos din dataskyddsmyndighet, som i Storbritannien är Information Commissioner's Office.
+  - h: Barn
+    p:
+    - '{app} riktar sig inte till barn under 13 år och vi sparar inte medvetet uppgifter om dem. Om du tror att vi gör det kan du skriva till oss, så raderar vi uppgifterna.'
+  - h: Ändringar
+    p:
+    - Om policyn ändras ändras också datumet högst upp. Om en ändring är av betydelse får du veta det i appen innan den börjar gälla.
+privacy_opt:
+  counted: Besök från den här webbläsaren räknas, anonymt.
+  not_counted: Besök från den här webbläsaren räknas inte.
+  out: Räkna inte mina besök
+  in: Räkna mina besök igen
+terms:
+  title: Användarvillkor
+  meta_title: Användarvillkor
+  meta_description: 'Villkoren för att använda {app}: ditt konto, prenumerationen och den kostnadsfria provperioden, dyksäkerhet, ditt innehåll och vad var och en ansvarar för.'
+  lede: Det här är villkoren mellan dig och {developer}, som gör {app}, för användning av appen, tjänsten bakom den och den här webbplatsen. Genom att använda dem godkänner du villkoren.
+  sections:
+  - h: Dykningen är ditt eget ansvar
+    p:
+    - '{app} är en loggbok och ett planeringshjälpmedel. Den är inte en dykdator, en dekompressionsplanerare, en medicinteknisk produkt eller en räddningstjänst. Dykning kan skada eller döda dig. Dyk inom ramen för din utbildning, använd dykdator och aktuella tabeller, kontrollera din gas och förlita dig aldrig på {app} för ett beslut som påverkar din säkerhet.'
+    - Nolltider, gasvärden, prognoser, varningar om arter, nödnummer och allt annat i appen kan vara fel eller inaktuellt. Kontrollera allt som är viktigt någon annanstans. Ring först den lokala räddningstjänsten i en nödsituation.
+  - h: Ditt konto
+    p:
+    - Du behöver ett konto och måste ha fyllt 13 år. Om du inte är myndig där du bor måste en förälder eller vårdnadshavare godkänna villkoren för din räkning. Skydda dina inloggningsuppgifter och berätta för oss om du tror att någon annan har använt dem.
+  - h: Provperiod och prenumeration
+    p:
+    - Nya konton kan använda allt i {days} dagar utan att lämna betaluppgifter. Därefter kostar en prenumeration {yearly} per år eller {monthly} per månad, eller det pris som App Store visar för ditt land.
+    - Du betalar via ditt Apple-konto när du bekräftar köpet. Prenumerationen förnyas automatiskt i slutet av varje period om du inte stänger av förnyelsen minst 24 timmar dessförinnan i inställningarna för ditt Apple-konto. Apples regler för återbetalning gäller, liksom eventuell ångerrätt enligt lag.
+    - Utan prenumeration är loggboken skrivskyddad. Du kan fortfarande se och exportera hela. Om priset höjs meddelar Apple dig först och ber om ditt godkännande där lagen kräver det.
+  - h: Licensen att använda appen
+    p:
+    - Du får använda {app} på Apple-enheter som du äger eller förfogar över, i enlighet med App Stores regler och Apples standardlicensavtal. Du får inte kopiera, sälja eller plocka isär appen, skrapa tjänsten på data eller använda den på ett sätt som skadar andra eller hindrar den från att fungera. Delarna med öppen källkod och data i appen har egna licenser, som anges på sidan Licenser.
+  - h: Det du lägger in
+    p:
+    - Loggboken, bilderna och anteckningarna tillhör dig. Du ger oss tillåtelse att lagra och behandla dem endast i den mån det behövs för att driva tjänsten åt dig. Observationer och namn på dykplatser som delas anonymt, enligt beskrivningen i integritetspolicyn, får sammanställas och visas för andra dykare utan tidsgräns.
+    - Dela bara sådant som du har rätt att dela, och var schyst mot personerna som är med.
+  - h: Ändringar och tillgänglighet
+    p:
+    - Vi arbetar hårt för att hålla {app} igång, men kan inte lova att den alltid är tillgänglig eller fri från fel. Funktioner kan ändras. Om vi någon gång lägger ner tjänsten meddelar vi dig i rimlig tid och ger dig tid att exportera din loggbok.
+  - h: När avtalet upphör
+    p:
+    - Du kan radera ditt konto när som helst. Vi kan stänga av ett konto som bryter mot villkoren eller utsätter tjänsten för risk, och låter dig då exportera din loggbok om inte lagen hindrar det.
+  - h: Vad vi ansvarar för
+    p:
+    - Inget i dessa villkor begränsar vårt ansvar för dödsfall eller personskada som orsakas av vår vårdslöshet, för bedrägeri eller för något annat som lagen inte låter oss begränsa, och dina rättigheter som konsument påverkas inte. Utöver detta ansvarar vi endast för förluster som var en förutsebar följd av att vi brutit mot villkoren, och inte för förluster i näringsverksamhet. I den mån lagen tillåter är vårt sammanlagda ansvar gentemot dig begränsat till det du har betalat för {app} under de senaste tolv månaderna.
+  - h: Tillämplig lag
+    p:
+    - Lagen i England och Wales gäller. Om du är konsument någon annanstans behåller du skyddet i lagen där du bor och kan väcka talan i domstol där.
+  - h: Ändringar av villkoren
+    p:
+    - Vi kan uppdatera villkoren. Om en ändring är av betydelse meddelar vi dig i appen innan den börjar gälla, och om du inte godkänner den kan du sluta använda {app} och exportera din loggbok.
+  - h: Kontakta oss
+    p:
+    - Skriv till {email}.
+licence:
+  title: Licenser
+  meta_title: Licenser
+  meta_description: Licensen för att använda {app}, och den öppna källkod och de typsnitt, fotografier och öppna data som den bygger på.
+  lede: Avtalet för att använda appen, och ett tack till dem vars arbete finns i den.
+  app_title: Att använda {app}
+  app_body: När du hämtar {app} från App Store godkänner du Apples standardlicensavtal för slutanvändare tillsammans med våra {terms}. I korthet får du använda appen på Apple-enheter som du äger eller förfogar över, och den licensieras till dig snarare än säljs.
+  app_link: Läs Apples standardavtal
+  software_title: Öppen källkod
+  software_body: '{app} använder de här projekten. Deras licenser kräver att vi talar om det, och det gör vi gärna.'
+  source_offer: libdivecomputer och LibDCSwift används under LGPL. Om du vill ha källkoden så som den används i appen, eller det som behövs för att länka om dem, skriver du till {email}.
+  data_title: Öppna data
+  photos_title: Fotografier och illustrationer
+  photos_body: Djurillustrationerna är {app}s egna, många baserade på fotografier som delas under öppna licenser. Alla namnges på sidan {credits}. Dykfotografierna på den här webbplatsen kommer från Pexels och är tagna av fotograferna nedan.
+  items:
+    libdivecomputer: Pratar med dykdatorer
+    libdcswift: Kopplar libdivecomputer till Apple-enheter
+    sentry: Rapporterar krascher
+    font: Typsnittet i appen och på den här webbplatsen
+    osm: Dykplatser. © OpenStreetMaps bidragsgivare
+    worms: Vetenskapliga namn och klassificering
+    inaturalist: Var och när arter ses, och vardagliga namn
+    rls: Vilka arter revdykare registrerar
+    wikidata: Namn på många språk, och bevarandestatus
+    wikipedia: Artfakta, omskrivna och förkortade
+    naturalearth: Kontinenternas konturer
+    copernicus: Havstemperatur, vågor och strömmar. Framställt med information från E.U. Copernicus Marine Service
+    nasa: Väder för äldre dyk, från projektet POWER vid NASA Langley Research Center
+    appleweather: Väder för nyare dyk och prognoser
+credits:
+  title: Bildkällor
+  meta_title: Bildkällor
+  meta_description: Fotograferna vars öppet licensierade bilder hjälpte {app} att illustrera sin guide till havslivet.
+  lede: Djurillustrationerna i {app} är tecknade efter referensfotografier, många av dem delade av generösa människor under öppna licenser. Här är fotograferna och djuren de fotograferade.
+  search: Sök fotografer eller djur
+  count: '{n} bilder'
+  loading: Hämtar listan…
+signals:
+  ok:
+    t: OK
+    d: Tumme och pekfinger i en ring, övriga fingrar raka. Ställs som en fråga och besvaras på samma sätt.
+  okSurface:
+    t: OK vid ytan
+    d: Båda armarna i en ring över huvudet, eller en hand platt ovanpå huvudet.
+  up:
+    t: Gå upp
+    d: Tummen pekar uppåt. Avslutar dyket; det betyder inte ”bra”.
+  down:
+    t: Gå ner
+    d: Tummen pekar nedåt.
+  stop:
+    t: Stopp
+    d: Platt hand uppsträckt med handflatan utåt.
+  slowDown:
+    t: Sakta ner
+    d: Platt hand med handflatan nedåt som långsamt klappar nedåt.
+  level:
+    t: Stanna på det här djupet
+    d: Platt hand med handflatan nedåt som förs från sida till sida.
+  lookAtMe:
+    t: Titta
+    d: Två fingrar pekar mot dina ögon och sedan mot det ni ska titta på.
+  stayTogether:
+    t: Håll ihop
+    d: Båda pekfingrarna hålls sida vid sida.
+  direction:
+    t: Åt det här hållet
+    d: Platt hand som pekar ut riktningen, med fingrarna ihop.
+  safetyStop:
+    t: Säkerhetsstopp
+    d: 'Platt hand med handflatan nedåt och tre fingrar på den andra handen uppsträckta under den: tre minuter här.'
+  followMe:
+    t: Följ mig
+    d: Peka på dig själv och för sedan handen framåt åt det håll du ska.
+  turnAround:
+    t: Vänd om
+    d: Pekfingret pekar uppåt och ritar en cirkel i vattnet.
+  comeHere:
+    t: Kom hit
+    d: Handflatan uppåt, fingrarna vinkar in mot dig.
+  watchMe:
+    t: Titta på mig
+    d: Två fingrar pekar mot parkamratens ögon och sedan mot dina egna.
+  danger:
+    t: Fara
+    d: En knuten näve sträcks ut, och sedan pekar du mot faran.
+  checkBuoyancy:
+    t: Kolla din avvägning
+    d: Peka på parkamratens inflator och gunga sedan en platt hand, med handflatan nedåt, mjukt upp och ner. Tecknet varierar mellan instruktörer.
+  armsStill:
+    t: Sluta använda armarna
+    d: Lägg armarna i kors över bröstet och håll dem stilla, och peka sedan på din parkamrat. Tecknet varierar mellan instruktörer.
+  checkAir:
+    t: Hur mycket luft?
+    d: Knacka med två fingrar i din öppna handflata, eller peka på parkamratens manometer. Svara med ditt tryck på fingrarna.
+  barLeft:
+    t: Bar kvar
+    d: Varje finger är 10 bar, så sju fingrar betyder 70 bar. Över 100 bar gör du först T-tecknet för 100 och lägger sedan till tiotalen.
+  halfTank:
+    t: 100 bar
+    d: 'En platt hand läggs tvärs över den andra som ett T: ungefär halva flaskan, eller 1 500 psi. Ofta läge att vända dyket.'
+  lowAir:
+    t: 50 bar
+    d: 'En knuten näve hålls mot bröstet: nere på reserven, ungefär 700 psi. Dags att gå uppåt med din parkamrat.'
+  outOfAir:
+    t: Slut på luft
+    d: Platt hand som skär över halsen. Ta dig till parkamratens reservregulator.
+  shareAir:
+    t: Dela luft
+    d: 'Fingrarna knackar mot munnen: jag behöver din reservregulator.'
+  problem:
+    t: Något är fel
+    d: Platt hand som vickar från sida till sida, och sedan pekar du på problemet.
+  ears:
+    t: Problem med örat
+    d: 'Peka på örat och vicka sedan på den platta handen: kan inte tryckutjämna.'
+  unwell:
+    t: Jag mår inte bra
+    d: Med fingrarna riktade mot dig själv ritar du en stor oval framför huvudet och kroppen.
+  cold:
+    t: Jag fryser
+    d: Armarna i kors, som om du kramar dig själv.
+  cramp:
+    t: Kramp
+    d: Ta tag i muskeln som krampar och peka på den.
+  distressSurface:
+    t: Hjälp (vid ytan)
+    d: Vinka med ena armen från sida till sida över huvudet.
+  shark:
+    t: Haj
+    d: Platt hand hålls upprätt mot pannan, som en fena.
+  hammerhead:
+    t: Hammarhaj
+    d: Knutna nävar på var sida om huvudet.
+  ray:
+    t: Manta
+    d: Båda armarna ut åt sidorna, långsamma slag som med vingar.
+  stingray:
+    t: Stingrocka
+    d: En platt hand glider över den andra, eller ett finger prickar handryggen för en blåprickig rocka.
+  turtle:
+    t: Sköldpadda
+    d: Den ena handen platt på den andra, med tummarna som paddlar som fenor.
+  dolphin:
+    t: Delfin
+    d: Pekfingret rör sig framåt i vågor, som en delfin som simmar.
+  seal:
+    t: Säl eller sjölejon
+    d: Armarna rakt fram, klappande händer.
+  octopus:
+    t: Åttaarmad bläckfisk
+    d: Fingrarna hänger ner från näven och slingrar sig.
+  squid:
+    t: Kalmar
+    d: Som åttaarmad bläckfisk, men med fingrarna framåt, så som en kalmar simmar.
+  moray:
+    t: Muräna
+    d: Handen öppnas och stängs som en mun.
+  crab:
+    t: Krabba
+    d: Båda händerna vridna åt sidan, med fingrar och tummar som nyper som klor.
+  lobster:
+    t: Hummer
+    d: Pek- och långfinger på båda händerna öppnas och stängs som saxar.
+  shrimp:
+    t: Räka
+    d: Pekfingrarna uppåt på var sida om pannan, som långa antenner.
+  nudibranch:
+    t: Nakensnäcka
+    d: Två fingrar står upp på den andra handens ovansida, som dess horn.
+  seahorse:
+    t: Sjöhäst
+    d: Båda händerna rör sig upp och ner, som när man rider på en käpphäst.
+  jellyfish:
+    t: Manet
+    d: En hand som pulserar, med fingrar som öppnas och stängs som tentakler.
+  lionfish:
+    t: Drakfisk
+    d: Spretande, viftande fingrar på båda händerna, som dess taggar.
+  scorpionfish:
+    t: Skorpionfisk
+    d: Som drakfisken, men med händerna vilande ovanpå huvudet.
+  stonefish:
+    t: Stenfisk
+    d: En knuten näve placeras i den andra handens handflata.
+  barracuda:
+    t: Barracuda
+    d: En platt hand hackar längs den andra armen.
+  pufferfish:
+    t: Blåsfisk
+    d: Kupade händer mot varandra som förs isär och ihop igen, som om de blåses upp.
+  trumpetfish:
+    t: Trumpetfisk
+    d: Fingrarna rör sig framför munnen som om du spelar trumpet.
+  napoleonWrasse:
+    t: Napoleonfisk
+    d: En knuten näve mot pannan, som dess puckel.
+  triggerfish:
+    t: Tryckarfisk
+    d: Pekfingret böjs, som om du trycker av en avtryckare.
+  angelfish:
+    t: Kejsarfisk
+    d: Rita en gloria ovanför huvudet med ett finger.
+  tuna:
+    t: Tonfisk
+    d: En hand vrids mot den andra, som när du öppnar en burk och lyfter av locket.
+  crocodilefish:
+    t: Krokodilfisk
+    d: Handflatorna mot varandra, öppnas och stängs vid fingertopparna som långa käftar.

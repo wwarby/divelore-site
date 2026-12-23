@@ -1,0 +1,1342 @@
+meta:
+  locale: id
+  title: '{app}: buku log selam dan panduan biota laut di iPhone'
+  description: Logbook selam dengan panduan 13.000 spesies biota laut. Catat penyelaman dalam hitungan detik, kenali yang kamu lihat, di iPhone, iPad, Mac & Apple Watch.
+  og_title: '{app}. Setiap penyelaman. Semua yang kamu lihat.'
+  og_description: Buku log selam dengan panduan 13.000 spesies di dalamnya. Untuk iPhone, iPad, Mac, dan Apple Watch.
+  og_image_alt: Seekor penyu hijau berenang di bawah permukaan, di samping tulisan Setiap penyelaman. Semua yang kamu lihat.
+nav:
+  skip: Langsung ke isi
+  home: '{app}, beranda'
+  main: Utama
+  features: Fitur
+  sealife: Biota laut
+  signals: Isyarat tangan
+  price: Harga
+  support: Bantuan
+  menu: Menu
+  close: Tutup
+  depth_unit: m
+  depth_label: Kedalamanmu sekarang
+store:
+  get: Dapatkan {app}
+  long: Dapatkan di App Store
+  soon: Segera hadir di App Store
+  trial: Gratis {days} hari, tanpa data pembayaran
+  badge_alt: Unduh {app} di App Store
+  language: Bahasa
+hero:
+  line1: Setiap penyelaman.
+  line2: Semua yang kamu lihat.
+  lede: Buku log selam dengan panduan biota laut di dalamnya. Catat penyelaman dalam hitungan detik, cari tahu nama hewan yang tadi lewat, dan simpan seluruh ceritanya di iPhone, iPad, Mac, dan Apple Watch.
+  down: Mulai turun
+  phone_alt: '{app} di iPhone, menampilkan halaman ikan singa dengan ukuran, nama-nama, dan penyelaman tempat ikan itu terlihat'
+find:
+  title: Tadi *kamu* lihat apa?
+  lede: Kuning belang hitam? Kecil, merah, kakinya banyak? Ketik saja seperti kamu menceritakannya di atas kapal.
+  label: Cari di panduan biota laut
+  placeholder: Coba “ikan biru kuning”
+  tries:
+  - ikan oranye
+  - ikan biru kuning
+  - pari totol
+  - penyu
+  - siput laut pink
+  - hiu martil
+  count: '{n} hewan cocok'
+  count_one: 1 hewan cocok
+  none: Tidak ada yang bernama itu di sini. Panduan di app kenal jauh lebih banyak.
+  note: 'Semua ini ilustrasi dari app: {n} di situs ini, dan lebih dari 13.000 spesies di app.'
+  more: Buka penjelajah biota laut
+log:
+  title: Tercatat sebelum air kopi *mendidih*.
+  lede: Geser penanda menyusuri tali. Ketuk yang kamu lihat. Selesai, satu penyelaman masuk buku, dan selalu ada tempat untuk detail lainnya kalau kamu mau.
+  card: Penyelaman baru
+  depth: Kedalaman maks.
+  depth_hint: Geser di tali
+  time: Bottom time
+  time_unit: min
+  less: Kurangi lima menit
+  more_time: Tambah lima menit
+  saw: Kamu lihat apa?
+  save: Catat
+  again: Catat lagi
+  site: Barracuda Point
+  place: Sipadan, Malaysia
+  number: Penyelaman {n}
+  species: '{n} spesies'
+  species_one: 1 spesies
+  saved: Masuk buku.
+  book: Buku logmu
+  more: Semua kemampuan buku log
+  extras:
+  - icon: mic
+    t: Atau ceritakan saja
+    d: Ceritakan penyelamanmu ke ponsel dan lihat formulirnya terisi sendiri.
+  - icon: camera
+    t: Atau foto saja
+    d: Arahkan kamera ke buku log kertas lamamu dan penyelamanmu kembali, halaman demi halaman.
+  - icon: bt
+    t: Atau serahkan ke komputer selam
+    d: Unduh dari sebagian besar komputer selam Bluetooth, atau langsung dari Apple Watch Ultra.
+replay:
+  title: Lalu *putar ulang* penyelamannya.
+  lede: Profil kedalaman dari komputer selammu, dengan setiap foto dan hewan disematkan di menit kejadiannya. Telusuri dengan jarimu.
+  label: Telusuri penyelaman
+  depth: Kedalaman
+  time: Menit
+  temp: Air
+  moments:
+  - t: Turun menyusuri tali
+    d: Gas untuk empat puluh menit, dan tidak ada janji lain.
+  - t: Bangkai kapal muncul dari kebiruan
+    d: Haluannya di 27 meter.
+  - t: Penyu sisik, cuek saja
+    d: Enam menit makan spons dan tidak menggubris siapa pun.
+  - t: Spanish shawl di atas karang
+    d: Panjangnya tiga sentimeter. Satu kapal antre.
+  - t: Safety stop
+    d: Tiga menit di lima meter, sambil menatap ke atas.
+  photo_alts:
+  - Pari manta dengan latar matahari
+  - Haluan bangkai kapal di atas pasir putih
+  - Penyelam memotret penyu sisik
+  - Nudibranch ungu dan oranye
+  - Berkas cahaya matahari di atas seekor hiu
+  more: Lihat semua cara memasukkan penyelaman
+colour:
+  title: Kembalikan *merahnya*.
+  lede: Air menelan warna hangat lebih dulu. Perbaiki warna menghitung apa yang diambil laut dari setiap foto, lalu mengembalikannya. Foto aslinya tetap persis seperti saat kamu ambil.
+  before: Asli
+  after: Diperbaiki
+  strength: Intensitas
+  compare: Geser untuk membandingkan
+  pick: Coba foto lain
+  own: Coba fotomu sendiri
+  own_note: Fotomu tetap di perangkat ini. Tidak ada yang diunggah.
+  alts:
+  - Karang di terumbu yang serba kehijauan
+  - Penyu beristirahat di cleaning station
+  - Bangkai kapal di dasar laut
+globe:
+  title: Duniamu, sebagian besar *di bawah air*.
+  lede: Setiap titik cahaya di globe ini adalah lokasi penyelaman sungguhan. Catat penyelaman dan lokasinya masuk ke petamu sendiri. Lalu tekan putar dan saksikan trip bertahun-tahun lewat berurutan.
+  play: Putar kisah selam
+  stop: Jeda
+  drag: Geser untuk memutar globe
+  stops:
+  - Stoney Cove, Inggris
+  - Dahab, Mesir
+  - Marsa Alam, Mesir
+  - Kona, Hawaii
+  - Sipadan, Malaysia
+  - Palau
+  counter: '{n} penyelaman'
+  credit: Lokasi penyelaman © kontributor OpenStreetMap
+  more: Peta, statistik, dan pencapaian
+torch:
+  title: Selalu ada yang *belum ditemukan*.
+  lede: 'Tiga puluh meter ke bawah, cahaya sudah habis. Arahkan sentermu ke sana kemari: app menyimpan daftar yang sudah kamu lihat, dan diam-diam menunjukkan yang belum.'
+  hint_mouse: Gerakkan senter dengan mouse
+  hint_touch: Gerakkan senter dengan jari
+  found: 'Ditemukan: {n} dari {x}'
+  all: Semuanya ketemu. Itu satu pencapaian.
+  medal_note: Satu dari 246 pencapaian, beberapa di antaranya tersembunyi
+  reveal: Nyalakan lampunya
+plan:
+  title: Siap sebelum *giant stride*.
+  lede: Segarkan ingatan soal isyarat di mobil, cek batas tanpa dekompresimu di kapal, dan lakukan buddy check dengan suara lantang di dek.
+  quiz_title: Buddy-mu sedang bilang apa?
+  quiz_right: Benar. {x}
+  quiz_wrong: Belum tepat. Itu “{x}”.
+  quiz_next: Isyarat berikutnya
+  quiz_more: Semua 57 isyarat, dalam video
+  planner_title: Bisa berapa lama di bawah?
+  planner_depth: Kedalaman
+  planner_gas: Gas
+  planner_gases:
+  - Udara
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: batas tanpa dekompresi
+  planner_deep: Terlalu dalam untuk campuran ini
+  planner_note: Untuk penyelaman pertama hari itu, sebagai bantuan merencanakan. Selalu ikuti komputer selam dan pelatihanmu.
+  check_title: Buddy check, dibacakan
+  check:
+  - BCD
+  - Pemberat
+  - Pengait
+  - Udara
+  - Final OK
+  check_note: 'Tangan basah tidak perlu menyentuh ponsel: setiap langkah dibacakan, lalu app menunggumu.'
+  more: Semua untuk merencanakan trip
+devices:
+  title: Satu buku log. *Semua perangkat Apple*.
+  lede: Bukan app ponsel yang ditarik sampai lebar. iPad punya ruang untuk membentangkan satu penyelaman, Mac punya meja kerja sungguhan, dan Apple Watch Ultra membawa pulang penyelamannya sendiri.
+  pick: Tampilkan
+  views:
+  - Penyelaman
+  - Spesies
+  - Statistikmu
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Tiga kolom, pintasan keyboard, seret dan lepas.
+    ipad: Dua halaman berdampingan, atau satu halaman tinggi. Putar, dan isinya menata ulang diri.
+    iphone: Semua terjangkau satu jempol, bahkan dengan tangan basah.
+    duo: Terbuka menjadi buku log dua halaman.
+    watch: Buku logmu dalam sekali lirik, dan cek nitrox lewat Digital Crown.
+  alts:
+  - mac: '{app} di Mac: buku log, profil kedalaman, dan cuaca hari itu berdampingan'
+    ipad: Penyelaman yang sama di iPad
+    iphone: Penyelaman yang sama di iPhone
+  - mac: Ikan singa India di Mac, dengan ukuran, kedalaman, persebaran, dan status konservasinya
+    ipad: Spesies yang sama di iPad
+    iphone: Spesies yang sama di iPhone
+  - mac: 'Statistik di Mac: waktu di bawah air, rekor, dan hal yang menonjol'
+    ipad: Duniamu dalam statistik di iPad
+    iphone: Rangkuman tahun ini di iPhone
+  more: Penyesuaiannya di setiap perangkat
+watch:
+  title: Buku log
+  when: 214 · 9 Des
+  tiles:
+  - v: '214'
+    l: Penyelaman
+  - v: '173'
+    l: Spesies
+  - v: 181 jam
+    l: Di bawah air
+  - v: 38 m
+    l: Terdalam
+more:
+  title: Dan masih *banyak lagi*.
+  lede: 'Pilih yang membuatmu penasaran. Lewati sisanya: semuanya tetap ada saat kamu butuh.'
+  all: Jelajahi semua {n} fitur
+  ask:
+    t: Tanya buku logmu
+    d: Pertanyaan biasa, dijawab di perangkatmu.
+    q:
+    - Kapan terakhir kali saya melihat kuda laut?
+    - Berapa penyelaman dengan Sam di bawah 30 meter?
+    - Air terdingin yang pernah saya selami?
+    a:
+    - Di Blenny Bay, pada penyelaman 212. Kuda laut berduri, di pasir pada 9 meter.
+    - Empat belas. Yang terdalam di Zenobia, 38 meter.
+    - '4 °C, di Stoney Cove pada bulan Februari. Kamu menulis: “jangan lagi”.'
+  cards:
+    t: Kartu yang layak dibawa
+    d: Sertifikasimu, berlatar sesuai kursusnya, siap ditunjukkan di meja dive center. Bisa masuk Apple Wallet juga.
+    names:
+    - Open Water
+    - Terumbu
+    - Rescue
+    - Wreck
+    - Malam
+    - Deep
+    - Fotografer
+    - Cavern
+    - Es
+    - Drift
+    - Freediver
+    - Divemaster
+  offline:
+    t: Tidak ada sinyal? Tidak masalah.
+    d: Panduan, buku log, dan pencatatan tetap berfungsi di liveaboard di tengah laut antah-berantah. Begitu kamu tersambung lagi, semuanya menyusul.
+  buddies:
+    t: Kirim ke para buddy
+    d: Satu penyelaman, masuk ke buku log semua orang. Kirim ringkasan dan fotonya ke siapa pun yang punya {app}.
+  share:
+    t: Memang untuk dipamerkan
+    d: Ubah penyelaman atau hewan menjadi kartu, story, atau film pendek, dibuat di perangkatmu.
+  emergency:
+    t: Bantuan, dua ketukan saja
+    d: Nomor darurat di tempatmu berada, asuransi, dan data dirimu, semuanya ada tanpa sinyal.
+  gear:
+    t: Peralatan yang terurus
+    d: Penyelaman tiap regulator dihitung, dan kamu diberi tahu saat waktunya servis.
+  widgets:
+    t: Di Layar Utamamu
+    d: Trip berikutnya, penyelaman terakhir, isyarat hari ini.
+  yours:
+    t: Milikmu, bebas dibawa
+    d: Ekspor semuanya, cetak buku log sungguhan, atau terima cadangan lewat email setiap bulan.
+price:
+  title: Satu langganan. *Semuanya* termasuk.
+  lede: Tanpa tingkatan, tanpa fitur terkunci, tanpa iklan. Coba semuanya selama {days} hari sebelum memutuskan.
+  yearly: Tahunan
+  monthly: Bulanan
+  per_year: per tahun
+  per_month: per bulan
+  yearly_note: Lebih hemat daripada membayar bulanan selama setahun.
+  items:
+  - Semua fitur, di iPhone, iPad, Mac, dan Apple Watch
+  - Penyelaman, hewan, foto, dan video tanpa batas
+  - Sinkronisasi di semua perangkatmu
+  - Panduan biota laut lengkap, termasuk saat offline
+  - Tanpa iklan, dan tidak ada yang dijual ke siapa pun
+  trial: Uji coba perlu akun, tetapi tidak perlu data pembayaran, jadi tidak ada yang harus kamu ingat untuk dibatalkan.
+  lapse: 'Kalau berhenti, buku logmu tetap milikmu: kamu masih bisa membacanya dan mengekspor setiap penyelaman.'
+faq:
+  title: Sebelum kamu terjun
+  items:
+  - q: Apakah {app} itu komputer selam?
+    a: Bukan. Ini buku log. Isinya penyelaman yang sudah terjadi, plus bantuan merencanakan yang berikutnya, tetapi tidak pernah menggantikan komputer selam, pelatihan, atau pertimbanganmu.
+  - q: Apakah komputer selam saya bisa dipakai?
+    a: Kemungkinan besar bisa. {app} mengunduh lewat Bluetooth dari banyak model Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi, dan lainnya. Penyelaman dari jam Garmin masuk sebagai file, sedangkan dari Apple Watch Ultra masuk dengan sendirinya.
+    link: features/dive-computers/#models
+  - q: Bisakah buku log lama saya dibawa?
+    a: Bisa. Impor file UDDF, Subsurface, FIT, dan spreadsheet (CSV), atau foto halaman buku log kertasmu dan periksa hasil bacaannya sebelum disimpan.
+  - q: Apakah berfungsi tanpa sinyal?
+    a: Ya. Pencatatan, seluruh buku log, dan panduan spesies berfungsi offline, dan semuanya disinkronkan saat kamu tersambung lagi. Hanya hal yang langsung, seperti prakiraan dan pencarian cerdas, yang memerlukan koneksi.
+  - q: Apa yang terjadi setelah uji coba {days} hari?
+    a: Kamu bisa berlangganan seharga {yearly} per tahun atau {monthly} per bulan. Kalau tidak, buku logmu menjadi hanya-baca dan kamu tetap bisa mengekspor semuanya, kapan pun kamu mau.
+  - q: Foto saya disimpan di mana?
+    a: Di Foto Apple atau iCloud milikmu sendiri, terserah pilihanmu. Kami tidak menyimpan salinannya. Kalau kamu mengirim foto bersama penyelaman ke buddy, salinan itu dihapus setelah 30 hari.
+  - q: Apakah ada versi Android?
+    a: Saat ini belum ada. {app} dibuat untuk iPhone, iPad, Mac, dan Apple Watch.
+  more: Bantuan lainnya
+end:
+  title: Ke mana kamu *menyelam* berikutnya?
+  lede: Bawa buku log yang mengingatnya dengan baik.
+footer:
+  features: Fitur
+  explore: Jelajahi
+  help: Bantuan
+  legal: Hukum
+  support: Hubungi kami
+  privacy: Privasi
+  terms: Ketentuan layanan
+  licence: Lisensi
+  credits: Kredit gambar
+  about: Karya lain {developer}
+  tagline: Dibuat oleh penyelam yang selalu lupa nama ikannya.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch, dan App Store adalah merek dagang Apple Inc. Nama lain adalah milik pemiliknya masing-masing, yang tidak memiliki hubungan dengan {app}.
+notfound:
+  title: Kamu hanyut dari lokasi
+  body: Tidak ada halaman di sini, hanya seekor frogfish yang sangat pandai menyamar jadi batu. Naik perlahan, lalu mulai lagi.
+  back: Kembali ke permukaan
+chapters:
+  title: Semua yang *bisa dilakukannya*.
+  lede: Semua {n} fitur, dalam delapan bab pendek. Cari yang kamu perlukan, atau jalan-jalan saja.
+  meta_title: Semua fitur
+  meta_description: 'Semua fitur {app}, logbook selam untuk iPhone, iPad, Mac & Apple Watch: panduan biota laut, komputer selam, statistik, rencana, berbagi, dan cadangan.'
+  search: Cari fitur
+  search_placeholder: Coba “nitrox”, “foto”, atau “Siri”
+  none: Tidak ada yang cocok. Beri tahu kami apa yang kamu harapkan di halaman bantuan.
+  all: Semua
+  count: '{n} fitur'
+  next: Bab berikutnya
+  open: Buka bab ini
+  star: Yang utama
+  rest: Dan detailnya
+  try_it: Coba di sini
+  sealife_demo: Jelajahi 2.280 hewan dari panduan, langsung di browser.
+  signals_demo: Semua 57 isyarat dalam video, plus kuis untuk menguji ingatanmu.
+  sea-life:
+    name: Biota laut
+    title: Cari tahu *namanya*.
+    lede: Tiga belas ribu spesies, digambar, dijelaskan, dan siap dipakai offline, dengan pencarian yang maklum kalau kamu cuma ingat belangnya.
+    meta_title: Panduan biota laut dan identifikasi ikan untuk penyelam
+    meta_description: Kenali yang kamu lihat saat menyelam dari 13.000 spesies. Cari menurut warna, ciri, atau nama umum, lalu simpan daftar biota dengan tanggal dan lokasinya.
+  logbook:
+    name: Buku log
+    title: Penyelaman, *dicatat* dengan benar.
+    lede: Tiga puluh detik di kapal atau sejam di sofa. Isi sedetail yang kamu mau, tanpa pernah ditagih lebih.
+    meta_title: Aplikasi buku log selam scuba
+    meta_description: 'Catat penyelaman dalam hitungan detik: geser penanda kedalaman, pakai suara, atau foto logbook kertas. Ada foto, gas, cuaca, trip, dan pencarian.'
+  dive-computers:
+    name: Komputer selam
+    title: Biar komputer selam *yang mencatat*.
+    lede: Unduh lewat Bluetooth, langsung dari Apple Watch Ultra, atau dari file peninggalan app lain.
+    meta_title: Unduh data komputer selam ke iPhone
+    meta_description: Unduh penyelaman dari Shearwater, Suunto, Scubapro, Mares, Cressi, dll. lewat Bluetooth, atau impor dari Apple Watch Ultra, Garmin, Subsurface, dan UDDF.
+  stats-and-map:
+    name: Statistik dan peta
+    title: Lihat *hasil akhirnya*.
+    lede: Ke mana saja kamu sudah pergi, apa yang berubah, dan sesekali kejutan. Yang disampaikan hanya yang didukung angkanya.
+    meta_title: Statistik selam, peta, dan pencapaian
+    meta_description: Lihat semua lokasi penyelamanmu di peta, putar ulang kisah selammu, pantau konsumsi udara dan rekor, dan raih 246 pencapaian dalam sebelas koleksi.
+  planning:
+    name: Perencanaan
+    title: Semua *sebelum* terjun.
+    lede: Trip, peralatan, isyarat, gas, dan prakiraan, dalam urutan kamu memerlukannya.
+    meta_title: Perencana selam, isyarat tangan, dan buddy check
+    meta_description: 'Rencanakan trip selam: batas tanpa dekompresi, kondisi laut, 57 video isyarat tangan, buddy check bersuara, daftar bawaan, servis alat, dan nomor darurat.'
+  sharing:
+    name: Berbagi dan orang
+    title: Penyelaman lebih seru *diceritakan*.
+    lede: Kartu dan film yang layak diposting, dan cara lebih cepat memasukkan satu penyelaman ke buku log semua orang.
+    meta_title: Bagikan penyelaman dan tukar kartu dengan buddy
+    meta_description: Ubah penyelaman atau spesies menjadi kartu, story, atau video pendek, kirim penyelaman ke buku log buddy, dan simpan halaman untuk setiap teman menyelammu.
+  devices:
+    name: Di perangkatmu
+    title: Betah di *setiap layar Apple*.
+    lede: Dirancang sendiri-sendiri untuk tiap perangkat, lalu disatukan dengan widget, Siri, dan perabot lainnya.
+    meta_title: Buku log selam untuk iPad, Mac, dan Apple Watch
+    meta_description: '{app} dirancang untuk iPhone, iPad, Mac, dan Apple Watch, lengkap dengan widget, Siri, Spotlight, Aktivitas Langsung, Handoff, dan Kesehatan.'
+  your-data:
+    name: Datamu
+    title: Ini buku log *milikmu*.
+    lede: Berfungsi tanpa sinyal, disinkronkan saat bisa, dan ikut pergi kapan pun kamu mau.
+    meta_title: Buku log selam offline dengan sinkronisasi dan cadangan
+    meta_description: Catat penyelaman tanpa sinyal, sinkronkan nanti. Foto tetap di Foto Apple atau iCloud milikmu. Ekspor ke UDDF, CSV, atau PDF, plus cadangan email bulanan.
+features:
+  guide:
+    t: Panduan 13.000 spesies
+    d: Ikan, hiu, pari, siput laut, karang, kepiting, dan semua di antaranya, dipilih karena memang dilihat penyelam. Gambar 3.000 spesies yang paling sering dicatat sudah tertanam, jadi tetap ada di kapal tanpa sinyal.
+  describe:
+    t: Jelaskan seadanya
+    d: “Abu-abu gepeng, terkubur di pasir, ekornya seperti cambuk.” Pencarian cerdas membaca penjelasanmu dan memberikan tebakan terbaik beserta gambarnya. Kamu yang memilih mana yang tadi kamu lihat.
+  species-page:
+    t: Satu halaman untuk setiap hewan
+    d: Ukuran aslinya di samping penyelam, seberapa dalam hidupnya, di mana saja ditemukan, apa makanannya, dan apakah menggigit. Perjumpaanmu sendiri ada di paling atas.
+  looks:
+    t: Jantan, betina, dan juvenil
+    d: Ada ikan yang seumur hidupnya tampak seperti tiga spesies berbeda. Gambar setiap rupanya berdampingan, dan kamu bisa mencatat yang kamu lihat.
+  any-name:
+    t: Nama apa pun bisa
+    d: Cari dengan nama umum, nama lokal, nama ilmiah, nama ilmiah lama, atau sebutan di toko akuarium. Semuanya mengarah ke hewan yang sama.
+  colour-search:
+    t: Cari menurut warna
+    d: Pilih warna yang kamu ingat dan panduan menaruh hewan yang paling mungkin di urutan atas.
+  life-list:
+    t: Daftar biotamu
+    d: Setiap spesies yang pernah kamu catat, kapan dan di mana pertama kali berjumpa, dan seberapa sering sejak itu.
+  to-find:
+    t: Belum ditemukan
+    d: 'Sisi lain dari daftar itu: hewan yang umum di tempat-tempat kamu menyelam tetapi belum kamu catat, tampil sebagai siluet yang tenang.'
+  nearby:
+    t: Terlihat di sekitar
+    d: Apa yang dicatat penyelam lain di sekitar tempatmu berada. Perjumpaan dibagikan secara anonim, dibulatkan ke area luas dan bulannya, dan baru muncul setelah dua orang melaporkan hal yang sama.
+  seasons:
+    t: Bulan yang tepat
+    d: Kapan suatu spesies biasanya terlihat di setiap tempat, supaya kamu memesan trip saat mantanya datang, bukan setelah pergi.
+  wildlife:
+    t: Siapa penghuninya
+    d: Pilih tempat mana pun di dunia dan lihat lima puluh hewan yang paling sering dicatat penyelam di sana, dengan tanda centang pada yang sudah kamu lihat.
+  count:
+    t: Satu penyu atau dua ratus kuwe
+    d: Catat jumlah yang kamu lihat dengan satu ketukan, dan tambahkan kata-katamu sendiri kalau angka saja tidak cukup.
+  hazards:
+    t: Awas yang satu itu
+    d: Duri berbisa, sengatan, gigitan, dan sifat galak ditandai dengan jelas di halamannya.
+  conservation:
+    t: Bagaimana nasibnya
+    d: Status konservasi setiap spesies, dari risiko rendah sampai kritis, pada skala yang terbaca sekali lirik.
+  just-described:
+    t: Hewan misterius
+    d: Catat penjelasannya saja kalau kamu tidak pernah tahu itu apa. {app} menyimpan kata-katamu dan menyarankan yang cocok nanti.
+  ask-for-species:
+    t: Tidak ketemu?
+    d: Kirim permintaan dari pemilih hewan dan kami akan mempertimbangkan untuk menambahkannya.
+  visual:
+    t: Mulai dari foto
+    d: Gunakan Kecerdasan Visual di iPhone pada gambar hewan untuk mencarinya di panduan.
+  folklore:
+    t: Cerita rakyat
+    d: Coba cari putri duyung. Atau penghuni tertentu di Loch Ness.
+  quick-log:
+    t: Catat dalam hitungan detik
+    d: Geser penanda menyusuri tali untuk kedalaman, ketuk waktunya, ketuk yang kamu lihat. Lokasi, buddy, dan gas yang biasa sudah menunggu.
+  voice:
+    t: Ucapkan saja
+    d: “Dua puluh dua meter, lima puluh menit, pakai nitrox dengan Sam, lihat frogfish.” Formulir terisi sendiri selagi kamu bicara, dan yang terdengar disorot supaya bisa kamu periksa.
+  paper:
+    t: Foto buku log kertasmu
+    d: 'Arahkan kamera ke satu halaman: tulisan tangannya dibaca, isinya dipisahkan per penyelaman, lalu ditunjukkan satu per satu untuk kamu setujui. Yang meragukan ditandai kuning.'
+  dive-page:
+    t: Satu halaman untuk setiap penyelaman
+    d: 'Profil, foto, hewan, cuaca, dan catatanmu, di bawah pemandangan yang sesuai: terumbu, wreck, malam, es, hutan kelp, dan lainnya.'
+  photos:
+    t: Foto di tempat kejadiannya
+    d: Foto dicocokkan dengan penyelaman menurut waktu pengambilannya, lalu disematkan ke profil kedalaman di menit itu.
+  videos:
+    t: Video juga
+    d: Klip ada di samping fotomu dan diputar langsung di halaman penyelaman.
+  colour:
+    t: Perbaiki warna
+    d: Mengembalikan warna merah yang diambil air, dengan penggeser untuk mengatur kadarnya. Satu foto atau satu penyelaman sekaligus. Foto aslimu tidak pernah diubah.
+  weather:
+    t: Cuacanya ikut diingat
+    d: Langit, suhu udara, waktu matahari terbenam, dan fase bulan terisi sendiri untuk penyelaman mana pun, bahkan dari tahun 1980-an.
+  gas:
+    t: Gas dan tabung
+    d: Udara, nitrox, dan trimix, beberapa tabung, tekanan awal dan akhir, serta konsumsi udara yang dihitungkan untukmu.
+  kinds:
+    t: Scuba, freediving, dan snorkeling
+    d: Tiap jenis punya nomor dan hitungan sendiri, dan freedive menyimpan setiap tahan napas.
+  trips:
+    t: Trip dan kursus
+    d: Penyelaman terkumpul menjadi trip dengan sendirinya, jadi dua minggu di Laut Merah terbaca sebagai satu bab, bukan daftar.
+  site-suggestions:
+    t: Sudah kenal lokasinya
+    d: 'Mulai mengetik atau berdiri saja di pantai: ada ribuan lokasi penyelaman bernama, plus semua yang pernah kamu catat.'
+  story:
+    t: Cerita dari catatanmu
+    d: Di perangkat dengan Apple Intelligence, ubah fakta dan coretan penyelamanmu menjadi cerita pendek yang enak dibaca. Ditulis di perangkatmu.
+  ask:
+    t: Tanya buku logmu
+    d: “Kapan terakhir kali saya melihat kuda laut?” Tanyakan dengan bahasa biasa di perangkat dengan Apple Intelligence. Jawabannya dari penyelamanmu sendiri, diolah di perangkatmu.
+  search-all:
+    t: Satu pencarian untuk semuanya
+    d: Penyelaman, lokasi, orang, hewan, foto, isyarat, dan pengaturan, dari satu kotak.
+  recents:
+    t: Ingat dengan siapa dan di mana
+    d: Buddy, pemandu, operator, dan lokasi terakhirmu tinggal satu ketukan di setiap penyelaman.
+  merge:
+    t: Gabungkan dan pisahkan
+    d: Dua komputer selam, satu penyelaman? Gabungkan dan simpan kedua profilnya. Sempat muncul ke permukaan? Pisahkan jadi dua. Keduanya bisa diurungkan.
+  stickers:
+    t: Buat stiker
+    d: Ubah penyelaman menjadi gambar kecil dengan Image Playground, di perangkat yang memilikinya.
+  bluetooth:
+    t: Unduh lewat Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon, dan lainnya. Pasangkan sekali, lalu cukup satu ketukan setelah setiap penyelaman.
+  watch-ultra:
+    t: Apple Watch Ultra, otomatis
+    d: Penyelaman yang direkam Watch datang dengan kedalaman dan suhunya, siap ditambahkan. Tanpa kabel, tanpa ekspor.
+  import:
+    t: Bawa buku log lamamu
+    d: UDDF, Subsurface, FIT, dan spreadsheet semuanya bisa pindah, di latar belakang, tanpa ada yang terimpor dua kali.
+  garmin:
+    t: Jam Garmin
+    d: 'Ekspor penyelaman dari Garmin Connect sebagai file FIT dan buka di {app}: termasuk profil, gas, dan tahan napasnya.'
+  background:
+    t: Jalan terus tanpamu
+    d: Unduhan panjang dan impor besar terus berjalan selagi kamu memakai app lain, dengan kemajuannya di Layar Terkunci.
+  matching:
+    t: Tanpa duplikat
+    d: Unduhan dicocokkan dengan penyelaman yang sudah kamu catat sendiri, dan hanya mengisi yang masih kosong.
+  several:
+    t: Dua komputer selam, satu penyelaman
+    d: Simpan kedua hasil rekamannya dan ganti tampilan grafik di antara keduanya.
+  open-in:
+    t: Buka di {app}
+    d: Ketuk file penyelaman di Mail, File, atau Pesan dan isinya langsung masuk.
+  journey:
+    t: Putar kisah selammu
+    d: Tekan putar dan peta berkelana dari penyelaman pertamamu sampai yang terakhir, dengan hitungan yang terus naik.
+  findings:
+    t: Yang terbaca dari angkanya
+    d: “Arus kuat membuatmu memakai udara 9% lebih banyak.” “Kamu melihat paling banyak bersama Alex.” Setiap temuan menyebut berapa penyelaman yang mendasarinya, dan baru muncul kalau datanya cukup.
+  milestones:
+    t: 246 pencapaian
+    d: Untuk air dingin, bangun pagi buta, negara baru, menyelam bersama, dan melihat yang kecil-kecil. Tidak pernah untuk menyelam lebih dalam dari yang seharusnya.
+  air-use:
+    t: Konsumsi udara
+    d: 'Bagaimana perubahannya dari tahun ke tahun, dan apa penyebabnya: arus, dingin, kedalaman, teman menyelam.'
+  world:
+    t: Duniamu
+    d: Setiap negara dan laut yang pernah kamu selami, dibandingkan menurut jarak pandang, kehangatan air, penilaian, dan spesies baru.
+  year:
+    t: Tahunmu
+    d: Setiap hari di bawah air sebagai satu kotak, bulan-bulan terbaikmu, dan apa saja yang baru.
+  buddies-stats:
+    t: Kamu dan mereka
+    d: Berapa penyelaman yang kamu jalani bersama setiap orang, di mana, dan apa saja yang terlihat bersama.
+  site-pages:
+    t: Satu halaman untuk setiap lokasi
+    d: Semua penyelamanmu di sana, yang sudah kamu lihat, kondisi biasanya, dan bersama siapa.
+  your-sites:
+    t: Lokasi dari mana-mana
+    d: Ribuan lokasi penyelaman yang dikenal di peta, dan lokasi baru muncul setelah dicatat lebih dari satu penyelam.
+  hidden-medals:
+    t: Medali tersembunyi
+    d: Kami tidak akan membocorkannya.
+  teaser:
+    t: Hal baru di hari-hari kering
+    d: Kalau sudah lama tidak menyelam, buku log dibuka dengan fakta kecil tentang penyelamanmu sendiri.
+  signals:
+    t: 57 video isyarat tangan
+    d: Diperagakan di bawah air oleh penyelam dengan peralatan lengkap. Perlambat, atau balik untuk melihat dari sisi buddy-mu.
+  planner:
+    t: Perencana penyelaman
+    d: Batas tanpa dekompresi, tekanan oksigen, dan campuran terbaik selagi kamu menggeser kedalaman, untuk udara dan nitrox, di ketinggian atau di air tawar. Hanya untuk merencanakan, dan tidak pernah menggantikan komputer selammu.
+  trip-plan:
+    t: Trip berikutnya, di satu tempat
+    d: Tanggal, hitung mundur, kondisi laut yang biasa di waktu itu, prakiraan saat sudah dekat, dan apa yang mungkin kamu lihat.
+  practise:
+    t: Latihan isyarat
+    d: Ponselmu berperan jadi buddy. Kamu menebak artinya.
+  buddy-check:
+    t: Buddy check yang bisa bicara
+    d: Setiap langkah dibacakan, lalu app menunggu kamu bilang sudah, jadi tangan basah tidak perlu menyentuh ponsel.
+  conditions:
+    t: Laut dan langit
+    d: Suhu air, ombak, arus, dan angin di tempat tujuanmu, sekarang dan di tahun yang biasa.
+  packing:
+    t: Daftar bawaan
+    d: Daftar awal yang masuk akal, ditambah peralatanmu sendiri, dicentang begitu masuk tas.
+  emergency:
+    t: Dalam keadaan darurat
+    d: Nomor yang tepat untuk tempatmu berada, termasuk saluran darurat penyelaman, dan apa yang harus dilakukan selagi menunggu. Berfungsi tanpa sinyal, dari bagian app mana pun.
+  emergency-details:
+    t: Data dirimu, siap ditunjukkan
+    d: Asuransi, catatan medis, dan siapa yang harus dihubungi, di satu halaman yang bisa kamu tunjukkan. Tetap di perangkatmu kecuali kamu memilih untuk menyinkronkannya.
+  gear:
+    t: Peralatan dan servis
+    d: Setiap regulator, komputer selam, dan wetsuit dengan hitungan penyelamannya, plus colekan saat waktunya servis atau ganti baterai.
+  renewals:
+    t: Tidak ada yang kedaluwarsa
+    d: Pengingat sebelum asuransi, formulir medis, atau sertifikasimu habis masa berlakunya.
+  cert-cards:
+    t: Kartu sertifikasi
+    d: Depan dan belakang setiap kartu yang kamu punya, dengan latar sesuai kursusnya, cukup besar untuk dibaca dari seberang meja.
+  wallet:
+    t: Kartu di Apple Wallet
+    d: Tambahkan sertifikasi ke Wallet dan jumlah penyelamanmu di sana selalu diperbarui.
+  arrival:
+    t: Pengingat saat tiba
+    d: Kalau kamu menyalakannya, {app} menawarkan untuk mulai mencatat saat kamu tiba di lokasi yang pernah kamu selami. Keberadaanmu tidak pernah keluar dari perangkat.
+  share-studio:
+    t: Studio berbagi
+    d: Ubah penyelaman, trip, atau hewan menjadi gambar untuk postingan, story, atau pesan. Pilih apa yang tampil, dan apa yang tidak.
+  send-dive:
+    t: Kirim ke para buddy
+    d: Bagikan ringkasan penyelaman dan foto pilihanmu ke semua yang ikut, lewat perangkat di sekitar atau tautan. Mereka meninjaunya, lalu masuk ke buku log mereka. Mereka juga perlu {app}.
+  buddy-swap:
+    t: Tukar kartu dengan buddy
+    d: Dekatkan dua ponsel dan kamu masuk ke buku log buddy-mu, begitu juga sebaliknya, lengkap dengan foto.
+  share-video:
+    t: Film pendek penyelamanmu
+    d: Profilnya tergambar, hewannya berenang masuk, petanya menjatuhkan pin. Sepuluh sampai tiga puluh detik, dibuat di perangkatmu.
+  species-cards:
+    t: Pamerkan perjumpaanmu
+    d: Kartu untuk hewannya sendiri, dengan nama, ukuran, dan tempat kamu berjumpa dengannya.
+  people:
+    t: Satu halaman untuk setiap orang
+    d: Setiap penyelaman bersama, dari yang pertama sampai yang terakhir. Tambahkan foto, atau betulkan nama di semua penyelaman sekaligus.
+  contacts:
+    t: Pilih dari kontakmu
+    d: Tambahkan buddy dari buku alamat tanpa memberi {app} akses ke kontak lainnya.
+  share-from-photos:
+    t: Dari Foto ke penyelaman
+    d: Bagikan foto ke {app} dari app Foto dan masing-masing menemukan penyelaman yang tepat menurut waktunya.
+  community:
+    t: Berguna bagi penyelam lain
+    d: Perjumpaanmu membantu menunjukkan apa yang ada di sekitar bagi semua orang, tanpa nama, tempat persis, dan tanggalnya. Matikan kalau kamu tidak mau.
+  iphone:
+    t: iPhone
+    d: Dibuat untuk satu jempol di kapal yang bergoyang, dengan tombol-tombol besar dan satu tombol kuning yang selalu berarti catat penyelaman.
+  ipad:
+    t: iPad
+    d: Daftar di satu sisi dan penyelaman di sisi lain saat lanskap, bilah ramping saat potret, dan tanda tangan dengan Apple Pencil.
+  mac:
+    t: Mac
+    d: 'App Mac sungguhan: satu jendela, bilah samping, pintasan keyboard, seret dan lepas, serta kontrol di bar menu.'
+  watch-app:
+    t: Apple Watch
+    d: Buku logmu dalam sekali lirik, komplikasi untuk trip berikutnya, dan cek kedalaman nitrox yang kamu putar dengan Digital Crown.
+  watch-site:
+    t: Lokasinya, di pergelangan tangan
+    d: Tiba di lokasi yang pernah kamu selami dan Watch bisa menunjukkan apa yang kamu lihat di sana terakhir kali.
+  widgets:
+    t: Widget
+    d: Trip berikutnya, penyelaman terakhir, pada hari ini, pencapaian berikutnya, serta spesies dan isyarat hari ini, dalam semua ukuran, di Layar Utama, Layar Terkunci, StandBy, dan desktop Mac.
+  live-activity:
+    t: Langsung di hari menyelam
+    d: Interval permukaanmu terus dihitung di Layar Terkunci di antara penyelaman.
+  siri:
+    t: Siri dan Pintasan
+    d: Tanyakan kapan terakhir kali kamu menyelam dan dengan siapa, atau suruh Siri mencatat penyelaman.
+  spotlight:
+    t: Di Spotlight
+    d: Penyelaman, lokasi, dan hewanmu muncul saat kamu mencari di iPhone atau Mac.
+  controls:
+    t: Pusat Kontrol
+    d: Catat penyelaman atau buka halaman darurat dari Pusat Kontrol, Layar Terkunci, atau tombol Tindakan.
+  focus:
+    t: Fokus untuk trip selam
+    d: Selama Fokus trip menyala, {app} terbuka di halaman trip dan menyimpan pemberitahuan lain untuk nanti.
+  handoff:
+    t: Handoff
+    d: Mulai di ponsel, selesaikan di Mac, persis dari tempat kamu berhenti.
+  health:
+    t: Kesehatan Apple
+    d: Simpan penyelaman sebagai olahraga bawah air kalau kamu ingin itu dihitung. Mati sampai kamu menyalakannya.
+  translation:
+    t: Catatan dalam bahasa apa pun
+    d: Catatan atau deskripsi dalam bahasa lain bisa diterjemahkan di perangkatmu.
+  units:
+    t: Satuan pilihanmu
+    d: Meter atau kaki, bar atau psi, Celsius atau Fahrenheit, kilogram atau pon. Campur sesukamu.
+  languages:
+    t: Hewan dalam bahasamu
+    d: Nama spesies dalam puluhan bahasa, termasuk sebutannya di negara tempat kamu melihatnya.
+  offline:
+    t: Berfungsi tanpa sinyal
+    d: Pencatatan, buku log, foto, dan panduan spesies semuanya ada di perangkatmu. Prakiraan terkini dan pencarian cerdas menunggu dengan sopan sampai kamu tersambung lagi.
+  sync:
+    t: Selalu selaras
+    d: Edit di iPad, lihat di ponsel. Kalau dua perangkat mengubah penyelaman yang sama, kedua perubahannya disimpan.
+  own-cloud:
+    t: Fotomu tetap milikmu
+    d: Tersimpan di Foto Apple atau iCloud milikmu sendiri, mana pun pilihanmu. Kami tidak menyimpannya, dan tidak ada penyimpanan yang harus dibeli.
+  backups:
+    t: Cadangan di tanganmu
+    d: Salinan lengkap disimpan ke folder mana pun pilihanmu, sesaat setelah setiap perubahan.
+  email-backup:
+    t: Cadangan lewat email
+    d: Sebulan sekali, kalau kamu mau, tautan untuk mengunduh semuanya.
+  export:
+    t: Bebas pergi kapan saja
+    d: Ekspor setiap penyelaman sebagai UDDF, yang bisa dibaca app log selam lain, atau sebagai spreadsheet.
+  printed:
+    t: Buku log cetak
+    d: Tata semua penyelaman, satu trip, atau satu kursus menjadi buku log sungguhan berukuran A4 atau Letter, dengan foto dan ruang tanda tangan.
+  bin:
+    t: Kalau berubah pikiran
+    d: Penyelaman yang dihapus menunggu tiga puluh hari, siapa tahu kamu menyesal.
+  read-only:
+    t: Tidak pernah disandera
+    d: Kalau langgananmu berakhir, kamu tetap bisa membuka setiap penyelaman dan mengekspor semuanya.
+  privacy-first:
+    t: Tanpa iklan, tanpa pelacak
+    d: Tidak ada yang dijual dan tidak ada yang membuntutimu. Statistik penggunaannya anonim, dan bisa kamu matikan.
+  big-logbooks:
+    t: Siap untuk buku log tebal
+    d: Diuji dengan 5.000 penyelaman, di perangkat lama.
+animals:
+  '137206': Penyu hijau
+  '220083': Moorish idol
+  '159559': Ikan singa
+  '214557': Hiu karang sirip putih
+  '217502': Belut moray raksasa
+  '210788': Gurita karang
+  '764917': Blue dragon
+  '278243': Pari elang totol
+  '278400': Ikan badut ocellaris
+  '220001': Angelfish kaisar
+  '219683': Yellow tang
+  '220317': Cumi-cumi sirip besar
+  '212237': Kuda laut biasa
+  '1667027': Mourning cuttlefish
+  '217529': Belut pita
+  '217851': Painted frogfish
+  '1026118': Pari manta oseanik
+  '273264': Ikan mandarin
+  '135301': Ubur-ubur surai singa
+  '282248': Leafy seadragon
+  '220297': Udang mantis merak
+search_words:
+  fish: ikan, ikan-ikan, ikan ikan, ikan laut, ikan karang
+  shark: hiu, ikan hiu, cucut, ikan cucut
+  ray: pari, ikan pari
+  slug: siput laut, kelinci laut, siput telanjang, siput tanpa cangkang
+  nudibranch: nudibranch, nudibranchia, nudi
+  crab: kepiting, rajungan, ketam
+  shrimp: udang, udang kecil
+  lobster: lobster, udang karang, udang barong
+  octopus: gurita, ikan gurita
+  squid: cumi-cumi, cumi cumi, cumi, ikan cumi
+  cuttlefish: sotong, ikan sotong, blekutak
+  jellyfish: ubur-ubur, ubur ubur, ubur
+  coral: karang, terumbu karang, koral, karang lunak, karang keras
+  anemone: anemon, anemon laut, anemone
+  starfish: bintang laut
+  urchin: bulu babi, landak laut
+  snail: siput, keong, keong laut
+  shell: kerang, cangkang, cangkang kerang
+  clam: kima, kerang raksasa, kerang kima
+  worm: cacing, cacing laut
+  sponge: spons, spons laut, bunga karang
+  turtle: penyu, penyu laut, kura-kura, kura kura
+  snake: ular, ular laut
+  whale: paus, ikan paus
+  dolphin: lumba-lumba, lumba lumba, lumba, ikan lumba-lumba, ikan lumba lumba
+  seal: anjing laut, singa laut
+  eel: belut, belut laut, ikan belut, sidat
+  seahorse: kuda laut, ikan kuda laut, tangkur kuda
+  manta: manta, pari manta, ikan pari manta
+  stingray: pari sengat, ikan pari sengat, pari berduri, pari duri
+  moray: moray, belut moray, morena
+  barracuda: barakuda, ikan barakuda, barracuda, alu-alu, alu alu
+  lionfish: ikan singa, lionfish, lepu ayam, ikan lepu ayam
+  clownfish: ikan badut, badut, ikan nemo, ikan giru, clownfish
+  butterflyfish: ikan kupu-kupu, ikan kupu kupu, kupu-kupu, kupu kupu, kepe-kepe, kepe kepe, ikan kepe-kepe, ikan kepe kepe
+  parrotfish: ikan kakatua, kakatua, ikan kakaktua, kakaktua, ikan kakak tua, parrotfish
+  pufferfish: ikan buntal, buntal, pufferfish
+  hammerhead: hiu martil, ikan hiu martil, hiu kepala martil, kepala martil, martil
+  black: hitam, gelap, kehitaman
+  white: putih, keputihan
+  grey: abu-abu, abu abu, abu, kelabu, keabuan, perak
+  yellow: kuning, kekuningan, emas, keemasan
+  orange: oranye, oren, jingga
+  red: merah, kemerahan
+  pink: pink, merah muda, merah jambu
+  purple: ungu, keunguan, violet, lembayung
+  blue: biru, kebiruan
+  green: hijau, kehijauan
+  brown: cokelat, coklat, kecokelatan, kecoklatan
+  tiny: mungil, sangat kecil, kecil sekali, kecil banget
+  small: kecil, kecil-kecil, kecil kecil
+  big: besar, gede
+  huge: raksasa, sangat besar, besar sekali, besar banget
+  long: panjang, memanjang
+  thin: tipis, ramping, kurus, langsing
+  round: bulat, bundar, gemuk, gendut
+  flat: pipih, gepeng, datar, ceper
+  striped: belang, belang-belang, belang belang, garis, garis-garis, garis garis, bergaris, bergaris-garis, loreng
+  spotted: totol, totol-totol, totol totol, bertotol, tutul, bintik, bintik-bintik, bintik bintik, berbintik, polkadot
+  spiky: duri, berduri, duri-duri, duri duri, runcing
+  transparent: transparan, bening, tembus pandang
+  legs: kaki, berkaki, kakinya, kaki-kaki
+  claws: capit, bercapit, capitnya, cakar, japit
+  tentacles: tentakel, bertentakel, tentakelnya
+  arms: lengan, tangan, lengannya, berlengan
+  wings: sayap, bersayap, sayapnya
+  skip: yang, dan, dengan, di, ada, itu, ini, seekor, ekor, saya, aku, tadi, lihat, melihat, terlihat, punya, seperti, mirip, kayak, sangat, sekali, banyak, banget, agak, warna, warnanya, berwarna, tua, muda, hewan, binatang, biota, laut
+computers:
+  title: Apakah punyamu *ada di daftar*?
+  lede: '{app} bisa membaca {n} komputer selam dari {m} produsen. Kalau punyamu tidak ada di sini, komputer selam apa pun yang app-nya bisa mengekspor file UDDF, FIT, atau CSV tetap bisa dipakai.'
+  search: Cari komputer selammu
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} komputer selam'
+  none: Belum ada di daftar. Ekspor file UDDF, FIT, atau CSV dari app bawaannya, atau tulis ke bantuan dan minta kami menambahkannya.
+  bluetooth: Lewat Bluetooth
+  garmin: Dari file yang diekspor Garmin Connect
+  apple: Dari Kesehatan Apple, otomatis
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Penjelajah biota laut: 2.280 hewan laut'
+  meta_description: Cari 2.280 hewan laut bergambar menurut nama, warna, atau ciri. Lihat ukuran, kedalaman, persebaran, makanan, dan namanya dalam bahasa lain.
+  title: Kenalan dengan *penghuninya*.
+  lede: Ketuk seekor hewan dan lihat ia berenang. Ini baru cicipan dari panduan di {app}, yang mengenal lebih dari 13.000 spesies.
+  search: Cari menurut nama atau ciri
+  placeholder: Ikan oranye kecil, pari elang, ikan panjang tipis…
+  colours: Warna
+  groups_label: Jenis
+  all: Semua
+  sort: Urutkan
+  sorts:
+  - Paling sering terlihat
+  - A sampai Z
+  - Terbesar dulu
+  - Terkecil dulu
+  count: '{n} hewan'
+  none: Tidak ada yang cocok di sini. Di app, kamu bisa menjelaskannya dalam satu kalimat dan AI mencari tahu hewan apa itu.
+  reset: Mulai lagi
+  surprise: Kejutkan saya
+  close: Tutup
+  previous: Hewan sebelumnya
+  next: Hewan berikutnya
+  also: Disebut juga
+  size: Bisa mencapai
+  size_diver: Di samping penyelam
+  size_hand: Di samping tangan
+  depth: Kedalaman biasanya
+  water: Air
+  range: Tercatat di seluruh dunia
+  habitat: Hidup di
+  life: Umur
+  life_years: Hingga {n} tahun
+  seen: Paling sering terlihat
+  seen_rank: Nomor {n} dari 2.280
+  care: Hati-hati
+  assessed: Dinilai tahun {y}.
+  wiki: Baca selengkapnya di Wikipedia
+  ai_title: Di app, jelaskan saja.
+  ai: “Cokelat gepeng dengan totol biru, mengubur diri di pasir.” {app} memakai AI untuk mencari tahu apa yang kamu lihat dari kalimat seperti itu. Halaman ini mencari menurut nama, warna, ukuran, dan jenis.
+  diet: Makanannya
+  looks: Rupa lainnya
+  names: Dalam bahasa lain
+  names_more: Tampilkan semua {n}
+  status: Bagaimana nasibnya
+  photo: Ilustrasi berdasarkan foto karya {x}
+  drawing: Ilustrasi oleh {app}
+  in_app: Pernah lihat? Catat di {app}.
+  link: Copy a link
+  copied: Disalin
+  data: Fakta spesies dari Wikipedia, Wikidata, WoRMS, dan iNaturalist. Lihat halaman lisensi.
+  group:
+    fish: Ikan
+    shark_ray: Hiu dan pari
+    nudibranch: Nudibranch dan siput laut
+    octopus_squid: Gurita, cumi-cumi, dan sotong
+    crustacean: Kepiting, udang, dan lobster
+    mammal: Paus, lumba-lumba, dan anjing laut
+    reptile: Penyu dan ular laut
+    cnidarian: Karang, anemon, dan ubur-ubur
+    echinoderm: Bintang laut dan bulu babi
+    snail: Keong laut
+    bivalve: Kima dan kerang
+    worm: Cacing
+    sponge: Spons
+    tunicate: Tunikata
+    flatworm: Cacing pipih
+    bryozoan: Bryozoa
+    comb_jelly: Ubur-ubur sisir
+    chiton: Kiton
+  colour:
+    black: Hitam
+    white: Putih
+    grey: Abu-abu
+    yellow: Kuning
+    orange: Oranye
+    red: Merah
+    pink: Pink
+    purple: Ungu
+    blue: Biru
+    green: Hijau
+    brown: Cokelat
+  hab:
+    coral_reef: Terumbu karang
+    rocky_reef: Terumbu berbatu
+    sand: Pasir
+    intertidal: Tepi pantai
+    open_water: Laut lepas
+    estuary: Muara
+    seagrass: Padang lamun
+    rubble: Pecahan karang
+    mud: Lumpur
+    mangrove: Mangrove
+    wall: Dinding karang
+    kelp: Hutan kelp
+    cave: Gua
+    wreck: Bangkai kapal
+    deep_water: Perairan dalam
+  diets:
+    invertebrates: Invertebrata kecil
+    fish: Ikan
+    algae: Alga
+    plankton: Plankton
+    detritus: Sisa-sisa
+    filter_feeder: Apa pun yang hanyut lewat
+    sponges: Spons
+    coral: Karang
+    omnivore: Hampir apa saja
+    seagrass: Lamun
+    carrion: Bangkai
+    jellyfish: Ubur-ubur
+    parasites: Parasit
+  danger:
+    territorial: Teritorial
+    venomous_spines: Duri berbisa
+    may_bite: Bisa menggigit
+    stings: Menyengat
+    sharp_spines: Duri tajam
+    venomous_barb: Duri ekor berbisa
+    venomous_bite: Gigitan berbisa
+    large_shark: Jaga jarak
+    venomous_dart: Sengat panah berbisa
+    stinging_bristles: Bulu penyengat
+  iucn:
+    LC: Risiko rendah
+    NT: Hampir terancam
+    VU: Rentan
+    EN: Genting
+    CR: Kritis
+    DD: Kurang data
+    EW: Punah di alam liar
+    EX: Punah
+  iucn_note:
+    LC: Tersebar luas, dan untuk saat ini aman.
+    NT: Mendekati status terancam.
+    VU: Berisiko tinggi punah di alam liar.
+    EN: Berisiko sangat tinggi punah di alam liar.
+    CR: Berisiko luar biasa tinggi punah di alam liar.
+    DD: Belum cukup banyak yang dihitung untuk bisa menyimpulkan.
+    EW: Tidak ada lagi yang tersisa di alam liar.
+    EX: Tidak ada lagi yang tersisa.
+  look:
+    male: Jantan
+    female: Betina
+    juvenile: Juvenil
+signalpage:
+  meta_title: 'Isyarat tangan selam scuba: 57 video'
+  meta_description: 'Pelajari 57 isyarat tangan menyelam dari video pendek bawah air: OK, ada masalah, udara menipis, safety stop, serta isyarat hiu, pari, penyu, dan lainnya.'
+  title: Bicaralah dengan *tangan*.
+  lede: 57 isyarat bawah air, dalam video. Tonton, perlambat, balik arahnya, lalu lihat apakah kamu akan mengenalinya di 18 meter.
+  groups:
+    all: Semua 57
+    basics: Dasar
+    air: Udara
+    problems: Masalah
+    life: Biota laut
+  mirror: Dari sisi buddy
+  mirror_off: Dari sisimu
+  slow: Setengah kecepatan
+  normal: Kecepatan penuh
+  practise: Latihan
+  practise_lede: Sepuluh isyarat. Sebutkan apa yang dikatakan buddy-mu.
+  start: Mulai
+  score: '{n} dari {x}'
+  score_all: Benar semua. Kami mau menyelam denganmu.
+  score_most: Bagus. Ulangi yang tadi terlewat.
+  score_few: Sebaiknya lihat lagi sebelum masuk air.
+  again: Ulangi
+  stop: Kembali ke semua isyarat
+  question: Isyarat {n} dari {x}
+  note: Isyarat berbeda-beda antarnegara, agensi, dan dive center. Selalu sepakati dengan buddy-mu sebelum masuk air.
+  in_app: Semuanya ada di app juga, offline, untuk di mobil dalam perjalanan ke sana.
+support:
+  title: Bantuan
+  meta_title: Bantuan dan kontak
+  meta_description: Bantuan untuk {app}, buku log selam di iPhone, iPad, Mac, dan Apple Watch. Ajukan pertanyaan, laporkan masalah, atau usulkan ide. Yang membalas manusia.
+  intro: Kirim pesan dan pesanmu sampai ke orang yang membuat {app}. Biasanya kamu mendapat balasan dalam beberapa hari.
+  form_title: Tulis ke kami
+  kind_label: Tentang apa?
+  kind_question: Pertanyaan
+  kind_idea: Ide
+  kind_bug: Ada yang rusak
+  message_label: Pesanmu
+  message_placeholder: Apa yang terjadi, atau apa yang ingin kamu ketahui?
+  email_label: Emailmu
+  email_hint: Hanya dipakai untuk membalasmu. Kosongkan kalau tidak perlu jawaban.
+  send: Kirim
+  sending: Mengirim…
+  sent: Terkirim. Terima kasih.
+  failed: Pesan tidak terkirim. Silakan kirim email ke {email}.
+  too_short: Tolong tulis sedikit lebih banyak.
+  bad_email: Alamat email itu sepertinya kurang tepat.
+  email_us: Lebih suka email? Tulis ke {email}.
+  topics_title: Jawaban cepat
+  topics:
+  - q: Bagaimana cara menghubungkan komputer selam saya?
+    a: Aktifkan mode Bluetooth atau PC di komputer selammu, lalu di {app} buka Saya, Komputer selam, dan pilih dari daftar. Setelah yang pertama, satu ketukan mengunduh penyelaman baru. Kalau tidak muncul, pastikan Bluetooth menyala dan app bawaan produsennya tidak sedang terhubung ke komputer selam itu.
+  - q: Bagaimana cara memasukkan penyelaman Garmin saya?
+    a: Di Garmin Connect versi web, buka penyelamannya, pilih menu roda gigi, lalu Export Original. Buka file yang kamu dapat di {app}, atau pilih file itu dari Impor dan ekspor.
+  - q: Bagaimana cara membawa buku log lama saya?
+    a: Buka Saya, Impor dan ekspor. {app} membaca file UDDF, Subsurface, FIT, dan CSV. Untuk buku log kertas, pilih Buku log kertas, foto halamannya, dan periksa setiap penyelaman sebelum disimpan.
+  - q: Bagaimana cara membatalkan langganan?
+    a: Di iPhone atau iPad, buka Pengaturan, ketuk namamu, lalu Langganan, dan pilih {app}. Di Mac, buka App Store, klik namamu, lalu Pengaturan Akun. Semuanya tetap bisa kamu pakai sampai akhir masa yang sudah kamu bayar.
+  - q: Saya sudah berlangganan, tetapi tidak muncul
+    a: Pastikan kamu masuk dengan Akun Apple yang sama dengan saat membeli dan akun {app} yang sama, lalu buka halaman langganan dari Saya dan ketuk Pulihkan Pembelian. Kalau tidak berhasil, tulis ke kami.
+  - q: Bagaimana cara mendapat pengembalian dana?
+    a: Apple menangani semua pembayaran App Store. Ajukan di reportaproblem.apple.com dan Apple yang akan memutuskan.
+  - q: Bagaimana cara mengekspor atau menghapus semuanya?
+    a: Impor dan ekspor menyimpan semua penyelamanmu sebagai file. Untuk menghapus akunmu dan semua yang kami simpan, buka Saya, Akun dan sinkronisasi, lalu pilih Hapus akun.
+  - q: Ada spesies yang belum ada, atau fakta yang salah
+    a: Beri tahu kami lewat formulir di atas, atau gunakan Tidak ketemu? di pemilih hewan dalam app. Foto akan membantu.
+  more_title: Yang sering ditanyakan
+legal:
+  updated: Terakhir diperbarui {date}
+  on_page: Di halaman ini
+privacy:
+  title: Kebijakan privasi
+  meta_title: Kebijakan privasi
+  meta_description: Apa yang disimpan {app}, di mana, siapa lagi yang terlibat, dan cara melihat, mengekspor, atau menghapusnya. Tanpa iklan, pelacak, atau penjualan data.
+  lede: '{app} dibuat oleh {developer}, satu orang di Britania Raya, yang bertanggung jawab atas informasimu. Singkatnya: buku logmu adalah milikmu, tidak ada iklan atau pelacak, dan tidak ada yang pernah dijual.'
+  sections:
+  - h: Akunmu
+    p:
+    - Kamu memerlukan akun agar buku logmu bisa disinkronkan dan dipulihkan. Kamu masuk dengan Apple, dengan Google, atau dengan alamat email. Kami menyimpan alamat emailmu, namamu jika kamu membagikannya, dan cara masuk yang kamu pakai. Kami menggunakannya untuk mengelola akunmu dan membalas pesanmu, tidak pernah untuk pemasaran.
+  - h: Buku logmu
+    p:
+    - Penyelaman, lokasi, nama orang, perjumpaan, sertifikasi, peralatan, dan pengaturan yang kamu masukkan disimpan di perangkatmu dan, agar semua perangkatmu sama dan tidak ada yang hilang, di server kami di Cloudflare. Semuanya dikirim melalui koneksi terenkripsi dan hanya digunakan untuk dikembalikan kepadamu.
+    - Data darurat dan medis tetap di perangkatmu kecuali kamu menyalakan sinkronisasinya. Foto yang kamu tambahkan ke buddy, dan orang yang kamu tautkan ke kontakmu, tetap di perangkatmu.
+  - h: Foto dan video
+    p:
+    - 'Foto dan videomu tetap padamu. Kamu memilih apakah {app} menautkannya di Foto Apple atau menyimpan salinannya di iCloud milikmu sendiri. Kami tidak pernah menerimanya, dengan satu pengecualian: jika kamu mencentang foto saat mengirim penyelaman kepada seseorang, salinan kecilnya disimpan di server kami agar bisa diambil, dan dihapus setelah 30 hari.'
+    - Memperbaiki warna, membaca buku log kertas, mendengarkan catatan suara, menulis cerita penyelaman, dan menjawab pertanyaan tentang buku logmu semuanya berlangsung di perangkatmu.
+  - h: Mengirim penyelaman
+    p:
+    - Jika kamu mengirim penyelaman lewat tautan, ringkasannya (lokasi, waktu, kedalaman, hewan, dan foto yang kamu centang) bisa dilihat oleh siapa pun yang memiliki tautan itu selama 30 hari. Catatan, penilaian, dan tanda tanganmu tidak disertakan. Pengiriman ke ponsel di sekitar berlangsung langsung dari satu ponsel ke ponsel lain.
+  - h: Perjumpaan dan lokasi penyelaman
+    p:
+    - Untuk menunjukkan kepada penyelam apa yang ada di sekitar, perjumpaan dibagikan tanpa namamu, dibulatkan ke area selebar sekitar 150 km dan ke bulannya, dan baru muncul setelah sedikitnya dua penyelam melaporkan spesies yang sama di sana. Nama dan posisi lokasi penyelaman baru muncul bagi orang lain setelah dua penyelam mencatatnya. Kamu bisa mematikan berbagi ini di Saya, Privasi.
+  - h: Pencarian cerdas
+    p:
+    - Saat kamu menjelaskan hewan dengan kata-katamu sendiri, penjelasan itu dikirim melalui server kami ke Anthropic, yang model Claude-nya menyarankan spesies apa yang mungkin. Penjelasan itu tidak dikirim bersama nama, akun, atau lokasimu, dan Anthropic tidak menggunakannya untuk melatih modelnya. Pencarian nama biasa berlangsung di perangkatmu.
+  - h: Lokasi
+    p:
+    - '{app} meminta lokasimu hanya untuk menyarankan lokasi penyelaman, menunjukkan apa yang ada di sekitar, dan mengambil data kondisi. Jika kamu menyalakan pengingat saat tiba, iPhone memantau lokasi yang pernah kamu selami, dan informasi itu tidak pernah keluar dari perangkat. Untuk mengambil cuaca, kondisi laut, dan peta, sebuah posisi dikirim ke Apple Weather, Apple Maps, NASA POWER, atau Copernicus Marine Service, tanpa menyebutkan siapa kamu.'
+  - h: Kesehatan, Wallet, dan fitur Apple lainnya
+    p:
+    - Dengan izinmu, {app} membaca penyelaman, kedalaman, dan suhu air yang direkam Apple Watch dari Kesehatan Apple, dan, hanya jika kamu menyalakannya, menyimpan penyelamanmu di sana sebagai olahraga. Informasi kesehatan tidak pernah digunakan untuk hal lain dan tidak pernah dibagikan. Saat kamu menambahkan sertifikasi ke Apple Wallet, detailnya dikirim ke server kami hanya selama diperlukan untuk menandatangani kartu itu, dan tidak disimpan.
+  - h: Cadangan lewat email
+    p:
+    - Jika kamu menyalakan cadangan bulanan, salinan buku logmu diunggah dan tautan unduhan pribadi dikirim ke emailmu. Kami menyimpan sepuluh salinan terbaru, dan menghapus semuanya jika kamu menghapus akunmu. Siapa pun yang memiliki tautan itu bisa mengunduh salinannya, jadi jaga email tersebut baik-baik.
+  - h: Pembayaran
+    p:
+    - Apple menangani semua pembayaran. Kami menerima konfirmasi bahwa langganan aktif, diperpanjang, atau dikembalikan dananya, tetapi tidak pernah menerima detail kartu pembayaran, nama, atau alamatmu.
+  - h: Laporan crash dan statistik di app
+    p:
+    - Jika app mengalami crash, laporan dikirim ke Sentry, di Uni Eropa, berisi jenis perangkat dan apa yang sedang dilakukan app. Laporan itu tidak memuat isi buku logmu.
+    - '{app} juga menghitung fitur mana yang digunakan, secara anonim, dengan layanan kami sendiri di Cloudflare. Hitungan itu tidak pernah memuat apa pun yang kamu ketik, nama, tempat, atau apa pun yang mengidentifikasimu. Kamu bisa mematikannya di Saya, Privasi.'
+  - h: Situs web ini
+    p:
+    - 'Situs web ini tidak memasang cookie dan tidak memiliki iklan atau pelacak. Kami menghitung kunjungan dengan layanan kami sendiri yang sama: halaman, situs asalmu, negara, dan jenis perangkat, tanpa menyimpan apa pun di perangkatmu dan tanpa apa pun yang mengidentifikasimu. Kesalahan di halaman dilaporkan ke Sentry tanpa data pribadi. Jika kamu memilih bahasa, browser mengingatnya. Foto yang kamu coba di demo warna tidak pernah keluar dari perangkatmu.'
+    opt_out: true
+  - h: Pesan yang kamu kirim ke kami
+    p:
+    - Jika kamu menulis kepada kami, kami menggunakan pesan dan alamat emailmu untuk menjawabmu, dan menyimpan percakapannya di email kami kalau-kalau kamu menulis lagi. Minta saja dan kami akan menghapusnya.
+  - h: Siapa lagi yang terlibat
+    p:
+    - Cloudflare (server, penyimpanan, dan pengiriman email), Apple (masuk, pembayaran, peta, cuaca), Google (masuk, jika kamu memilihnya), Sentry (laporan kesalahan), dan Anthropic (pencarian cerdas) memproses informasi untuk kami, hanya untuk melakukan tugas tersebut. Sebagian berada di luar Britania Raya dan Uni Eropa, dengan perlindungan kontrak standar yang diwajibkan hukum.
+  - h: Berapa lama kami menyimpannya
+    p:
+    - Buku logmu disimpan selama kamu memiliki akun, termasuk setelah langganan berakhir, agar kamu bisa kembali membukanya. Penyelaman yang dihapus bisa dipulihkan selama 30 hari. Saat kamu menghapus akunmu, semua yang tertaut dengannya langsung dihapus dari server kami, dan dari cadangan database dalam 30 hari.
+  - h: Hak-hakmu
+    p:
+    - Kamu bisa melihat dan memperbaiki semuanya di app, mengekspor semuanya dari Impor dan ekspor, dan menghapus akunmu dari Akun dan sinkronisasi. Kamu juga bisa meminta salinan, perbaikan, atau penghapusan kepada kami, atau mengajukan keberatan atas cara sesuatu digunakan, dengan menulis ke {email}. Jika kamu tidak puas dengan jawabannya, kamu bisa mengadu ke otoritas perlindungan data di tempatmu, yang di Britania Raya adalah Information Commissioner's Office.
+  - h: Anak-anak
+    p:
+    - '{app} tidak ditujukan untuk anak di bawah 13 tahun dan kami tidak dengan sengaja menyimpan informasi tentang mereka. Jika menurutmu kami menyimpannya, tulis ke kami dan kami akan menghapusnya.'
+  - h: Perubahan
+    p:
+    - Jika kebijakan ini berubah, tanggal di bagian atas ikut berubah. Jika perubahannya penting, app akan memberi tahu kamu sebelum berlaku.
+privacy_opt:
+  counted: Kunjungan dari browser ini dihitung, secara anonim.
+  not_counted: Kunjungan dari browser ini tidak dihitung.
+  out: Jangan hitung kunjungan saya
+  in: Hitung lagi kunjungan saya
+terms:
+  title: Ketentuan layanan
+  meta_title: Ketentuan layanan
+  meta_description: 'Ketentuan menggunakan {app}: akunmu, langganan dan uji coba gratis, keselamatan menyelam, kontenmu, dan tanggung jawab masing-masing pihak.'
+  lede: Ini adalah ketentuan antara kamu dan {developer}, pembuat {app}, untuk menggunakan app, layanan di baliknya, dan situs web ini. Dengan menggunakannya, kamu menyetujui ketentuan ini.
+  sections:
+  - h: Menyelam adalah tanggung jawabmu
+    p:
+    - '{app} adalah buku log dan alat bantu perencanaan. {app} bukan komputer selam, perencana dekompresi, alat medis, atau layanan darurat. Menyelam dapat mencederai atau menewaskanmu. Menyelamlah sesuai pelatihanmu, gunakan komputer selam dan tabel yang masih berlaku, periksa gasmu, dan jangan pernah mengandalkan {app} untuk keputusan yang memengaruhi keselamatanmu.'
+    - Batas tanpa dekompresi, angka gas, prakiraan, peringatan spesies, nomor darurat, dan semua hal lain di app bisa saja salah atau kedaluwarsa. Periksa hal yang penting di sumber lain. Dalam keadaan darurat, hubungi layanan darurat setempat terlebih dahulu.
+  - h: Akunmu
+    p:
+    - Kamu memerlukan akun, dan harus berusia 13 tahun atau lebih. Jika kamu belum mencapai usia dewasa menurut hukum di tempat tinggalmu, orang tua atau wali harus menyetujui ketentuan ini untukmu. Jaga keamanan data masukmu dan beri tahu kami jika menurutmu ada orang lain yang menggunakannya.
+  - h: Uji coba dan langganan
+    p:
+    - Akun baru bisa menggunakan semuanya selama {days} hari tanpa memberikan data pembayaran. Setelah itu, langganan berharga {yearly} per tahun atau {monthly} per bulan, atau harga yang ditampilkan App Store untuk negaramu.
+    - Kamu membayar melalui Akun Apple saat mengonfirmasi pembelian. Langganan diperpanjang dengan sendirinya di akhir setiap periode kecuali kamu mematikan perpanjangan sedikitnya 24 jam sebelumnya, di pengaturan Akun Apple. Aturan Apple tentang pengembalian dana berlaku, bersama hak pembatalan apa pun yang diberikan hukum kepadamu.
+    - Tanpa langganan, buku logmu hanya bisa dibaca. Kamu tetap bisa melihat dan mengekspor semuanya. Jika harganya naik, Apple akan memberi tahu kamu terlebih dahulu dan meminta persetujuanmu jika hukum mewajibkannya.
+  - h: Lisensi untuk menggunakan app
+    p:
+    - Kamu boleh menggunakan {app} di perangkat Apple yang kamu miliki atau kendalikan, sebagaimana diizinkan aturan App Store dan perjanjian lisensi standar Apple. Kamu tidak boleh menyalin, menjual, atau membongkar app, mengeruk data dari layanan, atau menggunakannya dengan cara yang merugikan orang lain atau membuatnya berhenti berfungsi. Bagian sumber terbuka dan data di dalam app memiliki lisensinya sendiri, yang tercantum di halaman lisensi.
+  - h: Apa yang kamu masukkan
+    p:
+    - Buku log, foto, dan catatanmu adalah milikmu. Kamu memberi kami izin untuk menyimpan dan memprosesnya hanya sejauh yang diperlukan untuk menjalankan layanan bagimu. Perjumpaan dan nama lokasi yang dibagikan secara anonim, seperti dijelaskan dalam kebijakan privasi, dapat digabungkan dan ditampilkan kepada penyelam lain untuk seterusnya.
+    - Bagikan hanya hal yang berhak kamu bagikan, dan bersikaplah baik terhadap orang-orang di dalamnya.
+  - h: Perubahan dan ketersediaan
+    p:
+    - Kami bekerja keras agar {app} tetap berjalan, tetapi tidak bisa menjanjikan bahwa {app} akan selalu tersedia atau bebas dari kesalahan. Fitur dapat berubah. Jika suatu saat kami menutup layanan, kami akan memberi pemberitahuan yang wajar, dan waktu untuk mengekspor buku logmu.
+  - h: Pengakhiran
+    p:
+    - Kamu bisa menghapus akunmu kapan saja. Kami dapat menangguhkan akun yang melanggar ketentuan ini atau membahayakan layanan, dan akan membiarkanmu mengekspor buku logmu kecuali hukum melarangnya.
+  - h: Tanggung jawab kami
+    p:
+    - Tidak ada dalam ketentuan ini yang membatasi tanggung jawab kami atas kematian atau cedera yang disebabkan oleh kelalaian kami, atas penipuan, atau atas hal lain yang menurut hukum tidak boleh kami batasi, dan hakmu sebagai konsumen tidak terpengaruh. Di luar itu, kami hanya bertanggung jawab atas kerugian yang merupakan akibat yang dapat diperkirakan dari pelanggaran kami terhadap ketentuan ini, dan tidak atas kerugian bisnis. Sejauh diizinkan hukum, total tanggung jawab kami kepadamu terbatas pada jumlah yang telah kamu bayarkan untuk {app} dalam dua belas bulan terakhir.
+  - h: Hukum yang berlaku
+    p:
+    - Hukum Inggris dan Wales berlaku. Jika kamu konsumen di tempat lain, kamu tetap mendapat perlindungan hukum di tempat tinggalmu dan bisa mengajukan gugatan di pengadilan setempat.
+  - h: Perubahan ketentuan ini
+    p:
+    - Kami dapat memperbarui ketentuan ini. Jika perubahannya penting, kami akan memberi tahu kamu di app sebelum berlaku, dan jika kamu tidak setuju, kamu bisa berhenti menggunakan {app} dan mengekspor buku logmu.
+  - h: Menghubungi kami
+    p:
+    - Tulis ke {email}.
+licence:
+  title: Lisensi
+  meta_title: Lisensi
+  meta_description: Lisensi untuk menggunakan {app}, serta perangkat lunak sumber terbuka, font, foto, dan data terbuka yang membantu mewujudkannya.
+  lede: Perjanjian untuk menggunakan app, dan terima kasih kepada orang-orang yang karyanya ada di dalamnya.
+  app_title: Menggunakan {app}
+  app_body: Saat mengunduh {app} dari App Store, kamu menyetujui Perjanjian Lisensi Pengguna Akhir standar Apple, bersama dengan {terms} kami. Singkatnya, kamu boleh menggunakan app di perangkat Apple yang kamu miliki atau kendalikan, dan app ini dilisensikan kepadamu, bukan dijual.
+  app_link: Baca perjanjian standar Apple
+  software_title: Perangkat lunak sumber terbuka
+  software_body: '{app} menggunakan proyek-proyek ini. Lisensinya mewajibkan kami menyebutkannya, dan kami melakukannya dengan senang hati.'
+  source_offer: libdivecomputer dan LibDCSwift digunakan di bawah LGPL. Untuk meminta kode sumbernya sebagaimana digunakan di app, atau hal yang kamu perlukan untuk menautkannya ulang (relink), tulis ke {email}.
+  data_title: Data terbuka
+  photos_title: Foto dan ilustrasi
+  photos_body: Ilustrasi hewan adalah karya {app} sendiri, banyak di antaranya berdasarkan foto yang dibagikan dengan lisensi terbuka. Semua nama tercantum di {credits}. Foto penyelaman di situs ini berasal dari Pexels, karya para fotografer di bawah.
+  items:
+    libdivecomputer: Berkomunikasi dengan komputer selam
+    libdcswift: Menghubungkan libdivecomputer ke perangkat Apple
+    sentry: Melaporkan crash
+    font: Huruf yang digunakan di app dan di situs ini
+    osm: Lokasi penyelaman. © kontributor OpenStreetMap
+    worms: Nama ilmiah dan klasifikasi
+    inaturalist: Di mana dan kapan spesies terlihat, serta nama umum
+    rls: Spesies yang dicatat penyelam terumbu
+    wikidata: Nama dalam banyak bahasa, dan status konservasi
+    wikipedia: Fakta spesies, ditulis ulang dan diringkas
+    naturalearth: Garis bentuk benua
+    copernicus: Suhu laut, ombak, dan arus. Generated using E.U. Copernicus Marine Service Information
+    nasa: Cuaca untuk penyelaman lama, dari proyek POWER di NASA Langley Research Center
+    appleweather: Cuaca untuk penyelaman terbaru dan prakiraan
+credits:
+  title: Kredit gambar
+  meta_title: Kredit gambar
+  meta_description: Para fotografer yang gambarnya berlisensi terbuka dan membantu {app} mengilustrasikan panduan biota lautnya.
+  lede: Ilustrasi hewan {app} digambar dari foto acuan, banyak di antaranya dibagikan oleh orang-orang murah hati dengan lisensi terbuka. Inilah para fotografernya, dan hewan yang mereka foto.
+  search: Cari fotografer atau hewan
+  count: '{n} gambar'
+  loading: Mengambil daftar…
+signals:
+  ok:
+    t: OK
+    d: Ibu jari dan telunjuk membentuk lingkaran, jari lain lurus. Ditanyakan sebagai pertanyaan, dijawab dengan cara yang sama.
+  okSurface:
+    t: OK di permukaan
+    d: Kedua lengan membentuk lingkaran di atas kepala, atau satu tangan rata di puncak kepala.
+  up:
+    t: Naik
+    d: Ibu jari menunjuk ke atas. Artinya mengakhiri penyelaman, bukan bagus.
+  down:
+    t: Turun
+    d: Ibu jari menunjuk ke bawah.
+  stop:
+    t: Berhenti
+    d: Tangan rata diangkat, telapak menghadap ke depan.
+  slowDown:
+    t: Pelan-pelan
+    d: Tangan rata, telapak ke bawah, digerakkan pelan menekan ke bawah.
+  level:
+    t: Tetap di kedalaman ini
+    d: Tangan rata, telapak ke bawah, digerakkan ke kiri dan kanan.
+  lookAtMe:
+    t: Lihat
+    d: Dua jari menunjuk ke matamu, lalu ke hal yang harus dilihat.
+  stayTogether:
+    t: Tetap bersama
+    d: Kedua telunjuk dirapatkan berdampingan.
+  direction:
+    t: Ke arah ini
+    d: Tangan rata menunjuk arahnya, jari-jari rapat.
+  safetyStop:
+    t: Safety stop
+    d: 'Tangan rata, telapak ke bawah, dengan tiga jari tangan lain tegak di bawahnya: tiga menit di sini.'
+  followMe:
+    t: Ikuti saya
+    d: Tunjuk dirimu, lalu ayunkan tangan ke depan ke arah tujuanmu.
+  turnAround:
+    t: Putar balik
+    d: Telunjuk mengarah ke atas, menggambar lingkaran di air.
+  comeHere:
+    t: Ke sini
+    d: Telapak ke atas, jari-jari melambai memanggil ke arahmu.
+  watchMe:
+    t: Perhatikan saya
+    d: Dua jari menunjuk ke mata buddy-mu, lalu ke matamu sendiri.
+  danger:
+    t: Bahaya
+    d: Kepalan tangan diulurkan, lalu tunjuk bahayanya.
+  checkBuoyancy:
+    t: Cek daya apungmu
+    d: Tunjuk inflator buddy-mu, lalu goyangkan tangan rata, telapak ke bawah, pelan naik turun. Isyarat ini berbeda-beda menurut instrukturnya.
+  armsStill:
+    t: Jangan pakai lengan
+    d: Lipat lengan di dada dan tahan diam, lalu tunjuk buddy-mu. Isyarat ini berbeda-beda menurut instrukturnya.
+  checkAir:
+    t: Sisa udara berapa?
+    d: Dua jari mengetuk telapak tangan yang terbuka, atau tunjuk pengukur tekanan buddy-mu. Jawab dengan tekananmu memakai jari.
+  barLeft:
+    t: Sisa bar
+    d: Setiap jari berarti 10 bar, jadi tujuh jari berarti 70 bar. Di atas 100 bar, buat dulu huruf T untuk 100, lalu tambahkan puluhannya.
+  halfTank:
+    t: 100 bar
+    d: 'Satu tangan rata diletakkan melintang di atas tangan lain membentuk T: sekitar setengah tabung, atau 1.500 psi. Sering kali saatnya berbalik arah.'
+  lowAir:
+    t: 50 bar
+    d: 'Kepalan tangan di depan dada: udaramu tinggal cadangan, sekitar 700 psi. Waktunya naik bersama buddy-mu.'
+  outOfAir:
+    t: Kehabisan udara
+    d: Tangan rata mengiris di depan leher. Segera ke regulator cadangan buddy-mu.
+  shareAir:
+    t: Berbagi udara
+    d: 'Jari-jari mengetuk mulut: saya perlu regulator cadanganmu.'
+  problem:
+    t: Ada masalah
+    d: Tangan rata digoyang ke kiri dan kanan, lalu tunjuk masalahnya.
+  ears:
+    t: Masalah telinga
+    d: 'Tunjuk telingamu, lalu goyangkan tangan rata: tidak bisa ekualisasi.'
+  unwell:
+    t: Saya tidak enak badan
+    d: Dengan jari menunjuk ke dirimu, gambar oval besar di depan kepala dan badan.
+  cold:
+    t: Saya kedinginan
+    d: Lengan menyilang, memeluk diri sendiri.
+  cramp:
+    t: Kram
+    d: Pegang otot yang kram dan tunjuk.
+  distressSurface:
+    t: Tolong (di permukaan)
+    d: Lambaikan satu lengan dari sisi ke sisi di atas kepala.
+  shark:
+    t: Hiu
+    d: Tangan rata ditegakkan di dahi, seperti sirip.
+  hammerhead:
+    t: Hiu martil
+    d: Kepalan tangan di kedua sisi kepala.
+  ray:
+    t: Pari manta
+    d: Kedua lengan terentang ke samping, mengepak pelan seperti sayap.
+  stingray:
+    t: Pari sengat
+    d: Satu tangan rata meluncur di atas tangan lain, atau satu jari mengetuk-ngetuk punggung tangan seperti totol untuk pari totol biru.
+  turtle:
+    t: Penyu
+    d: Satu tangan rata di atas tangan lain, ibu jari mengayuh seperti sirip penyu.
+  dolphin:
+    t: Lumba-lumba
+    d: Telunjuk bergerak naik turun ke depan, seperti lumba-lumba berenang.
+  seal:
+    t: Anjing laut atau singa laut
+    d: Lengan lurus ke depan, bertepuk tangan.
+  octopus:
+    t: Gurita
+    d: Jari-jari menjuntai dari kepalan tangan dan menggeliat.
+  squid:
+    t: Cumi-cumi
+    d: Seperti gurita, tetapi dengan jari mengarah ke depan, seperti cara cumi-cumi berenang.
+  moray:
+    t: Belut moray
+    d: Tangan membuka dan menutup seperti mulut.
+  crab:
+    t: Kepiting
+    d: Kedua tangan dimiringkan, jari dan ibu jari menjepit seperti capit.
+  lobster:
+    t: Lobster
+    d: Telunjuk dan jari tengah kedua tangan membuka dan menutup seperti gunting.
+  shrimp:
+    t: Udang
+    d: Telunjuk tegak di kedua sisi dahi, seperti sungut panjang.
+  nudibranch:
+    t: Nudibranch
+    d: Dua jari berdiri di punggung tangan yang lain, seperti tanduknya.
+  seahorse:
+    t: Kuda laut
+    d: Kedua tangan bergerak naik turun, seperti menunggang kuda-kudaan.
+  jellyfish:
+    t: Ubur-ubur
+    d: Satu tangan berdenyut, jari membuka dan menutup seperti tentakel.
+  lionfish:
+    t: Ikan singa
+    d: Jari kedua tangan direntangkan dan digoyang-goyangkan, seperti durinya.
+  scorpionfish:
+    t: Scorpionfish
+    d: Seperti ikan singa, tetapi dengan tangan bertumpu di atas kepala.
+  stonefish:
+    t: Stonefish
+    d: Kepalan tangan diletakkan di telapak tangan yang lain.
+  barracuda:
+    t: Barakuda
+    d: Satu tangan rata mencacah sepanjang lengan yang lain.
+  pufferfish:
+    t: Ikan buntal
+    d: Kedua tangan menangkup, merenggang lalu kembali, seperti menggembung.
+  trumpetfish:
+    t: Ikan terompet
+    d: Jari-jari bergerak di depan mulut seperti memainkan terompet.
+  napoleonWrasse:
+    t: Ikan napoleon
+    d: Kepalan tangan menempel di dahi, seperti jenongnya.
+  triggerfish:
+    t: Triggerfish
+    d: Telunjuk menekuk, seperti menarik pelatuk.
+  angelfish:
+    t: Angelfish
+    d: Gambar lingkaran halo di atas kepala dengan satu jari.
+  tuna:
+    t: Tuna
+    d: Satu tangan berputar di atas tangan lain, seperti membuka kaleng lalu mengangkat tutupnya.
+  crocodilefish:
+    t: Crocodilefish
+    d: Kedua telapak menyatu, ujung jari membuka dan menutup seperti rahang panjang.

@@ -1,0 +1,1342 @@
+meta:
+  locale: cs
+  title: '{app}: potápěčský logbook a atlas mořského života'
+  description: Potápěčský logbook s atlasem uvnitř. Zapište ponor za pár vteřin, pojmenujte živočichy z 13 000 druhů a mějte vše na iPhonu, iPadu, Macu i Apple Watch.
+  og_title: '{app}. Každý ponor. Každé setkání.'
+  og_description: Potápěčský logbook s atlasem 13 000 druhů uvnitř. Pro iPhone, iPad, Mac a Apple Watch.
+  og_image_alt: Kareta obrovská plave pod hladinou vedle slov Každý ponor. Každé setkání.
+nav:
+  skip: Přejít na obsah
+  home: '{app}, úvodní stránka'
+  main: Hlavní
+  features: Funkce
+  sealife: Mořský život
+  signals: Signály rukou
+  price: Cena
+  support: Podpora
+  menu: Nabídka
+  close: Zavřít
+  depth_unit: m
+  depth_label: Vaše aktuální hloubka
+store:
+  get: Stáhnout {app}
+  long: Stáhnout z App Storu
+  soon: Již brzy v App Storu
+  trial: '{days} dní zdarma, bez platebních údajů'
+  badge_alt: Stáhnout {app} z App Storu
+  language: Jazyk
+hero:
+  line1: Každý ponor.
+  line2: Každé setkání.
+  lede: Potápěčský logbook s atlasem uvnitř. Zapište ponor za pár vteřin, zjistěte, co to kolem proplavalo, a mějte celý příběh na iPhonu, iPadu, Macu i Apple Watch.
+  down: Zahájit sestup
+  phone_alt: '{app} na iPhonu: stránka o perutýnovi s velikostí, názvy a ponory, na kterých byl vidět'
+find:
+  title: Co to tam *plavalo*?
+  lede: Žluté s černými pruhy? Malé, červené a samá noha? Napište to tak, jak to budete líčit zpátky na lodi.
+  label: Hledat v atlasu mořského života
+  placeholder: Zkuste „modrá a žlutá ryba“
+  tries:
+  - oranžová ryba
+  - modrá a žlutá ryba
+  - skvrnitý rejnok
+  - želva
+  - růžový plž
+  - kladivoun
+  count: 'Nalezení živočichové: {n}'
+  count_one: Nalezen 1 živočich
+  none: Nic takového tu není. Atlas v aplikaci jich zná mnohem víc.
+  note: 'Tohle jsou vlastní ilustrace aplikace: na webu jich je {n}, v aplikaci najdete přes 13 000 druhů.'
+  more: Otevřít průzkumníka mořského života
+log:
+  title: Zapsáno dřív, než se *uvaří* kafe.
+  lede: Stáhněte značku po laně dolů. Klepněte na to, co bylo vidět. Ponor je v logbooku a na všechno ostatní je tam místo, až budete chtít.
+  card: Nový ponor
+  depth: Max. hloubka
+  depth_hint: Táhněte po laně
+  time: Čas na dně
+  time_unit: min
+  less: O pět minut méně
+  more_time: O pět minut více
+  saw: Co bylo vidět?
+  save: Zapsat
+  again: Zapsat další
+  site: Barracuda Point
+  place: Sipadan, Malajsie
+  number: Ponor {n}
+  species: 'Druhy: {n}'
+  species_one: 1 druh
+  saved: Je to v logbooku.
+  book: Váš logbook
+  more: Co všechno logbook umí
+  extras:
+  - icon: mic
+    t: Nebo to prostě řekněte
+    d: Povězte telefonu o ponoru a sledujte, jak se formulář vyplňuje sám.
+  - icon: camera
+    t: Nebo to vyfoťte
+    d: Namiřte fotoaparát na starý papírový logbook a dostanete své ponory zpátky, stránku po stránce.
+  - icon: bt
+    t: Nebo to nechte na počítači
+    d: Stáhněte ponory z většiny potápěčských počítačů s Bluetooth, nebo rovnou z Apple Watch Ultra.
+replay:
+  title: A pak si *ponor* přehrajte.
+  lede: Hloubkový profil z vašeho počítače a na něm každá fotka a každý živočich přesně v té minutě, kdy se to stalo. Přejeďte po něm prstem.
+  label: Posun v ponoru
+  depth: Hloubka
+  time: Minuta
+  temp: Voda
+  moments:
+  - t: Po laně dolů
+    d: Plynu na čtyřicet minut a není kam spěchat.
+  - t: Z modra se vynoří vrak
+    d: Příď leží ve 27 metrech.
+  - t: Kareta pravá a její klid
+    d: Šest minut žvýkala houbu a nikoho si nevšímala.
+  - t: Nahožábrý plž na hraně útesu
+    d: Druh Spanish shawl. Tři centimetry a stála na něj fronta celá loď.
+  - t: Bezpečnostní zastávka
+    d: Tři minuty v pěti metrech s pohledem vzhůru.
+  photo_alts:
+  - Manta proti slunci
+  - Příď vraku na bílém písku
+  - Potápěč fotí karetu pravou
+  - Fialovo-oranžový nahožábrý plž
+  - Sluneční paprsky nad žralokem
+  more: Všechny cesty, jak dostat ponory dovnitř
+colour:
+  title: Vraťte fotkám *červenou*.
+  lede: Voda polyká teplé barvy jako první. Oprava barev zjistí, co moře které fotce vzalo, a vrátí to zpátky. Originál zůstane přesně tak, jak vznikl.
+  before: Originál
+  after: Opraveno
+  strength: Intenzita
+  compare: Tažením porovnejte
+  pick: Zkusit jinou fotku
+  own: Zkusit vlastní fotku
+  own_note: Fotka zůstane v tomto zařízení. Nic se nikam nenahrává.
+  alts:
+  - Korály na útesu se zeleným nádechem
+  - Želva odpočívá na čisticí stanici
+  - Vrak na mořském dně
+globe:
+  title: Váš svět, většinou *pod vodou*.
+  lede: Každé světýlko na glóbu je skutečná potápěčská lokalita. Zapište ponor a přibude i na vaší mapě. Pak stiskněte přehrávání a dívejte se, jak roky výprav běží jedna za druhou.
+  play: Přehrát potápěčský život
+  stop: Pozastavit
+  drag: Tažením glóbus roztočíte
+  stops:
+  - Stoney Cove, Anglie
+  - Dahab, Egypt
+  - Marsa Alam, Egypt
+  - Kona, Havaj
+  - Sipadan, Malajsie
+  - Palau
+  counter: 'Ponory: {n}'
+  credit: Potápěčské lokality © přispěvatelé OpenStreetMap
+  more: Mapy, statistiky a milníky
+torch:
+  title: Vždycky ještě něco *zbývá najít*.
+  lede: 'Třicet metrů pod hladinou a světlo je pryč. Posviťte si kolem: aplikace vede seznam toho, co už máte, a potichu ukazuje, co vám ještě chybí.'
+  hint_mouse: Světlem pohybujete myší
+  hint_touch: Světlem pohybujete prstem
+  found: Nalezeno {n} z {x}
+  all: Úplně všichni. To je na milník.
+  medal_note: Jeden z 246 milníků, některé jsou skryté
+  reveal: Rozsvítit
+plan:
+  title: Připraveno ještě před *skokem* do vody.
+  lede: Signály si zopakujte v dodávce, bezdekompresní čas zkontrolujte na lodi a buddy check si nechte na palubě předčítat nahlas.
+  quiz_title: Co vám buddy ukazuje?
+  quiz_right: Správně. {x}
+  quiz_wrong: Tak docela ne. Tohle je „{x}“.
+  quiz_next: Další signál
+  quiz_more: Všech 57 signálů na videu
+  planner_title: Jak dlouho můžete zůstat?
+  planner_depth: Hloubka
+  planner_gas: Plyn
+  planner_gases:
+  - Vzduch
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: bezdekompresní čas
+  planner_deep: Na tuto směs příliš hluboko
+  planner_note: Platí pro první ponor dne a slouží k plánování. Pod vodou se vždy řiďte svým počítačem a výcvikem.
+  check_title: Buddy check předčítaný nahlas
+  check:
+  - Žaket
+  - Zátěž
+  - Přezky
+  - Vzduch
+  - Závěrečné OK
+  check_note: 'Mokré ruce nechte od telefonu: každý krok přečte a počká na vás.'
+  more: Všechno pro plánování výpravy
+devices:
+  title: Jeden logbook. *Každé zařízení Apple*.
+  lede: Žádná roztažená aplikace z telefonu. Na iPadu je místo rozložit ponor po celé ploše, na Macu máte pořádný pracovní stůl a Apple Watch Ultra přinesou své ponory domů samy.
+  pick: Ukázat
+  views:
+  - Ponor
+  - Druh
+  - Statistiky
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Tři sloupce, klávesové zkratky, přetahování myší.
+    ipad: Dvě stránky vedle sebe, nebo jedna vysoká. Otočte ho a všechno se přeskládá.
+    iphone: Všechno na dosah jednoho palce, i když je mokrý.
+    duo: Rozevře se do logbooku o dvou stránkách.
+    watch: Logbook na první pohled a kontrola nitroxu na korunce.
+  alts:
+  - mac: '{app} na Macu: logbook, hloubkový profil a počasí toho dne vedle sebe'
+    ipad: Stejný ponor na iPadu
+    iphone: Stejný ponor na iPhonu
+  - mac: Perutýn na Macu s velikostí, hloubkou, rozšířením a stupněm ohrožení
+    ipad: Stejný druh na iPadu
+    iphone: Stejný druh na iPhonu
+  - mac: 'Statistiky na Macu: čas pod vodou, osobní rekordy a co stojí za pozornost'
+    ipad: Váš svět ve statistikách na iPadu
+    iphone: Ohlédnutí za rokem na iPhonu
+  more: Jak sedí každému zařízení
+watch:
+  title: Logbook
+  when: 214 · 9. 12.
+  tiles:
+  - v: '214'
+    l: Ponory
+  - v: '173'
+    l: Druhy
+  - v: 181 h
+    l: Pod vodou
+  - v: 38 m
+    l: Nejhlubší
+more:
+  title: A ještě *mnohem víc*.
+  lede: Vyberte si, co vás zajímá. Zbytek klidně přeskočte, počká, až ho budete potřebovat.
+  all: Projít všech {n} funkcí
+  ask:
+    t: Zeptejte se logbooku
+    d: Obyčejné otázky, odpovědi přímo ve vašem zařízení.
+    q:
+    - Kdy mám naposledy zapsaného mořského koníka?
+    - Kolik mám ponorů se Samem pod 30 metrů?
+    - Jaká byla moje nejstudenější voda?
+    a:
+    - V Blenny Bay, ponor 212. Byl to koník trnitý, na písku v 9 metrech.
+    - Čtrnáct. Nejhlubší byla Zenobia, 38 metrů.
+    - '4 °C, Stoney Cove v únoru. V poznámce stojí: „Už nikdy.“'
+  cards:
+    t: Karty, které je radost nosit
+    d: Vaše certifikace v kabátku podle kurzu, připravené u pultu potápěčského centra. Přidáte je i do Apple Peněženky.
+    names:
+    - Open Water
+    - Útes
+    - Rescue
+    - Vrak
+    - Noc
+    - Hloubka
+    - Fotograf
+    - Kaverna
+    - Led
+    - Drift
+    - Freediver
+    - Divemaster
+  offline:
+    t: Bez signálu? Bez problému.
+    d: Atlas, logbook i samotný zápis fungují i na safari uprostřed ničeho. Až se vrátíte na signál, všechno se dožene.
+  buddies:
+    t: Pošlete ho parťákům
+    d: Jeden ponor do logbooku všech. Základní údaje a fotky pošlete každému, kdo má {app}.
+  share:
+    t: Dělané na chlubení
+    d: Proměňte ponor nebo živočicha v kartu, příběh nebo krátký film. Vznikne přímo ve vašem zařízení.
+  emergency:
+    t: Pomoc na dvě klepnutí
+    d: Tísňová čísla pro místo, kde jste, vaše pojištění a vaše údaje. Všechno i bez signálu.
+  gear:
+    t: Výstroj, která chodí na servis
+    d: Počítá ponory každé automatiky a ozve se, když je čas na servis.
+  widgets:
+    t: Na vaší ploše
+    d: Příští výprava, poslední ponor, signál dne.
+  yours:
+    t: Všechno si můžete odnést
+    d: Exportujte všechno, vytiskněte si opravdový logbook nebo si nechte každý měsíc poslat zálohu e-mailem.
+price:
+  title: Jedno předplatné. A v něm *všechno*.
+  lede: Žádné úrovně, žádné zamčené kouty, žádné reklamy. Vyzkoušejte si úplně všechno na {days} dní a pak se rozhodněte.
+  yearly: Ročně
+  monthly: Měsíčně
+  per_year: za rok
+  per_month: za měsíc
+  yearly_note: Vyjde levněji než rok placený po měsících.
+  items:
+  - Všechny funkce na iPhonu, iPadu, Macu i Apple Watch
+  - Neomezeně ponorů, živočichů, fotek a videí
+  - Synchronizace mezi všemi vašimi zařízeními
+  - Celý atlas mořského života, i offline
+  - Žádné reklamy a nic se nikomu neprodává
+  trial: Ke zkušebnímu období potřebujete účet, ale žádné platební údaje. Není tedy co zapomenout zrušit.
+  lapse: 'Když přestanete platit, logbook zůstane váš: dál ho můžete číst a exportovat každý ponor.'
+faq:
+  title: Než skočíte do vody
+  items:
+  - q: Je {app} potápěčský počítač?
+    a: Ne. Je to logbook. Zaznamenává ponory, které už proběhly, a pomáhá naplánovat další, ale nikdy nenahradí váš potápěčský počítač, výcvik ani úsudek.
+  - q: Bude fungovat s mým počítačem?
+    a: Nejspíš ano. {app} stahuje přes Bluetooth z mnoha modelů značek Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi a dalších. Z hodinek Garmin se ponory přenášejí jako soubory a z Apple Watch Ultra dorazí samy.
+    link: features/dive-computers/#models
+  - q: Můžu si přinést starý logbook?
+    a: Ano. Importujte soubory UDDF, Subsurface, FIT a tabulky (CSV), nebo vyfoťte stránky papírového logbooku a před uložením zkontrolujte, co z nich aplikace přečetla.
+  - q: Funguje bez signálu?
+    a: Ano. Zápis, celý logbook i atlas druhů fungují offline a po návratu na signál se všechno synchronizuje. Připojení potřebují jen živé věci, třeba předpovědi a chytré hledání.
+  - q: Co bude po zkušebních {days} dnech?
+    a: Můžete si pořídit předplatné za {yearly} ročně nebo {monthly} měsíčně. Pokud ne, logbook se přepne jen na čtení a dál ho můžete kdykoli celý exportovat.
+  - q: Kam se ukládají moje fotky?
+    a: Do vašich vlastních Fotek od Applu nebo na iCloud, podle toho, co si vyberete. My si kopie nenecháváme. Když s ponorem pošlete buddymu fotky, tyto kopie se po 30 dnech smažou.
+  - q: Existuje verze pro Android?
+    a: V tuto chvíli ne. {app} je pro iPhone, iPad, Mac a Apple Watch.
+  more: Další pomoc
+end:
+  title: Kam se jedete *potápět* příště?
+  lede: Vezměte si logbook, který si to bude pořádně pamatovat.
+footer:
+  features: Funkce
+  explore: Prozkoumat
+  help: Pomoc
+  legal: Právní informace
+  support: Podpora
+  privacy: Soukromí
+  terms: Podmínky používání
+  licence: Licence
+  credits: Autoři snímků
+  about: 'Další tvorba: {developer}'
+  tagline: Vytvořil potápěč, který si nikdy nepamatoval, jak se ta ryba jmenovala.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch a App Store jsou ochranné známky společnosti Apple Inc. Ostatní názvy patří svým vlastníkům, kteří nemají s aplikací {app} nic společného.
+notfound:
+  title: Proud vás odnesl mimo lokalitu
+  body: Žádná stránka tu není, jen moc šikovný rozedranec, který předstírá, že je kámen. Pomalu se vynořte a zkuste to znovu.
+  back: Zpět na hladinu
+chapters:
+  title: Co všechno *umí*.
+  lede: Všech {n} funkcí v osmi krátkých kapitolách. Vyhledejte tu, která vás zajímá, nebo se jen tak toulejte.
+  meta_title: Všechny funkce
+  meta_description: 'Všechny funkce logbooku {app} pro iPhone, iPad, Mac a Apple Watch: atlas živočichů, stahování z počítače, statistiky, plánování, sdílení a zálohy.'
+  search: Hledat funkce
+  search_placeholder: Zkuste „nitrox“, „fotky“ nebo „Siri“
+  none: Tomu nic neodpovídá. Napište nám na stránce podpory, co vám tu chybí.
+  all: Vše
+  count: 'Funkce: {n}'
+  next: Další kapitola
+  open: Otevřít kapitolu
+  star: To hlavní
+  rest: A detaily
+  try_it: Vyzkoušejte si to tady
+  sealife_demo: Prohlédněte si 2 280 živočichů z atlasu přímo v prohlížeči.
+  signals_demo: Všech 57 signálů na videu a kvíz, který ukáže, co utkvělo.
+  sea-life:
+    name: Mořský život
+    title: Dejte tomu *jméno*.
+    lede: Třináct tisíc druhů, nakreslených, popsaných a dostupných offline. A hledání, které vám odpustí, že si pamatujete jen ty pruhy.
+    meta_title: Atlas mořských ryb a živočichů pro potápěče
+    meta_description: Poznejte živočichy z ponoru mezi 13 000 druhy. Hledejte podle barvy, popisu nebo názvu a veďte si životní seznam s daty, místy a počty.
+  logbook:
+    name: Logbook
+    title: Ponor, který je *zapsaný* pořádně.
+    lede: Třicet vteřin na lodi, nebo hodina na gauči. Zapíšete tolik podrobností, kolik chcete, a o další vás nikdo neuhání.
+    meta_title: Potápěčský logbook do mobilu
+    meta_description: 'Zapište ponor za pár vteřin: tažením značky hloubky, hlasem nebo vyfocením papírového logbooku. Včetně fotek, plynů, počasí, výprav a hledání.'
+  dive-computers:
+    name: Potápěčské počítače
+    title: Nechte *psaní* na počítači.
+    lede: Stahujte přes Bluetooth, rovnou z Apple Watch Ultra nebo ze souborů, které po sobě nechávají jiné aplikace.
+    meta_title: Stažení ponorů z počítače do iPhonu
+    meta_description: Stáhněte ponory přes Bluetooth z počítačů Shearwater, Suunto, Scubapro, Mares, Cressi a dalších. Import z Apple Watch Ultra, Garminu, Subsurface a UDDF.
+  stats-and-map:
+    name: Statistiky a mapa
+    title: Podívejte se, co to všechno *dává dohromady*.
+    lede: Kde všude máte ponory, jak se měníte, a sem tam nějaké překvapení. Dozvíte se jen to, co čísla opravdu unesou.
+    meta_title: Statistiky ponorů, mapa a milníky
+    meta_description: Všechny vaše potápěčské lokality na mapě, přehrání potápěčského života, spotřeba vzduchu, osobní rekordy a 246 milníků v jedenácti sbírkách.
+  planning:
+    name: Plánování
+    title: Všechno, co přijde *před* šplouchnutím.
+    lede: Výprava, výstroj, signály, plyny a předpověď v pořadí, v jakém je budete potřebovat.
+    meta_title: Plánování ponorů, signály rukou a buddy check
+    meta_description: 'Naplánujte výpravu: bezdekompresní časy, podmínky na moři, 57 signálů rukou na videu, buddy check nahlas, seznam na cestu, servis výstroje a tísňová čísla.'
+  sharing:
+    name: Sdílení a lidé
+    title: Ponory se mají *vyprávět*.
+    lede: Karty a filmy, které stojí za zveřejnění, a rychlejší cesta, jak dostat jeden ponor do logbooku všech.
+    meta_title: Sdílení ponorů s parťáky
+    meta_description: Proměňte ponor nebo druh v kartu ke sdílení, příběh či krátké video, pošlete ponor do logbooku parťáků a mějte stránku pro každého buddyho.
+  devices:
+    name: Na vašich zařízeních
+    title: Doma na *každé obrazovce Apple*.
+    lede: Pro každé zařízení navrženo zvlášť a pak propojeno widgety, Siri a vším, co k systému patří.
+    meta_title: Potápěčský logbook pro iPad, Mac a Apple Watch
+    meta_description: '{app} je aplikace pro iPhone, iPad, Mac a Apple Watch. Má widgety, Siri, Spotlight, živé aktivity, Handoff i propojení se Zdravím.'
+  your-data:
+    name: Vaše data
+    title: Je to *váš* logbook.
+    lede: Funguje bez signálu, synchronizuje se, když může, a odejde s vámi, kdykoli si řeknete.
+    meta_title: Offline logbook se synchronizací a zálohami
+    meta_description: Zapisujte ponory bez signálu a synchronizujte později. Fotky zůstávají ve vašich Fotkách nebo na iCloudu. Export do UDDF, CSV a PDF, zálohy e-mailem.
+features:
+  guide:
+    t: Atlas 13 000 druhů
+    d: Ryby, žraloci, rejnoci, plži, korály, krabi a všechno mezi tím, vybrané proto, že je potápěči opravdu potkávají. U 3 000 nejčastějších jsou obrázky přímo v aplikaci, takže je máte i na lodi bez signálu.
+  describe:
+    t: Popište to, klidně mizerně
+    d: „Ploché šedé cosi zahrabané v písku, ocas jako bič.“ Chytré hledání si popis přečte a vrátí nejlepší tipy s obrázky. Vy vyberete ten pravý.
+  species-page:
+    t: Stránka pro každého živočicha
+    d: Skutečná velikost vedle potápěče, v jaké hloubce a kde na světě žije, čím se živí a jestli kouše. Vaše vlastní pozorování jsou nahoře.
+  looks:
+    t: Samec, samice a mládě
+    d: Některé ryby vypadají během života jako tři různé druhy. Obrázky všech podob jsou vedle sebe a zapsat můžete přesně tu, která byla vidět.
+  any-name:
+    t: Stačí jakékoli jméno
+    d: Hledejte podle běžného, místního či vědeckého názvu, podle starého vědeckého názvu nebo podle toho, jak tomu říkají v akvaristice. Všechny vedou ke stejnému živočichovi.
+  colour-search:
+    t: Hledání podle barvy
+    d: Vyberte barvy, které si pamatujete, a atlas dá nejpravděpodobnější živočichy na začátek.
+  life-list:
+    t: Váš životní seznam
+    d: Každý druh, který máte zapsaný, s tím, kdy a kde proběhlo první setkání a kolik jich bylo od té doby.
+  to-find:
+    t: Zbývá najít
+    d: 'Druhá strana seznamu: běžní živočichové z míst, kde se potápíte, kteří vám v logbooku ještě chybí. Ukazují se jako nenápadné siluety.'
+  nearby:
+    t: Pozorováno poblízku
+    d: Co ve vašem okolí zaznamenali jiní potápěči. Pozorování se sdílejí anonymně, zaokrouhlená na velkou oblast a měsíc, a objeví se, až když se shodnou dva lidé.
+  seasons:
+    t: Správný měsíc
+    d: Kdy se který druh na daném místě obvykle ukazuje, ať máte výpravu na manty, a ne až po nich.
+  wildlife:
+    t: Co tam žije
+    d: Vyberte jakékoli místo na světě a uvidíte padesát živočichů, které tam potápěči zapisují nejčastěji. Ti, které už máte, jsou odškrtnutí.
+  count:
+    t: Jedna želva, nebo dvě stě kranasů
+    d: Počet zapíšete klepnutím, a když číslo nestačí, přidáte vlastní slova.
+  hazards:
+    t: Na tohohle pozor
+    d: Jedovaté ostny, žahnutí, kousnutí a špatná nálada jsou na stránce jasně vyznačené.
+  conservation:
+    t: Jak se mu daří
+    d: Stupeň ohrožení každého druhu, od málo dotčeného po kriticky ohrožený, na stupnici, které rozumíte na první pohled.
+  just-described:
+    t: Záhadní živočichové
+    d: Zapište popis, i když nevíte, co to bylo. {app} si vaše slova uchová a později navrhne možné druhy.
+  ask-for-species:
+    t: Není v atlasu?
+    d: Pošlete nám žádost přímo z výběru druhů a my se podíváme, jestli ho můžeme přidat.
+  visual:
+    t: Začněte fotkou
+    d: Použijte na snímek živočicha vizuální inteligenci v iPhonu a vyhledejte ho v atlasu.
+  folklore:
+    t: Báje a pověsti
+    d: Zkuste vyhledat mořskou pannu. Nebo jistou obyvatelku jezera Loch Ness.
+  quick-log:
+    t: Zápis za pár vteřin
+    d: Hloubku stáhněte po laně, klepněte na čas a na to, co bylo vidět. Vaše obvyklé lokality, parťáci a plyny už čekají.
+  voice:
+    t: Radši to řekněte
+    d: „Dvaadvacet metrů, padesát minut, nitrox, buddy Sam, viděli jsme rozedrance.“ Formulář se vyplňuje, zatímco mluvíte, a zvýrazní všechno, co zaznělo, ať to můžete zkontrolovat.
+  paper:
+    t: Vyfoťte papírový logbook
+    d: 'Namiřte fotoaparát na stránku: aplikace přečte rukopis, rozdělí stránku na ponory a každý vám ukáže ke schválení. Čím si není jistá, to označí žlutě.'
+  dive-page:
+    t: Stránka pro každý ponor
+    d: 'Profil, fotky, živočichové, počasí a vaše poznámky pod scénou, která k ponoru patří: útes, vrak, noc, led, kelp a další.'
+  photos:
+    t: Fotky tam, kde vznikly
+    d: Snímky se přiřadí k ponorům podle času pořízení a připnou se k dané minutě hloubkového profilu.
+  videos:
+    t: Videa taky
+    d: Klipy jsou vedle fotek a přehrají se přímo v ponoru.
+  colour:
+    t: Opravit barvy
+    d: Vrátí červenou, kterou vzala voda, a posuvníkem určíte, jak moc. Opravte jednu fotku, nebo celý ponor. Originál se nikdy nezmění.
+  weather:
+    t: Počasí, které se pamatuje
+    d: Oblohu, teplotu vzduchu, západ slunce a měsíc doplní ke každému ponoru, dokonce i k těm z 80. let.
+  gas:
+    t: Plyny a láhve
+    d: Vzduch, nitrox a trimix, více lahví, počáteční a konečný tlak a spotřeba vzduchu, kterou spočítá za vás.
+  kinds:
+    t: Přístroj, freediving a šnorchl
+    d: Každý druh ponoru se čísluje a počítá zvlášť a nádechové ponory si pamatují každou zádrž dechu.
+  trips:
+    t: Výpravy a kurzy
+    d: Ponory se samy skládají do výprav, takže se čtrnáct dní v Rudém moři čte jako kapitola, ne jako seznam.
+  site-suggestions:
+    t: Lokalitu už zná
+    d: 'Začněte psát, nebo se postavte na břeh: tisíce pojmenovaných potápěčských lokalit a k tomu všechny, které už máte zapsané.'
+  story:
+    t: Příběh z vašich poznámek
+    d: Na zařízeních s Apple Intelligence proměníte údaje a čmáranice z ponoru v krátké čtivé vyprávění. Vznikne přímo ve vašem zařízení.
+  ask:
+    t: Zeptejte se logbooku
+    d: „Kdy mám naposledy zapsaného mořského koníka?“ Na zařízeních s Apple Intelligence se ptejte obyčejnými slovy. Odpověď vychází z vašich ponorů a vznikne přímo v zařízení.
+  search-all:
+    t: Jedno hledání na všechno
+    d: Ponory, lokality, lidé, živočichové, fotky, signály i nastavení z jediného políčka.
+  recents:
+    t: Pamatuje si kdo a kde
+    d: Vaši poslední parťáci, průvodci, centra a lokality jsou u každého ponoru na jedno klepnutí.
+  merge:
+    t: Sloučit a rozdělit
+    d: Dva počítače, jeden ponor? Slučte je a nechte si oba profily. Vynoření uprostřed? Rozdělte ponor na dva. Obojí jde vrátit zpět.
+  stickers:
+    t: Vyrobte nálepku
+    d: Proměňte ponor v malý obrázek pomocí Image Playground, na zařízeních, která ho mají.
+  bluetooth:
+    t: Stahování přes Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon a další. Jednou spárujete a pak po každém ponoru stačí jedno klepnutí.
+  watch-ultra:
+    t: Apple Watch Ultra, automaticky
+    d: Ponory zaznamenané hodinkami dorazí i s hloubkou a teplotou, připravené k přidání. Bez kabelů, bez exportu.
+  import:
+    t: Přineste si starý logbook
+    d: UDDF, Subsurface, FIT i tabulky se převedou na pozadí a nic se neimportuje dvakrát.
+  garmin:
+    t: Hodinky Garmin
+    d: 'Exportujte ponor z Garmin Connect jako soubor FIT a otevřete ho v aplikaci {app}: s profilem, plyny i zádržemi dechu.'
+  background:
+    t: Jede to i bez vás
+    d: Dlouhé stahování a velké importy běží dál, zatímco děláte něco jiného. Průběh vidíte na zamčené obrazovce.
+  matching:
+    t: Žádné duplicity
+    d: Stažený ponor se spáruje s tím, který už máte zapsaný ručně, a doplní se jen to, co chybí.
+  several:
+    t: Dva počítače na jednom ponoru
+    d: Nechte si údaje z obou a v grafu mezi nimi přepínejte.
+  open-in:
+    t: Otevřít v {app}
+    d: Klepněte na soubor s ponorem v Mailu, Souborech nebo Zprávách a rovnou se načte.
+  journey:
+    t: Přehrajte si potápěčský život
+    d: Stiskněte přehrávání a mapa vás provede od prvního ponoru k poslednímu, zatímco počítadlo stoupá.
+  findings:
+    t: Čeho si všimla čísla
+    d: „Silný proud vás stojí o 9 % víc vzduchu.“ „Nejvíc živočichů máte s buddym Alexem.“ U každého postřehu stojí, z kolika ponorů vychází, a dokud jich není dost, žádný se neukáže.
+  milestones:
+    t: 246 milníků
+    d: Za studenou vodu, brzká rána, nové země, společné ponory a oko pro drobnosti. Nikdy za větší hloubku, než je pro vás bezpečná.
+  air-use:
+    t: Spotřeba vzduchu
+    d: 'Jak se během let mění a co s ní hýbe: proud, chlad, hloubka, společnost.'
+  world:
+    t: Váš svět
+    d: Každá země a každé moře z vašich ponorů, porovnané podle viditelnosti, teploty, hodnocení a nových druhů.
+  year:
+    t: Váš rok
+    d: Každý den pod vodou jako čtvereček, vaše nejlepší měsíce a co bylo nového.
+  buddies-stats:
+    t: Vy a oni
+    d: Kolik ponorů s kým máte, kde to bylo a co jste spolu viděli.
+  site-pages:
+    t: Stránka pro každou lokalitu
+    d: Všechny vaše ponory na místě, co tam bylo vidět, jaké to tam obvykle je a s kým.
+  your-sites:
+    t: Lokality odevšad
+    d: Tisíce známých potápěčských lokalit na mapě. Nové přibudou, když je zapíše víc než jeden potápěč.
+  hidden-medals:
+    t: Skryté medaile
+    d: Nebudeme vám kazit překvapení.
+  teaser:
+    t: Něco nového na suché dny
+    d: Když už je to od posledního ponoru dlouho, logbook vás přivítá drobnou zajímavostí z vašeho vlastního potápění.
+  signals:
+    t: 57 signálů rukou na videu
+    d: Předvádí je pod vodou potápěč v plné výstroji. Zpomalte si je, nebo je převraťte a uvidíte to, co váš buddy.
+  planner:
+    t: Plánovač ponorů
+    d: 'Bezdekompresní čas, tlak kyslíku a nejlepší směs, zatímco táhnete hloubkou: na vzduch, na nitrox, ve vyšší nadmořské výšce i ve sladké vodě. Slouží k plánování a nikdy nenahradí váš počítač.'
+  trip-plan:
+    t: Příští výprava na jednom místě
+    d: Termín, odpočet, jaké v tu dobu bývá moře, předpověď, když se to blíží, a co by se tam mohlo ukázat.
+  practise:
+    t: Procvičte si signály
+    d: Telefon dělá buddyho. Vy říkáte, co ukazuje.
+  buddy-check:
+    t: Buddy check, který mluví
+    d: Každý krok přečte nahlas a počká, až řeknete, že je hotovo. Mokré ruce se telefonu ani nedotknou.
+  conditions:
+    t: Moře a obloha
+    d: Teplota vody, vlny, proudy a vítr tam, kam jedete. Teď i v běžném roce.
+  packing:
+    t: Seznam na cestu
+    d: Rozumný základ, ke kterému přidáte vlastní výstroj a odškrtáváte, co už je v tašce.
+  emergency:
+    t: V nouzi
+    d: Správná čísla pro místo, kde jste, včetně linek pro potápěčské nehody, a co dělat, než dorazí pomoc. Funguje bez signálu a odkudkoli v aplikaci.
+  emergency-details:
+    t: Vaše údaje po ruce
+    d: Pojištění, zdravotní poznámky a komu volat, na jedné stránce, kterou můžete někomu ukázat. Zůstává ve vašem zařízení, dokud nezapnete synchronizaci.
+  gear:
+    t: Výstroj a servis
+    d: Každá automatika, počítač i oblek s počtem ponorů a připomenutí, když je čas na servis nebo výměnu baterie.
+  renewals:
+    t: Nic nepropadne
+    d: Připomenutí dřív, než vám vyprší pojištění, zdravotní dotazník nebo certifikace.
+  cert-cards:
+    t: Certifikační karty
+    d: Přední i zadní strana každé vaší karty na scéně podle kurzu, dost velká, aby se dala přečíst přes pult.
+  wallet:
+    t: Karty v Apple Peněžence
+    d: Přidejte certifikaci do Peněženky a počet ponorů na ní bude pořád aktuální.
+  arrival:
+    t: Připomenutí při příjezdu
+    d: Pokud si to zapnete, {app} nabídne nový zápis, jakmile dorazíte na lokalitu, kde už máte ponor. Vaše poloha nikdy neopustí zařízení.
+  share-studio:
+    t: Studio pro sdílení
+    d: Proměňte ponor, výpravu nebo živočicha v obrázek do příspěvku, příběhu nebo zprávy. Vyberte, co na něm bude a co ne.
+  send-dive:
+    t: Pošlete ho parťákům
+    d: Základní údaje a vybrané fotky pošlete všem, kdo byli u toho, zblízka nebo odkazem. Ponor si zkontrolují a mají ho v logbooku. I oni potřebují {app}.
+  buddy-swap:
+    t: Výměna karet s buddym
+    d: Přiložte dva telefony k sobě a máte se navzájem v logbooku, i s fotkou.
+  share-video:
+    t: Krátký film z ponoru
+    d: Profil se kreslí, živočichové připlouvají, do mapy se zapíchne špendlík. Deset až třicet vteřin, vytvořených ve vašem zařízení.
+  species-cards:
+    t: Pochlubte se setkáním
+    d: Karta samotného živočicha s jeho názvy, velikostí a místem, kde jste se potkali.
+  people:
+    t: Stránka pro každého člověka
+    d: Všechny vaše společné ponory od prvního po poslední. Přidejte fotku, nebo opravte jméno na všech ponorech najednou.
+  contacts:
+    t: Výběr z kontaktů
+    d: Přidejte buddyho z adresáře, aniž by {app} získala přístup ke zbytku.
+  share-from-photos:
+    t: Z Fotek rovnou k ponoru
+    d: Nasdílejte snímky z aplikace Fotky do {app} a podle času si samy najdou správný ponor.
+  community:
+    t: Užitečné pro ostatní potápěče
+    d: Vaše pozorování pomáhají všem ukázat, co kde žije, bez vašeho jména, přesného místa a data. Jestli nechcete, vypněte to.
+  iphone:
+    t: iPhone
+    d: 'Navrženo pro jeden palec na houpající se lodi: velká tlačítka a jedno žluté, které vždycky znamená zapsat ponor.'
+  ipad:
+    t: iPad
+    d: Na šířku seznam na jedné straně a ponor na druhé, na výšku úzká lišta. A podepisuje se Apple Pencilem.
+  mac:
+    t: Mac
+    d: 'Opravdová aplikace pro Mac: jedno okno, boční panel, klávesové zkratky, přetahování myší a ovládací prvek v řádku nabídek.'
+  watch-app:
+    t: Apple Watch
+    d: Logbook na první pohled, komplikace s příští výpravou a kontrola hloubky pro nitrox, kterou otáčíte korunkou.
+  watch-site:
+    t: Lokalita na zápěstí
+    d: Dorazíte na místo, kde už máte ponor, a hodinky vám ukážou, co tam bylo vidět posledně.
+  widgets:
+    t: Widgety
+    d: Příští výprava, poslední ponor, stalo se tento den, další milník, druh a signál dne, ve všech velikostech, na ploše, zamčené obrazovce, v klidovém režimu i na ploše Macu.
+  live-activity:
+    t: Živě v den ponoru
+    d: Mezi ponory vám na zamčené obrazovce běží povrchový interval.
+  siri:
+    t: Siri a Zkratky
+    d: Zeptejte se, kdy a s kým byl váš poslední ponor, nebo si nechte zapsat nový.
+  spotlight:
+    t: Ve Spotlightu
+    d: Vaše ponory, lokality a živočichové se objeví, když hledáte na iPhonu nebo Macu.
+  controls:
+    t: Ovládací centrum
+    d: Zapište ponor nebo otevřete stránku Nouze z Ovládacího centra, ze zamčené obrazovky nebo tlačítkem akcí.
+  focus:
+    t: Soustředění na výpravy
+    d: Dokud máte zapnuté Soustředění pro výpravu, {app} se otevírá rovnou na ní a ostatní oznámení si nechá na později.
+  handoff:
+    t: Handoff
+    d: Začněte na telefonu, dokončete na Macu, přesně tam, kde to zůstalo.
+  health:
+    t: Apple Zdraví
+    d: Ukládejte ponory jako cvičení pod vodou, pokud chcete, aby se počítaly. Dokud si to nezapnete, je to vypnuté.
+  translation:
+    t: Poznámky v každém jazyce
+    d: Poznámku nebo popis v cizím jazyce si můžete přeložit přímo ve svém zařízení.
+  units:
+    t: Vaše jednotky
+    d: Metry nebo stopy, bary nebo psi, Celsius nebo Fahrenheit, kilogramy nebo libry. Kombinujte, jak chcete.
+  languages:
+    t: Živočichové ve vašem jazyce
+    d: Názvy druhů v desítkách jazyků, včetně toho, jak se jim říká v zemi, kde je máte zapsané.
+  offline:
+    t: Funguje bez signálu
+    d: Zápis, logbook, fotky i atlas druhů máte přímo v zařízení. Živé předpovědi a chytré hledání slušně počkají, až se vrátíte.
+  sync:
+    t: Vždycky sladěné
+    d: Upravíte na iPadu, vidíte na telefonu. Když dvě zařízení změní stejný ponor, zachovají se obě změny.
+  own-cloud:
+    t: Vaše fotky zůstávají vaše
+    d: Jsou ve vašich vlastních Fotkách od Applu nebo na iCloudu, podle toho, co si vyberete. My je neukládáme a žádné úložiště si nekupujete.
+  backups:
+    t: Zálohy ve vašich rukou
+    d: Úplná kopie ve složce, kterou si vyberete, chvilku po každé změně.
+  email-backup:
+    t: Záloha e-mailem
+    d: Jednou za měsíc, pokud chcete, dostanete odkaz ke stažení úplně všeho.
+  export:
+    t: Odejít můžete kdykoli
+    d: Exportujte všechny ponory jako UDDF, které přečtou i jiné logbooky, nebo jako tabulku.
+  printed:
+    t: Tištěný logbook
+    d: Všechny ponory, výprava nebo kurz vysázené jako pořádný logbook ve formátu A4 nebo Letter, s fotkami a místem na podpisy.
+  bin:
+    t: Čas na rozmyšlenou
+    d: Smazané ponory čekají třicet dní pro případ, že si to rozmyslíte.
+  read-only:
+    t: Žádné rukojmí
+    d: Když předplatné skončí, dál otevřete každý ponor a můžete je exportovat úplně všechny.
+  privacy-first:
+    t: Žádné reklamy ani sledování
+    d: Nic se neprodává a nikdo za vámi nechodí. Statistiky používání jsou anonymní a můžete je vypnout.
+  big-logbooks:
+    t: Stavěno na velké logbooky
+    d: Vyzkoušeno s 5 000 ponory, na starších zařízeních.
+animals:
+  '137206': Kareta obrovská
+  '220083': Bičonoš zobanovitý
+  '159559': Perutýn ohnivý
+  '214557': Žralok lagunový
+  '217502': Muréna obrovská
+  '210788': Chobotnice denní
+  '764917': Modrý drak
+  '278243': Siba skvrnitá
+  '278400': Klaun očkatý
+  '220001': Pomec císařský
+  '219683': Bodlok žlutý
+  '220317': Kalmar útesový
+  '212237': Mořský koník kuda
+  '1667027': Mourning Cuttlefish
+  '217529': Muréna nosatá
+  '217851': Rozedranec malovaný
+  '1026118': Manta obrovská
+  '273264': Vřeténka mandarín
+  '135301': Talířovka obrovská
+  '282248': Řasovník rozedraný
+  '220297': Strašek paví
+search_words:
+  fish: ryba, ryby, rybu, rybě, rybou, ryb, rybám, rybami, rybách, rybka, rybky, rybku, rybička, rybičky, rybičku
+  shark: žralok, žraloka, žralokem, žraloku, žralokovi, žraloci, žraloky, žraloků, žralůček
+  ray: rejnok, rejnoka, rejnokem, rejnokovi, rejnoci, rejnoky, rejnoků, siba, siby, sibu, orlí rejnok
+  slug: plž, plže, plžem, plži, plžů, mořský plž, mořský slimák, slimák, slimáka, slimáci, slimáky, slimáků
+  nudibranch: nahožábrý plž, nahožábří plži, nahožábrého plže, nahožábré plže, nahožábrých plžů, nahožábrý, nahožábří, nahožábrého, nahožábrých, nudibranch, nudibranchia, nudi, nudáč
+  crab: krab, kraba, krabem, krabi, kraby, krabů, krabík, krabíka, poustevníček, poustevníčka
+  shrimp: kreveta, krevety, krevetu, krevetou, krevet, krevetka, krevetky, krevetku, garnát, garnáti
+  lobster: humr, humra, humrem, humři, humry, humrů, langusta, langusty, langustu, langustou, langust
+  octopus: chobotnice, chobotnici, chobotnicí, chobotnic, chobotnička, chobotničky, chobotničku
+  squid: kalmar, kalmara, kalmarem, kalmaři, kalmary, kalmarů, oliheň, olihně, olihní, krakatice, krakatici, krakatic
+  cuttlefish: sépie, sépii, sépií, sépiemi, sepie, sepii
+  jellyfish: medúza, medúzy, medúzu, medúzou, medúz, talířovka, talířovky, talířovku
+  coral: korál, korálu, korály, korálů, korálem, koráli, korálový, korálová, korálové
+  anemone: sasanka, sasanky, sasanku, sasankou, sasanek, mořská sasanka
+  starfish: hvězdice, hvězdici, hvězdicí, hvězdic, hvězda, hvězdy, hvězdu, mořská hvězdice, mořská hvězda
+  urchin: ježovka, ježovky, ježovku, ježovkou, ježovek, mořský ježek, mořští ježci, mořského ježka, ježek, ježka, ježci, ježky
+  snail: šnek, šneka, šnekem, šneci, šneky, šneků, mořský šnek, hlemýžď, hlemýždě, hlemýždi
+  shell: mušle, mušli, mušlí, mušlička, mušličky, lastura, lastury, lasturu, ulita, ulity, ulitu, ulitou, schránka, schránky
+  clam: škeble, škebli, škeblí, zéva, zévy, zévu, mlž, mlže, mlži, mlžů, hřebenatka, hřebenatky
+  worm: červ, červa, červem, červi, červy, červů, červík, mnohoštětinatec, mnohoštětinatci, rournatec, rournatci
+  sponge: houba, houby, houbu, houbou, hub, mořská houba, mořské houby, houbovec, houbovci
+  turtle: želva, želvy, želvu, želvou, želv, želvička, želvičky, mořská želva, kareta, karety, karetu
+  snake: had, hada, hadem, hadi, hady, hadů, mořský had, mořského hada, mořští hadi, vodnář, vodnáři, vlnožil, vlnožilové
+  whale: velryba, velryby, velrybu, velrybou, velryb, kytovec, kytovci, keporkak, keporkaka, plejtvák, plejtváka
+  dolphin: delfín, delfína, delfínem, delfíni, delfíny, delfínů, delfínek
+  seal: tuleň, tuleně, tuleněm, tuleni, tuleňů, lachtan, lachtana, lachtanem, lachtani, lachtany, lachtanů
+  eel: úhoř, úhoře, úhořem, úhoři, úhořů, úhořovitý, hadař
+  seahorse: koník, koníka, koníkem, koníci, koníky, koníků, koníček, koníčka, koníčci, koníčky, mořský koník, mořského koníka, mořský koníček, mořští koníci
+  manta: manta, manty, mantu, mantou, mant
+  stingray: trnucha, trnuchy, trnuchu, trnuchou, trnuch, ostnorejnok, ostnorejnoci, polejnok
+  moray: muréna, murény, murénu, murénou, murén, murénka
+  barracuda: barakuda, barakudy, barakudu, barakudou, barakud, barracuda, barracudy, soltýn, soltýni
+  lionfish: perutýn, perutýna, perutýnem, perutýni, perutýny, perutýnů
+  clownfish: klaun, klauna, klaunem, klauni, klauny, klaunů, nemo
+  butterflyfish: klipka, klipky, klipku, klipkou, klipek, motýlí ryba, motýlí ryby
+  parrotfish: ploskozubec, ploskozubce, ploskozubcem, ploskozubci, ploskozubců, papouščí ryba, papouščí ryby, papoušek
+  pufferfish: čtverzubec, čtverzubce, čtverzubcem, čtverzubci, čtverzubců, fugu, nafukovací ryba, ježík, ježíka, ježíci
+  hammerhead: kladivoun, kladivouna, kladivounem, kladivouni, kladivouny, kladivounů, žralok kladivoun
+  black: černý, černá, černé, černí, černou, černého, černým, černých, černými, černo, tmavý, tmavá, tmavé, tmaví, tmavou, tmavého, tmavým
+  white: bílý, bílá, bílé, bílí, bílou, bílého, bílým, bílých, bílými, bílo
+  grey: šedý, šedá, šedé, šedí, šedou, šedého, šedým, šedých, šedivý, šedivá, šedivé, stříbrný, stříbrná, stříbrné, stříbrní, stříbrnou, stříbrného
+  yellow: žlutý, žlutá, žluté, žlutí, žlutou, žlutého, žlutým, žlutých, žlutými, žluto, zlatý, zlatá, zlaté, zlatí, zlatou, zlatého
+  orange: oranžový, oranžová, oranžové, oranžoví, oranžovou, oranžového, oranžovým, oranžových, oranžovými, oranžovo
+  red: červený, červená, červené, červení, červenou, červeného, červeným, červených, červenými, červeno, rudý, rudá, rudé, rudí, rudou
+  pink: růžový, růžová, růžové, růžoví, růžovou, růžového, růžovým, růžových, růžovými, růžovo
+  purple: fialový, fialová, fialové, fialoví, fialovou, fialového, fialovým, fialových, fialovými, fialovo, purpurový, purpurová, purpurové
+  blue: modrý, modrá, modré, modří, modrou, modrého, modrým, modrých, modrými, modro, tyrkysový, tyrkysová, tyrkysové
+  green: zelený, zelená, zelené, zelení, zelenou, zeleného, zeleným, zelených, zelenými, zeleno
+  brown: hnědý, hnědá, hnědé, hnědí, hnědou, hnědého, hnědým, hnědých, hnědými, hnědo, béžový, béžová, béžové
+  tiny: drobný, drobná, drobné, drobní, drobnou, drobného, maličký, maličká, maličké, maličkou, malinký, malinká, malinké, malinkou, miniaturní, titěrný, titěrná, titěrné
+  small: malý, malá, malé, malí, malou, malého, malým, malých, menší
+  big: velký, velká, velké, velcí, velkou, velkého, velkým, velkých, větší
+  huge: obrovský, obrovská, obrovské, obrovští, obrovskou, obrovského, obrovským, obří, gigantický, gigantická, gigantické, ohromný, ohromná, ohromné
+  long: dlouhý, dlouhá, dlouhé, dlouzí, dlouhou, dlouhého, dlouhým, dlouhých, protáhlý, protáhlá, protáhlé
+  thin: tenký, tenká, tenké, tencí, tenkou, tenkého, hubený, hubená, hubené, hubenou, štíhlý, štíhlá, štíhlé, štíhlou, úzký, úzká, úzké
+  round: kulatý, kulatá, kulaté, kulatí, kulatou, kulatého, tlustý, tlustá, tlusté, tlustou, tlustého, baculatý, baculatá, baculaté
+  flat: plochý, plochá, ploché, ploší, plochou, plochého, placatý, placatá, placaté, placatou, placatého, placka
+  striped: pruhovaný, pruhovaná, pruhované, pruhovaní, pruhovanou, pruhovaného, proužkovaný, proužkovaná, proužkované, pruh, pruhy, pruhů, pruhem, proužek, proužky, proužků, pásek, pásky
+  spotted: skvrnitý, skvrnitá, skvrnité, skvrnití, skvrnitou, skvrnitého, tečkovaný, tečkovaná, tečkované, tečkovanou, puntíkovaný, puntíkovaná, puntíkované, puntíkatý, puntíkatá, flekatý, flekatá, flekaté, skvrna, skvrny, skvrnami, skvrn, tečka, tečky, tečkami, teček, puntík, puntíky, puntíků, flek, fleky
+  spiky: ostnatý, ostnatá, ostnaté, ostnatou, ostnatého, pichlavý, pichlavá, pichlavé, bodlinatý, bodlinatá, osten, ostny, ostnů, trny, trnitý, trnitá, bodlina, bodliny, bodlin, bodlinami
+  transparent: průhledný, průhledná, průhledné, průhlední, průhlednou, průhledného, průsvitný, průsvitná, průsvitné, průsvitnou
+  legs: noha, nohy, nohou, nohama, nohami, nožičky, nožičkami, nožky
+  claws: klepeto, klepeta, klepet, klepety, klepítka
+  tentacles: chapadlo, chapadla, chapadel, chapadly, chapadélka, tykadla, tykadly
+  arms: rameno, ramena, ramen, rameny, ruce, rukama
+  wings: křídlo, křídla, křídel, křídly
+  skip: a, i, s, se, v, ve, na, z, ze, o, u, do, to, ten, ta, tam, co, je, byl, byla, bylo, byly, byli, jsem, jsme, viděl, viděla, viděli, viděly, vidět, měl, měla, mělo, má, který, která, které, něco, nějaký, nějaká, nějaké, takový, taková, takové, hodně, spousta, moc, velmi, hrozně, trochu, jako, vypadá jako, vypadal jako, vypadala jako, vypadalo jako, vypadá, vypadalo, živočich, živočicha, zvíře, tvor, mořský, mořská, mořské
+computers:
+  title: Je ten váš *na seznamu*?
+  lede: '{app} čte {n} potápěčských počítačů od {m} výrobců. Pokud tu ten váš není, poslouží každý počítač, jehož aplikace umí exportovat soubory UDDF, FIT nebo CSV.'
+  search: Najděte svůj potápěčský počítač
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Potápěčské počítače: {n}'
+  none: Zatím není na seznamu. Exportujte soubor UDDF, FIT nebo CSV z aplikace výrobce, nebo napište podpoře a řekněte si o něj.
+  bluetooth: Přes Bluetooth
+  garmin: Ze souborů, které exportuje Garmin Connect
+  apple: Z Apple Zdraví, samo od sebe
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Průzkumník mořského života: 2 280 živočichů'
+  meta_description: Hledejte mezi 2 280 ilustrovanými mořskými živočichy podle názvu, barvy nebo popisu. Velikost, hloubka, rozšíření, potrava i názvy v jiných jazycích.
+  title: Seznamte se s *místními*.
+  lede: Klepněte na živočicha a dívejte se, jak plave. Tohle je ochutnávka atlasu z aplikace {app}, který zná přes 13 000 druhů.
+  search: Hledat podle názvu nebo popisu
+  placeholder: Drobná oranžová ryba, orlí rejnok, dlouhá tenká ryba…
+  colours: Barvy
+  groups_label: Skupina
+  all: Všechno
+  sort: Řazení
+  sorts:
+  - Nejčastěji vídaní
+  - Od A do Z
+  - Od největších
+  - Od nejmenších
+  count: 'Živočichové: {n}'
+  none: Tomu tady nic neodpovídá. V aplikaci ho můžete popsat větou a AI zjistí, co to bylo.
+  reset: Začít znovu
+  surprise: Překvapte mě
+  close: Zavřít
+  previous: Předchozí živočich
+  next: Další živočich
+  also: Také se mu říká
+  size: Dorůstá
+  size_diver: Vedle potápěče
+  size_hand: Vedle ruky
+  depth: Obvyklá hloubka
+  water: Voda
+  range: Kde ve světě byl zaznamenán
+  habitat: Kde žije
+  life: Dožívá se
+  life_years: Až {n} let
+  seen: Nejčastěji vídaní
+  seen_rank: '{n}. místo z 2 280'
+  care: Pozor
+  assessed: Hodnoceno v roce {y}.
+  wiki: Více na Wikipedii
+  ai_title: V aplikaci ho stačí popsat.
+  ai: „Ploché hnědé cosi s modrými tečkami, co se zahrabalo do písku.“ {app} pomocí AI i z takové věty zjistí, co to bylo. Tahle stránka hledá podle názvu, barvy, velikosti a skupiny.
+  diet: Potrava
+  looks: Jeho další podoby
+  names: V jiných jazycích
+  names_more: Zobrazit vše ({n})
+  status: Jak se mu daří
+  photo: 'Ilustrace podle fotografie, autor: {x}'
+  drawing: 'Ilustrace: {app}'
+  in_app: Už ho máte? Zapište si ho v {app}.
+  link: Copy a link
+  copied: Zkopírováno
+  data: Údaje o druzích pocházejí z Wikipedie, Wikidat, WoRMS a iNaturalist. Viz stránka Licence.
+  group:
+    fish: Ryby
+    shark_ray: Žraloci a rejnoci
+    nudibranch: Nahožábří plži a mořští slimáci
+    octopus_squid: Chobotnice, kalmaři a sépie
+    crustacean: Krabi, krevety a humři
+    mammal: Velryby, delfíni a tuleni
+    reptile: Želvy a mořští hadi
+    cnidarian: Korály, sasanky a medúzy
+    echinoderm: Hvězdice a ježovky
+    snail: Mořští šneci
+    bivalve: Škeble a hřebenatky
+    worm: Červi
+    sponge: Houby
+    tunicate: Sumky
+    flatworm: Ploštěnky
+    bryozoan: Mechovky
+    comb_jelly: Žebernatky
+    chiton: Chroustnatky
+  colour:
+    black: Černá
+    white: Bílá
+    grey: Šedá
+    yellow: Žlutá
+    orange: Oranžová
+    red: Červená
+    pink: Růžová
+    purple: Fialová
+    blue: Modrá
+    green: Zelená
+    brown: Hnědá
+  hab:
+    coral_reef: Korálový útes
+    rocky_reef: Skalnatý útes
+    sand: Písek
+    intertidal: Pobřeží
+    open_water: Volná voda
+    estuary: Ústí řek
+    seagrass: Mořská tráva
+    rubble: Korálová suť
+    mud: Bahno
+    mangrove: Mangrovy
+    wall: Stěny
+    kelp: Kelp
+    cave: Jeskyně
+    wreck: Vraky
+    deep_water: Velké hloubky
+  diets:
+    invertebrates: Drobní bezobratlí
+    fish: Ryby
+    algae: Řasy
+    plankton: Plankton
+    detritus: Zbytky
+    filter_feeder: Co připluje kolem
+    sponges: Houby
+    coral: Korály
+    omnivore: Skoro cokoli
+    seagrass: Mořská tráva
+    carrion: Mršiny
+    jellyfish: Medúzy
+    parasites: Paraziti
+  danger:
+    territorial: Brání si území
+    venomous_spines: Jedovaté ostny
+    may_bite: Může kousnout
+    stings: Žahá
+    sharp_spines: Ostré ostny
+    venomous_barb: Jedovatý trn
+    venomous_bite: Jedovaté kousnutí
+    large_shark: Držte si odstup
+    venomous_dart: Jedovatá šipka
+    stinging_bristles: Žahavé štětiny
+  iucn:
+    LC: Málo dotčený
+    NT: Téměř ohrožený
+    VU: Zranitelný
+    EN: Ohrožený
+    CR: Kriticky ohrožený
+    DD: Nedostatek údajů
+    EW: Vyhynulý ve volné přírodě
+    EX: Vyhynulý
+  iucn_note:
+    LC: Hojně rozšířený a zatím bez potíží.
+    NT: K ohrožení má blízko.
+    VU: Ve volné přírodě mu hrozí vysoké riziko vyhynutí.
+    EN: Ve volné přírodě mu hrozí velmi vysoké riziko vyhynutí.
+    CR: Ve volné přírodě mu hrozí extrémně vysoké riziko vyhynutí.
+    DD: Nikdo jich zatím nespočítal dost, aby se to dalo říct.
+    EW: Ve volné přírodě už žádný nezbyl.
+    EX: Už žádný nezbyl.
+  look:
+    male: Samec
+    female: Samice
+    juvenile: Mládě
+signalpage:
+  meta_title: 'Potápěčské signály rukou: 57 na videu'
+  meta_description: 'Naučte se 57 potápěčských signálů rukou z krátkých videí pod vodou: OK, problém, dochází vzduch, bezpečnostní zastávka, žralok, rejnok, želva a další.'
+  title: Řekněte to *rukama*.
+  lede: 57 signálů pod vodou na videu. Pusťte si některý, zpomalte ho, převraťte a pak zkuste, jestli ho poznáte i v 18 metrech.
+  groups:
+    all: Všech 57
+    basics: Základní
+    air: Vzduch
+    problems: Problémy
+    life: Mořský život
+  mirror: Pohled buddyho
+  mirror_off: Váš pohled
+  slow: Poloviční rychlost
+  normal: Plná rychlost
+  practise: Procvičit
+  practise_lede: Deset signálů. Řekněte, co vám buddy ukazuje.
+  start: Začít
+  score: '{n} z {x}'
+  score_all: Všechny. S vámi bychom pod vodu šli.
+  score_most: Dobré. Ještě si projděte ty, které utekly.
+  score_few: Než půjdete do vody, stojí to za další pohled.
+  again: Ještě jednou
+  stop: Zpět na všechny signály
+  question: Signál {n} z {x}
+  note: Signály se liší podle země, výcvikové agentury i potápěčského centra. Vždy se na nich s buddym domluvte, než půjdete do vody.
+  in_app: Najdete je i v aplikaci, offline, do dodávky cestou na lokalitu.
+support:
+  title: Podpora
+  meta_title: Podpora a kontakt
+  meta_description: Pomoc s aplikací {app}, potápěčským logbookem pro iPhone, iPad, Mac a Apple Watch. Zeptejte se, nahlaste problém nebo pošlete nápad. Odpoví vám člověk.
+  intro: Zpráva dorazí přímo k člověku, který {app} vytváří. Odpověď obvykle přijde během pár dní.
+  form_title: Napište nám
+  kind_label: Čeho se to týká?
+  kind_question: Dotaz
+  kind_idea: Nápad
+  kind_bug: Něco nefunguje
+  message_label: Vaše zpráva
+  message_placeholder: Co se stalo, nebo co vás zajímá?
+  email_label: Váš e-mail
+  email_hint: Použijeme ho jen k odpovědi. Pokud odpověď nepotřebujete, nechte pole prázdné.
+  send: Odeslat
+  sending: Odesílá se…
+  sent: Odesláno. Děkujeme.
+  failed: Zprávu se nepodařilo odeslat. Napište nám prosím na {email}.
+  too_short: Napište prosím trochu víc.
+  bad_email: Tahle e-mailová adresa nevypadá správně.
+  email_us: Radši e-mailem? Pište na {email}.
+  topics_title: Rychlé odpovědi
+  topics:
+  - q: Jak připojím potápěčský počítač?
+    a: Přepněte počítač do režimu Bluetooth nebo PC, pak v aplikaci {app} otevřete Profil › Potápěčské počítače a vyberte ho ze seznamu. Po prvním připojení už nové ponory stáhnete jedním klepnutím. Pokud se neobjeví, zkontrolujte, že je zapnuté Bluetooth a že k počítači není připojená aplikace výrobce.
+  - q: Jak dostanu do aplikace ponory z Garminu?
+    a: Na webu Garmin Connect otevřete ponor, klepněte na nabídku s ozubeným kolem a zvolte export originálu (Export Original). Získaný soubor otevřete v aplikaci {app}, nebo ho vyberte v části Import a export.
+  - q: Jak přenesu starý logbook?
+    a: Otevřete Profil › Import a export. {app} čte soubory UDDF, Subsurface, FIT a CSV. Pro papírový logbook zvolte Papírový logbook, vyfoťte stránky a každý ponor před uložením zkontrolujte.
+  - q: Jak zruším předplatné?
+    a: Na iPhonu nebo iPadu otevřete Nastavení, klepněte na své jméno, pak na Předplatné a vyberte {app}. Na Macu otevřete App Store, klikněte na své jméno a pak na Nastavení účtu. Všechno vám zůstane až do konce zaplaceného období.
+  - q: Mám předplatné, ale nezobrazuje se
+    a: Zkontrolujte, že používáte stejný účet Apple, přes který proběhl nákup, a stejný účet {app}. Pak v části Profil otevřete stránku předplatného a klepněte na Obnovit nákupy. Pokud to nepomůže, napište nám.
+  - q: Jak získám peníze zpět?
+    a: Všechny platby v App Storu vyřizuje Apple. Požádejte na reportaproblem.apple.com a Apple rozhodne.
+  - q: Jak všechno exportuju nebo smažu?
+    a: Import a export uloží všechny vaše ponory do souboru. Chcete-li smazat účet a všechno, co o vás uchováváme, otevřete Profil › Účet a synchronizace a zvolte Smazat účet.
+  - q: Chybí druh, nebo je některý údaj špatně
+    a: Napište nám přes formulář výše, nebo použijte Není v atlasu? ve výběru živočichů v aplikaci. Fotka pomůže.
+  more_title: Na to se ptá každý
+legal:
+  updated: Naposledy aktualizováno {date}
+  on_page: Na této stránce
+privacy:
+  title: Zásady ochrany osobních údajů
+  meta_title: Zásady ochrany osobních údajů
+  meta_description: Co {app} uchovává a kde, kdo další se na tom podílí a jak si údaje zobrazit, exportovat nebo smazat. Žádné reklamy, žádné sledování, nic se neprodává.
+  lede: 'Aplikaci {app} vytváří {developer}, jednotlivec ve Spojeném království, který odpovídá za vaše údaje. Stručně: logbook je váš, nejsou tu žádné reklamy ani sledovací nástroje a nikdy se nic neprodává.'
+  sections:
+  - h: Váš účet
+    p:
+    - Účet potřebujete, aby se logbook mohl synchronizovat a dal se obnovit. Přihlašujete se přes Apple, přes Google nebo svou e-mailovou adresou. Uchováváme vaši e-mailovou adresu, vaše jméno, pokud nám ho sdělíte, a údaj o tom, který způsob přihlášení používáte. Slouží nám k vedení vašeho účtu a k odpovědím na vaše zprávy, nikdy k marketingu.
+  - h: Váš logbook
+    p:
+    - Ponory, lokality, jména lidí, pozorování, certifikace, výstroj a nastavení, které zadáte, jsou uložené ve vašich zařízeních a také na našich serverech u společnosti Cloudflare, aby se vaše zařízení shodovala a nic se neztratilo. Odesílají se šifrovaným spojením a používají se jen k tomu, abychom vám je mohli vrátit.
+    - Nouzové a zdravotní údaje zůstávají ve vašem zařízení, pokud pro ně nezapnete synchronizaci. Fotky, které přidáte k parťákům, a lidé, které propojíte se svými kontakty, zůstávají ve vašem zařízení.
+  - h: Fotky a videa
+    p:
+    - 'Vaše fotky a videa zůstávají u vás. Můžete si zvolit, zda na ně {app} odkazuje v aplikaci Fotky od Applu, nebo ukládá kopie na váš vlastní iCloud. My je nikdy nedostaneme, s jedinou výjimkou: pokud při odesílání ponoru někomu zaškrtnete fotky, uloží se jejich malé kopie na naše servery, aby si je příjemce mohl vyzvednout, a po 30 dnech se smažou.'
+    - Oprava barev, čtení papírového logbooku, poslech hlasového zápisu, psaní příběhu z ponoru i odpovídání na otázky o vašem logbooku probíhají ve vašem zařízení.
+  - h: Odeslání ponoru
+    p:
+    - Pokud pošlete ponor odkazem, základní údaje o něm (lokalitu, čas, hloubku, živočichy a zaškrtnuté fotky) uvidí po dobu 30 dní každý, kdo má odkaz. Vaše poznámky, hodnocení ani podpisy v nich nejsou. Při odesílání do telefonů poblízku putují údaje přímo z jednoho telefonu do druhého.
+  - h: Pozorování a potápěčské lokality
+    p:
+    - Aby potápěči viděli, co kde žije, sdílejí se pozorování bez vašeho jména, zaokrouhlená na oblast o šířce asi 150 km a na měsíc. Zobrazí se až ve chvíli, kdy tam stejný druh nahlásí alespoň dva potápěči. Název a poloha nové potápěčské lokality se ostatním zobrazí, jakmile ji zapíšou dva potápěči. Sdílení můžete vypnout v části Profil › Soukromí.
+  - h: Chytré hledání
+    p:
+    - Když popíšete živočicha vlastními slovy, popis se přes náš server odešle společnosti Anthropic, jejíž model Claude navrhne, o který druh by mohlo jít. Neposílá se s vaším jménem, účtem ani polohou a Anthropic ho nepoužívá k trénování svých modelů. Běžné hledání podle názvu probíhá ve vašem zařízení.
+  - h: Poloha
+    p:
+    - '{app} žádá o vaši polohu jen proto, aby navrhla potápěčské lokality, ukázala, co je poblízku, a načetla podmínky. Pokud zapnete připomenutí při příjezdu, iPhone sleduje lokality, kde už máte zapsané ponory, a tato informace nikdy neopustí zařízení. K načtení počasí, podmínek na moři a map se poloha odesílá službám Apple Weather, Apple Maps, NASA POWER nebo Copernicus Marine Service, aniž by se uvádělo, kdo jste.'
+  - h: Zdraví, Peněženka a další funkce Applu
+    p:
+    - S vaším svolením {app} čte z aplikace Zdraví od Applu ponory, hloubku a teplotu vody zaznamenané hodinkami Apple Watch, a pouze pokud to zapnete, ukládá tam vaše ponory jako cvičení. Zdravotní údaje se nikdy nepoužívají k ničemu jinému a nikdy se nesdílejí. Když přidáte certifikaci do Apple Peněženky, její údaje se odešlou na náš server jen na dobu nutnou k podepsání karty a neuchovávají se.
+  - h: Zálohy e-mailem
+    p:
+    - Pokud zapnete měsíční zálohy, nahraje se kopie vašeho logbooku a e-mailem dostanete soukromý odkaz ke stažení. Uchováváme deset nejnovějších kopií, a pokud smažete účet, smažeme je všechny. Kopii si může stáhnout každý, kdo má odkaz, proto s e-mailem zacházejte opatrně.
+  - h: Platby
+    p:
+    - Všechny platby vyřizuje Apple. My dostáváme potvrzení, že je předplatné aktivní, že se obnovilo nebo že za něj byly vráceny peníze, ale nikdy údaje o vaší kartě, vaše jméno ani adresu.
+  - h: Hlášení o pádech a statistiky v aplikaci
+    p:
+    - Pokud aplikace spadne, odešle se hlášení službě Sentry v Evropské unii s typem zařízení a informací, co aplikace právě dělala. Neobsahuje nic z vašeho logbooku.
+    - '{app} také anonymně počítá, které funkce se používají, a to pomocí naší vlastní služby na platformě Cloudflare. Nikdy to nezahrnuje nic, co napíšete, jména, místa ani nic, co by vás identifikovalo. Vypnout to můžete v části Profil › Soukromí.'
+  - h: Tento web
+    p:
+    - 'Web neukládá žádné soubory cookie a nemá reklamy ani sledovací nástroje. Návštěvy počítáme stejnou vlastní službou: stránku, web, ze kterého přicházíte, zemi a typ zařízení. Do vašeho zařízení se přitom nic neukládá a nic vás neidentifikuje. Chyby na stránce se hlásí službě Sentry bez osobních údajů. Pokud si zvolíte jazyk, prohlížeč si ho zapamatuje. Fotka, kterou vyzkoušíte v ukázce opravy barev, nikdy neopustí vaše zařízení.'
+    opt_out: true
+  - h: Zprávy, které nám pošlete
+    p:
+    - Když nám napíšete, použijeme vaši zprávu a e-mailovou adresu k odpovědi a konverzaci si ponecháme v e-mailu pro případ, že napíšete znovu. Požádejte a smažeme ji.
+  - h: Kdo další se podílí
+    p:
+    - Cloudflare (servery, úložiště a odesílání e-mailů), Apple (přihlášení, platby, mapy, počasí), Google (přihlášení, pokud si ho zvolíte), Sentry (hlášení chyb) a Anthropic (chytré hledání) pro nás zpracovávají údaje, a to pouze za těmito účely. Některé z nich sídlí mimo Spojené království a Evropskou unii a vztahují se na ně standardní smluvní záruky, které vyžaduje zákon.
+  - h: Jak dlouho údaje uchováváme
+    p:
+    - Logbook uchováváme po dobu, kdy máte účet, i po skončení předplatného, pro případ, že se k němu budete chtít vrátit. Smazané ponory lze obnovit po dobu 30 dní. Když smažete účet, všechno, co je s ním spojené, se z našich serverů odstraní okamžitě a ze záloh databáze do 30 dnů.
+  - h: Vaše práva
+    p:
+    - Všechno si můžete v aplikaci zobrazit a opravit, celé to exportovat v části Import a export a smazat účet v části Účet a synchronizace. Můžete nás také požádat o kopii, opravu nebo výmaz, případně vznést námitku proti způsobu použití údajů, a to na adrese {email}. Pokud vás odpověď neuspokojí, můžete podat stížnost u svého úřadu pro ochranu osobních údajů, kterým je ve Spojeném království Information Commissioner's Office.
+  - h: Děti
+    p:
+    - '{app} není určena dětem mladším 13 let a vědomě o nich neuchováváme žádné údaje. Pokud se domníváte, že ano, napište nám a údaje smažeme.'
+  - h: Změny
+    p:
+    - Pokud se tyto zásady změní, změní se i datum nahoře. Na podstatnou změnu vás aplikace upozorní dřív, než začne platit.
+privacy_opt:
+  counted: Návštěvy z tohoto prohlížeče se anonymně počítají.
+  not_counted: Návštěvy z tohoto prohlížeče se nepočítají.
+  out: Nepočítat moje návštěvy
+  in: Znovu počítat moje návštěvy
+terms:
+  title: Podmínky používání
+  meta_title: Podmínky používání
+  meta_description: 'Podmínky používání aplikace {app}: účet, předplatné a bezplatné zkušební období, bezpečnost při potápění, váš obsah a kdo za co odpovídá.'
+  lede: Toto jsou podmínky, které mezi sebou uzavíráte vy a {developer}, tvůrce aplikace {app}, pro používání aplikace, služby, na které běží, a tohoto webu. Jejich používáním s těmito podmínkami souhlasíte.
+  sections:
+  - h: Za své potápění odpovídáte vy
+    p:
+    - '{app} je logbook a pomůcka k plánování. Není to potápěčský počítač, dekompresní plánovač, zdravotnický prostředek ani tísňová služba. Potápění může způsobit zranění nebo smrt. Potápějte se v mezích svého výcviku, používejte potápěčský počítač a aktuální tabulky, kontrolujte si plyn a nikdy se na {app} nespoléhejte při rozhodnutí, které ovlivňuje vaši bezpečnost.'
+    - Bezdekompresní časy, údaje o plynech, předpovědi, varování u druhů, tísňová čísla a všechno ostatní v aplikaci může být chybné nebo zastaralé. Cokoli důležitého si ověřte jinde. V nouzi volejte nejprve místní tísňovou linku.
+  - h: Váš účet
+    p:
+    - Potřebujete účet a musí vám být alespoň 13 let. Pokud podle zákonů v místě, kde žijete, ještě nemáte plnoletost, musí za vás s těmito podmínkami souhlasit rodič nebo zákonný zástupce. Své přihlašovací údaje chraňte, a pokud si myslíte, že je použil někdo jiný, dejte nám vědět.
+  - h: Zkušební období a předplatné
+    p:
+    - S novým účtem můžete {days} dní používat všechno bez zadání platebních údajů. Poté stojí předplatné {yearly} ročně nebo {monthly} měsíčně, případně cenu, kterou App Store uvádí pro vaši zemi.
+    - Platíte prostřednictvím svého účtu Apple při potvrzení nákupu. Předplatné se na konci každého období automaticky obnoví, pokud obnovování nevypnete v nastavení účtu Apple nejpozději 24 hodin předem. Platí pravidla společnosti Apple pro vrácení peněz a také případné právo na odstoupení od smlouvy, které vám dává zákon.
+    - Bez předplatného je logbook jen pro čtení. Stále si ho můžete celý prohlížet a exportovat. Pokud se cena zvýší, Apple vás na to předem upozorní a tam, kde to vyžaduje zákon, vás požádá o souhlas.
+  - h: Licence k používání aplikace
+    p:
+    - Aplikaci {app} smíte používat na zařízeních Apple, která vlastníte nebo ovládáte, v rozsahu, který povolují pravidla App Storu a standardní licenční smlouva společnosti Apple. Aplikaci nesmíte kopírovat, prodávat ani rozebírat, hromadně stahovat data ze služby ani ji používat způsobem, který škodí jiným lidem nebo narušuje její provoz. Části s otevřeným zdrojovým kódem a data v aplikaci mají vlastní licence, které jsou uvedené na stránce Licence.
+  - h: Co do aplikace vložíte
+    p:
+    - Logbook, fotky a poznámky patří vám. Dáváte nám svolení ukládat je a zpracovávat jen v míře nezbytné k tomu, abychom vám mohli službu poskytovat. Pozorování a názvy lokalit sdílené anonymně, jak popisují zásady ochrany osobních údajů, můžeme trvale slučovat a zobrazovat dalším potápěčům.
+    - Sdílejte jen to, na co máte právo, a chovejte se ohleduplně k lidem, kteří v tom vystupují.
+  - h: Změny a dostupnost
+    p:
+    - Děláme, co můžeme, aby {app} fungovala, ale nemůžeme slíbit, že bude vždy dostupná a bez chyb. Funkce se mohou měnit. Pokud službu někdy ukončíme, dáme vám to vědět s přiměřeným předstihem a necháme vám čas na export logbooku.
+  - h: Ukončení
+    p:
+    - Účet můžete kdykoli smazat. Účet, který porušuje tyto podmínky nebo ohrožuje službu, můžeme pozastavit a umožníme vám exportovat logbook, pokud tomu nebrání zákon.
+  - h: Za co odpovídáme my
+    p:
+    - Nic v těchto podmínkách neomezuje naši odpovědnost za smrt nebo zranění způsobené naší nedbalostí, za podvod ani za cokoli jiného, u čeho nám zákon omezení nedovoluje, a vaše práva spotřebitele zůstávají nedotčena. Nad tento rámec odpovídáme pouze za ztráty, které byly předvídatelným důsledkem našeho porušení těchto podmínek, a nikoli za ztráty v podnikání. V rozsahu, který zákon připouští, je naše celková odpovědnost vůči vám omezena na výši vašich plateb za {app} za posledních dvanáct měsíců.
+  - h: Rozhodné právo
+    p:
+    - Platí právo Anglie a Walesu. Pokud jste spotřebitel z jiné země, zůstává vám ochrana podle práva místa, kde žijete, a svůj nárok můžete uplatnit u tamních soudů.
+  - h: Změny těchto podmínek
+    p:
+    - Tyto podmínky můžeme aktualizovat. Na podstatnou změnu vás v aplikaci upozorníme dřív, než začne platit, a pokud s ní nesouhlasíte, můžete přestat {app} používat a exportovat svůj logbook.
+  - h: Kontakt
+    p:
+    - Pište na {email}.
+licence:
+  title: Licence
+  meta_title: Licence
+  meta_description: Licence k používání aplikace {app} a software s otevřeným zdrojovým kódem, písma, fotografie a otevřená data, díky kterým vzniká.
+  lede: Smlouva o používání aplikace a poděkování lidem, jejichž práce je uvnitř.
+  app_title: Používání {app}
+  app_body: 'Stažením aplikace {app} z App Storu přijímáte standardní licenční smlouvu s koncovým uživatelem společnosti Apple a také naše {terms}. Stručně: aplikaci smíte používat na zařízeních Apple, která vlastníte nebo ovládáte, a je vám poskytnuta na základě licence, nikoli prodána.'
+  app_link: Přečíst standardní smlouvu společnosti Apple
+  software_title: Software s otevřeným zdrojovým kódem
+  software_body: '{app} používá tyto projekty. Jejich licence vyžadují, abychom to uvedli, a my to děláme rádi.'
+  source_offer: libdivecomputer a LibDCSwift používáme pod licencí LGPL. Pokud chcete jejich zdrojový kód v podobě použité v aplikaci nebo to, co potřebujete k opětovnému slinkování aplikace s nimi, napište na {email}.
+  data_title: Otevřená data
+  photos_title: Fotografie a ilustrace
+  photos_body: Ilustrace živočichů jsou vlastním dílem {app}, mnohé vznikly podle fotografií sdílených pod otevřenými licencemi. Všichni autoři jsou uvedeni na stránce {credits}. Potápěčské fotografie na tomto webu pocházejí z Pexels od níže uvedených fotografů.
+  items:
+    libdivecomputer: Komunikuje s potápěčskými počítači
+    libdcswift: Propojuje libdivecomputer se zařízeními Apple
+    sentry: Hlásí pády aplikace
+    font: Písmo použité v aplikaci a na tomto webu
+    osm: Potápěčské lokality. © přispěvatelé OpenStreetMap
+    worms: Vědecké názvy a klasifikace
+    inaturalist: Kde a kdy se druhy vyskytují a jejich běžné názvy
+    rls: Které druhy zaznamenávají potápěči na útesech
+    wikidata: Názvy v mnoha jazycích a stupeň ohrožení
+    wikipedia: Údaje o druzích, přeformulované a zkrácené
+    naturalearth: Obrysy kontinentů
+    copernicus: Teplota moře, vlny a proudy. Vytvořeno s využitím informací E.U. Copernicus Marine Service Information
+    nasa: Počasí pro starší ponory z projektu POWER výzkumného střediska NASA Langley Research Center
+    appleweather: Počasí pro nedávné ponory a předpovědi
+credits:
+  title: Autoři snímků
+  meta_title: Autoři snímků
+  meta_description: Fotografové, jejichž snímky pod otevřenými licencemi pomohly aplikaci {app} ilustrovat atlas mořského života.
+  lede: Ilustrace živočichů v {app} vznikly podle referenčních fotografií, z nichž mnohé štědře sdílejí jejich autoři pod otevřenými licencemi. Tady jsou fotografové a živočichové, které zachytili.
+  search: Hledat fotografy nebo živočichy
+  count: 'Snímky: {n}'
+  loading: Načítá se seznam…
+signals:
+  ok:
+    t: OK
+    d: Palec a ukazováček spojené do kroužku, ostatní prsty natažené. Ukazuje se jako otázka a stejně se i odpovídá.
+  okSurface:
+    t: OK na hladině
+    d: Obě paže v kruhu nad hlavou, nebo jedna ruka položená naplocho na temeni.
+  up:
+    t: Nahoru
+    d: Palec nahoru. Ukončuje ponor, neznamená „dobré“.
+  down:
+    t: Dolů
+    d: Palec dolů.
+  stop:
+    t: Stop
+    d: Zvednutá otevřená ruka dlaní od sebe.
+  slowDown:
+    t: Zpomal
+    d: Otevřená ruka dlaní dolů, pomalu jako by něco tlačila ke dnu.
+  level:
+    t: Zůstaň v této hloubce
+    d: Otevřená ruka dlaní dolů se pohybuje ze strany na stranu.
+  lookAtMe:
+    t: Podívej se
+    d: Dva prsty ukážou na vaše oči a pak na to, na co se dívat.
+  stayTogether:
+    t: Zůstaňme spolu
+    d: Oba ukazováčky přiložené k sobě.
+  direction:
+    t: Tímto směrem
+    d: Otevřená ruka s prsty u sebe ukazuje směr.
+  safetyStop:
+    t: Bezpečnostní zastávka
+    d: 'Otevřená ruka dlaní dolů a pod ní tři zvednuté prsty druhé ruky: tři minuty tady.'
+  followMe:
+    t: Za mnou
+    d: Ukažte na sebe a pak máchněte rukou dopředu ve směru, kterým plavete.
+  turnAround:
+    t: Otočit se
+    d: Ukazováček míří nahoru a kreslí ve vodě kruh.
+  comeHere:
+    t: Pojď sem
+    d: Dlaň nahoru, prsty kynou směrem k vám.
+  watchMe:
+    t: Sleduj mě
+    d: Dva prsty ukážou na oči buddyho a pak na vaše.
+  danger:
+    t: Nebezpečí
+    d: Natažená ruka se zaťatou pěstí, pak ukažte na nebezpečí.
+  checkBuoyancy:
+    t: Zkontroluj vztlak
+    d: Ukažte na inflátor buddyho a pak otevřenou rukou, dlaní dolů, zlehka pohupujte nahoru a dolů. Podle instruktora se tento signál liší.
+  armsStill:
+    t: Nemávej rukama
+    d: Zkřižte ruce na hrudi, držte je v klidu a pak ukažte na buddyho. Podle instruktora se tento signál liší.
+  checkAir:
+    t: Kolik máš vzduchu?
+    d: Dva prsty poklepou na otevřenou dlaň, nebo ukažte na manometr buddyho. Odpovídá se tlakem ukázaným na prstech.
+  barLeft:
+    t: Zbývající bary
+    d: Každý prst je 10 bar, takže sedm prstů znamená 70 bar. Nad 100 bar nejdřív ukažte T jako 100 a pak přidejte desítky.
+  halfTank:
+    t: 100 bar
+    d: 'Jedna otevřená ruka položená přes druhou do tvaru T: asi půl láhve, tedy 1 500 psi. Často je to chvíle, kdy se ponor obrací.'
+  lowAir:
+    t: 50 bar
+    d: 'Pěst přitisknutá na hruď: jste na rezervě, asi 700 psi. Je čas vydat se s buddym nahoru.'
+  outOfAir:
+    t: Jsem bez vzduchu
+    d: Otevřená ruka naznačí řez přes hrdlo. Plavte k buddymu pro jeho záložní automatiku.
+  shareAir:
+    t: Sdílej vzduch
+    d: 'Prsty poklepávají na ústa: potřebuju tvoji záložní automatiku.'
+  problem:
+    t: Něco není v pořádku
+    d: Otevřená ruka se kývá ze strany na stranu, pak ukažte na problém.
+  ears:
+    t: Problém s ušima
+    d: 'Ukažte na ucho a pak zakývejte otevřenou rukou: nejde vyrovnat tlak.'
+  unwell:
+    t: Není mi dobře
+    d: Prsty namířenými na sebe opište před hlavou a tělem velký ovál.
+  cold:
+    t: Je mi zima
+    d: Zkřížené paže objímají vlastní tělo.
+  cramp:
+    t: Křeč
+    d: Chyťte sval, který je v křeči, a ukažte na něj.
+  distressSurface:
+    t: Pomoc (na hladině)
+    d: Mávejte jednou paží nad hlavou ze strany na stranu.
+  shark:
+    t: Žralok
+    d: Otevřená ruka svisle na čele jako ploutev.
+  hammerhead:
+    t: Kladivoun
+    d: Pěsti po obou stranách hlavy.
+  ray:
+    t: Manta
+    d: Obě paže roztažené do stran, pomalu mávají jako křídla.
+  stingray:
+    t: Trnucha
+    d: Jedna otevřená ruka klouže po druhé. Pro trnuchu s modrými skvrnami prst ťuká tečky na hřbet ruky.
+  turtle:
+    t: Želva
+    d: Jedna ruka naplocho na druhé, palce pádlují jako ploutve.
+  dolphin:
+    t: Delfín
+    d: Ukazováček se vlní dopředu jako plovoucí delfín.
+  seal:
+    t: Tuleň nebo lachtan
+    d: Paže natažené před sebe a tleskají.
+  octopus:
+    t: Chobotnice
+    d: Prsty visí z ruky dolů a kroutí se.
+  squid:
+    t: Kalmar
+    d: Jako chobotnice, ale prsty míří dopředu, tak jak kalmar plave.
+  moray:
+    t: Muréna
+    d: Ruka se otevírá a zavírá jako tlama.
+  crab:
+    t: Krab
+    d: Obě ruce otočené do stran, prsty a palce cvakají jako klepeta.
+  lobster:
+    t: Humr
+    d: Ukazováčky a prostředníčky obou rukou se rozevírají a svírají jako nůžky.
+  shrimp:
+    t: Kreveta
+    d: Ukazováčky vztyčené po stranách čela jako dlouhá tykadla.
+  nudibranch:
+    t: Nahožábrý plž
+    d: Dva prsty vztyčené na hřbetu druhé ruky jako jeho růžky.
+  seahorse:
+    t: Mořský koník
+    d: Obě ruce se pohybují nahoru a dolů jako při jízdě na dřevěném koníkovi.
+  jellyfish:
+    t: Medúza
+    d: Jedna ruka pulzuje, prsty se otevírají a zavírají jako chapadla.
+  lionfish:
+    t: Perutýn
+    d: Prsty obou rukou roztažené a v pohybu jako jeho ostny.
+  scorpionfish:
+    t: Ropušnice
+    d: Jako perutýn, ale ruce leží na temeni hlavy.
+  stonefish:
+    t: Odranec
+    d: Pěst položená na dlani druhé ruky.
+  barracuda:
+    t: Barakuda
+    d: Jedna otevřená ruka seká podél druhé paže.
+  pufferfish:
+    t: Čtverzubec
+    d: Dlaně sepnuté do mističky se oddalují a vracejí, jako když se nafukuje.
+  trumpetfish:
+    t: Trubkotlamka
+    d: Prsty se pohybují u úst jako při hře na trubku.
+  napoleonWrasse:
+    t: Napoleon
+    d: Pěst na čele jako jeho hrbol.
+  triggerfish:
+    t: Ostenec
+    d: Ukazováček se ohýbá, jako by mačkal spoušť.
+  angelfish:
+    t: Pomec
+    d: Jedním prstem nakreslete nad hlavou svatozář (anglicky angelfish, andělská ryba).
+  tuna:
+    t: Tuňák
+    d: Jedna ruka se otáčí proti druhé, jako když se otevírá konzerva a sundává víčko.
+  crocodilefish:
+    t: Krokodýlí ryba
+    d: Dlaně u sebe, konečky prstů se rozevírají a svírají jako dlouhé čelisti.

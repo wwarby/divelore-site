@@ -1,0 +1,1342 @@
+meta:
+  locale: de
+  title: '{app}: Tauchlogbuch und Bestimmungsbuch fürs iPhone'
+  description: 'Tauchlogbuch mit eingebautem Bestimmungsbuch: Tauchgänge in Sekunden loggen, Tiere aus 13.000 Arten bestimmen. Für iPhone, iPad, Mac und Apple Watch.'
+  og_title: '{app}. Jeder Tauchgang. Alles, was du gesehen hast.'
+  og_description: Das Tauchlogbuch mit eingebautem Bestimmungsbuch für 13.000 Arten. Für iPhone, iPad, Mac und Apple Watch.
+  og_image_alt: 'Eine Grüne Meeresschildkröte schwimmt unter der Oberfläche, daneben die Worte: Jeder Tauchgang. Alles, was du gesehen hast.'
+nav:
+  skip: Direkt zum Inhalt
+  home: '{app}, Startseite'
+  main: Hauptmenü
+  features: Funktionen
+  sealife: Meerestiere
+  signals: Handzeichen
+  price: Preis
+  support: Support
+  menu: Menü
+  close: Schließen
+  depth_unit: m
+  depth_label: Deine aktuelle Tiefe
+store:
+  get: '{app} laden'
+  long: Im App Store laden
+  soon: Bald im App Store
+  trial: '{days} Tage kostenlos, ohne Zahlungsdaten'
+  badge_alt: '{app} im App Store laden'
+  language: Sprache
+hero:
+  line1: Jeder Tauchgang.
+  line2: Alles, was du gesehen hast.
+  lede: Das Tauchlogbuch mit eingebautem Bestimmungsbuch. Logge einen Tauchgang in Sekunden, finde heraus, was da vorbeigeschwommen ist, und behalte die ganze Geschichte auf iPhone, iPad, Mac und Apple Watch.
+  down: Abtauchen
+  phone_alt: '{app} auf einem iPhone mit der Seite zum Rotfeuerfisch: Größe, Namen und die Tauchgänge, bei denen er gesehen wurde'
+find:
+  title: Was hast *du* gesehen?
+  lede: Gelb mit schwarzen Streifen? Klein, rot, jede Menge Beine? Tipp es so ein, wie du es auf dem Boot erzählen würdest.
+  label: Im Bestimmungsbuch suchen
+  placeholder: Zum Beispiel „blau-gelber Fisch“
+  tries:
+  - oranger Fisch
+  - blau-gelber Fisch
+  - gepunkteter Rochen
+  - Schildkröte
+  - rosa Nacktschnecke
+  - Hammerhai
+  count: '{n} Treffer'
+  count_one: 1 Treffer
+  none: Unter diesem Namen ist hier nichts zu finden. Das Bestimmungsbuch in der App kennt noch viel mehr.
+  note: 'Das sind die eigenen Illustrationen der App: {n} auf dieser Website und mehr als 13.000 Arten in der App.'
+  more: Alle Meerestiere entdecken
+log:
+  title: Geloggt, bevor der *Kaffee* durch ist.
+  lede: Zieh die Markierung am Seil nach unten. Tippe an, was du gesehen hast. Schon steht der Tauchgang im Logbuch, und für alles andere ist Platz, wann immer du willst.
+  card: Neuer Tauchgang
+  depth: Maximaltiefe
+  depth_hint: Am Seil ziehen
+  time: Grundzeit
+  time_unit: min
+  less: Fünf Minuten weniger
+  more_time: Fünf Minuten mehr
+  saw: Was hast du gesehen?
+  save: Loggen
+  again: Noch einen loggen
+  site: Barracuda Point
+  place: Sipadan, Malaysia
+  number: Tauchgang {n}
+  species: '{n} Arten'
+  species_one: 1 Art
+  saved: Steht im Logbuch.
+  book: Dein Logbuch
+  more: Alles, was das Logbuch kann
+  extras:
+  - icon: mic
+    t: Oder erzähl es einfach
+    d: Erzähl deinem iPhone vom Tauchgang und sieh zu, wie sich das Formular von selbst ausfüllt.
+  - icon: camera
+    t: Oder fotografier es ab
+    d: Halte die Kamera auf dein altes Papierlogbuch und hol dir deine Tauchgänge zurück, Seite für Seite.
+  - icon: bt
+    t: Oder lass den Computer ran
+    d: Lade deine Tauchgänge von den meisten Tauchcomputern mit Bluetooth oder direkt von der Apple Watch Ultra.
+replay:
+  title: Und dann tauchst du ihn *noch mal*.
+  lede: Das Tiefenprofil deines Tauchcomputers, mit jedem Foto und jedem Tier genau an der Minute, in der es passiert ist. Fahr mit dem Finger daran entlang.
+  label: Durch den Tauchgang bewegen
+  depth: Tiefe
+  time: Minute
+  temp: Wasser
+  moments:
+  - t: An der Leine hinab
+    d: Gas für vierzig Minuten und keinerlei Termine.
+  - t: Das Wrack taucht aus dem Blau auf
+    d: Der Bug liegt auf 27 Metern.
+  - t: Echte Karettschildkröte, tiefenentspannt
+    d: Hat sechs Minuten lang Schwamm gefressen und alle ignoriert.
+  - t: Violette Fadenschnecke auf dem Riffdach
+    d: Drei Zentimeter lang. Das ganze Boot stand Schlange.
+  - t: Sicherheitsstopp
+    d: Drei Minuten auf fünf Metern, den Blick nach oben.
+  photo_alts:
+  - Ein Mantarochen im Gegenlicht der Sonne
+  - Der Bug eines Wracks auf weißem Sand
+  - Beim Fotografieren einer Echten Karettschildkröte
+  - Eine violett-orange Nacktschnecke
+  - Sonnenstrahlen über einem Hai
+  more: Alle Wege ins Logbuch
+colour:
+  title: Hol das *Rot* zurück.
+  lede: Wasser schluckt zuerst die warmen Farben. „Farbe korrigieren“ berechnet für jedes Foto, was das Meer genommen hat, und gibt es zurück. Das Original bleibt genau so, wie du es aufgenommen hast.
+  before: Original
+  after: Korrigiert
+  strength: Stärke
+  compare: Zum Vergleichen ziehen
+  pick: Anderes Foto probieren
+  own: Eigenes Foto probieren
+  own_note: Dein Foto bleibt auf diesem Gerät. Es wird nichts hochgeladen.
+  alts:
+  - Korallen an einem Riff mit Grünstich
+  - Eine Schildkröte ruht an einer Putzerstation
+  - Ein Wrack auf dem Meeresgrund
+globe:
+  title: Deine Welt, größtenteils *unter Wasser*.
+  lede: Jedes Licht auf diesem Globus ist ein echter Tauchplatz. Logge einen Tauchgang, und er landet auf deiner eigenen Karte. Dann drück auf Play und sieh zu, wie die Reisen vieler Jahre der Reihe nach vorbeiziehen.
+  play: Ein Taucherleben abspielen
+  stop: Pause
+  drag: Ziehen, um den Globus zu drehen
+  stops:
+  - Stoney Cove, England
+  - Dahab, Ägypten
+  - Marsa Alam, Ägypten
+  - Kona, Hawaii
+  - Sipadan, Malaysia
+  - Palau
+  counter: '{n} Tauchgänge'
+  credit: Tauchplätze © OpenStreetMap-Mitwirkende
+  more: Karte, Statistik und Meilensteine
+torch:
+  title: Es gibt immer noch *was zu entdecken*.
+  lede: 'Dreißig Meter tief, und das Licht ist weg. Leuchte dich mal um: Die App merkt sich, was du schon gesehen hast, und zeigt dir ganz diskret, was noch fehlt.'
+  hint_mouse: Beweg deine Lampe mit der Maus
+  hint_touch: Beweg deine Lampe mit dem Finger
+  found: '{n} von {x} gefunden'
+  all: Alle gefunden. Das ist ein Meilenstein.
+  medal_note: Einer von 246 Meilensteinen, manche davon versteckt
+  reveal: Licht anmachen
+plan:
+  title: Alles klar vor dem *großen Schritt*.
+  lede: Frische im Auto die Handzeichen auf, prüfe auf dem Boot deine Nullzeit und lass dir an Deck den Buddycheck vorlesen.
+  quiz_title: Was will dein Buddy dir sagen?
+  quiz_right: Richtig. {x}
+  quiz_wrong: Nicht ganz. Das heißt „{x}“.
+  quiz_next: Nächstes Zeichen
+  quiz_more: Alle 57 Handzeichen als Video
+  planner_title: Wie lange kannst du bleiben?
+  planner_depth: Tiefe
+  planner_gas: Gas
+  planner_gases:
+  - Luft
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: Nullzeit
+  planner_deep: Zu tief für dieses Gemisch
+  planner_note: Für den ersten Tauchgang des Tages, als Hilfe beim Planen. Tauche immer nach deinem Tauchcomputer und deiner Ausbildung.
+  check_title: Der Buddycheck, laut vorgelesen
+  check:
+  - Tarierjacket
+  - Blei
+  - Schnallen
+  - Luft
+  - Alles OK
+  check_note: 'Nasse Hände bleiben weg vom iPhone: Es liest jeden Schritt vor und wartet auf dich.'
+  more: Alles für die Reiseplanung
+devices:
+  title: Ein Logbuch. *Alle Apple-Geräte*.
+  lede: 'Keine aufgeblasene iPhone-App: Auf dem iPad hat ein Tauchgang Platz, sich auszubreiten, der Mac ist ein richtiger Schreibtisch, und die Apple Watch Ultra bringt ihre Tauchgänge ganz allein nach Hause.'
+  pick: Anzeigen
+  views:
+  - Ein Tauchgang
+  - Eine Art
+  - Deine Statistik
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Drei Spalten, Tastaturkurzbefehle, Drag & Drop.
+    ipad: Zwei Seiten nebeneinander oder eine hohe. Dreh es, und alles ordnet sich neu.
+    iphone: Alles mit einem Daumen erreichbar, auch mit nassen Händen.
+    duo: Aufgeklappt ein Logbuch mit zwei Seiten.
+    watch: Dein Logbuch auf einen Blick und ein Nitrox-Check per Digital Crown.
+  alts:
+  - mac: '{app} auf einem Mac: Logbuch, Tiefenprofil und das Wetter des Tages nebeneinander'
+    ipad: Derselbe Tauchgang auf einem iPad
+    iphone: Derselbe Tauchgang auf einem iPhone
+  - mac: Der Indische Rotfeuerfisch auf einem Mac, mit Größe, Tiefe, Verbreitung und Gefährdungsstatus
+    ipad: Dieselbe Art auf einem iPad
+    iphone: Dieselbe Art auf einem iPhone
+  - mac: 'Statistik auf einem Mac: Zeit unter Wasser, Rekorde und was sonst auffällt'
+    ipad: Deine Welt in Zahlen auf einem iPad
+    iphone: Der Jahresrückblick auf einem iPhone
+  more: So passt es auf jedes Gerät
+watch:
+  title: Logbuch
+  when: 214 · 9. Dez.
+  tiles:
+  - v: '214'
+    l: Tauchgänge
+  - v: '173'
+    l: Arten
+  - v: 181 h
+    l: Unter Wasser
+  - v: 38 m
+    l: Tiefster
+more:
+  title: Und noch *eine ganze Menge* mehr.
+  lede: 'Such dir aus, was dich neugierig macht. Den Rest kannst du überspringen: Er ist da, wenn du ihn brauchst.'
+  all: Alle {n} Funktionen ansehen
+  ask:
+    t: Frag dein Logbuch
+    d: Ganz normale Fragen, beantwortet auf deinem Gerät.
+    q:
+    - Wann habe ich zuletzt ein Seepferdchen gesehen?
+    - Wie viele Tauchgänge unter 30 Meter habe ich mit Sam?
+    - Was war das kälteste Wasser, in dem ich je getaucht bin?
+    a:
+    - In der Blenny Bay, bei Tauchgang 212. Es war ein Dorniges Seepferdchen, auf Sand in 9 Metern Tiefe.
+    - Vierzehn. Der tiefste war an der Zenobia, auf 38 Metern.
+    - '4 °C, im Februar in Stoney Cove. Dein Kommentar: „Nie wieder.“'
+  cards:
+    t: Brevets zum Vorzeigen
+    d: Deine Brevetkarten, passend zum Kurs gestaltet und griffbereit am Tresen der Tauchbasis. In Apple Wallet passen sie auch.
+    names:
+    - Open Water
+    - Riff
+    - Rescue
+    - Wrack
+    - Nacht
+    - Tief
+    - Fotografie
+    - Grotte
+    - Eis
+    - Strömung
+    - Freitauchen
+    - Divemaster
+  offline:
+    t: Kein Netz? Kein Problem.
+    d: Bestimmungsbuch, Logbuch und das Loggen selbst funktionieren auch auf Tauchsafari mitten im Nirgendwo. Synchronisiert wird, sobald du wieder Netz hast.
+  buddies:
+    t: Ab damit an deine Buddys
+    d: Ein Tauchgang, alle Logbücher. Sende die Eckdaten und Fotos an alle, die {app} haben.
+  share:
+    t: Zum Angeben gemacht
+    d: Mach aus einem Tauchgang oder einem Tier ein Bild, eine Story oder einen kurzen Film, direkt auf deinem Gerät.
+  emergency:
+    t: Zweimal tippen, Hilfe da
+    d: Deine Versicherung, deine Angaben und die Notrufnummern für deinen Aufenthaltsort, alles auch ohne Netz.
+  gear:
+    t: Ausrüstung mit Wartungsplan
+    d: Die App zählt die Tauchgänge jedes Atemreglers und sagt dir, wann die nächste Revision fällig ist.
+  widgets:
+    t: Auf deinem Home-Bildschirm
+    d: Deine nächste Reise, dein letzter Tauchgang, das Handzeichen des Tages.
+  yours:
+    t: Zum Mitnehmen
+    d: Exportiere alles, druck dir ein richtiges Logbuch oder lass dir jeden Monat ein Backup mailen.
+price:
+  title: Ein Abo. *Alles* drin.
+  lede: Keine Preisstufen, keine gesperrten Funktionen, keine Werbung. Teste alles {days} Tage lang, bevor du dich entscheidest.
+  yearly: Jährlich
+  monthly: Monatlich
+  per_year: pro Jahr
+  per_month: pro Monat
+  yearly_note: Günstiger, als ein Jahr lang monatlich zu zahlen.
+  items:
+  - Alle Funktionen auf iPhone, iPad, Mac und Apple Watch
+  - Unbegrenzt Tauchgänge, Tiere, Fotos und Videos
+  - Synchronisierung zwischen all deinen Geräten
+  - Das komplette Bestimmungsbuch, auch offline
+  - Keine Werbung, und niemand bekommt deine Daten zu kaufen
+  trial: Zum Testen brauchst du einen Account, aber keine Zahlungsdaten. Du musst also nicht daran denken, rechtzeitig zu kündigen.
+  lapse: 'Wenn du aufhörst, bleibt dein Logbuch deins: Du kannst es weiter lesen und jeden Tauchgang exportieren.'
+faq:
+  title: Bevor du reinspringst
+  items:
+  - q: Ist {app} ein Tauchcomputer?
+    a: Nein, ein Logbuch. Es hält Tauchgänge im Nachhinein fest und hilft dir, den nächsten zu planen, ersetzt aber niemals deinen Tauchcomputer, deine Ausbildung oder dein Urteilsvermögen.
+  - q: Funktioniert es mit meinem Tauchcomputer?
+    a: Sehr wahrscheinlich. {app} lädt Tauchgänge per Bluetooth von vielen Modellen von Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi und anderen. Von Garmin-Uhren importierst du Dateien, und Tauchgänge der Apple Watch Ultra kommen von selbst.
+    link: features/dive-computers/#models
+  - q: Kann ich mein altes Logbuch mitbringen?
+    a: Ja. Importiere UDDF-, Subsurface-, FIT- und Tabellendateien (CSV) oder fotografiere die Seiten deines Papierlogbuchs und prüfe vor dem Sichern, was die App gelesen hat.
+  - q: Funktioniert es ohne Netz?
+    a: Ja. Loggen, dein ganzes Logbuch und das Bestimmungsbuch funktionieren offline, und alles wird synchronisiert, sobald du wieder Netz hast. Nur Aktuelles wie Vorhersagen und die intelligente Suche brauchen eine Verbindung.
+  - q: Was passiert nach den {days} Testtagen?
+    a: Du kannst für {yearly} im Jahr oder {monthly} im Monat abonnieren. Wenn nicht, lässt sich dein Logbuch nur noch lesen, und du kannst es weiterhin jederzeit komplett exportieren.
+  - q: Wo landen meine Fotos?
+    a: In deiner eigenen Apple-Fotos-Mediathek oder in deiner iCloud, ganz wie du möchtest. Wir behalten keine Kopien. Wenn du einem Buddy mit einem Tauchgang Fotos sendest, werden diese Kopien nach 30 Tagen gelöscht.
+  - q: Gibt es eine Android-Version?
+    a: Im Moment nicht. {app} ist für iPhone, iPad, Mac und Apple Watch gemacht.
+  more: Mehr Hilfe
+end:
+  title: Wo *tauchst* du als Nächstes?
+  lede: Nimm ein Logbuch mit, das sich alles richtig merkt.
+footer:
+  features: Funktionen
+  explore: Entdecken
+  help: Hilfe
+  legal: Rechtliches
+  support: Support
+  privacy: Datenschutz
+  terms: Nutzungsbedingungen
+  licence: Lizenzen
+  credits: Bildnachweise
+  about: Mehr von {developer}
+  tagline: Von einem Taucher, der ständig vergessen hat, wie der Fisch hieß.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch und App Store sind Marken von Apple Inc. Andere Namen gehören ihren jeweiligen Inhabern, die in keiner Verbindung zu {app} stehen.
+notfound:
+  title: Du bist vom Tauchplatz abgetrieben
+  body: Hier ist keine Seite, nur ein ausgezeichneter Anglerfisch, der so tut, als wäre er ein Stein. Tauche langsam auf und fang noch mal an.
+  back: Zurück an die Oberfläche
+chapters:
+  title: Alles, was die App *kann*.
+  lede: Alle {n} Funktionen in acht kurzen Kapiteln. Such die eine, die dir wichtig ist, oder lass dich treiben.
+  meta_title: Alle Funktionen
+  meta_description: 'Alle Funktionen von {app}, dem Tauchlogbuch für iPhone, iPad, Mac und Apple Watch: Meerestiere, Tauchcomputer, Statistik, Planung, Teilen und Backups.'
+  search: Funktionen durchsuchen
+  search_placeholder: Zum Beispiel „Nitrox“, „Foto“ oder „Siri“
+  none: Dazu passt nichts. Schreib uns auf der Supportseite, was du dir erhofft hast.
+  all: Alle
+  count: '{n} Funktionen'
+  next: Nächstes Kapitel
+  open: Kapitel öffnen
+  star: Die Highlights
+  rest: Und die Details
+  try_it: Hier ausprobieren
+  sealife_demo: Entdecke 2.280 Tiere aus dem Bestimmungsbuch, direkt im Browser.
+  signals_demo: Alle 57 Handzeichen als Video, dazu ein Quiz, das zeigt, was hängen geblieben ist.
+  sea-life:
+    name: Meerestiere
+    title: Finde heraus, *wie es heißt*.
+    lede: Dreizehntausend Arten, gezeichnet, beschrieben und offline dabei. Und eine Suche, die dir verzeiht, wenn du nur noch die Streifen weißt.
+    meta_title: Fische und Meerestiere beim Tauchen bestimmen
+    meta_description: 'Bestimme Fische und Meerestiere aus 13.000 Arten: Suche nach Farbe, Beschreibung oder Namen und führe deine Lebensliste mit Datum, Ort und Anzahl.'
+  logbook:
+    name: Logbuch
+    title: Ein Tauchgang, *ordentlich* festgehalten.
+    lede: Dreißig Sekunden auf dem Boot oder eine Stunde auf dem Sofa. Es nimmt so viele Details, wie du magst, und quengelt nie nach mehr.
+    meta_title: 'Tauchlogbuch-App: dein digitales Logbuch'
+    meta_description: 'Tauchgänge in Sekunden loggen: Tiefe ziehen, einsprechen oder Papierlogbuch abfotografieren. Mit Fotos, Gas, Wetter, Reisen und Suche.'
+  dive-computers:
+    name: Tauchcomputer
+    title: Lass den Computer *schreiben*.
+    lede: Per Bluetooth, direkt von der Apple Watch Ultra oder aus den Dateien, die andere Apps hinterlassen.
+    meta_title: Tauchcomputer mit dem iPhone auslesen
+    meta_description: 'Tauchcomputer per Bluetooth auslesen: Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi u. a. Import von Apple Watch Ultra, Garmin, Subsurface und UDDF.'
+  stats-and-map:
+    name: Statistik und Karte
+    title: Sieh, was da *zusammenkommt*.
+    lede: Wo du warst, was sich verändert hat und hier und da eine Überraschung. Behauptet wird nur, was die Zahlen auch hergeben.
+    meta_title: Tauchstatistik, Karte und Meilensteine
+    meta_description: Alle deine Tauchplätze auf der Karte, dein Taucherleben zum Abspielen, Luftverbrauch und Rekorde im Blick, dazu 246 Meilensteine in elf Sammlungen.
+  planning:
+    name: Planung
+    title: Alles *vor* dem Platsch.
+    lede: Die Reise, die Ausrüstung, die Handzeichen, das Gas und die Vorhersage, in der Reihenfolge, in der du sie brauchst.
+    meta_title: Tauchplaner, Handzeichen und Buddycheck
+    meta_description: 'Tauchreise planen: Nullzeiten, Seebedingungen, 57 Handzeichen als Video, vorgelesener Buddycheck, Packliste, Wartung der Ausrüstung und Notrufnummern.'
+  sharing:
+    name: Teilen und Leute
+    title: Tauchgänge muss man *erzählen*.
+    lede: Bilder und Filme, die man gern postet, und ein schnellerer Weg, einen Tauchgang in alle Logbücher zu bringen.
+    meta_title: Tauchgänge teilen und mit Buddys tauschen
+    meta_description: Mach aus Tauchgängen und Tieren Bilder, Storys oder kurze Videos, sende Tauchgänge ins Logbuch deiner Buddys und sieh, mit wem du schon getaucht bist.
+  devices:
+    name: Auf deinen Geräten
+    title: Zu Hause auf *jedem Apple-Display*.
+    lede: Für jedes Gerät eigens gestaltet und dann verbunden, mit Widgets, Siri und allem, was sonst zur Einrichtung gehört.
+    meta_title: Tauchlogbuch für iPad, Mac und Apple Watch
+    meta_description: '{app} ist gemacht für iPhone, iPad, Mac und Apple Watch, mit Widgets, Siri, Spotlight, Live-Aktivitäten, Handoff und Health.'
+  your-data:
+    name: Deine Daten
+    title: Es ist *dein* Logbuch.
+    lede: Es funktioniert ohne Netz, synchronisiert, sobald es kann, und zieht aus, wann immer du willst.
+    meta_title: Offline-Tauchlogbuch mit Sync und Backups
+    meta_description: Tauchgänge ohne Netz loggen, später synchronisieren. Fotos bleiben in Apple Fotos oder deiner iCloud. Export als UDDF, CSV oder PDF, monatliches Backup.
+features:
+  guide:
+    t: Bestimmungsbuch mit 13.000 Arten
+    d: Fische, Haie, Rochen, Schnecken, Korallen, Krebse und alles dazwischen, ausgewählt, weil man sie beim Tauchen wirklich sieht. Die Bilder der 3.000 meistgeloggten Arten sind eingebaut, also auch auf dem Boot ohne Netz da.
+  describe:
+    t: Beschreib es ruhig schlecht
+    d: „Flaches graues Ding, im Sand vergraben, Schwanz wie eine Peitsche.“ Die intelligente Suche liest deine Beschreibung und zeigt dir ihre besten Vermutungen mit Bildern. Du wählst das Tier, das du gesehen hast.
+  species-page:
+    t: Eine Seite für jedes Tier
+    d: Die echte Größe neben einem Menschen, wie tief es lebt, wo auf der Welt es vorkommt, was es frisst und ob es beißt. Deine eigenen Sichtungen stehen ganz oben.
+  looks:
+    t: Männchen, Weibchen und Jungtier
+    d: Manche Fische sehen im Laufe ihres Lebens aus wie drei verschiedene Arten. Die Bilder aller Varianten stehen nebeneinander, und du loggst genau die, die du gesehen hast.
+  any-name:
+    t: Jeder Name zählt
+    d: Such nach dem deutschen Namen, dem Namen vor Ort, dem wissenschaftlichen, einem veralteten wissenschaftlichen oder dem aus der Aquaristik. Alle führen zum selben Tier.
+  colour-search:
+    t: Suche nach Farbe
+    d: Wähl die Farben, an die du dich erinnerst, und die wahrscheinlichsten Tiere stehen ganz oben.
+  life-list:
+    t: Deine Lebensliste
+    d: Jede Art, die du je geloggt hast, mit Datum und Ort eurer ersten Begegnung und wie oft ihr euch seitdem gesehen habt.
+  to-find:
+    t: Noch zu entdecken
+    d: 'Die Kehrseite der Liste: häufige Tiere aus deinen Tauchgebieten, die du noch nicht geloggt hast, als stille Silhouetten.'
+  nearby:
+    t: In der Nähe gesehen
+    d: Was andere rund um deinen Standort gesehen haben. Sichtungen werden anonym geteilt, auf ein großes Gebiet und den Monat gerundet, und erscheinen erst, wenn zwei Personen dasselbe melden.
+  seasons:
+    t: Der richtige Monat
+    d: Wann eine Art wo am ehesten zu sehen ist, damit du die Mantas triffst und nicht knapp verpasst.
+  wildlife:
+    t: Was dort lebt
+    d: Wähl irgendeinen Ort auf der Welt und sieh die fünfzig Tiere, die dort am häufigsten geloggt werden. Was du schon gesehen hast, ist abgehakt.
+  count:
+    t: Eine Schildkröte oder 200 Stachelmakrelen
+    d: Logge mit einmal Tippen, wie viele es waren, und ergänze eigene Worte, wenn eine Zahl nicht reicht.
+  hazards:
+    t: Vorsicht bei dem da
+    d: Giftige Stacheln, Nesselgift, Bisse und schlechte Laune sind auf der Seite deutlich gekennzeichnet.
+  conservation:
+    t: Wie es der Art geht
+    d: Der Gefährdungsstatus jeder Art, von nicht gefährdet bis vom Aussterben bedroht, auf einer Skala, die du auf einen Blick erfasst.
+  just-described:
+    t: Rätselhafte Tiere
+    d: Logge eine Beschreibung, wenn du nie herausgefunden hast, was es war. {app} merkt sich deine Worte und schlägt dir später passende Arten vor.
+  ask-for-species:
+    t: Nicht gefunden?
+    d: Schick uns direkt aus der Tierauswahl eine Anfrage, und wir prüfen, ob wir die Art aufnehmen können.
+  visual:
+    t: Mit einem Foto anfangen
+    d: Nutze „Visuelle Intelligenz“ auf dem iPhone mit dem Bild eines Tieres, um es im Bestimmungsbuch zu suchen.
+  folklore:
+    t: Seemannsgarn
+    d: Such mal nach einer Meerjungfrau. Oder nach einer gewissen Bewohnerin von Loch Ness.
+  quick-log:
+    t: In Sekunden geloggt
+    d: Zieh die Markierung am Seil auf deine Tiefe, tippe die Zeit an, tippe an, was du gesehen hast. Deine üblichen Tauchplätze, Buddys und Gase stehen schon bereit.
+  voice:
+    t: Erzähl es einfach
+    d: „Zweiundzwanzig Meter, fünfzig Minuten, Nitrox, mit Sam, einen Anglerfisch gesehen.“ Das Formular füllt sich beim Sprechen von selbst aus und hebt hervor, was es verstanden hat, damit du es prüfen kannst.
+  paper:
+    t: Papierlogbuch abfotografieren
+    d: 'Halte die Kamera auf eine Seite: Die App liest die Handschrift, trennt die Seite in einzelne Tauchgänge und legt dir jeden zur Prüfung vor. Was unsicher ist, ist gelb markiert.'
+  dive-page:
+    t: Eine Seite für jeden Tauchgang
+    d: 'Profil, Fotos, Tiere, Wetter und deine Notizen, vor einer Szene, die zum Tauchgang passt: Riff, Wrack, Nacht, Eis, Kelp und mehr.'
+  photos:
+    t: Fotos da, wo sie entstanden sind
+    d: Bilder werden nach Aufnahmezeit dem Tauchgang zugeordnet und im Tiefenprofil an genau diese Minute geheftet.
+  videos:
+    t: Videos auch
+    d: Clips stehen neben deinen Fotos und laufen direkt im Tauchgang.
+  colour:
+    t: Farbe korrigieren
+    d: Holt das Rot zurück, das das Wasser geschluckt hat, und mit einem Regler bestimmst du, wie viel. Für ein Foto oder den ganzen Tauchgang. Dein Original wird nie verändert.
+  weather:
+    t: Das Wetter von damals
+    d: Himmel, Lufttemperatur, Sonnenuntergang und Mond werden für jeden Tauchgang ergänzt, sogar für die aus den 1980ern.
+  gas:
+    t: Gas und Flaschen
+    d: Luft, Nitrox und Trimix, mehrere Flaschen, Anfangs- und Enddruck. Dein Luftverbrauch wird für dich ausgerechnet.
+  kinds:
+    t: Mit Gerät, Apnoe oder Schnorchel
+    d: Jede Art wird für sich nummeriert und gezählt, und bei Freitauchgängen bleibt jede einzelne Apnoe erhalten.
+  trips:
+    t: Reisen und Kurse
+    d: Tauchgänge ordnen sich von selbst zu Reisen. So lesen sich zwei Wochen Rotes Meer wie ein Kapitel und nicht wie eine Liste.
+  site-suggestions:
+    t: Kennt den Tauchplatz schon
+    d: 'Fang an zu tippen oder stell dich einfach ans Ufer: Tausende Tauchplätze sind schon mit Namen da, dazu jeder, den du je geloggt hast.'
+  story:
+    t: Eine Geschichte aus deinen Notizen
+    d: Auf Geräten mit Apple Intelligence wird aus den Daten und Kritzeleien eines Tauchgangs ein kurzer, lesbarer Bericht. Geschrieben wird er auf deinem Gerät.
+  ask:
+    t: Frag dein Logbuch
+    d: „Wann habe ich zuletzt ein Seepferdchen gesehen?“ Frag auf Geräten mit Apple Intelligence in ganz normalen Worten. Die Antwort kommt aus deinen eigenen Tauchgängen und entsteht auf deinem Gerät.
+  search-all:
+    t: Eine Suche für alles
+    d: Tauchgänge, Tauchplätze, Leute, Tiere, Fotos, Handzeichen und Einstellungen, alles über ein einziges Feld.
+  recents:
+    t: Merkt sich, wer und wo
+    d: Deine letzten Buddys, Guides, Tauchbasen und Tauchplätze musst du bei jedem Tauchgang nur noch antippen.
+  merge:
+    t: Zusammenführen und aufteilen
+    d: Zwei Computer, ein Tauchgang? Führ sie zusammen und behalte beide Profile. Zwischendurch aufgetaucht? Teil ihn auf. Beides lässt sich rückgängig machen.
+  stickers:
+    t: Sticker erstellen
+    d: Mach mit Image Playground ein kleines Bild aus einem Tauchgang, auf Geräten, die es unterstützen.
+  bluetooth:
+    t: Per Bluetooth laden
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon und mehr. Einmal koppeln, danach genügt nach jedem Tauchgang einmal Tippen.
+  watch-ultra:
+    t: Apple Watch Ultra, ganz automatisch
+    d: Tauchgänge, die deine Watch aufgezeichnet hat, kommen mit Tiefe und Temperatur an, bereit zum Hinzufügen. Ohne Kabel, ohne Export.
+  import:
+    t: Bring dein altes Logbuch mit
+    d: UDDF, Subsurface, FIT und Tabellen kommen alle mit, im Hintergrund und ohne dass etwas doppelt importiert wird.
+  garmin:
+    t: Garmin-Uhren
+    d: 'Exportiere den Tauchgang aus Garmin Connect als FIT-Datei und öffne sie in {app}: Profil, Gase und Apnoen inklusive.'
+  background:
+    t: Läuft auch ohne dich weiter
+    d: Lange Downloads und große Importe laufen weiter, während du etwas anderes machst. Den Fortschritt siehst du auf dem Sperrbildschirm.
+  matching:
+    t: Keine Duplikate
+    d: Ein Download wird dem Tauchgang zugeordnet, den du schon von Hand geloggt hast, und ergänzt nur, was fehlt.
+  several:
+    t: Zwei Computer, ein Tauchgang
+    d: Behalte beide Aufzeichnungen und schalte im Diagramm zwischen ihnen um.
+  open-in:
+    t: In {app} öffnen
+    d: Tippe in Mail, Dateien oder Nachrichten auf eine Tauchgangsdatei, und schon ist sie drin.
+  journey:
+    t: Dein Taucherleben abspielen
+    d: Drück auf Play, und die Karte reist von deinem ersten Tauchgang bis zum letzten, während der Zähler mitläuft.
+  findings:
+    t: Was den Zahlen auffällt
+    d: „Starke Strömung kostet dich 9 % mehr Luft.“ „Mit Alex siehst du am meisten.“ Jede Erkenntnis sagt dir, auf wie vielen Tauchgängen sie beruht, und keine erscheint, bevor es genug sind.
+  milestones:
+    t: 246 Meilensteine
+    d: Für kaltes Wasser, frühes Aufstehen, neue Länder, gemeinsame Tauchgänge und den Blick für Kleinkram. Nie dafür, dass du tiefer gehst, als du solltest.
+  air-use:
+    t: Luftverbrauch
+    d: 'Wie er sich über die Jahre verändert und woran es liegt: Strömung, Kälte, Tiefe, Gesellschaft.'
+  world:
+    t: Deine Welt
+    d: 'Jedes Land und jedes Meer, in dem du getaucht bist, im Vergleich: Sicht, Wärme, Bewertungen und neue Arten.'
+  year:
+    t: Dein Jahr
+    d: Jeder Tag unter Wasser als Kästchen, deine besten Monate und alles, was neu war.
+  buddies-stats:
+    t: Du und deine Buddys
+    d: Wie oft du mit wem getaucht bist, wo, und was ihr zusammen gesehen habt.
+  site-pages:
+    t: Eine Seite für jeden Tauchplatz
+    d: Alle deine Tauchgänge dort, was du gesehen hast, wie es meistens ist und mit wem du da warst.
+  your-sites:
+    t: Tauchplätze von überall
+    d: Tausende bekannte Tauchplätze auf der Karte. Neue kommen dazu, sobald mehr als eine Person sie loggt.
+  hidden-medals:
+    t: Versteckte Medaillen
+    d: Wir verraten nichts.
+  teaser:
+    t: Etwas Neues für trockene Tage
+    d: Wenn du eine Weile nicht getaucht bist, begrüßt dich das Logbuch mit einer kleinen Entdeckung aus deinen eigenen Tauchgängen.
+  signals:
+    t: 57 Handzeichen als Video
+    d: Unter Wasser vorgemacht, in echter Ausrüstung. Spiel sie langsamer ab oder spiegle sie, um zu sehen, was dein Buddy sieht.
+  planner:
+    t: Ein Tauchplaner
+    d: Nullzeit, Sauerstoffpartialdruck und bestes Gemisch, während du die Tiefe ziehst, mit Luft oder Nitrox, auch für Bergsee und Süßwasser. Er dient der Planung und ersetzt nie deinen Tauchcomputer.
+  trip-plan:
+    t: Deine nächste Reise auf einen Blick
+    d: Reisedaten, Countdown, wie das Meer um diese Zeit meistens ist, die Vorhersage, wenn es bald losgeht, und was du sehen könntest.
+  practise:
+    t: Handzeichen üben
+    d: Dein iPhone spielt den Buddy. Du sagst, was gemeint ist.
+  buddy-check:
+    t: Ein Buddycheck, der spricht
+    d: Liest jeden Schritt vor und wartet, bis du sagst, dass er erledigt ist. So kommen nasse Hände nie ans iPhone.
+  conditions:
+    t: Meer und Himmel
+    d: Wassertemperatur, Wellen, Strömung und Wind an deinem Ziel, jetzt und in einem typischen Jahr.
+  packing:
+    t: Packliste
+    d: Eine vernünftige Liste für den Anfang, ergänzt um deine eigene Ausrüstung und abgehakt, sobald etwas in der Tasche ist.
+  emergency:
+    t: Im Notfall
+    d: Die richtigen Nummern für deinen Aufenthaltsort, auch die Notrufnummern für Tauchunfälle, und was du tun kannst, während du wartest. Funktioniert ohne Netz und von überall in der App.
+  emergency-details:
+    t: Deine Angaben, griffbereit
+    d: Versicherung, medizinische Hinweise und wer angerufen werden soll, auf einer Seite zum Vorzeigen. Sie bleibt auf deinem Gerät, außer du entscheidest dich für die Synchronisierung.
+  gear:
+    t: Ausrüstung und Wartung
+    d: Zählt die Tauchgänge für jeden Atemregler, Computer und Anzug und gibt dir einen kleinen Hinweis, wenn Wartung oder Batteriewechsel fällig ist.
+  renewals:
+    t: Nichts läuft einfach ab
+    d: Eine Erinnerung, bevor Versicherung, medizinischer Fragebogen oder Brevet ablaufen.
+  cert-cards:
+    t: Brevetkarten
+    d: Vorder- und Rückseite all deiner Brevets, vor einer Szene, die zum Kurs passt, und groß genug, um sie über den Tresen hinweg zu lesen.
+  wallet:
+    t: Brevets in Apple Wallet
+    d: Leg ein Brevet in Wallet ab, und die Zahl deiner Tauchgänge darauf bleibt immer aktuell.
+  arrival:
+    t: Erinnerung bei Ankunft
+    d: Wenn du sie einschaltest, bietet {app} dir an, einen Tauchgang zu loggen, sobald du an einem Tauchplatz ankommst, den du schon kennst. Dein Standort verlässt dabei nie dein Gerät.
+  share-studio:
+    t: Das Teilen-Studio
+    d: Mach aus einem Tauchgang, einer Reise oder einem Tier ein Bild für einen Post, eine Story oder eine Nachricht. Du bestimmst, was drauf ist und was nicht.
+  send-dive:
+    t: Ab damit an deine Buddys
+    d: Sende die Eckdaten des Tauchgangs und ausgewählte Fotos an alle, die dabei waren, aus der Nähe oder per Link. Sie prüfen ihn, und er landet in ihrem Logbuch. {app} brauchen sie dafür auch.
+  buddy-swap:
+    t: Buddy-Karten tauschen
+    d: Zwei iPhones aneinanderhalten, und schon steht ihr gegenseitig im Logbuch, mit Foto.
+  share-video:
+    t: Ein kurzer Film vom Tauchgang
+    d: Das Profil zeichnet sich, die Tiere schwimmen herein, auf der Karte landet eine Stecknadel. Zehn bis dreißig Sekunden, erstellt auf deinem Gerät.
+  species-cards:
+    t: Mit einer Sichtung angeben
+    d: Eine Artenkarte für das Tier selbst, mit Namen, Größe und dem Ort eurer Begegnung.
+  people:
+    t: Eine Seite für jede Person
+    d: Alle eure gemeinsamen Tauchgänge, vom ersten bis zum letzten. Füg ein Foto hinzu oder korrigiere einen Namen in allen Tauchgängen auf einmal.
+  contacts:
+    t: Aus deinen Kontakten wählen
+    d: Füg einen Buddy aus deinem Adressbuch hinzu, ohne dass {app} Zugriff auf den Rest bekommt.
+  share-from-photos:
+    t: Von Fotos in den Tauchgang
+    d: Teile Bilder aus der App „Fotos“ mit {app}, und sie finden anhand der Uhrzeit den richtigen Tauchgang.
+  community:
+    t: Nützlich für andere
+    d: Deine Sichtungen helfen allen zu sehen, was gerade unterwegs ist, ohne deinen Namen, den genauen Ort und das Datum. Wenn du das nicht möchtest, schalte es aus.
+  iphone:
+    t: iPhone
+    d: Gemacht für einen Daumen auf einem schaukelnden Boot, mit großen Tasten und einer gelben, die immer „Tauchgang loggen“ bedeutet.
+  ipad:
+    t: iPad
+    d: Im Querformat links die Liste und rechts der Tauchgang, im Hochformat eine schmale Leiste, und unterschrieben wird mit dem Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Eine echte Mac-App: ein Fenster, eine Seitenleiste, Tastaturkurzbefehle, Drag & Drop und ein Steuerelement in der Menüleiste.'
+  watch-app:
+    t: Apple Watch
+    d: Dein Logbuch auf einen Blick, Komplikationen für deine nächste Reise und ein Nitrox-Tiefencheck, den du mit der Digital Crown einstellst.
+  watch-site:
+    t: Der Tauchplatz am Handgelenk
+    d: Wenn du an einem Tauchplatz ankommst, den du schon kennst, kann deine Watch zeigen, was du dort beim letzten Mal gesehen hast.
+  widgets:
+    t: Widgets
+    d: Nächste Reise, letzter Tauchgang, an diesem Tag, nächster Meilenstein, Art und Handzeichen des Tages, in jeder Größe, auf Home-Bildschirm, Sperrbildschirm, im Standby-Modus und auf dem Mac-Schreibtisch.
+  live-activity:
+    t: Live an Tauchtagen
+    d: Zwischen den Tauchgängen läuft deine Oberflächenpause auf dem Sperrbildschirm mit.
+  siri:
+    t: Siri und Kurzbefehle
+    d: Frag, wann du zuletzt getaucht bist und mit wem, oder lass einen Tauchgang loggen.
+  spotlight:
+    t: In Spotlight
+    d: Deine Tauchgänge, Tauchplätze und Tiere tauchen auf, wenn du auf iPhone oder Mac suchst.
+  controls:
+    t: Kontrollzentrum
+    d: Logge einen Tauchgang oder öffne die Notfallseite über das Kontrollzentrum, den Sperrbildschirm oder die Aktionstaste.
+  focus:
+    t: Ein Fokus für Tauchreisen
+    d: Solange dein Reise-Fokus an ist, öffnet sich {app} direkt bei der Reise und hebt andere Mitteilungen für später auf.
+  handoff:
+    t: Handoff
+    d: Fang auf dem iPhone an und mach auf dem Mac genau dort weiter, wo du aufgehört hast.
+  health:
+    t: Apple Health
+    d: Sichere Tauchgänge als Unterwassertraining, wenn sie mitzählen sollen. Das bleibt aus, bis du es einschaltest.
+  translation:
+    t: Notizen in jeder Sprache
+    d: Notizen und Beschreibungen in einer anderen Sprache lassen sich auf deinem Gerät übersetzen.
+  units:
+    t: Deine Einheiten
+    d: Meter oder Fuß, bar oder psi, Celsius oder Fahrenheit, Kilogramm oder Pfund. Misch sie, wie du magst.
+  languages:
+    t: Tiere in deiner Sprache
+    d: Artnamen in Dutzenden Sprachen, auch so, wie die Tiere in dem Land heißen, in dem du sie gesehen hast.
+  offline:
+    t: Funktioniert ohne Netz
+    d: Loggen, Logbuch, Fotos und Bestimmungsbuch sind alle auf deinem Gerät. Aktuelle Vorhersagen und die intelligente Suche warten höflich, bis du wieder Netz hast.
+  sync:
+    t: Immer im Gleichtakt
+    d: Bearbeite auf dem iPad, sieh es auf dem iPhone. Ändern zwei Geräte denselben Tauchgang, bleiben beide Änderungen erhalten.
+  own-cloud:
+    t: Deine Fotos bleiben deine
+    d: Sie liegen in Apple Fotos oder deiner eigenen iCloud, ganz wie du möchtest. Wir speichern sie nicht, und du musst keinen Speicherplatz kaufen.
+  backups:
+    t: Backups in deiner Hand
+    d: Eine vollständige Kopie in einem Ordner deiner Wahl, kurz nach jeder Änderung.
+  email-backup:
+    t: Ein Backup per E-Mail
+    d: Wenn du magst, einmal im Monat ein Link, über den du alles laden kannst.
+  export:
+    t: Geh, wann du willst
+    d: Exportiere alle Tauchgänge als UDDF, das auch andere Tauchlogbücher lesen, oder als Tabelle.
+  printed:
+    t: Ein gedrucktes Logbuch
+    d: Mach aus allen Tauchgängen, einer Reise oder einem Kurs ein richtiges Logbuch in A4 oder US-Letter, mit Fotos und Platz für Unterschriften.
+  bin:
+    t: Doch noch anders überlegt
+    d: Gelöschte Tauchgänge warten dreißig Tage, falls du deine Meinung änderst.
+  read-only:
+    t: Keine Geiselnahme
+    d: Wenn dein Abo endet, kannst du weiterhin jeden Tauchgang öffnen und alles exportieren.
+  privacy-first:
+    t: Keine Werbung, keine Tracker
+    d: Nichts wird verkauft, und niemand läuft dir hinterher. Die Nutzungsstatistik ist anonym, und du kannst sie ausschalten.
+  big-logbooks:
+    t: Gemacht für dicke Logbücher
+    d: Getestet mit 5.000 Tauchgängen, auch auf älteren Geräten.
+animals:
+  '137206': Grüne Meeresschildkröte
+  '220083': Halfterfisch
+  '159559': Pazifischer Rotfeuerfisch
+  '214557': Weißspitzen-Riffhai
+  '217502': Riesenmuräne
+  '210788': Großer Blauer Krake
+  '764917': Blauer Drache
+  '278243': Gefleckter Adlerrochen
+  '278400': Falscher Clownfisch
+  '220001': Imperator-Kaiserfisch
+  '219683': Gelber Segelflossendoktor
+  '220317': Großflossen-Riffkalmar
+  '212237': Gewöhnliches Seepferdchen
+  '1667027': Trauersepia
+  '217529': Geistermuräne
+  '217851': Rundflecken-Anglerfisch
+  '1026118': Riesenmanta
+  '273264': Mandarinfisch
+  '135301': Gelbe Haarqualle
+  '282248': Großer Fetzenfisch
+  '220297': Bunter Fangschreckenkrebs
+search_words:
+  fish: fisch, fische, fischen, fisches, fischchen, fischlein
+  shark: hai, haie, haien, hais, haifisch, haifische
+  ray: rochen, rochens
+  slug: nacktschnecke, nacktschnecken, meeresnacktschnecke, meeresnacktschnecken, meeresschnecke, meeresschnecken
+  nudibranch: nudibranch, nudibranchs, nudi, nudis, nacktkiemer, nacktkiemern, fadenschnecke, fadenschnecken, sternschnecke, sternschnecken
+  crab: krabbe, krabben, krebs, krebse, krebsen, einsiedlerkrebs, einsiedlerkrebse
+  shrimp: garnele, garnelen, shrimp, shrimps, putzergarnele, putzergarnelen
+  lobster: hummer, hummern, languste, langusten, bärenkrebs, bärenkrebse
+  octopus: oktopus, oktopusse, octopus, krake, kraken, tintenfisch, tintenfische
+  squid: kalmar, kalmare, kalmaren
+  cuttlefish: sepia, sepien, sepias
+  jellyfish: qualle, quallen, feuerqualle, feuerquallen, meduse, medusen
+  coral: koralle, korallen, steinkoralle, weichkoralle, weichkorallen, gorgonie, gorgonien
+  anemone: anemone, anemonen, seeanemone, seeanemonen
+  starfish: seestern, seesterne, seesternen
+  urchin: seeigel, seeigeln, seeigels
+  snail: schnecke, schnecken, gehäuseschnecke, gehäuseschnecken
+  shell: schale, schalen, gehäuse, schneckenhaus, muschelschale, muschelschalen
+  clam: muschel, muscheln, riesenmuschel, riesenmuscheln, mördermuschel, mördermuscheln
+  worm: wurm, würmer, würmern, röhrenwurm, röhrenwürmer, borstenwurm, borstenwürmer
+  sponge: schwamm, schwämme, schwämmen
+  turtle: schildkröte, schildkröten, schildkroete, schildkroeten, meeresschildkröte, meeresschildkröten, wasserschildkröte
+  snake: schlange, schlangen, seeschlange, seeschlangen
+  whale: wal, wale, walen, wals
+  dolphin: delfin, delfine, delfinen, delphin, delphine
+  seal: robbe, robben, seehund, seehunde, seelöwe, seelöwen
+  eel: aal, aale, aalen, röhrenaal, röhrenaale
+  seahorse: seepferdchen, seepferd, seepferde
+  manta: manta, mantas, mantarochen, teufelsrochen
+  stingray: stechrochen, stachelrochen
+  moray: muräne, muränen, muraene, muraenen
+  barracuda: barrakuda, barrakudas, barracuda, barracudas
+  lionfish: rotfeuerfisch, rotfeuerfische, feuerfisch, feuerfische
+  clownfish: clownfisch, clownfische, anemonenfisch, anemonenfische, nemo, nemos
+  butterflyfish: falterfisch, falterfische, schmetterlingsfisch, schmetterlingsfische
+  parrotfish: papageifisch, papageifische, papageienfisch, papageienfische
+  pufferfish: kugelfisch, kugelfische, kugelfischen
+  hammerhead: hammerhai, hammerhaie, hammerhaien
+  black: schwarz, schwarze, schwarzer, schwarzes, schwarzen, schwarzem, dunkel, dunkle, dunkler, dunkles, dunklen, dunklem
+  white: weiß, weiße, weißer, weißes, weißen, weißem, weiss, weisse, weisser, weisses, weissen, weissem
+  grey: grau, graue, grauer, graues, grauen, grauem, silber, silbern, silberne, silberner, silbernes, silbernen, silbrig, silbrige, silbriger, silbriges
+  yellow: gelb, gelbe, gelber, gelbes, gelben, gelbem, gold, golden, goldene, goldener, goldenes, goldenen
+  orange: orange, oranger, oranges, orangen, orangem, orangene, orangener, orangenes, orangenen, orangefarben, orangefarbene, orangefarbener, orangefarbenes, orangefarbenen
+  red: rot, rote, roter, rotes, roten, rotem, rötlich, rötliche, rötlicher, rötliches
+  pink: rosa, rosane, rosaner, rosafarben, rosafarbene, rosafarbener, rosafarbenes, rosafarbenen, pink, pinke, pinker, pinkes, pinken, pinkfarben
+  purple: lila, lilane, lilaner, violett, violette, violetter, violettes, violetten, purpur, purpurn, purpurne, purpurner
+  blue: blau, blaue, blauer, blaues, blauen, blauem, türkis, türkise, türkiser, türkises, türkisen, bläulich, bläuliche
+  green: grün, grüne, grüner, grünes, grünen, grünem, gruen, gruene, gruener, gruenes, grünlich, grünliche
+  brown: braun, braune, brauner, braunes, braunen, braunem, beige, beiger, beiges, bräunlich, bräunliche
+  tiny: winzig, winzige, winziger, winziges, winzigen, winzigem, sehr klein, ganz klein
+  small: klein, kleine, kleiner, kleines, kleinen, kleinem
+  big: groß, große, großer, großes, großen, großem, gross, grosse, grosser, grosses, grossen
+  huge: riesig, riesige, riesiger, riesiges, riesigen, riesigem, sehr groß, gigantisch, gigantische, gigantischer, gewaltig, gewaltiger
+  long: lang, lange, langer, langes, langen, langem, länglich, längliche, länglicher, längliches
+  thin: dünn, dünne, dünner, dünnes, dünnen, dünnem, schmal, schmale, schmaler, schmales, schmalen, schlank, schlanke, schlanker, schlankes
+  round: rund, runde, runder, rundes, runden, rundem, dick, dicke, dicker, dickes, dicken, rundlich, rundliche, rundlicher, kugelig, kugelige, kugeliger
+  flat: flach, flache, flacher, flaches, flachen, flachem, platt, platte, platter, plattes, platten
+  striped: gestreift, gestreifte, gestreifter, gestreiftes, gestreiften, gestreiftem, streifen, streifig, geringelt, geringelte, geringelter
+  spotted: gepunktet, gepunktete, gepunkteter, gepunktetes, gepunkteten, gefleckt, gefleckte, gefleckter, geflecktes, gefleckten, getupft, getupfter, punkt, punkte, punkten, fleck, flecken, tupfen
+  spiky: stachelig, stachelige, stacheliger, stacheliges, stacheligen, stachlig, stachlige, stachliger, stachliges, stachel, stacheln
+  transparent: durchsichtig, durchsichtige, durchsichtiger, durchsichtiges, durchsichtigen, transparent, transparente, transparenter, transparentes, glasklar
+  legs: bein, beine, beinen
+  claws: schere, scheren, zange, zangen, klaue, klauen
+  tentacles: tentakel, tentakeln, fangarm, fangarme, fangarmen
+  arms: arm, arme, armen
+  wings: flügel, flügeln, fluegel
+  skip: ein, eine, einen, einem, einer, eines, der, die, das, den, dem, des, mit, und, oder, von, vom, in, im, auf, am, an, es, er, sie, ich, wir, habe, haben, hab, hat, hatte, sah, gesehen, war, waren, ist, sehr, ganz, so, etwas, viel, viele, vielen, ganz viele, jede menge, sieht aus wie, sah aus wie, wie, tier, tiere, tierchen, meerestier, meerestiere, ding
+computers:
+  title: Steht deiner *auf der Liste*?
+  lede: '{app} liest {n} Tauchcomputer von {m} Herstellern aus. Ist deiner nicht dabei, klappt es trotzdem mit jedem Computer, dessen App UDDF-, FIT- oder CSV-Dateien exportiert.'
+  search: Tauchcomputer suchen
+  placeholder: Perdix, Descent, OSTC …
+  count: '{n} Tauchcomputer'
+  none: Steht noch nicht auf der Liste. Exportiere eine UDDF-, FIT- oder CSV-Datei aus der App des Herstellers oder schreib dem Support und wünsch ihn dir.
+  bluetooth: Per Bluetooth
+  garmin: Aus den Dateien, die Garmin Connect exportiert
+  apple: Aus Apple Health, ganz von selbst
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Meerestiere entdecken: 2.280 Arten mit Bild'
+  meta_description: Durchsuche 2.280 illustrierte Meerestiere nach Name, Farbe oder Beschreibung, mit Größe, Tiefe, Verbreitung, Nahrung und Namen in anderen Sprachen.
+  title: Triff die *Einheimischen*.
+  lede: Tippe auf ein Tier und sieh ihm beim Schwimmen zu. Das ist ein Vorgeschmack auf das Bestimmungsbuch in {app}, das mehr als 13.000 Arten kennt.
+  search: Nach Name oder Beschreibung suchen
+  placeholder: Winziger oranger Fisch, Adlerrochen, langer dünner Fisch …
+  colours: Farben
+  groups_label: Tiergruppe
+  all: Alle
+  sort: Sortieren
+  sorts:
+  - Am häufigsten gesehen
+  - A bis Z
+  - Größte zuerst
+  - Kleinste zuerst
+  count: '{n} Tiere'
+  none: Dazu passt hier nichts. In der App kannst du das Tier in einem Satz beschreiben, und die KI findet heraus, was es war.
+  reset: Von vorn anfangen
+  surprise: Überrasch mich
+  close: Schließen
+  previous: Vorheriges Tier
+  next: Nächstes Tier
+  also: Heißt auch
+  size: Größe bis
+  size_diver: Neben einem Menschen
+  size_hand: Neben einer Hand
+  depth: Übliche Tiefe
+  water: Wasser
+  range: Weltweite Nachweise
+  habitat: Lebensraum
+  life: Lebensdauer
+  life_years: Bis zu {n} Jahre
+  seen: Am häufigsten gesehen
+  seen_rank: Platz {n} von 2.280
+  care: Vorsicht
+  assessed: Bewertet im Jahr {y}.
+  wiki: Mehr dazu auf Wikipedia
+  ai_title: In der App beschreibst du es einfach.
+  ai: „Flaches braunes Ding mit blauen Punkten, hat sich im Sand eingegraben.“ Aus so einem Satz findet {app} mithilfe von KI heraus, was du gesehen hast. Diese Seite sucht nach Name, Farbe, Größe und Tiergruppe.
+  diet: Nahrung
+  looks: Kann auch so aussehen
+  names: In anderen Sprachen
+  names_more: Alle {n} anzeigen
+  status: Wie es der Art geht
+  photo: Illustration nach einem Foto von {x}
+  drawing: Illustration von {app}
+  in_app: Schon mal gesehen? Logge es in {app}.
+  link: Copy a link
+  copied: Kopiert
+  data: Fakten zu den Arten aus Wikipedia, Wikidata, WoRMS und iNaturalist. Siehe Lizenzseite.
+  group:
+    fish: Fische
+    shark_ray: Haie und Rochen
+    nudibranch: Nacktschnecken
+    octopus_squid: Kraken, Kalmare und Sepien
+    crustacean: Krabben, Garnelen und Hummer
+    mammal: Wale, Delfine und Robben
+    reptile: Schildkröten und Seeschlangen
+    cnidarian: Korallen, Anemonen und Quallen
+    echinoderm: Seesterne und Seeigel
+    snail: Gehäuseschnecken
+    bivalve: Muscheln
+    worm: Würmer
+    sponge: Schwämme
+    tunicate: Seescheiden
+    flatworm: Plattwürmer
+    bryozoan: Moostierchen
+    comb_jelly: Rippenquallen
+    chiton: Käferschnecken
+  colour:
+    black: Schwarz
+    white: Weiß
+    grey: Grau
+    yellow: Gelb
+    orange: Orange
+    red: Rot
+    pink: Rosa
+    purple: Lila
+    blue: Blau
+    green: Grün
+    brown: Braun
+  hab:
+    coral_reef: Korallenriff
+    rocky_reef: Felsriff
+    sand: Sand
+    intertidal: Gezeitenzone
+    open_water: Freiwasser
+    estuary: Flussmündungen
+    seagrass: Seegras
+    rubble: Geröll
+    mud: Schlamm
+    mangrove: Mangroven
+    wall: Steilwände
+    kelp: Kelp
+    cave: Höhlen
+    wreck: Wracks
+    deep_water: Tiefes Wasser
+  diets:
+    invertebrates: Kleine Wirbellose
+    fish: Fische
+    algae: Algen
+    plankton: Plankton
+    detritus: Reste
+    filter_feeder: Was gerade vorbeitreibt
+    sponges: Schwämme
+    coral: Korallen
+    omnivore: So gut wie alles
+    seagrass: Seegras
+    carrion: Aas
+    jellyfish: Quallen
+    parasites: Parasiten
+  danger:
+    territorial: Verteidigt sein Revier
+    venomous_spines: Giftige Stacheln
+    may_bite: Kann beißen
+    stings: Nesselt
+    sharp_spines: Spitze Stacheln
+    venomous_barb: Giftiger Schwanzstachel
+    venomous_bite: Giftiger Biss
+    large_shark: Abstand halten
+    venomous_dart: Giftpfeil
+    stinging_bristles: Brennende Borsten
+  iucn:
+    LC: Nicht gefährdet
+    NT: Potenziell gefährdet
+    VU: Gefährdet
+    EN: Stark gefährdet
+    CR: Vom Aussterben bedroht
+    DD: Ungenügende Datengrundlage
+    EW: In der Natur ausgestorben
+    EX: Ausgestorben
+  iucn_note:
+    LC: Weit verbreitet und vorerst nicht in Schwierigkeiten.
+    NT: Steht kurz davor, gefährdet zu sein.
+    VU: Hohes Risiko, in der Natur auszusterben.
+    EN: Sehr hohes Risiko, in der Natur auszusterben.
+    CR: Extrem hohes Risiko, in der Natur auszusterben.
+    DD: Noch niemand hat genug davon gezählt, um es zu sagen.
+    EW: In der Natur gibt es keine mehr.
+    EX: Es gibt keine mehr.
+  look:
+    male: Männchen
+    female: Weibchen
+    juvenile: Jungtier
+signalpage:
+  meta_title: 'Handzeichen beim Tauchen: 57 Zeichen als Video'
+  meta_description: 'Lerne 57 Handzeichen fürs Tauchen mit kurzen Unterwasservideos: OK, Problem, wenig Luft, Sicherheitsstopp und Zeichen für Hai, Rochen, Schildkröte & Co.'
+  title: Sag es mit den *Händen*.
+  lede: 57 Unterwasserzeichen als Video. Sieh dir eins an, spiel es langsamer ab, spiegle es und finde heraus, ob du es auf 18 Metern erkennen würdest.
+  groups:
+    all: Alle 57
+    basics: Grundlagen
+    air: Luft
+    problems: Probleme
+    life: Meerestiere
+  mirror: Sicht des Buddys
+  mirror_off: Deine Sicht
+  slow: Halbes Tempo
+  normal: Normales Tempo
+  practise: Üben
+  practise_lede: Zehn Zeichen. Sag, was dein Buddy dir mitteilen will.
+  start: Los geht’s
+  score: '{n} von {x}'
+  score_all: Alle richtig. Mit dir würden wir tauchen.
+  score_most: Gut. Geh die noch mal durch, die du nicht erkannt hast.
+  score_few: Sieh sie dir lieber noch mal an, bevor du ins Wasser gehst.
+  again: Noch mal
+  stop: Zurück zu allen Zeichen
+  question: Zeichen {n} von {x}
+  note: Handzeichen unterscheiden sich je nach Land, Verband und Tauchbasis. Sprich sie immer mit deinem Buddy ab, bevor ihr ins Wasser geht.
+  in_app: In der App sind sie auch, offline, für die Fahrt zum Tauchplatz.
+support:
+  title: Support
+  meta_title: Support und Kontakt
+  meta_description: 'Hilfe zu {app}, dem Tauchlogbuch für iPhone, iPad, Mac und Apple Watch. Stell eine Frage, melde ein Problem oder schick eine Idee: Ein Mensch antwortet.'
+  intro: Deine Nachricht geht direkt an den Menschen, der {app} macht. Meistens bekommst du innerhalb von ein paar Tagen eine Antwort.
+  form_title: Schreib uns
+  kind_label: Worum geht’s?
+  kind_question: Eine Frage
+  kind_idea: Eine Idee
+  kind_bug: Etwas geht nicht
+  message_label: Deine Nachricht
+  message_placeholder: Was ist passiert, oder was möchtest du wissen?
+  email_label: Deine E-Mail-Adresse
+  email_hint: Nur, um dir zu antworten. Lass das Feld leer, wenn du keine Antwort brauchst.
+  send: Senden
+  sending: Wird gesendet …
+  sent: Gesendet. Danke dir.
+  failed: Das Senden hat nicht geklappt. Schreib bitte stattdessen eine E-Mail an {email}.
+  too_short: Schreib bitte ein bisschen mehr.
+  bad_email: Diese E-Mail-Adresse sieht nicht richtig aus.
+  email_us: Lieber per E-Mail? Schreib an {email}.
+  topics_title: Schnelle Antworten
+  topics:
+  - q: Wie verbinde ich meinen Tauchcomputer?
+    a: Schalte den Tauchcomputer in den Bluetooth- oder PC-Modus, öffne in {app} „Du“ › „Tauchcomputer“ und wähle ihn aus der Liste. Nach dem ersten Mal genügt einmal Tippen, um neue Tauchgänge zu laden. Wenn er nicht erscheint, prüfe, ob Bluetooth eingeschaltet ist und ob nicht schon die App des Herstellers mit ihm verbunden ist.
+  - q: Wie kommen meine Garmin-Tauchgänge rein?
+    a: Öffne den Tauchgang in Garmin Connect im Browser, klicke auf das Zahnrad und wähle „Original exportieren“. Öffne die Datei in {app} oder wähle sie unter „Import und Export“ aus.
+  - q: Wie übernehme ich mein altes Logbuch?
+    a: Öffne „Du“ › „Import und Export“. {app} liest UDDF-, Subsurface-, FIT- und CSV-Dateien. Hast du ein Logbuch aus Papier, wähle „Papierlogbuch“, fotografiere die Seiten und prüfe jeden Tauchgang, bevor er gesichert wird.
+  - q: Wie kündige ich mein Abo?
+    a: Öffne auf iPhone oder iPad die Einstellungen, tippe auf deinen Namen, dann auf „Abonnements“ und wähle {app}. Auf dem Mac öffnest du den App Store, klickst auf deinen Namen und dann auf „Accounteinstellungen“. Du behältst alles bis zum Ende des Zeitraums, für den du bezahlt hast.
+  - q: Ich habe ein Abo, aber es wird nicht angezeigt
+    a: Prüfe, ob du mit demselben Apple Account angemeldet bist, mit dem du das Abo gekauft hast, und mit demselben {app}-Account. Öffne dann unter „Du“ die Abo-Seite und tippe auf „Käufe wiederherstellen“. Wenn das nicht hilft, schreib uns.
+  - q: Wie bekomme ich mein Geld zurück?
+    a: Alle Zahlungen im App Store wickelt Apple ab. Stell deine Anfrage auf reportaproblem.apple.com, Apple entscheidet dann darüber.
+  - q: Wie exportiere oder lösche ich alles?
+    a: Unter „Import und Export“ sicherst du alle deine Tauchgänge als Datei. Um deinen Account und alles, was wir gespeichert haben, zu löschen, öffne „Du“ › „Account und Synchronisierung“ und wähle „Account löschen“.
+  - q: Eine Art fehlt, oder eine Angabe stimmt nicht
+    a: Sag uns über das Formular oben Bescheid oder nutze „Nicht gefunden?“ in der Tierauswahl der App. Ein Foto hilft.
+  more_title: Das fragen alle
+legal:
+  updated: 'Zuletzt aktualisiert: {date}'
+  on_page: Auf dieser Seite
+privacy:
+  title: Datenschutzerklärung
+  meta_title: Datenschutzerklärung
+  meta_description: Was {app} speichert, wo, wer noch beteiligt ist und wie du deine Daten einsiehst, exportierst oder löschst. Keine Werbung, keine Tracker, kein Verkauf.
+  lede: '{app} wird von {developer} gemacht, einer Einzelperson im Vereinigten Königreich, die für deine Daten verantwortlich ist. Die Kurzfassung: Dein Logbuch gehört dir, es gibt weder Werbung noch Tracker, und es wird niemals etwas verkauft.'
+  sections:
+  - h: Dein Account
+    p:
+    - Du brauchst einen Account, damit dein Logbuch synchronisiert und wiederhergestellt werden kann. Du meldest dich mit Apple, mit Google oder mit deiner E-Mail-Adresse an. Wir speichern deine E-Mail-Adresse, deinen Namen, falls du ihn angibst, und welche Anmeldung du verwendet hast. Wir nutzen diese Angaben, um deinen Account zu betreiben und dir zu antworten, niemals für Werbung.
+  - h: Dein Logbuch
+    p:
+    - Die Tauchgänge, Tauchplätze, Namen von Personen, Sichtungen, Brevets, Ausrüstung und Einstellungen, die du eingibst, werden auf deinen Geräten gespeichert und außerdem auf unseren Servern bei Cloudflare, damit deine Geräte auf demselben Stand sind und nichts verloren geht. Sie werden über eine verschlüsselte Verbindung übertragen und nur dazu verwendet, sie dir wieder bereitzustellen.
+    - Notfallangaben und medizinische Angaben bleiben auf deinem Gerät, es sei denn, du schaltest die Synchronisierung dafür ein. Fotos, die du zu Buddys hinzufügst, und Personen, die du mit deinen Kontakten verknüpfst, bleiben auf deinem Gerät.
+  - h: Fotos und Videos
+    p:
+    - 'Deine Fotos und Videos bleiben bei dir. Du entscheidest, ob {app} auf sie in Apple Fotos verweist oder Kopien in deiner eigenen iCloud ablegt. Wir erhalten sie nie, mit einer Ausnahme: Wenn du beim Senden eines Tauchgangs Fotos auswählst, werden kleine Kopien auf unseren Servern zum Abruf bereitgehalten und nach 30 Tagen gelöscht.'
+    - 'Farben korrigieren, ein Papierlogbuch lesen, ein gesprochenes Log anhören, eine Tauchgeschichte schreiben und Fragen zu deinem Logbuch beantworten: All das geschieht auf deinem Gerät.'
+  - h: Einen Tauchgang senden
+    p:
+    - Wenn du einen Tauchgang per Link sendest, können alle, die den Link haben, 30 Tage lang die Eckdaten des Tauchgangs sehen (Tauchplatz, Uhrzeit, Tiefe, Tiere und die ausgewählten Fotos). Deine Notizen, deine Bewertung und Unterschriften sind nicht enthalten. Beim Senden an Telefone in der Nähe gehen die Daten direkt von einem Telefon zum anderen.
+  - h: Sichtungen und Tauchplätze
+    p:
+    - Um zu zeigen, was in einer Gegend zu sehen ist, werden Sichtungen ohne deinen Namen geteilt, gerundet auf ein Gebiet von etwa 150 km Durchmesser und auf den Monat. Sie erscheinen erst, wenn mindestens zwei Taucher:innen dieselbe Art dort gemeldet haben. Name und Position eines neuen Tauchplatzes erscheinen für andere, sobald zwei Taucher:innen ihn geloggt haben. Du kannst das Teilen unter „Du“ › „Datenschutz“ ausschalten.
+  - h: Intelligente Suche
+    p:
+    - Wenn du ein Tier in eigenen Worten beschreibst, wird die Beschreibung über unseren Server an Anthropic gesendet. Deren Modell Claude schlägt vor, um welche Art es sich handeln könnte. Die Beschreibung wird ohne deinen Namen, Account oder Standort gesendet, und Anthropic verwendet sie nicht zum Trainieren seiner Modelle. Die normale Suche nach Namen findet auf deinem Gerät statt.
+  - h: Standort
+    p:
+    - '{app} fragt nur nach deinem Standort, um Tauchplätze vorzuschlagen, dir zu zeigen, was in der Nähe ist, und die Bedingungen abzurufen. Wenn du die Erinnerung bei Ankunft einschaltest, achtet dein iPhone auf Tauchplätze, an denen du schon getaucht bist; das verlässt das Gerät nie. Um Wetter, Seebedingungen und Karten abzurufen, wird eine Position an Apple Weather, Apple Maps, NASA POWER oder den Copernicus Marine Service gesendet, ohne anzugeben, wer du bist.'
+  - h: Health, Wallet und andere Apple-Funktionen
+    p:
+    - Mit deiner Erlaubnis liest {app} Tauchgänge, Tiefe und Wassertemperatur, die deine Apple Watch aufgezeichnet hat, aus Apple Health und sichert deine Tauchgänge dort als Trainings, Letzteres nur, wenn du es einschaltest. Gesundheitsdaten werden niemals für etwas anderes verwendet und niemals weitergegeben. Wenn du ein Brevet zu Apple Wallet hinzufügst, werden die Angaben nur so lange an unseren Server übermittelt, wie es zum Signieren der Karte nötig ist, und nicht gespeichert.
+  - h: Backups per E-Mail
+    p:
+    - Wenn du monatliche Backups einschaltest, wird eine Kopie deines Logbuchs hochgeladen, und du bekommst einen privaten Downloadlink per E-Mail. Wir bewahren die zehn neuesten Kopien auf und löschen sie alle, wenn du deinen Account löschst. Wer den Link hat, kann die Kopie laden. Geh mit der E-Mail also sorgsam um.
+  - h: Zahlungen
+    p:
+    - Alle Zahlungen wickelt Apple ab. Wir erhalten eine Bestätigung, dass ein Abonnement aktiv ist, verlängert oder erstattet wurde, aber niemals deine Kartendaten, deinen Namen oder deine Adresse.
+  - h: Absturzberichte und Statistik in der App
+    p:
+    - Wenn die App abstürzt, geht ein Bericht an Sentry in der Europäischen Union, mit der Art des Geräts und dem, was die App gerade getan hat. Er enthält nichts aus deinem Logbuch.
+    - '{app} zählt außerdem anonym, welche Funktionen genutzt werden, über unseren eigenen Dienst bei Cloudflare. Das umfasst niemals etwas, das du eingegeben hast, Namen, Orte oder irgendetwas, das dich identifiziert. Du kannst es unter „Du“ › „Datenschutz“ ausschalten.'
+  - h: Diese Website
+    p:
+    - 'Die Website setzt keine Cookies und enthält weder Werbung noch Tracker. Wir zählen Besuche mit demselben eigenen Dienst: die Seite, die Website, von der du kommst, das Land und die Art des Geräts. Dabei wird nichts auf deinem Gerät gespeichert und nichts erfasst, was dich identifiziert. Fehler auf einer Seite werden ohne personenbezogene Angaben an Sentry gemeldet. Wenn du eine Sprache auswählst, merkt sich dein Browser diese Wahl. Ein Foto, das du in der Farbdemo ausprobierst, verlässt nie dein Gerät.'
+    opt_out: true
+  - h: Nachrichten an uns
+    p:
+    - Wenn du uns schreibst, verwenden wir deine Nachricht und deine E-Mail-Adresse, um dir zu antworten, und bewahren den Austausch in unserem E-Mail-Postfach auf, falls du noch einmal schreibst. Wenn du uns darum bittest, löschen wir ihn.
+  - h: Wer noch beteiligt ist
+    p:
+    - Cloudflare (Server, Speicherung und E-Mail-Versand), Apple (Anmeldung, Zahlungen, Karten, Wetter), Google (Anmeldung, wenn du sie wählst), Sentry (Fehlerberichte) und Anthropic (intelligente Suche) verarbeiten Daten für uns, und zwar nur, um diese Aufgaben zu erfüllen. Einige davon befinden sich außerhalb des Vereinigten Königreichs und der Europäischen Union; dafür gelten die gesetzlich vorgeschriebenen Standardvertragsklauseln.
+  - h: Wie lange wir Daten aufbewahren
+    p:
+    - Dein Logbuch bleibt gespeichert, solange du einen Account hast, auch nach dem Ende eines Abonnements, damit du zurückkommen kannst. Gelöschte Tauchgänge lassen sich 30 Tage lang wiederherstellen. Wenn du deinen Account löschst, wird alles, was damit verknüpft ist, sofort von unseren Servern entfernt und innerhalb von 30 Tagen auch aus den Backups der Datenbank.
+  - h: Deine Rechte
+    p:
+    - Du kannst in der App alles einsehen und berichtigen, unter „Import und Export“ alles exportieren und unter „Account und Synchronisierung“ deinen Account löschen. Du kannst uns auch unter {email} um eine Kopie, eine Berichtigung oder eine Löschung bitten oder der Verwendung deiner Daten widersprechen. Wenn du mit der Antwort nicht zufrieden bist, kannst du dich bei deiner Datenschutzbehörde beschweren; im Vereinigten Königreich ist das das Information Commissioner’s Office.
+  - h: Kinder
+    p:
+    - '{app} richtet sich nicht an Kinder unter 13 Jahren, und wir speichern nicht wissentlich Daten über sie. Wenn du glaubst, dass wir das doch tun, schreib uns, und wir löschen sie.'
+  - h: Änderungen
+    p:
+    - Wenn sich diese Datenschutzerklärung ändert, ändert sich auch das Datum oben. Wenn eine Änderung wichtig ist, weist dich die App darauf hin, bevor sie in Kraft tritt.
+privacy_opt:
+  counted: Besuche mit diesem Browser werden gezählt, anonym.
+  not_counted: Besuche mit diesem Browser werden nicht gezählt.
+  out: Meine Besuche nicht zählen
+  in: Meine Besuche wieder zählen
+terms:
+  title: Nutzungsbedingungen
+  meta_title: Nutzungsbedingungen
+  meta_description: 'Die Bedingungen für die Nutzung von {app}: Account, Abonnement und Testzeitraum, Sicherheit beim Tauchen, deine Inhalte und wer wofür haftet.'
+  lede: Dies sind die Bedingungen zwischen dir und {developer}, dem Entwickler von {app}, für die Nutzung der App, des zugehörigen Dienstes und dieser Website. Mit der Nutzung stimmst du diesen Bedingungen zu.
+  sections:
+  - h: Für dein Tauchen bist du verantwortlich
+    p:
+    - '{app} ist ein Logbuch und eine Planungshilfe. Es ist kein Tauchcomputer, kein Dekompressionsplaner, kein Medizinprodukt und kein Notdienst. Beim Tauchen kannst du dich verletzen oder ums Leben kommen. Tauche im Rahmen deiner Ausbildung, verwende einen Tauchcomputer und aktuelle Tabellen, prüfe dein Gas und verlasse dich bei Entscheidungen, die deine Sicherheit betreffen, niemals auf {app}.'
+    - Nullzeiten, Gaswerte, Vorhersagen, Warnhinweise zu Arten, Notrufnummern und alles andere in der App können falsch oder veraltet sein. Überprüfe alles Wichtige anhand einer anderen Quelle. Rufe im Notfall zuerst den örtlichen Rettungsdienst.
+  - h: Dein Account
+    p:
+    - Du brauchst einen Account und musst mindestens 13 Jahre alt sein. Wenn du an deinem Wohnort noch nicht volljährig bist, muss ein Elternteil oder eine erziehungsberechtigte Person diesen Bedingungen für dich zustimmen. Schütze deine Anmeldedaten und sag uns Bescheid, wenn du glaubst, dass jemand anderes sie verwendet hat.
+  - h: Testzeitraum und Abonnement
+    p:
+    - Mit einem neuen Account kannst du {days} Tage lang alles nutzen, ohne Zahlungsdaten anzugeben. Danach kostet ein Abonnement {yearly} pro Jahr oder {monthly} pro Monat beziehungsweise den Preis, den der App Store für dein Land anzeigt.
+    - Du bezahlst über deinen Apple Account, wenn du den Kauf bestätigst. Das Abonnement verlängert sich am Ende jedes Zeitraums automatisch, es sei denn, du schaltest die Verlängerung mindestens 24 Stunden vorher in den Einstellungen deines Apple Account aus. Es gelten Apples Regeln für Erstattungen sowie jedes gesetzliche Widerrufsrecht, das dir zusteht.
+    - Ohne Abonnement lässt sich dein Logbuch nur lesen. Du kannst weiterhin alles ansehen und exportieren. Wenn der Preis steigt, informiert dich Apple vorher und bittet dich um deine Zustimmung, wo das Gesetz es verlangt.
+  - h: Die Lizenz zur Nutzung der App
+    p:
+    - Du darfst {app} auf den Apple-Geräten nutzen, die dir gehören oder die du kontrollierst, so wie es die Regeln des App Store und Apples Standard-Lizenzvertrag erlauben. Du darfst die App nicht kopieren, verkaufen oder zerlegen, den Dienst nicht automatisiert auslesen und ihn nicht so verwenden, dass andere geschädigt werden oder er nicht mehr funktioniert. Für die Open-Source-Bestandteile und die Daten in der App gelten eigene Lizenzen, die auf der Lizenzseite aufgeführt sind.
+  - h: Deine Inhalte
+    p:
+    - Dein Logbuch, deine Fotos und deine Notizen gehören dir. Du erlaubst uns, sie zu speichern und zu verarbeiten, aber nur, soweit es nötig ist, um den Dienst für dich zu betreiben. Sichtungen und Namen von Tauchplätzen, die wie in der Datenschutzerklärung beschrieben anonym geteilt werden, dürfen dauerhaft zusammengeführt und anderen Taucher:innen gezeigt werden.
+    - Teile nur, was du teilen darfst, und geh rücksichtsvoll mit den Menschen um, die darin vorkommen.
+  - h: Änderungen und Verfügbarkeit
+    p:
+    - Wir geben uns große Mühe, {app} am Laufen zu halten, können aber nicht versprechen, dass die App immer verfügbar oder fehlerfrei ist. Funktionen können sich ändern. Falls wir den Dienst jemals einstellen, kündigen wir das mit angemessener Frist an und geben dir Zeit, dein Logbuch zu exportieren.
+  - h: Beendigung
+    p:
+    - Du kannst deinen Account jederzeit löschen. Wir können einen Account sperren, der gegen diese Bedingungen verstößt oder den Dienst gefährdet, und lassen dich dein Logbuch exportieren, sofern das Gesetz dem nicht entgegensteht.
+  - h: Wofür wir haften
+    p:
+    - Nichts in diesen Bedingungen beschränkt unsere Haftung für Tod oder Körperverletzung durch unsere Fahrlässigkeit, für Betrug oder für alles andere, wofür die Haftung gesetzlich nicht beschränkt werden darf. Deine Rechte als Verbraucher:in bleiben unberührt. Darüber hinaus haften wir nur für Schäden, die eine vorhersehbare Folge unseres Verstoßes gegen diese Bedingungen sind, und nicht für geschäftliche Verluste. Soweit gesetzlich zulässig, ist unsere gesamte Haftung dir gegenüber auf den Betrag beschränkt, den du in den letzten zwölf Monaten für {app} bezahlt hast.
+  - h: Anwendbares Recht
+    p:
+    - Es gilt das Recht von England und Wales. Wenn du als Verbraucher:in anderswo lebst, behältst du den Schutz des Rechts an deinem Wohnort und kannst vor den Gerichten dort klagen.
+  - h: Änderungen dieser Bedingungen
+    p:
+    - Wir können diese Bedingungen aktualisieren. Wenn eine Änderung wichtig ist, informieren wir dich in der App, bevor sie in Kraft tritt. Wenn du nicht einverstanden bist, kannst du die Nutzung von {app} beenden und dein Logbuch exportieren.
+  - h: Kontakt
+    p:
+    - Schreib an {email}.
+licence:
+  title: Lizenzen
+  meta_title: Lizenzen
+  meta_description: Die Lizenz für die Nutzung von {app} sowie die Open-Source-Software, Schriften, Fotos und offenen Daten, die darin stecken.
+  lede: Der Vertrag für die Nutzung der App und ein Dank an die Menschen, deren Arbeit darin steckt.
+  app_title: '{app} nutzen'
+  app_body: 'Wenn du {app} aus dem App Store lädst, stimmst du Apples Standard-Lizenzvertrag für Endbenutzer (EULA) zu, zusammen mit unseren {terms}. Kurz gesagt: Du darfst die App auf Apple-Geräten nutzen, die dir gehören oder die du kontrollierst, und sie wird dir lizenziert, nicht verkauft.'
+  app_link: Apples Standardvertrag lesen
+  software_title: Open-Source-Software
+  software_body: '{app} verwendet diese Projekte. Ihre Lizenzen verlangen, dass wir das sagen, und wir tun es gern.'
+  source_offer: libdivecomputer und LibDCSwift werden unter der LGPL verwendet. Wenn du ihren Quellcode in der in der App verwendeten Fassung haben möchtest oder das, was du zum erneuten Linken brauchst, schreib an {email}.
+  data_title: Offene Daten
+  photos_title: Fotos und Illustrationen
+  photos_body: Die Tierillustrationen stammen von {app} selbst, viele davon nach Fotos, die unter offenen Lizenzen geteilt wurden. Alle Beteiligten sind auf der Seite {credits} genannt. Die Tauchfotos auf dieser Website stammen von Pexels, von den unten aufgeführten Fotograf:innen.
+  items:
+    libdivecomputer: Spricht mit Tauchcomputern
+    libdcswift: Verbindet libdivecomputer mit Apple-Geräten
+    sentry: Meldet Abstürze
+    font: Die Schrift in der App und auf dieser Website
+    osm: Tauchplätze. © OpenStreetMap-Mitwirkende
+    worms: Wissenschaftliche Namen und Systematik
+    inaturalist: Wo und wann Arten gesehen werden, und ihre gebräuchlichen Namen
+    rls: Welche Arten beim Tauchen am Riff erfasst werden
+    wikidata: Namen in vielen Sprachen und Gefährdungsstatus
+    wikipedia: Fakten zu den Arten, umformuliert und gekürzt
+    naturalearth: Die Umrisse der Kontinente
+    copernicus: Meerestemperatur, Wellen und Strömungen. Erstellt mit Informationen des E.U. Copernicus Marine Service
+    nasa: Wetter für ältere Tauchgänge, vom Projekt POWER des NASA Langley Research Center
+    appleweather: Wetter für neuere Tauchgänge und Vorhersagen
+credits:
+  title: Bildnachweise
+  meta_title: Bildnachweise
+  meta_description: Die Fotograf:innen, deren offen lizenzierte Bilder {app} geholfen haben, sein Bestimmungsbuch der Meerestiere zu illustrieren.
+  lede: Die Tierillustrationen von {app} wurden nach Referenzfotos gezeichnet, viele davon von großzügigen Menschen unter offenen Lizenzen geteilt. Hier sind die Fotograf:innen und die Tiere, die sie fotografiert haben.
+  search: Nach Namen oder Tieren suchen
+  count: '{n} Bilder'
+  loading: Liste wird geladen …
+signals:
+  ok:
+    t: OK
+    d: Daumen und Zeigefinger bilden einen Kreis, die anderen Finger sind gestreckt. Als Frage gestellt und genauso beantwortet.
+  okSurface:
+    t: OK an der Oberfläche
+    d: Beide Arme bilden über dem Kopf einen Kreis, oder eine flache Hand liegt oben auf dem Kopf.
+  up:
+    t: Auftauchen
+    d: Der Daumen zeigt nach oben. Das beendet den Tauchgang und heißt nicht „gut“.
+  down:
+    t: Abtauchen
+    d: Der Daumen zeigt nach unten.
+  stop:
+    t: Stopp
+    d: Flache Hand erhoben, Handfläche nach vorn.
+  slowDown:
+    t: Langsamer
+    d: Flache Hand, Handfläche nach unten, langsam und wiederholt nach unten bewegen.
+  level:
+    t: Diese Tiefe halten
+    d: Flache Hand, Handfläche nach unten, seitlich hin und her bewegen.
+  lookAtMe:
+    t: Schau
+    d: Zwei Finger zeigen auf deine Augen, dann auf das, was es zu sehen gibt.
+  stayTogether:
+    t: Zusammenbleiben
+    d: Beide Zeigefinger nebeneinanderhalten.
+  direction:
+    t: Da lang
+    d: Die flache Hand zeigt in die Richtung, Finger geschlossen.
+  safetyStop:
+    t: Sicherheitsstopp
+    d: 'Flache Hand, Handfläche nach unten, darunter drei nach oben gestreckte Finger der anderen Hand: drei Minuten hier.'
+  followMe:
+    t: Folge mir
+    d: Zeig auf dich und schwenk dann die Hand nach vorn in die Richtung, in die du tauchst.
+  turnAround:
+    t: Umkehren
+    d: Der Zeigefinger zeigt nach oben und zeichnet einen Kreis ins Wasser.
+  comeHere:
+    t: Komm her
+    d: Handfläche nach oben, die Finger winken heran.
+  watchMe:
+    t: Schau mir zu
+    d: Zwei Finger zeigen auf die Augen deines Buddys, dann auf deine eigenen.
+  danger:
+    t: Gefahr
+    d: Eine geballte Faust ausstrecken, dann auf die Gefahr zeigen.
+  checkBuoyancy:
+    t: Prüf deine Tarierung
+    d: Zeig auf den Inflator deines Buddys und beweg dann eine flache Hand, Handfläche nach unten, sanft auf und ab. Je nach Tauchlehrer:in sieht dieses Zeichen anders aus.
+  armsStill:
+    t: Arme ruhig halten
+    d: Verschränk die Arme vor der Brust, halte sie still und zeig dann auf deinen Buddy. Je nach Tauchlehrer:in sieht dieses Zeichen anders aus.
+  checkAir:
+    t: Wie viel Luft?
+    d: Zwei Finger tippen auf deine offene Handfläche, oder du zeigst auf das Finimeter deines Buddys. Geantwortet wird mit dem Druck in Fingern.
+  barLeft:
+    t: Restdruck in bar
+    d: Jeder Finger steht für 10 bar, sieben Finger heißen also 70 bar. Über 100 bar zeigst du zuerst das T für 100 und dann die Zehner.
+  halfTank:
+    t: 100 bar
+    d: 'Eine flache Hand quer auf die andere gelegt, sodass ein T entsteht: etwa eine halbe Flasche oder 1.500 psi. Oft der Moment zum Umkehren.'
+  lowAir:
+    t: 50 bar
+    d: 'Eine Faust vor der Brust: Du bist auf Reserve, etwa 700 psi. Zeit, mit deinem Buddy aufzutauchen.'
+  outOfAir:
+    t: Keine Luft mehr
+    d: Die flache Hand fährt quer am Hals entlang. Nimm den Zweitregler deines Buddys.
+  shareAir:
+    t: Luft teilen
+    d: 'Die Finger tippen an den Mund: Ich brauche deinen Zweitregler.'
+  problem:
+    t: Etwas stimmt nicht
+    d: Die flache Hand hin und her kippen, dann auf das Problem zeigen.
+  ears:
+    t: Ohrenproblem
+    d: 'Zeig auf dein Ohr und kipp dann die flache Hand hin und her: Druckausgleich klappt nicht.'
+  unwell:
+    t: Mir geht es nicht gut
+    d: Die Finger zeigen auf dich selbst und zeichnen ein großes Oval vor Kopf und Körper.
+  cold:
+    t: Mir ist kalt
+    d: Arme kreuzen und dich selbst umarmen.
+  cramp:
+    t: Krampf
+    d: Greif an den verkrampften Muskel und zeig darauf.
+  distressSurface:
+    t: Hilfe (an der Oberfläche)
+    d: Einen Arm über dem Kopf von einer Seite zur anderen schwenken.
+  shark:
+    t: Hai
+    d: Die flache Hand senkrecht an die Stirn halten, wie eine Flosse.
+  hammerhead:
+    t: Hammerhai
+    d: Je eine Faust links und rechts am Kopf.
+  ray:
+    t: Mantarochen
+    d: Beide Arme zur Seite strecken und langsam wie Flügel schlagen.
+  stingray:
+    t: Stechrochen
+    d: Eine flache Hand gleitet über die andere. Für einen Blaupunktrochen tippt ein Finger Punkte auf den Handrücken.
+  turtle:
+    t: Schildkröte
+    d: Eine Hand flach auf der anderen, die Daumen paddeln wie Flossen.
+  dolphin:
+    t: Delfin
+    d: Der Zeigefinger bewegt sich in Wellen nach vorn, wie ein schwimmender Delfin.
+  seal:
+    t: Seehund oder Seelöwe
+    d: Die Arme gerade nach vorn strecken und klatschen.
+  octopus:
+    t: Oktopus
+    d: Die Finger hängen von der Faust herab und schlängeln sich.
+  squid:
+    t: Kalmar
+    d: Wie der Oktopus, aber die Finger zeigen nach vorn, so wie ein Kalmar schwimmt.
+  moray:
+    t: Muräne
+    d: Die Hand öffnet und schließt sich wie ein Maul.
+  crab:
+    t: Krabbe
+    d: Beide Hände seitlich gedreht, Finger und Daumen kneifen wie Scheren.
+  lobster:
+    t: Hummer
+    d: Zeige- und Mittelfinger beider Hände öffnen und schließen sich wie eine Schere.
+  shrimp:
+    t: Garnele
+    d: Die Zeigefinger links und rechts an der Stirn nach oben, wie lange Fühler.
+  nudibranch:
+    t: Nacktschnecke
+    d: Zwei Finger stehen auf dem Rücken der anderen Hand nach oben, wie ihre Fühler.
+  seahorse:
+    t: Seepferdchen
+    d: Beide Hände bewegen sich auf und ab, als würdest du ein Steckenpferd reiten.
+  jellyfish:
+    t: Qualle
+    d: Eine Hand pulsiert, die Finger öffnen und schließen sich wie Tentakel.
+  lionfish:
+    t: Rotfeuerfisch
+    d: Die Finger beider Hände spreizen und wackeln lassen, wie seine Stacheln.
+  scorpionfish:
+    t: Skorpionfisch
+    d: Wie der Rotfeuerfisch, aber die Hände liegen oben auf dem Kopf.
+  stonefish:
+    t: Steinfisch
+    d: Eine Faust liegt auf der Handfläche der anderen Hand.
+  barracuda:
+    t: Barrakuda
+    d: Eine flache Hand macht Hackbewegungen den anderen Arm entlang.
+  pufferfish:
+    t: Kugelfisch
+    d: Die Hände zur Kugel zusammenlegen, auseinander und wieder zusammen bewegen, als würde er sich aufblasen.
+  trumpetfish:
+    t: Trompetenfisch
+    d: Die Finger bewegen sich vor dem Mund, als würdest du Trompete spielen.
+  napoleonWrasse:
+    t: Napoleon-Lippfisch
+    d: Eine Faust an der Stirn, wie sein Buckel.
+  triggerfish:
+    t: Drückerfisch
+    d: Der Zeigefinger krümmt sich, als würdest du einen Abzug drücken.
+  angelfish:
+    t: Kaiserfisch
+    d: Mit einem Finger einen Heiligenschein über den Kopf zeichnen. Auf Englisch heißt er „Engelfisch“.
+  tuna:
+    t: Thunfisch
+    d: Eine Hand dreht sich auf der anderen, als würdest du eine Dose öffnen und den Deckel abheben.
+  crocodilefish:
+    t: Krokodilfisch
+    d: Handflächen aneinander, an den Fingerspitzen öffnen und schließen, wie lange Kiefer.

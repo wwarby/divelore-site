@@ -1,0 +1,1342 @@
+meta:
+  locale: lv
+  title: '{app}: niršanas žurnāls un jūras iemītnieku ceļvedis'
+  description: 'Niršanas žurnāls ar jūras iemītnieku ceļvedi. Ātri ieraksti nirienu un uzzini, kas aizpeldēja garām: 13 000 sugu ierīcēs iPhone, iPad, Mac un Apple Watch.'
+  og_title: '{app}. Katrs niriens. Viss, ko redzēji.'
+  og_description: Niršanas žurnāls, kurā iebūvēts 13 000 sugu ceļvedis. Ierīcēm iPhone, iPad, Mac un Apple Watch.
+  og_image_alt: Zaļais jūras bruņurupucis peld zem ūdens virsmas, blakus vārdi „Katrs niriens. Viss, ko redzēji.”
+nav:
+  skip: Pāriet uz saturu
+  home: '{app}, sākumlapa'
+  main: Galvenā izvēlne
+  features: Funkcijas
+  sealife: Jūras iemītnieki
+  signals: Rokas signāli
+  price: Cena
+  support: Atbalsts
+  menu: Izvēlne
+  close: Aizvērt
+  depth_unit: m
+  depth_label: Tavs dziļums
+store:
+  get: Iegūt {app}
+  long: Lejupielādēt no App Store
+  soon: Drīzumā App Store
+  trial: '{days} dienas bez maksas, bez maksājumu datiem'
+  badge_alt: Lejupielādēt {app} no App Store
+  language: Valoda
+hero:
+  line1: Katrs niriens.
+  line2: Viss, ko redzēji.
+  lede: Niršanas žurnāls, kurā iebūvēts jūras iemītnieku ceļvedis. Ieraksti nirienu dažās sekundēs, uzzini, kas tev aizpeldēja garām, un glabā visu stāstu savā iPhone, iPad, Mac un Apple Watch.
+  down: Sākt ieniršanu
+  phone_alt: 'Lietotne {app} iPhone ekrānā: lauvzivs lapa ar izmēru, nosaukumiem un nirieniem, kuros tā redzēta'
+find:
+  title: Ko *tu* redzēji?
+  lede: Dzeltena ar melnām svītrām? Maza, sarkana, daudz kāju? Raksti tā, kā stāstītu pārējiem laivā.
+  label: Meklēt jūras iemītnieku ceļvedī
+  placeholder: Pamēģini „zili dzeltena zivs”
+  tries:
+  - oranža zivs
+  - zili dzeltena zivs
+  - punktaina raja
+  - bruņurupucis
+  - rozā kailgliemezis
+  - āmurhaizivs
+  count: 'Atbilstoši dzīvnieki: {n}'
+  count_one: Atbilst 1 dzīvnieks
+  none: Neviena ar tādu vārdu te nav. Lietotnes ceļvedis pazīst krietni vairāk.
+  note: Šīs ir lietotnes pašas ilustrācijas. Šajā vietnē to skaits ir {n}, bet lietotnē ir vairāk nekā 13 000 sugu.
+  more: Atvērt jūras iemītnieku ceļvedi
+log:
+  title: Ierakstīts, pirms tējkanna *uzvārās*.
+  lede: Velc marķieri lejup pa virvi. Pieskaries tam, ko redzēji. Niriens ir žurnālā, un visam pārējam vietas pietiks, kad vien gribēsi.
+  card: Jauns niriens
+  depth: Maks. dziļums
+  depth_hint: Velc pa virvi
+  time: Laiks dibenā
+  time_unit: min
+  less: Par piecām minūtēm mazāk
+  more_time: Par piecām minūtēm vairāk
+  saw: Ko tu redzēji?
+  save: Ierakstīt
+  again: Ierakstīt vēl vienu
+  site: Barracuda Point
+  place: Sipadana, Malaizija
+  number: '{n}. niriens'
+  species: 'Sugas: {n}'
+  species_one: 1 suga
+  saved: Ir žurnālā.
+  book: Tavs žurnāls
+  more: Viss, ko prot žurnāls
+  extras:
+  - icon: mic
+    t: Vai vienkārši izstāsti
+    d: Pastāsti telefonam par nirienu un skaties, kā veidlapa aizpildās pati.
+  - icon: camera
+    t: Vai nofotografē
+    d: Pavērs kameru pret veco papīra žurnālu un atgūsti savus nirienus lapu pa lapai.
+  - icon: bt
+    t: Vai atstāj to datoram
+    d: Lejupielādē nirienus no vairuma Bluetooth niršanas datoru vai pa taisno no Apple Watch Ultra.
+replay:
+  title: Un tad *izdzīvo* to vēlreiz.
+  lede: Tava niršanas datora dziļuma profils, kurā katrs fotoattēls un dzīvnieks piesprausts tieši savai minūtei. Velc ar pirkstu gar līniju.
+  label: Pārvietoties pa nirienu
+  depth: Dziļums
+  time: Minūte
+  temp: Ūdens
+  moments:
+  - t: Lejup gar virvi
+    d: Gāzes četrdesmit minūtēm, un nekur nav jāsteidzas.
+  - t: No ziluma iznirst vraks
+    d: Tā priekšgals ir 27 metru dziļumā.
+  - t: Bisa, pilnīgi vienaldzīga
+    d: Sešas minūtes ēda sūkli un nelikās ne par vienu zinis.
+  - t: „Spāņu šalle” rifa virspusē
+    d: Trīs centimetrus garš kailžaungliemezis. Rindā stāvēja visa laiva.
+  - t: Drošības pietura
+    d: Trīs minūtes piecos metros, skatiens augšup.
+  photo_alts:
+  - Mantas raja pret sauli
+  - Vraka priekšgals uz baltām smiltīm
+  - Nirējs fotografē bisu
+  - Violets un oranžs kailžaungliemezis
+  - Saules stari virs haizivs
+  more: Visi veidi, kā nirieni nonāk žurnālā
+colour:
+  title: Atdod attēliem *sarkano*.
+  lede: Ūdens vispirms aprij siltās krāsas. „Labot krāsas” izrēķina, ko jūra katram fotoattēlam atņēmusi, un atdod to atpakaļ. Oriģināls paliek tieši tāds, kāds tika uzņemts.
+  before: Kā uzņemts
+  after: Izlabots
+  strength: Stiprums
+  compare: Velc, lai salīdzinātu
+  pick: Izmēģini citu attēlu
+  own: Izmēģini savu attēlu
+  own_note: Tavs fotoattēls paliek šajā ierīcē. Nekas netiek augšupielādēts.
+  alts:
+  - Koraļļi zaļganā rifā
+  - Bruņurupucis atpūšas tīrīšanas stacijā
+  - Vraks jūras dibenā
+globe:
+  title: Tava pasaule, pārsvarā *zem ūdens*.
+  lede: Katra gaisma uz šī globusa ir īsta niršanas vieta. Ieraksti nirienu, un tā parādīsies arī tavā kartē. Tad nospied atskaņošanas pogu un noskaties gadiem krātus ceļojumus pēc kārtas.
+  play: Atskaņot nirēja mūžu
+  stop: Pauze
+  drag: Velc, lai pagrieztu globusu
+  stops:
+  - Stoney Cove, Anglija
+  - Dahaba, Ēģipte
+  - Marsa Alama, Ēģipte
+  - Kona, Havaju salas
+  - Sipadana, Malaizija
+  - Palau
+  counter: 'Nirieni: {n}'
+  credit: Niršanas vietas © OpenStreetMap autori
+  more: Karte, statistika un sasniegumi
+torch:
+  title: Vienmēr ir *vēl kaut kas*, ko atrast.
+  lede: 'Trīsdesmit metru dziļumā gaisma ir beigusies. Paspīdini apkārt ar lukturi: lietotne glabā sarakstu ar visu, ko tu jau redzēji, un klusām parāda arī to, ko vēl ne.'
+  hint_mouse: Virzi lukturi ar peli
+  hint_touch: Virzi lukturi ar pirkstu
+  found: Atrasti {n} no {x}
+  all: Visi atrasti. Tas jau ir sasniegums.
+  medal_note: Viens no 246 sasniegumiem. Daži no tiem ir paslēpti
+  reveal: Ieslēgt gaismu
+plan:
+  title: Viss gatavs pirms *lielā soļa*.
+  lede: Atsvaidzini signālus busiņā, pārbaudi bezdekompresijas laiku laivā un uz klāja skaļi izej pārinieka pārbaudi.
+  quiz_title: Ko tev rāda pārinieks?
+  quiz_right: Pareizi. {x}
+  quiz_wrong: Ne gluži. Tas ir „{x}”.
+  quiz_next: Nākamais signāls
+  quiz_more: Visi 57 signāli video
+  planner_title: Cik ilgi vari palikt?
+  planner_depth: Dziļums
+  planner_gas: Gāze
+  planner_gases:
+  - Gaiss
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: bezdekompresijas laiks
+  planner_deep: Šim maisījumam par dziļu
+  planner_note: Dienas pirmajam nirienam, kā palīgs plānošanai. Vienmēr nirsti pēc sava niršanas datora un savas apmācības.
+  check_title: Pārinieka pārbaude, nolasīta skaļi
+  check:
+  - Kompensators
+  - Atsvari
+  - Sprādzes
+  - Gaiss
+  - Galīgā pārbaude
+  check_note: 'Slapjas rokas telefonam nav jāaiztiek: tas nolasa katru soli un pagaida tevi.'
+  more: Viss ceļojuma plānošanai
+devices:
+  title: Viens žurnāls. *Visas Apple ierīces*.
+  lede: Tā nav izstiepta telefona lietotne. iPad ekrānā nirienu var izklāt visā plašumā, Mac ir kārtīgs rakstāmgalds, bet Apple Watch Ultra savus nirienus pārnes mājās pats.
+  pick: Parādi man
+  views:
+  - Nirienu
+  - Sugu
+  - Manu statistiku
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Trīs kolonnas, īsinājumtaustiņi, vilkšana un nomešana.
+    ipad: Divas lapas blakus vai viena gara. Pagriez, un viss pārkārtojas.
+    iphone: Viss zem viena īkšķa, pat ar slapjām rokām.
+    duo: Atveras kā žurnāls ar divām lappusēm.
+    watch: Žurnāls vienā acu uzmetienā un nitroksa pārbaude ar kronīti.
+  alts:
+  - mac: '{app} Mac datorā: žurnāls, dziļuma profils un dienas laikapstākļi līdzās'
+    ipad: Tas pats niriens iPad ekrānā
+    iphone: Tas pats niriens iPhone ekrānā
+  - mac: 'Indijas lauvzivs Mac ekrānā: izmērs, dziļums, izplatība un aizsardzības statuss'
+    ipad: Tā pati suga iPad ekrānā
+    iphone: Tā pati suga iPhone ekrānā
+  - mac: 'Statistika Mac ekrānā: laiks zem ūdens, rekordi un pats ievērojamākais'
+    ipad: Tava pasaule skaitļos iPad ekrānā
+    iphone: Gada kopsavilkums iPhone ekrānā
+  more: Kā tas izskatās katrā ierīcē
+watch:
+  title: Žurnāls
+  when: 214 · 9. dec.
+  tiles:
+  - v: '214'
+    l: Nirieni
+  - v: '173'
+    l: Sugas
+  - v: 181 h
+    l: Zem ūdens
+  - v: 38 m
+    l: Dziļākais
+more:
+  title: Un vēl *krietni vairāk*.
+  lede: 'Paskaties to, kas interesē. Pārējo izlaid: tas tevi pagaidīs, līdz ievajadzēsies.'
+  all: Skatīt visas funkcijas ({n})
+  ask:
+    t: Pajautā savam žurnālam
+    d: Vienkārši jautājumi, un atbildes top tavā ierīcē.
+    q:
+    - Kad es pēdējoreiz redzēju jūraszirdziņu?
+    - Cik nirienu man ir kopā ar Sam dziļāk par 30 metriem?
+    - Kāds bija aukstākais ūdens, kurā man gadījies nirt?
+    a:
+    - Blenny Bay, 212. nirienā. Tas bija ērkšķainais jūraszirdziņš smiltīs 9 metru dziļumā.
+    - Četrpadsmit. Dziļākais bija pie „Zenobia”, 38 metri.
+    - '4 °C, februārī Stoney Cove. Tavā piezīmē teikts: „nekad vairs”.'
+  cards:
+    t: Kartītes, ko vērts nēsāt līdzi
+    d: Tavi sertifikāti kursam piemērotā ietērpā, gatavi uzrādīšanai niršanas centrā. Tos var pievienot arī Apple lietotnei Maks.
+    names:
+    - Open Water
+    - Rifi
+    - Glābšana
+    - Vraki
+    - Nakts
+    - Dziļums
+    - Fotogrāfs
+    - Grotas
+    - Ledus
+    - Dreifs
+    - Brīvnirējs
+    - Divemaster
+  offline:
+    t: Nav signāla? Nekas.
+    d: Ceļvedis, žurnāls un nirienu ierakstīšana darbojas arī safari kuģī jūras vidū. Pārējais tiks panākts, kad būsi atpakaļ sakaru zonā.
+  buddies:
+    t: Nosūti pāriniekiem
+    d: Viens niriens visu žurnālos. Nosūti galvenos datus un fotoattēlus ikvienam, kam ir {app}.
+  share:
+    t: Radīts, lai palielītos
+    d: Pārvērt nirienu vai dzīvnieku kartītē, stāstā vai īsā filmiņā. Viss top tavā ierīcē.
+  emergency:
+    t: Palīdzība ar diviem pieskārieniem
+    d: Ārkārtas tālruņi vietai, kur atrodies, tava apdrošināšana un tavi dati. Pieejami arī bez signāla.
+  gear:
+    t: Ekipējums, kam apkope neaizmirstas
+    d: Lietotne skaita katra regulatora nirienus un pasaka, kad laiks to nodot apkopei.
+  widgets:
+    t: Tavā sākuma ekrānā
+    d: Nākamais ceļojums, pēdējais niriens, dienas signāls.
+  yours:
+    t: Tavs, un vari ņemt līdzi
+    d: Eksportē visu, izdrukā īstu žurnālu vai ik mēnesi saņem dublējumu e-pastā.
+price:
+  title: Viens abonements. *Viss* iekļauts.
+  lede: Nav līmeņu, nav slēgtu durvju, nav reklāmu. Izmēģini pilnīgi visu {days} dienas un tad izlem.
+  yearly: Gada
+  monthly: Mēneša
+  per_year: gadā
+  per_month: mēnesī
+  yearly_note: Iznāk lētāk nekā gadu maksāt pa mēnešiem.
+  items:
+  - Visas funkcijas ierīcēs iPhone, iPad, Mac un Apple Watch
+  - Neierobežots skaits nirienu, dzīvnieku, fotoattēlu un video
+  - Sinhronizācija starp visām tavām ierīcēm
+  - Viss jūras iemītnieku ceļvedis, arī bezsaistē
+  - Bez reklāmām, un nekas netiek pārdots
+  trial: Izmēģinājumam vajag kontu, bet ne maksājumu datus, tāpēc nav nekā, ko neaizmirst atcelt.
+  lapse: 'Ja pārtrauksi abonēt, žurnāls paliks tavs: joprojām varēsi to lasīt un eksportēt katru nirienu.'
+faq:
+  title: Pirms lec ūdenī
+  items:
+  - q: Vai {app} ir niršanas dators?
+    a: Nē. Tas ir žurnāls. Tajā ieraksta jau notikušus nirienus, un tas palīdz plānot nākamo, taču nekad neaizstāj tavu niršanas datoru, apmācību un veselo saprātu.
+  - q: Vai mans niršanas dators ar to darbosies?
+    a: Ļoti iespējams. {app} pa Bluetooth lejupielādē datus no daudziem Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi un citu ražotāju modeļiem. No Garmin pulksteņiem nirienus ienes ar failiem, bet Apple Watch Ultra nirieni atceļo paši.
+    link: features/dive-computers/#models
+  - q: Vai varu paņemt līdzi savu veco žurnālu?
+    a: Jā. Importē UDDF, Subsurface, FIT un izklājlapu (CSV) failus vai nofotografē papīra žurnāla lapas un pirms saglabāšanas pārbaudi, kas nolasīts.
+  - q: Vai tas darbojas bez signāla?
+    a: Jā. Nirienu ierakstīšana, viss žurnāls un sugu ceļvedis darbojas bezsaistē, un, kad signāls atgriežas, viss sinhronizējas. Savienojums vajadzīgs tikai tam, kas notiek tiešsaistē, piemēram, prognozēm un viedajai meklēšanai.
+  - q: Kas notiek, kad beidzas izmēģinājums ({days} dienas)?
+    a: Vari abonēt par {yearly} gadā vai {monthly} mēnesī. Ja neabonēsi, žurnāls būs tikai lasāms, un jebkurā brīdī to joprojām varēsi eksportēt pilnībā.
+  - q: Kur paliek mani fotoattēli?
+    a: Tavā Apple lietotnē Fotoattēli vai tavā iCloud, kā izvēlēsies. Mēs kopijas neglabājam. Ja kopā ar nirienu nosūti fotoattēlus pāriniekam, šīs kopijas pēc 30 dienām tiek izdzēstas.
+  - q: Vai ir Android versija?
+    a: Pašlaik nav. {app} ir veidota ierīcēm iPhone, iPad, Mac un Apple Watch.
+  more: Vairāk palīdzības
+end:
+  title: Kur *nirsi* nākamreiz?
+  lede: Ņem līdzi žurnālu, kas visu kārtīgi atcerēsies.
+footer:
+  features: Funkcijas
+  explore: Izpētīt
+  help: Palīdzība
+  legal: Juridiskā informācija
+  support: Atbalsts
+  privacy: Privātums
+  terms: Lietošanas noteikumi
+  licence: Licences
+  credits: Attēlu autori
+  about: Citi {developer} darbi
+  tagline: Radījis nirējs, kurš allaž aizmirsa, kā to zivi sauca.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch un App Store ir Apple Inc. preču zīmes. Pārējie nosaukumi pieder to īpašniekiem, kuriem nav nekādas saistības ar {app}.
+notfound:
+  title: Tevi aiznesusi straume
+  body: Šeit nav nekādas lapas, tikai ļoti prasmīga vardzivs, kas izliekas par akmeni. Lēnām uznirsti un sāc no gala.
+  back: Atpakaļ virspusē
+chapters:
+  title: Viss, ko tā *prot*.
+  lede: Visas funkcijas ({n}) astoņās īsās nodaļās. Sameklē to, kas tev svarīga, vai vienkārši paklejo.
+  meta_title: Visas funkcijas
+  meta_description: 'Visas {app} funkcijas: niršanas žurnāls, jūras iemītnieku ceļvedis, niršanas datoru lejupielāde, statistika, plānošana, kopīgošana un dublējumi.'
+  search: Meklēt funkcijas
+  search_placeholder: Pamēģini „nitrokss”, „foto” vai „Siri”
+  none: Nekas neatbilst. Atbalsta lapā pastāsti, ko cerēji atrast.
+  all: Visas
+  count: 'Funkcijas: {n}'
+  next: Nākamā nodaļa
+  open: Atvērt šo nodaļu
+  star: Svarīgākais
+  rest: Un sīkumi
+  try_it: Izmēģini tepat
+  sealife_demo: Iepazīsti 2 280 ceļveža dzīvnieku tepat pārlūkā.
+  signals_demo: Visi 57 signāli video un viktorīna, lai redzētu, kas palicis atmiņā.
+  sea-life:
+    name: Jūras iemītnieki
+    title: Atrodi tam *vārdu*.
+    lede: Trīspadsmit tūkstoši sugu, uzzīmētas, aprakstītas un pieejamas bezsaistē. Meklēšana neņem ļaunā, ja atceries tikai svītras.
+    meta_title: Jūras iemītnieku ceļvedis un zivju noteicējs nirējiem
+    meta_description: 'Nosaki, ko redzēji nirienā: 13 000 sugu. Meklē pēc krāsas, apraksta vai nosaukuma un veido mūža sarakstu ar datumiem, vietām un skaitu.'
+  logbook:
+    name: Žurnāls
+    title: Niriens, *ierakstīts* kā nākas.
+    lede: Trīsdesmit sekundes laivā vai stunda uz dīvāna. Žurnāls pieņem tik daudz, cik gribi pastāstīt, un nekad neuzbāžas ar jautājumiem.
+    meta_title: Niršanas žurnāla lietotne
+    meta_description: 'Ieraksti nirienu dažās sekundēs: velkot dziļuma marķieri, ar balsi vai nofotografējot papīra žurnālu. Fotoattēli, gāze, laikapstākļi, ceļojumi un meklēšana.'
+  dive-computers:
+    name: Niršanas datori
+    title: Lai *raksta* dators.
+    lede: Lejupielādē pa Bluetooth, pa taisno no Apple Watch Ultra vai no failiem, ko atstāj citas lietotnes.
+    meta_title: Niršanas datora dati tavā iPhone
+    meta_description: Lejupielādē nirienus no Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi u. c. pa Bluetooth, importē no Apple Watch Ultra, Garmin, Subsurface un UDDF.
+  stats-and-map:
+    name: Statistika un karte
+    title: Kas no tā visa *sanāk*.
+    lede: Kur tu niri, kas ir mainījies, un pa kādam pārsteigumam. Lietotne apgalvo tikai to, ko skaitļi tiešām apstiprina.
+    meta_title: Niršanas statistika, karte un sasniegumi
+    meta_description: Visas tavas niršanas vietas kartē, nirēja mūža atskaņojums, gaisa patēriņš, rekordi un 246 sasniegumi vienpadsmit kolekcijās.
+  planning:
+    name: Plānošana
+    title: Viss, kas *pirms* plunkšķa.
+    lede: Ceļojums, ekipējums, signāli, gāze un prognoze tādā secībā, kādā tev to vajadzēs.
+    meta_title: Niršanas plānotājs, rokas signāli, pārinieka pārbaude
+    meta_description: 'Plāno niršanas ceļojumu: bezdekompresijas laiks, jūras apstākļi, 57 rokas signāli video, pārinieka pārbaude, mantu saraksts, apkope un ārkārtas tālruņi.'
+  sharing:
+    name: Kopīgošana un cilvēki
+    title: Labs niriens ir *jāizstāsta*.
+    lede: Kartītes un filmiņas, ko vērts publicēt, un ātrāks ceļš, kā vienu nirienu ielikt visu žurnālos.
+    meta_title: Kopīgo nirienus un maini kartītes ar pāriniekiem
+    meta_description: Pārvērt nirienu vai sugu kartītē, stāstā vai īsā video, nosūti nirienus pārinieku žurnāliem un veido lapu katram, ar ko kopā niri.
+  devices:
+    name: Tavās ierīcēs
+    title: Kā mājās *katrā Apple ekrānā*.
+    lede: Katrai ierīcei izstrādāts atsevišķi un tad savienots ar logrīkiem, Siri un pārējo iekārtu.
+    meta_title: Niršanas žurnāls ierīcēm iPad, Mac un Apple Watch
+    meta_description: '{app} ir veidota ierīcēm iPhone, iPad, Mac un Apple Watch, ar logrīkiem, Siri, Spotlight, aktivitātēm reāllaikā, Handoff un lietotni Veselība.'
+  your-data:
+    name: Tavi dati
+    title: Tas ir *tavs* žurnāls.
+    lede: Tas strādā bez signāla, sinhronizējas, kad var, un dodas prom, kad vien tu tā saki.
+    meta_title: Niršanas žurnāls bezsaistē ar sinhronizāciju
+    meta_description: Ieraksti nirienus bez signāla, sinhronizē vēlāk. Fotoattēli paliek tavā iCloud vai Fotoattēlos. Eksports uz UDDF, CSV vai PDF un dublējums e-pastā ik mēnesi.
+features:
+  guide:
+    t: Ceļvedis ar 13 000 sugu
+    d: Zivis, haizivis, rajas, kailgliemeži, koraļļi, krabji un viss pa vidu, izvēlēti tāpēc, ka nirēji tos tiešām redz. 3 000 visbiežāk ierakstīto sugu attēli jau ir iebūvēti, tāpēc ir pieejami arī laivā bez signāla.
+  describe:
+    t: Apraksti, kā māki
+    d: „Plakans, pelēks, ierakies smiltīs, aste kā pātaga.” Viedā meklēšana izlasa tavu aprakstu un parāda ticamākos minējumus ar attēliem. Tu izvēlies to, ko redzēji.
+  species-page:
+    t: Lapa katram dzīvniekam
+    d: Īstais izmērs blakus nirējam, dzīves dziļums, izplatība pasaulē, barība un tas, vai kož. Pašā augšā ir tavi novērojumi.
+  looks:
+    t: Tēviņš, mātīte un mazulis
+    d: Dažas zivis viena mūža laikā izskatās pēc trim dažādām sugām. Visu izskatu attēli ir blakus, un vari ierakstīt tieši to, kuru redzēji.
+  any-name:
+    t: Der jebkurš nosaukums
+    d: Meklē pēc parastā, vietējā, zinātniskā vai novecojuša zinātniskā nosaukuma, vai arī tā, kā to dēvē akvāriju veikalā. Visi ved pie viena un tā paša dzīvnieka.
+  colour-search:
+    t: Meklēšana pēc krāsas
+    d: Izvēlies krāsas, ko atceries, un ceļvedis ticamākos dzīvniekus noliks pašā augšā.
+  life-list:
+    t: Tavs mūža saraksts
+    d: 'Visas sugas, ko jebkad ierakstīji: kad un kur satikāties pirmoreiz un cik bieži kopš tā laika.'
+  to-find:
+    t: Vēl jāatrod
+    d: 'Saraksta otra puse: tavās niršanas vietās bieži sastopami dzīvnieki, kuru tavā žurnālā vēl nav. Tie redzami kā klusi silueti.'
+  nearby:
+    t: Redzēts tuvumā
+    d: Ko tavā apkārtnē ierakstījuši citi nirēji. Novērojumus kopīgo anonīmi, noapaļotus līdz plašam apgabalam un mēnesim, un tie parādās tikai tad, kad sakrīt divu cilvēku novērojumi.
+  seasons:
+    t: Īstais mēnesis
+    d: Kad katrā vietā suga parasti redzama, lai rezervētu ceļojumu, kamēr mantas rajas ir tur, nevis kad tās jau prom.
+  wildlife:
+    t: Kas tur dzīvo
+    d: Izvēlies jebkuru vietu pasaulē un apskati piecdesmit dzīvniekus, ko nirēji tur ieraksta visbiežāk. Tie, kurus jau redzēji, ir atzīmēti.
+  count:
+    t: Viens bruņurupucis vai divsimt stavridu
+    d: Ar vienu pieskārienu ieraksti, cik to bija, un, ja ar skaitli nepietiek, piebilsti saviem vārdiem.
+  hazards:
+    t: Ar šo uzmanīgi
+    d: Indīgas adatas, dzēlieni, kodieni un slikts raksturs lapā ir skaidri atzīmēti.
+  conservation:
+    t: Kā tai klājas
+    d: Katras sugas aizsardzības statuss no vismazāk apdraudētas līdz kritiski apdraudētai, skalā, ko saproti vienā acu uzmetienā.
+  just-described:
+    t: Noslēpumainie dzīvnieki
+    d: Ja tā arī neizdevās noskaidrot, kas tas bija, ieraksti aprakstu. {app} saglabās tavus vārdus un vēlāk ieteiks atbilstošas sugas.
+  ask-for-species:
+    t: Neatradi?
+    d: Nosūti pieprasījumu tieši no dzīvnieku izvēles saraksta, un mēs apskatīsim, vai sugu var pievienot.
+  visual:
+    t: Sāc ar fotoattēlu
+    d: Izmanto iPhone funkciju Visual Intelligence dzīvnieka attēlam un meklē to ceļvedī.
+  folklore:
+    t: Folklora
+    d: Pamēģini sameklēt nāru. Vai kādu labi zināmu Lohnesa iemītnieci.
+  quick-log:
+    t: Ieraksti dažās sekundēs
+    d: Velc marķieri pa virvi līdz dziļumam, pieskaries laikam un tam, ko redzēji. Tavas ierastās vietas, pārinieki un gāze jau gaida.
+  voice:
+    t: Labāk pasaki
+    d: „Divdesmit divi metri, piecdesmit minūtes, ar nitroksu, kopā ar Sam, redzējām vardzivi.” Kamēr runā, veidlapa aizpildās pati un izceļ sadzirdēto, lai vari pārbaudīt.
+  paper:
+    t: Nofotografē papīra žurnālu
+    d: 'Pavērs kameru pret lapu: lietotne nolasa rokrakstu, sadala lapu nirienos un katru parāda apstiprināšanai. Viss, par ko tā nav droša, ir iezīmēts dzeltenā krāsā.'
+  dive-page:
+    t: Lapa katram nirienam
+    d: 'Profils, fotoattēli, dzīvnieki, laikapstākļi un tavas piezīmes, bet virs tiem aina, kas atbilst nirienam: rifs, vraks, nakts, ledus, brūnaļģes un citas.'
+  photos:
+    t: Fotoattēli savā vietā
+    d: Attēlus nirieniem piemeklē pēc uzņemšanas laika un piesprauž dziļuma profilam tieši tajā minūtē.
+  videos:
+    t: Arī video
+    d: Klipi stāv blakus fotoattēliem un atskaņojas tepat nirienā.
+  colour:
+    t: Labot krāsas
+    d: Atdod sarkano, ko paņēma ūdens, un ar slīdni nosaki, cik daudz. Labo vienu attēlu vai visu nirienu uzreiz. Oriģināls nekad netiek mainīts.
+  weather:
+    t: Laikapstākļi, kas neaizmirstas
+    d: Lietotne pati ieraksta debesis, gaisa temperatūru, saulrietu un mēnesi jebkuram nirienam, pat no astoņdesmitajiem gadiem.
+  gas:
+    t: Gāze un baloni
+    d: Gaiss, nitrokss un trimikss, vairāki baloni, sākuma un beigu spiediens un tavs gaisa patēriņš, jau izrēķināts.
+  kinds:
+    t: Akvalangs, brīvniršana un snorkelēšana
+    d: Katram veidam ir sava numerācija un uzskaite, un brīvniršanas nirieniem saglabājas katra elpas aizture.
+  trips:
+    t: Ceļojumi un kursi
+    d: Nirieni paši sakārtojas ceļojumos, tāpēc divas nedēļas Sarkanajā jūrā lasāmas kā nodaļa, nevis saraksts.
+  site-suggestions:
+    t: Tā pazīst vietu
+    d: 'Sāc rakstīt vai vienkārši nostājies krastā: tūkstošiem zināmu niršanas vietu un visas, ko jau ierakstīji.'
+  story:
+    t: Stāsts no tavām piezīmēm
+    d: Ierīcēs ar Apple Intelligence niriena dati un tavi ķeburi pārtop īsā, lasāmā stāstā. Tas tiek uzrakstīts tavā ierīcē.
+  ask:
+    t: Pajautā savam žurnālam
+    d: „Kad es pēdējoreiz redzēju jūraszirdziņu?” Ierīcēs ar Apple Intelligence jautā vienkāršiem vārdiem. Atbilde nāk no taviem nirieniem un top tavā ierīcē.
+  search-all:
+    t: Viena meklēšana visam
+    d: Nirieni, vietas, cilvēki, dzīvnieki, fotoattēli, signāli un iestatījumi vienā meklēšanas laukā.
+  recents:
+    t: Tā atceras, kur un ar ko
+    d: Pēdējie pārinieki, gidi, niršanas centri un vietas katrā nirienā ir viena pieskāriena attālumā.
+  merge:
+    t: Apvienot un sadalīt
+    d: Divi datori, viens niriens? Apvieno tos un saglabā abus profilus. Pa vidu uzniri? Sadali divos. Abas darbības var atsaukt.
+  stickers:
+    t: Izveido uzlīmi
+    d: Pārvērt nirienu mazā zīmējumā ar Image Playground ierīcēs, kurās tas ir pieejams.
+  bluetooth:
+    t: Lejupielāde pa Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon un citi. Savieno pārī vienreiz, un pēc katra niriena pietiks ar vienu pieskārienu.
+  watch-ultra:
+    t: Apple Watch Ultra, automātiski
+    d: Pulkstenī reģistrētie nirieni ierodas ar dziļumu un temperatūru, gatavi pievienošanai. Bez kabeļiem un eksportēšanas.
+  import:
+    t: Paņem līdzi veco žurnālu
+    d: UDDF, Subsurface, FIT un izklājlapas pārceļas fonā, un nekas netiek importēts divreiz.
+  garmin:
+    t: Garmin pulksteņi
+    d: Eksportē nirienu no Garmin Connect kā FIT failu un atver to lietotnē {app} ar visu profilu, gāzēm un elpas aizturēm.
+  background:
+    t: Turpina bez tevis
+    d: Ilgas lejupielādes un lieli importi turpinās, kamēr dari ko citu, un gaita ir redzama bloķēšanas ekrānā.
+  matching:
+    t: Bez dublikātiem
+    d: Lejupielādi savieno ar nirienu, ko jau ierakstīji ar roku, un papildina tikai to, kā trūkst.
+  several:
+    t: Divi datori vienā nirienā
+    d: Saglabā abus rādījumus un pārslēdz grafiku no viena uz otru.
+  open-in:
+    t: Atvērt lietotnē {app}
+    d: Pieskaries niriena failam lietotnē Pasts, Faili vai Ziņas, un tas uzreiz nonāks žurnālā.
+  journey:
+    t: Atskaņo savu nirēja mūžu
+    d: Nospied atskaņošanu, un karte aizceļos no pirmā niriena līdz pēdējam, bet skaitītājs pa ceļam kāps.
+  findings:
+    t: Ko pamanīja skaitļi
+    d: „Spēcīga straume tev maksā par 9 % vairāk gaisa.” „Visvairāk redzi kopā ar Alex.” Pie katra secinājuma norādīts, uz cik nirieniem tas balstās, un, kamēr to nav gana, tas neparādās.
+  milestones:
+    t: 246 sasniegumi
+    d: Par aukstu ūdeni, agriem rītiem, jaunām valstīm, kopīgiem nirieniem un spēju pamanīt sīkumus. Nekad par iešanu dziļāk, nekā vajadzētu.
+  air-use:
+    t: Gaisa patēriņš
+    d: 'Kā tas mainās gadu gaitā un kas to ietekmē: straume, aukstums, dziļums, kompānija.'
+  world:
+    t: Tava pasaule
+    d: Visas valstis un jūras, kurās niri, salīdzinātas pēc redzamības, ūdens siltuma, vērtējuma un jaunām sugām.
+  year:
+    t: Tavs gads
+    d: Katra diena zem ūdens kā kvadrātiņš, tavi labākie mēneši un viss jaunais.
+  buddies-stats:
+    t: Tu un viņi
+    d: Cik nirienu tev bijis kopā ar katru cilvēku, kur un ko kopā redzējāt.
+  site-pages:
+    t: Lapa katrai vietai
+    d: Visi tavi nirieni tur, ko redzēji, kādi parasti ir apstākļi un ar ko kopā niri.
+  your-sites:
+    t: Vietas no visurienes
+    d: Tūkstošiem zināmu niršanas vietu kartē. Jaunas parādās, kad tās ierakstījis vairāk nekā viens nirējs.
+  hidden-medals:
+    t: Slēptās medaļas
+    d: Neko neteiksim, lai nesabojātu pārsteigumu.
+  teaser:
+    t: Kas jauns sausajās dienās
+    d: Ja kādu laiku nenirsti, žurnāls atveras ar nelielu faktu par tavu niršanu.
+  signals:
+    t: 57 rokas signāli video
+    d: Tos zem ūdens rāda nirējs pilnā ekipējumā. Palēnini vai apgriez, lai redzētu tā, kā redz pārinieks.
+  planner:
+    t: Niršanas plānotājs
+    d: Velc dziļumu un redzi bezdekompresijas laiku, skābekļa spiedienu un piemērotāko maisījumu gaisam un nitroksam, arī augstkalnē vai saldūdenī. Tas ir plānošanai un nekad neaizstāj tavu niršanas datoru.
+  trip-plan:
+    t: Nākamais ceļojums vienuviet
+    d: Datumi, laika atskaite, kāda tajā laikā parasti ir jūra, prognoze, kad brauciens tuvu, un ko tur varētu ieraudzīt.
+  practise:
+    t: Trenē signālus
+    d: Telefons tēlo pārinieku. Tu saki, ko signāls nozīmē.
+  buddy-check:
+    t: Pārinieka pārbaude, kas runā
+    d: Skaļi nolasa katru soli un gaida, līdz pasaki, ka tas izdarīts, tāpēc slapjas rokas telefonam nepieskaras.
+  conditions:
+    t: Jūra un debesis
+    d: Ūdens temperatūra, viļņi, straumes un vējš tur, kurp dodies, tagad un parastā gadā.
+  packing:
+    t: Mantu saraksts
+    d: Saprātīgs saraksts, ar ko sākt, papildināts ar tavu ekipējumu. Atzīmē, kad manta ir somā.
+  emergency:
+    t: Ārkārtas situācijā
+    d: Pareizie tālruņa numuri vietai, kur atrodies, arī niršanas negadījumu līnijas, un ko darīt, kamēr gaidi palīdzību. Darbojas bez signāla un ir atverama no jebkuras vietas lietotnē.
+  emergency-details:
+    t: Tavi dati pa rokai
+    d: Apdrošināšana, medicīniskās piezīmes un kam zvanīt, vienā lapā, ko vari kādam parādīt. Tā paliek tavā ierīcē, ja vien neizvēlies to sinhronizēt.
+  gear:
+    t: Ekipējums un apkope
+    d: Katram regulatoram, datoram un hidrotērpam ir savs nirienu skaits, un lietotne atgādina, kad pienācis laiks apkopei vai baterijas maiņai.
+  renewals:
+    t: Nekas nenoilgst nemanot
+    d: Atgādinājums, pirms beidzas apdrošināšanas, medicīniskās anketas vai sertifikāta termiņš.
+  cert-cards:
+    t: Sertifikātu kartītes
+    d: Katras tavas kartītes priekšpuse un aizmugure, ar kursam atbilstošu ainu un pietiekami liela, lai izlasītu pāri letei.
+  wallet:
+    t: Kartītes Apple lietotnē Maks
+    d: Pievieno sertifikātu lietotnei Maks, un nirienu skaits uz tā vienmēr būs aktuāls.
+  arrival:
+    t: Atgādinājums ierodoties
+    d: Ja to ieslēgsi, {app} piedāvās sākt ierakstu, kad ieradīsies vietā, kur jau niri. Tava atrašanās vieta ierīci nekad nepamet.
+  share-studio:
+    t: Kopīgošanas studija
+    d: Pārvērt nirienu, ceļojumu vai dzīvnieku attēlā ierakstam, stāstam vai ziņai. Izvēlies, kas tajā ir un kā tur nav.
+  send-dive:
+    t: Nosūti pāriniekiem
+    d: Kopīgo niriena galvenos datus un izvēlētos fotoattēlus ar visiem, kas tur bija, tuvumā vai ar saiti. Viņi tos pārskata, un niriens nonāk viņu žurnālā. Arī viņiem vajadzēs {app}.
+  buddy-swap:
+    t: Kartīšu apmaiņa ar pārinieku
+    d: Pietuviniet abus telefonus, un jūs jau esat viens otra žurnālā kopā ar fotoattēlu.
+  share-video:
+    t: Īsa filmiņa par nirienu
+    d: Uzzīmējas profils, iepeld dzīvnieki, kartē iekrīt kniepadata. Desmit līdz trīsdesmit sekundes, un viss top tavā ierīcē.
+  species-cards:
+    t: Palielies ar novērojumu
+    d: 'Kartīte pašam dzīvniekam: nosaukumi, izmērs un vieta, kur to satiki.'
+  people:
+    t: Lapa katram cilvēkam
+    d: Visi jūsu kopīgie nirieni no pirmā līdz pēdējam. Pievieno fotoattēlu vai izlabo vārdu visos nirienos uzreiz.
+  contacts:
+    t: Izvēlies no kontaktiem
+    d: Pievieno pārinieku no adrešu grāmatas, nedodot {app} piekļuvi pārējiem kontaktiem.
+  share-from-photos:
+    t: No Fotoattēliem uz nirienu
+    d: Kopīgo attēlus no lietotnes Fotoattēli uz {app}, un tie pēc laika paši atradīs īsto nirienu.
+  community:
+    t: Noder citiem nirējiem
+    d: Tavi novērojumi palīdz visiem redzēt, kas kur mīt, bez tava vārda, precīzas vietas un datuma. Ja negribi, izslēdz to.
+  iphone:
+    t: iPhone
+    d: 'Veidots vienam īkšķim laivā, kas šūpojas: lielas pogas, un dzeltenā vienmēr nozīmē „ierakstīt nirienu”.'
+  ipad:
+    t: iPad
+    d: Horizontāli saraksts vienā pusē un niriens otrā, vertikāli šaura sānjosla, un parakstīties var ar Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Īsta Mac lietotne: viens logs, sānjosla, īsinājumtaustiņi, vilkšana un nomešana un vadīkla izvēlņu joslā.'
+  watch-app:
+    t: Apple Watch
+    d: Žurnāls vienā acu uzmetienā, komplikācijas nākamajam ceļojumam un nitroksa dziļuma pārbaude, ko griez ar kronīti.
+  watch-site:
+    t: Niršanas vieta uz rokas
+    d: Kad ierodies vietā, kur jau niri, pulkstenis var parādīt, ko tur redzēji pagājušajā reizē.
+  widgets:
+    t: Logrīki
+    d: Nākamais ceļojums, pēdējais niriens, šajā dienā, nākamais sasniegums, dienas suga un signāls. Visos izmēros sākuma ekrānā, bloķēšanas ekrānā, StandBy režīmā un Mac darbvirsmā.
+  live-activity:
+    t: Reāllaikā niršanas dienās
+    d: Starp nirieniem bloķēšanas ekrānā tiek skaitīts tavs virsmas intervāls.
+  siri:
+    t: Siri un Īsceļi
+    d: Pajautā, kad un ar ko niri pēdējoreiz, vai palūdz ierakstīt nirienu.
+  spotlight:
+    t: Spotlight meklēšanā
+    d: Tavi nirieni, vietas un dzīvnieki parādās, kad meklē savā iPhone vai Mac.
+  controls:
+    t: Vadības centrs
+    d: Ieraksti nirienu vai atver ārkārtas situāciju lapu no vadības centra, bloķēšanas ekrāna vai ar darbības pogu.
+  focus:
+    t: Fokuss niršanas ceļojumiem
+    d: Kamēr ieslēgts ceļojuma Fokuss, {app} atveras pie ceļojuma un pārējos paziņojumus pietaupa vēlākam laikam.
+  handoff:
+    t: Handoff
+    d: Sāc telefonā, pabeidz Mac datorā tieši no tās pašas vietas.
+  health:
+    t: Apple lietotne Veselība
+    d: Ja gribi, lai nirieni skaitās, saglabā tos kā zemūdens treniņus. Funkcija ir izslēgta, līdz to ieslēgsi.
+  translation:
+    t: Piezīmes jebkurā valodā
+    d: Piezīmi vai aprakstu citā valodā var iztulkot tavā ierīcē.
+  units:
+    t: Tavas mērvienības
+    d: Metri vai pēdas, bāri vai psi, Celsijs vai Fārenheits, kilogrami vai mārciņas. Kombinē, kā patīk.
+  languages:
+    t: Dzīvnieki tavā valodā
+    d: Sugu nosaukumi desmitiem valodu, arī tas, kā tās sauc valstī, kur tās redzēji.
+  offline:
+    t: Darbojas bez signāla
+    d: Nirienu ierakstīšana, žurnāls, fotoattēli un sugu ceļvedis ir tavā ierīcē. Prognozes un viedā meklēšana pieklājīgi pagaida, līdz atgriezīsies tīklā.
+  sync:
+    t: Vienmēr vienā solī
+    d: Izlabo iPad ierīcē, un tas redzams telefonā. Ja vienu nirienu maina divās ierīcēs, saglabājas abas izmaiņas.
+  own-cloud:
+    t: Tavi fotoattēli paliek tavi
+    d: Tie glabājas tavā Apple lietotnē Fotoattēli vai tavā iCloud, kā izvēlēsies. Mēs tos neglabājam, un krātuve nav jāpērk.
+  backups:
+    t: Dublējumi tavās rokās
+    d: Pilna kopija jebkurā tevis izvēlētā mapē, mirkli pēc katras izmaiņas.
+  email-backup:
+    t: Dublējums e-pastā
+    d: Reizi mēnesī, ja vēlies, saite visa satura lejupielādei.
+  export:
+    t: Vari aiziet jebkurā brīdī
+    d: Eksportē visus nirienus UDDF formātā, ko lasa arī citi niršanas žurnāli, vai kā izklājlapu.
+  printed:
+    t: Drukāts žurnāls
+    d: Izkārto visus nirienus, vienu ceļojumu vai kursu kā īstu žurnālu A4 vai Letter formātā, ar fotoattēliem un vietu parakstiem.
+  bin:
+    t: Ja nu pārdomā
+    d: Izdzēstie nirieni vēl trīsdesmit dienas pagaida, ja gadījumā pārdomā.
+  read-only:
+    t: Nekādu ķīlnieku
+    d: Ja abonements beidzas, joprojām vari atvērt katru nirienu un eksportēt visus.
+  privacy-first:
+    t: Bez reklāmām un izsekotājiem
+    d: Nekas netiek pārdots, un neviens tev neseko. Lietošanas statistika ir anonīma, un to var izslēgt.
+  big-logbooks:
+    t: Gatavs lieliem žurnāliem
+    d: Pārbaudīts ar 5 000 nirienu arī vecākās ierīcēs.
+animals:
+  '137206': Zaļais jūras bruņurupucis
+  '220083': Mauru elks
+  '159559': Parastā lauvzivs
+  '214557': Baltspuru rifu haizivs
+  '217502': Milzu murēna
+  '210788': Dienas astoņkājis
+  '764917': Zilais pūķis
+  '278243': Baltplankumu ērgļraja
+  '278400': Parastā klaunzivs
+  '220001': Imperatora eņģeļzivs
+  '219683': Dzeltenā ķirurgzivs
+  '220317': Lielspuru rifu kalmārs
+  '212237': Parastais jūraszirdziņš
+  '1667027': Sēru sēpija
+  '217529': Lentveida murēna
+  '217851': Krāsainā vardzivs
+  '1026118': Okeāna mantas raja
+  '273264': Mandarīnzivs
+  '135301': Lauvas krēpju medūza
+  '282248': Lapainais jūras pūķis
+  '220297': Pāva dievlūdzējgarnele
+search_words:
+  fish: zivs, zivis, zivi, zivju, zivij, zivīm, zivtiņa, zivtiņas, zivtiņu, zivtele
+  shark: haizivs, haizivis, haizivi, haizivju, haizivij, haizivīm, haizivtiņa
+  ray: raja, rajas, raju, rajai, rajām, rajveidīgais
+  slug: kailgliemezis, kailgliemeži, kailgliemezi, kailgliemežu, kailgliemezītis, jūras kailgliemezis, jūras kailgliemeži, gliemezis bez čaulas, gliemezis bez mājas
+  nudibranch: kailžaungliemezis, kailžaungliemeži, kailžaungliemezi, kailžaungliemežu, kailžaunis, kailžauņi, kailžauni, kailžauņu, kailžauņu gliemezis
+  crab: krabis, krabji, krabi, krabju, krabjiem, krabītis, krabīši
+  shrimp: garnele, garneles, garneli, garneļu, garnelēm, garnelīte, krevete, krevetes, kreveti, krevešu
+  lobster: omārs, omāri, omāru, langusts, langusti, langustu, langusta, langustes, jūras vēzis, vēzis, vēži
+  octopus: astoņkājis, astoņkāji, astoņkāju, astoņkājim, astoņkājītis, oktopuss
+  squid: kalmārs, kalmāri, kalmāru, kalmāriem, kalmāriņš
+  cuttlefish: sēpija, sēpijas, sēpiju, sēpijām, tintes zivs, tinteszivs
+  jellyfish: medūza, medūzas, medūzu, medūzai, medūzām, medūziņa
+  coral: korallis, koralļi, koraļļi, koralli, koraļļu, koraļļiem
+  anemone: aktīnija, aktīnijas, aktīniju, anemone, anemones, anemoni, anemoņu, jūras anemone, jūras anemones, jūras roze
+  starfish: jūraszvaigzne, jūraszvaigznes, jūraszvaigzni, jūras zvaigzne, jūras zvaigznes, jūras zvaigzni, jūras zvaigžņu, zvaigzne, zvaigznes
+  urchin: jūras ezis, jūras eži, jūras ezi, jūras ežu, jūrasezis, jūraseži, ezis, eži, ezi
+  snail: gliemezis, gliemeži, gliemezi, gliemežu, gliemezītis, jūras gliemezis, jūras gliemeži
+  shell: gliemežvāks, gliemežvāki, gliemežvāku, čaula, čaulas, čaulu, gliemežnīca
+  clam: gliemene, gliemenes, gliemeni, gliemeņu, tridakna, tridaknas, ķemmīšgliemene
+  worm: tārps, tārpi, tārpu, tārpiņš, jūras tārps
+  sponge: sūklis, sūkļi, sūkli, sūkļu, jūras sūklis, jūras sūkļi
+  turtle: bruņurupucis, bruņurupuči, bruņurupuci, bruņurupuču, bruņurupucītis, jūras bruņurupucis, jūras bruņurupuči, jūrasbruņurupucis
+  snake: čūska, čūskas, čūsku, jūras čūska, jūras čūskas, jūras čūsku
+  whale: valis, vaļi, vali, vaļu, vaļiem, valēns
+  dolphin: delfīns, delfīni, delfīnu, delfīniem, delfīnēns
+  seal: ronis, roņi, roni, roņu, ronēns, jūras lauva, jūras lauvas, jūras lauvu, lauvronis, lauvroņi
+  eel: zutis, zuši, zuti, zušu, zutim
+  seahorse: jūraszirdziņš, jūraszirdziņi, jūraszirdziņu, jūras zirdziņš, jūras zirdziņi, jūras zirdziņu, jūraszirgs, jūras zirgs
+  manta: manta, mantas, mantu, mantraja, mantas raja, mantas rajas, mantas raju, manta raja, milzu manta
+  stingray: dzeloņraja, dzeloņrajas, dzeloņraju, dzeloņu raja, dzeļraja
+  moray: murēna, murēnas, murēnu, murēnai, murēnām
+  barracuda: barakuda, barakudas, barakudu, barakudām
+  lionfish: lauvzivs, lauvzivis, lauvzivi, lauvzivju, lauvas zivs, lauvaszivs, lauvu zivs
+  clownfish: klaunzivs, klaunzivis, klaunzivi, klaunzivju, klauna zivs, klaunu zivs, anemonzivs, nemo
+  butterflyfish: tauriņzivs, tauriņzivis, tauriņzivi, tauriņzivju, tauriņu zivs
+  parrotfish: papagaiļzivs, papagaiļzivis, papagaiļzivi, papagaiļzivju, papagaiļu zivs
+  pufferfish: puferzivs, puferzivis, puferzivi, puferzivju, pūšļzivs, uzpūtējzivs, fugu, ežzivs, ežzivis
+  hammerhead: āmurhaizivs, āmurhaizivis, āmurhaizivi, āmurhaizivju, āmurzivs, āmurzivis, āmurzivi, āmurgalva, āmurgalvas haizivs
+  black: melns, melna, melni, melnas, melnu, melnām, melniem, melnais, melnā, tumšs, tumša, tumši, tumšas, tumšu
+  white: balts, balta, balti, baltas, baltu, baltām, baltiem, baltais, baltā
+  grey: pelēks, pelēka, pelēki, pelēkas, pelēku, pelēkām, pelēkiem, pelēkais, pelēkā, sudrabains, sudrabaina, sudrabaini, sudrabota, sudrabots
+  yellow: dzeltens, dzeltena, dzelteni, dzeltenas, dzeltenu, dzeltenām, dzelteniem, dzeltenais, dzeltenā, zeltains, zeltaina, zeltaini
+  orange: oranžs, oranža, oranži, oranžas, oranžu, oranžām, oranžiem, oranžais, oranžā
+  red: sarkans, sarkana, sarkani, sarkanas, sarkanu, sarkanām, sarkaniem, sarkanais, sarkanā
+  pink: rozā, rozīgs, rozīga, rozīgi, sārts, sārta, sārti, sārtas, sārtu
+  purple: violets, violeta, violeti, violetas, violetu, violetām, violetiem, violetais, violetā, lillā, purpura, ceriņkrāsas
+  blue: zils, zila, zili, zilas, zilu, zilām, ziliem, zilais, zilā, gaišzils, gaišzila, gaišzili, tumšzils, tumšzila, tumšzili, zilgans, zilgana
+  green: zaļš, zaļa, zaļi, zaļas, zaļu, zaļām, zaļiem, zaļais, zaļā, zaļgans, zaļgana, zaļgani
+  brown: brūns, brūna, brūni, brūnas, brūnu, brūnām, brūniem, brūnais, brūnā, brūngans, brūngana, bēšs, bēša
+  tiny: sīks, sīka, sīki, sīkas, sīku, sīciņš, sīciņa, sīciņi, sīkulis, pavisam mazs, pavisam maza, ļoti mazs, ļoti maza
+  small: mazs, maza, mazi, mazas, mazu, mazais, mazā, neliels, neliela, nelieli, maziņš, maziņa
+  big: liels, liela, lieli, lielas, lielu, lielais, lielā, palielis, paliela
+  huge: milzīgs, milzīga, milzīgi, milzīgas, milzīgu, milzu, gigantisks, gigantiska, ļoti liels, ļoti liela
+  long: garš, gara, gari, garas, garu, garais, garā, garām, gariem, iegarens, iegarena
+  thin: tievs, tieva, tievi, tievas, tievu, plāns, plāna, šaurs, šaura, slaids, slaida, slaidi
+  round: apaļš, apaļa, apaļi, apaļas, apaļu, apaļīgs, apaļīga, resns, resna, resni, resnas, tukls, tukla
+  flat: plakans, plakana, plakani, plakanas, plakanu, plakanais, plakanā, saplacināts, saplacināta
+  striped: svītrains, svītraina, svītraini, svītrainas, svītrainu, svītra, svītras, svītru, svītrām, svītrots, svītrota, strīpains, strīpaina, strīpaini, strīpas, strīpām
+  spotted: punktains, punktaina, punktaini, punktainas, punktainu, punkti, punktiem, punktiņi, punktiņiem, plankumains, plankumaina, plankumaini, plankumi, plankumiem, raibs, raiba, raibi, lāsumains, lāsumaina
+  spiky: adatains, adataina, adataini, adatas, adatām, dzeloņains, dzeloņaina, dzeloņaini, dzeloņi, dzeloņiem, dzelkšņains, dzelkšņaina, ass, asa, asi
+  transparent: caurspīdīgs, caurspīdīga, caurspīdīgi, caurspīdīgas, caurspīdīgu, dzidrs, dzidra, stiklains, stiklaina, var redzēt cauri
+  legs: kāja, kājas, kāju, kājām, kājiņas, kājiņām
+  claws: spīle, spīles, spīļu, spīlēm, knaibles, knaiblēm, žņaugas, žņaugām
+  tentacles: tausteklis, taustekļi, taustekļu, taustekļiem, tentakuls, tentakuli, tentakuļi, tentakuliem
+  arms: roka, rokas, roku, rokām, taustekļrokas
+  wings: spārns, spārni, spārnu, spārniem
+  skip: un, ar, vai, bet, ļoti, daudz, no, uz, pie, pa, kā, es, mēs, tas, tā, to, tāds, tāda, tādu, kāds, kāda, kaut kas, viens, viena, redzēju, redzējām, bija, ir, izskatās, izskatījās, pēc, līdzīgs, līdzīga, krāsā, krāsas, dzīvnieks, dzīvnieki, dzīvnieku, radījums
+computers:
+  title: Vai tavējais ir *sarakstā*?
+  lede: '{app} nolasa daudzus niršanas datorus (modeļi: {n}, ražotāji: {m}). Ja tavējā te nav, derēs jebkurš dators, kura lietotne eksportē UDDF, FIT vai CSV failus.'
+  search: Atrodi savu niršanas datoru
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Niršanas datori: {n}'
+  none: Sarakstā vēl nav. Eksportē UDDF, FIT vai CSV failu no ražotāja lietotnes vai uzraksti atbalstam un palūdz to pievienot.
+  bluetooth: Pa Bluetooth
+  garmin: No failiem, ko eksportē Garmin Connect
+  apple: No Apple lietotnes Veselība, automātiski
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Jūras iemītnieku ceļvedis: 2 280 jūras dzīvnieku'
+  meta_description: Meklē 2 280 ilustrētu jūras dzīvnieku pēc nosaukuma, krāsas vai apraksta. Katram izmērs, dziļums, izplatība, barība un nosaukumi citās valodās.
+  title: Iepazīsties ar *vietējiem*.
+  lede: Pieskaries dzīvniekam un skaties, kā tas peld. Šī ir tikai paraudziņa no ceļveža lietotnē {app}, kas pazīst vairāk nekā 13 000 sugu.
+  search: Meklēt pēc nosaukuma vai apraksta
+  placeholder: Sīka oranža zivs, ērgļraja, gara tieva zivs…
+  colours: Krāsas
+  groups_label: Veids
+  all: Viss
+  sort: Kārtot
+  sorts:
+  - Biežāk redzētie
+  - No A līdz Z
+  - Vispirms lielākie
+  - Vispirms mazākie
+  count: 'Dzīvnieki: {n}'
+  none: Nekas šeit neatbilst. Lietotnē vari to aprakstīt vienā teikumā, un MI noskaidros, kas tas bija.
+  reset: Sākt no jauna
+  surprise: Pārsteidz mani
+  close: Aizvērt
+  previous: Iepriekšējais dzīvnieks
+  next: Nākamais dzīvnieks
+  also: Saukts arī par
+  size: Izaug līdz
+  size_diver: Blakus nirējam
+  size_hand: Blakus plaukstai
+  depth: Parastais dziļums
+  water: Ūdens
+  range: Kur pasaulē novērots
+  habitat: Dzīvotne
+  life: Mūža ilgums
+  life_years: Līdz {n} g.
+  seen: Visbiežāk redzēts
+  seen_rank: '{n}. vieta no 2 280'
+  care: Uzmanies
+  assessed: Novērtēts {y}. gadā.
+  wiki: Vairāk Vikipēdijā
+  ai_title: Lietotnē vienkārši apraksti.
+  ai: „Plakans, brūns, ar ziliem punktiem, ierakās smiltīs.” {app} ar MI palīdzību no šāda teikuma noskaidro, ko tu redzēji. Šajā lapā var meklēt pēc nosaukuma, krāsas, izmēra un veida.
+  diet: Barība
+  looks: Citi izskati
+  names: Citās valodās
+  names_more: Rādīt visus ({n})
+  status: Kā tai klājas
+  photo: 'Ilustrācija pēc fotoattēla, autors: {x}'
+  drawing: 'Ilustrācija: {app}'
+  in_app: Redzēji tādu? Ieraksti lietotnē {app}.
+  link: Copy a link
+  copied: Nokopēts
+  data: Fakti par sugām no Vikipēdijas, Wikidata, WoRMS un iNaturalist. Skati licenču lapu.
+  group:
+    fish: Zivis
+    shark_ray: Haizivis un rajas
+    nudibranch: Kailžaungliemeži un kailgliemeži
+    octopus_squid: Astoņkāji, kalmāri un sēpijas
+    crustacean: Krabji, garneles un omāri
+    mammal: Vaļi, delfīni un roņi
+    reptile: Bruņurupuči un jūras čūskas
+    cnidarian: Koraļļi, aktīnijas un medūzas
+    echinoderm: Jūras zvaigznes un eži
+    snail: Jūras gliemeži
+    bivalve: Gliemenes un ķemmīšgliemenes
+    worm: Tārpi
+    sponge: Sūkļi
+    tunicate: Ascīdijas
+    flatworm: Plakantārpi
+    bryozoan: Sūneņi
+    comb_jelly: Ribmedūzas
+    chiton: Hitoni
+  colour:
+    black: Melns
+    white: Balts
+    grey: Pelēks
+    yellow: Dzeltens
+    orange: Oranžs
+    red: Sarkans
+    pink: Rozā
+    purple: Violets
+    blue: Zils
+    green: Zaļš
+    brown: Brūns
+  hab:
+    coral_reef: Koraļļu rifs
+    rocky_reef: Akmeņains rifs
+    sand: Smiltis
+    intertidal: Piekraste
+    open_water: Atklāts ūdens
+    estuary: Upju grīvas
+    seagrass: Jūraszāle
+    rubble: Koraļļu drupas
+    mud: Dūņas
+    mangrove: Mangrovju audzes
+    wall: Sienas
+    kelp: Brūnaļģes
+    cave: Alas
+    wreck: Vraki
+    deep_water: Dziļi ūdeņi
+  diets:
+    invertebrates: Sīki bezmugurkaulnieki
+    fish: Zivis
+    algae: Aļģes
+    plankton: Planktons
+    detritus: Pārpalikumi
+    filter_feeder: Viss, kas dreifē garām
+    sponges: Sūkļi
+    coral: Koraļļi
+    omnivore: Gandrīz viss
+    seagrass: Jūraszāle
+    carrion: Maitas
+    jellyfish: Medūzas
+    parasites: Parazīti
+  danger:
+    territorial: Sargā teritoriju
+    venomous_spines: Indīgas adatas
+    may_bite: Var iekost
+    stings: Dzeļ
+    sharp_spines: Asas adatas
+    venomous_barb: Indīgs dzelonis
+    venomous_bite: Indīgs kodiens
+    large_shark: Turies atstatu
+    venomous_dart: Indīga harpūniņa
+    stinging_bristles: Dzeļoši sariņi
+  iucn:
+    LC: Vismazāk apdraudēta
+    NT: Gandrīz apdraudēta
+    VU: Jutīga
+    EN: Apdraudēta
+    CR: Kritiski apdraudēta
+    DD: Trūkst datu
+    EW: Izmirusi savvaļā
+    EX: Izmirusi
+  iucn_note:
+    LC: Plaši izplatīta un pagaidām ārpus briesmām.
+    NT: Tuvu tam, lai kļūtu apdraudēta.
+    VU: Augsts risks izmirt savvaļā.
+    EN: Ļoti augsts risks izmirt savvaļā.
+    CR: Ārkārtīgi augsts risks izmirt savvaļā.
+    DD: Neviens nav saskaitījis pietiekami daudz, lai varētu spriest.
+    EW: Savvaļā nav palicis neviena īpatņa.
+    EX: Nav palicis neviena īpatņa.
+  look:
+    male: Tēviņš
+    female: Mātīte
+    juvenile: Mazulis
+signalpage:
+  meta_title: 'Niršanas rokas signāli: 57 video'
+  meta_description: 'Apgūsti 57 niršanas rokas signālus īsos zemūdens video: OK, problēma, maz gaisa, drošības pietura, kā arī haizivs, raja, bruņurupucis un citi.'
+  title: Pasaki to ar *rokām*.
+  lede: 57 zemūdens signāli video. Noskaties, palēnini, apgriez otrādi un tad pārbaudi, vai to pazītu 18 metru dziļumā.
+  groups:
+    all: Visi 57
+    basics: Pamati
+    air: Gaiss
+    problems: Problēmas
+    life: Jūras iemītnieki
+  mirror: Pārinieka skats
+  mirror_off: Tavs skats
+  slow: Uz pusi lēnāk
+  normal: Pilnā ātrumā
+  practise: Trenēties
+  practise_lede: Desmit signāli. Nosauc, ko tev rāda pārinieks.
+  start: Sākt
+  score: '{n} no {x}'
+  score_all: Visi pareizi. Ar tevi mēs nirtu.
+  score_most: Labi. Atkārto tos, kas nesanāca.
+  score_few: Pirms ej ūdenī, vērts paskatīties vēlreiz.
+  again: Vēlreiz
+  stop: Atpakaļ pie visiem signāliem
+  question: '{n}. signāls no {x}'
+  note: Signāli dažādās valstīs, apmācības organizācijās un niršanas centros atšķiras. Pirms ej ūdenī, vienmēr vienojies par tiem ar pārinieku.
+  in_app: Tie ir arī lietotnē, bezsaistē, ko atkārtot busiņā pa ceļam.
+support:
+  title: Atbalsts
+  meta_title: Atbalsts un saziņa
+  meta_description: 'Palīdzība ar {app}, niršanas žurnālu ierīcēm iPhone, iPad, Mac un Apple Watch. Uzdod jautājumu, ziņo par problēmu vai iesaki ideju: atbildēs cilvēks.'
+  intro: Tava ziņa nonāk tieši pie cilvēka, kurš veido {app}. Atbilde parasti pienāk pāris dienu laikā.
+  form_title: Uzraksti mums
+  kind_label: Par ko ir runa?
+  kind_question: Jautājums
+  kind_idea: Ideja
+  kind_bug: Kaut kas nedarbojas
+  message_label: Tava ziņa
+  message_placeholder: Kas notika, vai ko gribi uzzināt?
+  email_label: Tavs e-pasts
+  email_hint: Izmantosim tikai, lai tev atbildētu. Ja atbilde nav vajadzīga, atstāj tukšu.
+  send: Sūtīt
+  sending: Sūta…
+  sent: Nosūtīts. Paldies!
+  failed: Neizdevās nosūtīt. Lūdzu, raksti uz {email}.
+  too_short: Lūdzu, uzraksti mazliet vairāk.
+  bad_email: Šī e-pasta adrese neizskatās pareiza.
+  email_us: Labāk e-pastā? Raksti uz {email}.
+  topics_title: Ātrās atbildes
+  topics:
+  - q: Kā savienot niršanas datoru?
+    a: Ieslēdz datorā Bluetooth vai PC režīmu, tad lietotnē {app} atver Profils, Niršanas datori un izvēlies to sarakstā. Pēc pirmās reizes jaunos nirienus lejupielādē ar vienu pieskārienu. Ja dators neparādās, pārbaudi, vai Bluetooth ir ieslēgts un vai ar to jau nav savienojusies ražotāja lietotne.
+  - q: Kā ienest nirienus no Garmin?
+    a: Tīmekļa vietnē Garmin Connect atver nirienu, izvēlies zobrata izvēlni un tajā Export Original. Saņemto failu atver lietotnē {app} vai izvēlies sadaļā Imports un eksports.
+  - q: Kā ienest savu veco žurnālu?
+    a: Atver Profils, Imports un eksports. {app} nolasa UDDF, Subsurface, FIT un CSV failus. Ja tev ir papīra žurnāls, izvēlies Papīra žurnāls, nofotografē lapas un pārbaudi katru nirienu, pirms to saglabā.
+  - q: Kā atcelt abonementu?
+    a: iPhone vai iPad ierīcē atver Iestatījumi, pieskaries savam vārdam, tad Abonementi un izvēlies {app}. Mac datorā atver App Store, noklikšķini uz sava vārda un tad uz Konta iestatījumi. Viss paliek pieejams līdz apmaksātā perioda beigām.
+  - q: Abonementu nopirku, bet tas nav redzams
+    a: Pārliecinies, ka izmanto to pašu Apple kontu, ar kuru pirki, un to pašu {app} kontu. Tad sadaļā Profils atver abonementa lapu un pieskaries Atjaunot pirkumus. Ja tas nepalīdz, uzraksti mums.
+  - q: Kā saņemt naudas atmaksu?
+    a: Visus App Store maksājumus apstrādā Apple. Iesniedz pieprasījumu vietnē reportaproblem.apple.com, un Apple pieņems lēmumu.
+  - q: Kā visu eksportēt vai izdzēst?
+    a: Sadaļā Imports un eksports visus nirienus var saglabāt failā. Lai izdzēstu savu kontu un visu, ko glabājam, atver Profils, Konts un sinhronizācija un izvēlies Dzēst kontu.
+  - q: Trūkst kādas sugas vai fakts ir nepareizs
+    a: Pastāsti mums, izmantojot veidlapu augstāk, vai lietotnes dzīvnieku izvēles sarakstā pieskaries Neatradi?. Noderēs arī fotoattēls.
+  more_title: To jautā visi
+legal:
+  updated: 'Pēdējoreiz atjaunināts: {date}'
+  on_page: Šajā lapā
+privacy:
+  title: Privātuma politika
+  meta_title: Privātuma politika
+  meta_description: Ko {app} glabā, kur tas atrodas, kas vēl ir iesaistīts un kā datus apskatīt, eksportēt vai izdzēst. Bez reklāmām un izsekotājiem, nekas netiek pārdots.
+  lede: 'Lietotni {app} veido {developer}, viena persona Apvienotajā Karalistē, kas ir atbildīga par tavu informāciju. Īsumā: tavs žurnāls pieder tev, reklāmu un izsekotāju nav, un nekas nekad netiek pārdots.'
+  sections:
+  - h: Tavs konts
+    p:
+    - Konts ir vajadzīgs, lai tavu žurnālu varētu sinhronizēt un atgūt. Pierakstīties var ar Apple, Google vai savu e-pasta adresi. Mēs glabājam tavu e-pasta adresi, tavu vārdu, ja to kopīgo, un to, kuru pierakstīšanās veidu izmantoji. Šos datus izmantojam, lai uzturētu tavu kontu un tev atbildētu, un nekad mārketingam.
+  - h: Tavs žurnāls
+    p:
+    - Tevis ievadītie nirieni, vietas, cilvēku vārdi, novērojumi, sertifikāti, ekipējums un iestatījumi glabājas tavās ierīcēs un, lai ierīču saturs sakristu un nekas nepazustu, mūsu serveros pie Cloudflare. Tos sūta pa šifrētu savienojumu un izmanto tikai tam, lai tos tev atdotu.
+    - Ārkārtas situāciju un medicīniskā informācija paliek tavā ierīcē, ja vien neieslēdz tās sinhronizāciju. Pāriniekiem pievienotie fotoattēli un cilvēku sasaiste ar taviem kontaktiem paliek tavā ierīcē.
+  - h: Fotoattēli un video
+    p:
+    - 'Tavi fotoattēli un video paliek pie tevis. Tu izvēlies, vai {app} izveido saites uz tiem Apple lietotnē Fotoattēli vai glabā kopijas tavā iCloud. Mēs tos nekad nesaņemam, ar vienu izņēmumu: ja, sūtot kādam nirienu, atzīmē fotoattēlus, to nelielas kopijas glabājas mūsu serveros, lai saņēmējs tās varētu saņemt, un pēc 30 dienām tiek izdzēstas.'
+    - Krāsu labošana, papīra žurnāla nolasīšana, balss ieraksta klausīšanās, niriena stāsta rakstīšana un atbildes uz jautājumiem par žurnālu notiek tavā ierīcē.
+  - h: Niriena nosūtīšana
+    p:
+    - Ja nosūti nirienu ar saiti, tā galvenos datus (vietu, laiku, dziļumu, dzīvniekus un atzīmētos fotoattēlus) 30 dienas var redzēt ikviens, kam ir šī saite. Tavas piezīmes, vērtējums un paraksti netiek iekļauti. Sūtot uz tuvumā esošiem telefoniem, dati nonāk tieši no viena telefona otrā.
+  - h: Novērojumi un niršanas vietas
+    p:
+    - Lai rādītu nirējiem, kas sastopams apkārtnē, novērojumi tiek kopīgoti bez tava vārda, noapaļoti līdz aptuveni 150 km platam apgabalam un mēnesim, un parādās tikai tad, kad par to pašu sugu tur ziņojuši vismaz divi nirēji. Jaunas niršanas vietas nosaukums un atrašanās vieta citiem parādās, kad to ierakstījuši divi nirēji. Kopīgošanu var izslēgt sadaļā Profils, Privātums.
+  - h: Viedā meklēšana
+    p:
+    - Kad apraksti dzīvnieku saviem vārdiem, apraksts caur mūsu serveri tiek nosūtīts uzņēmumam Anthropic, kura modelis Claude iesaka, kura suga tā varētu būt. Kopā ar aprakstu netiek sūtīts tavs vārds, konts vai atrašanās vieta, un Anthropic to neizmanto savu modeļu apmācībai. Parasta meklēšana pēc nosaukuma notiek tavā ierīcē.
+  - h: Atrašanās vieta
+    p:
+    - '{app} lūdz piekļuvi tavai atrašanās vietai tikai tāpēc, lai ieteiktu niršanas vietas, parādītu, kas ir tuvumā, un iegūtu datus par apstākļiem. Ja ieslēdz atgādinājumu ierodoties, tavs iPhone vēro, vai tuvumā ir vietas, kur jau niri, un šī informācija nekad nepamet ierīci. Lai iegūtu laikapstākļus, jūras apstākļus un kartes, atrašanās vieta tiek nosūtīta Apple Weather, Apple Maps, NASA POWER vai Copernicus Marine Service, nenorādot, kas tu esi.'
+  - h: Veselība, Maks un citas Apple funkcijas
+    p:
+    - Ar tavu atļauju {app} no Apple lietotnes Veselība nolasa tava Apple Watch reģistrētos nirienus, dziļumu un ūdens temperatūru un, tikai ja to ieslēdz, saglabā tur tavus nirienus kā treniņus. Veselības informācija nekad netiek izmantota nekam citam un nekad netiek kopīgota. Kad pievieno sertifikātu Apple lietotnei Maks, tā dati mūsu serverī nonāk tikai uz tik ilgu laiku, cik vajag kartītes parakstīšanai, un netiek saglabāti.
+  - h: Dublējumi e-pastā
+    p:
+    - Ja ieslēdz ikmēneša dublējumus, tava žurnāla kopija tiek augšupielādēta un tev e-pastā tiek nosūtīta privāta lejupielādes saite. Mēs glabājam desmit jaunākās kopijas un, ja izdzēs savu kontu, izdzēšam tās visas. Šo kopiju var lejupielādēt ikviens, kam ir saite, tāpēc glabā e-pastu uzmanīgi.
+  - h: Maksājumi
+    p:
+    - Visus maksājumus apstrādā Apple. Mēs saņemam apstiprinājumu, ka abonements ir aktīvs, atjaunots vai tā maksa ir atmaksāta, bet nekad nesaņemam tavas bankas kartes datus, vārdu vai adresi.
+  - h: Avāriju ziņojumi un statistika lietotnē
+    p:
+    - Ja lietotne avarē, uzņēmumam Sentry Eiropas Savienībā tiek nosūtīts ziņojums par ierīces veidu un to, ko lietotne tobrīd darīja. Tajā nav nekā no tava žurnāla.
+    - '{app} arī anonīmi skaita, kuras funkcijas tiek izmantotas, ar mūsu pašu pakalpojumu, kas darbojas Cloudflare platformā. Tajā nekad netiek iekļauts nekas tevis rakstīts, ne vārdi, ne vietas, ne cita informācija, kas tevi identificē. To var izslēgt sadaļā Profils, Privātums.'
+  - h: Šī vietne
+    p:
+    - 'Vietne neizveido sīkfailus, un tajā nav reklāmu vai izsekotāju. Apmeklējumus skaitām ar to pašu savu pakalpojumu: lapu, vietni, no kuras ieradies, valsti un ierīces veidu, neko nesaglabājot tavā ierīcē un neko tādu, kas tevi identificē. Par kļūdām lapā tiek ziņots Sentry bez personas datiem. Ja izvēlies valodu, to atceras tava pārlūkprogramma. Fotoattēls, ko izmēģini krāsu demonstrācijā, nekad nepamet tavu ierīci.'
+    opt_out: true
+  - h: Ziņas, ko mums sūti
+    p:
+    - Ja mums raksti, tavu ziņu un e-pasta adresi izmantojam, lai tev atbildētu, un saglabājam saraksti savā e-pastā gadījumam, ja rakstīsi vēlreiz. Palūdz, un mēs to izdzēsīsim.
+  - h: Kas vēl ir iesaistīts
+    p:
+    - Cloudflare (serveri, glabāšana un e-pasta sūtīšana), Apple (pierakstīšanās, maksājumi, kartes, laikapstākļi), Google (pierakstīšanās, ja to izvēlies), Sentry (kļūdu ziņojumi) un Anthropic (viedā meklēšana) apstrādā informāciju mūsu uzdevumā un tikai šo darbu veikšanai. Daži no tiem atrodas ārpus Apvienotās Karalistes un Eiropas Savienības, un uz tiem attiecas likumā prasītās līguma standartklauzulas par datu aizsardzību.
+  - h: Cik ilgi glabājam datus
+    p:
+    - Tavs žurnāls tiek glabāts, kamēr tev ir konts, arī pēc abonementa beigām, lai vari pie tā atgriezties. Izdzēstus nirienus var atgūt 30 dienas. Kad izdzēs savu kontu, viss ar to saistītais tiek nekavējoties izdzēsts no mūsu serveriem, bet no datubāzes dublējumiem 30 dienu laikā.
+  - h: Tavas tiesības
+    p:
+    - Visu var apskatīt un labot lietotnē, eksportēt sadaļā Imports un eksports, un kontu var izdzēst sadaļā Konts un sinhronizācija. Rakstot uz {email}, vari arī lūgt mums kopiju, labojumu vai dzēšanu vai iebilst pret to, kā kaut kas tiek izmantots. Ja atbilde tevi neapmierina, vari iesniegt sūdzību savai datu aizsardzības iestādei. Apvienotajā Karalistē tā ir Information Commissioner's Office.
+  - h: Bērni
+    p:
+    - '{app} nav paredzēta bērniem, kas jaunāki par 13 gadiem, un mēs apzināti neglabājam informāciju par viņiem. Ja domā, ka tāda mums ir, uzraksti, un mēs to izdzēsīsim.'
+  - h: Izmaiņas
+    p:
+    - Ja šī politika mainās, mainās arī datums lapas augšā. Ja izmaiņas ir būtiskas, lietotne tev par tām paziņos, pirms tās stājas spēkā.
+privacy_opt:
+  counted: Šīs pārlūkprogrammas apmeklējumi tiek anonīmi skaitīti.
+  not_counted: Šīs pārlūkprogrammas apmeklējumi netiek skaitīti.
+  out: Neskaitīt manus apmeklējumus
+  in: Atkal skaitīt manus apmeklējumus
+terms:
+  title: Lietošanas noteikumi
+  meta_title: Lietošanas noteikumi
+  meta_description: '{app} lietošanas noteikumi: tavs konts, abonements un bezmaksas izmēģinājums, niršanas drošība, tavs saturs un katras puses atbildība.'
+  lede: Šie ir noteikumi starp tevi un {developer}, kas veido {app}, par lietotnes, tās pakalpojuma un šīs vietnes lietošanu. Lietojot tos, tu piekrīti šiem noteikumiem.
+  sections:
+  - h: Par niršanu atbildi tu
+    p:
+    - '{app} ir žurnāls un plānošanas palīgs. Tas nav niršanas dators, dekompresijas plānotājs, medicīniska ierīce vai ārkārtas palīdzības dienests. Niršanā var gūt traumas vai iet bojā. Nirsti savas apmācības robežās, izmanto niršanas datoru un aktuālas tabulas, pārbaudi savu gāzi un nekad nepaļaujies uz {app}, pieņemot lēmumu, kas ietekmē tavu drošību.'
+    - Bezdekompresijas laiki, gāzes aprēķini, prognozes, brīdinājumi par sugām, ārkārtas tālruņi un viss pārējais lietotnē var būt kļūdains vai novecojis. Visu svarīgo pārbaudi arī citur. Ārkārtas situācijā vispirms zvani vietējiem ārkārtas palīdzības dienestiem.
+  - h: Tavs konts
+    p:
+    - Tev ir vajadzīgs konts, un tev jābūt vismaz 13 gadu vecumā. Ja pēc savas dzīvesvietas likumiem vēl esi nepilngadīga persona, šiem noteikumiem tavā vietā jāpiekrīt vienam no vecākiem vai aizbildnim. Sargā savus pierakstīšanās datus un paziņo mums, ja domā, ka tos izmantojis kāds cits.
+  - h: Izmēģinājums un abonements
+    p:
+    - Jaunos kontos viss ir pieejams {days} dienas, nenorādot maksājumu datus. Pēc tam abonements maksā {yearly} gadā vai {monthly} mēnesī, vai arī tik, cik App Store norādīts tavai valstij.
+    - Maksa tiek iekasēta no tava Apple konta, kad apstiprini pirkumu. Katra perioda beigās abonements atjaunojas automātiski, ja vien vismaz 24 stundas pirms tam savos Apple konta iestatījumos neizslēdz atjaunošanu. Ir spēkā Apple noteikumi par naudas atmaksu, kā arī visas likumā noteiktās atteikuma tiesības.
+    - Bez abonementa žurnāls ir tikai lasāms. To joprojām var pilnībā apskatīt un eksportēt. Ja cena pieaugs, Apple tev par to vispirms paziņos un, ja to prasa likums, lūgs tavu piekrišanu.
+  - h: Lietotnes lietošanas licence
+    p:
+    - Tu drīksti lietot {app} Apple ierīcēs, kas tev pieder vai ir tavā pārziņā, ciktāl to atļauj App Store noteikumi un Apple standarta licences līgums. Tu nedrīksti kopēt, pārdot vai izjaukt lietotni, automatizēti izgūt datus no pakalpojuma vai izmantot to veidā, kas kaitē citiem cilvēkiem vai traucē tā darbību. Lietotnes atvērtā koda daļām un datiem ir savas licences, kas uzskaitītas licenču lapā.
+  - h: Ko tu ievadi
+    p:
+    - Tavs žurnāls, fotoattēli un piezīmes pieder tev. Tu atļauj mums tos glabāt un apstrādāt tikai tiktāl, cik tas nepieciešams, lai sniegtu tev pakalpojumu. Novērojumus un vietu nosaukumus, kas kopīgoti anonīmi, kā aprakstīts privātuma politikā, drīkst apvienot un bez termiņa rādīt citiem nirējiem.
+    - Kopīgo tikai to, ko tev ir tiesības kopīgot, un pret cilvēkiem, kas tur redzami, izturies ar cieņu.
+  - h: Izmaiņas un pieejamība
+    p:
+    - Mēs cītīgi rūpējamies, lai {app} darbotos, taču nevaram apsolīt, ka tā vienmēr būs pieejama vai bez kļūdām. Funkcijas var mainīties. Ja kādreiz slēgsim pakalpojumu, brīdināsim tevi saprātīgu laiku iepriekš un dosim laiku eksportēt žurnālu.
+  - h: Lietošanas izbeigšana
+    p:
+    - Savu kontu vari izdzēst jebkurā laikā. Mēs varam apturēt kontu, kas pārkāpj šos noteikumus vai apdraud pakalpojumu, un ļausim tev eksportēt žurnālu, ja vien to neliedz likums.
+  - h: Par ko atbildam mēs
+    p:
+    - Nekas šajos noteikumos neierobežo mūsu atbildību par nāvi vai miesas bojājumiem, ko izraisījusi mūsu nolaidība, par krāpšanu vai par jebko citu, ko likums neļauj ierobežot, un tavas patērētāja tiesības netiek skartas. Citos gadījumos mēs atbildam tikai par zaudējumiem, kas bija paredzamas sekas tam, ka esam pārkāpuši šos noteikumus, un neatbildam par uzņēmējdarbības zaudējumiem. Ciktāl to atļauj likums, mūsu kopējā atbildība pret tevi nepārsniedz summu, kas no tavas puses samaksāta par {app} pēdējo divpadsmit mēnešu laikā.
+  - h: Piemērojamie tiesību akti
+    p:
+    - Ir piemērojami Anglijas un Velsas tiesību akti. Ja esi patērētājs citur, tu saglabā savas dzīvesvietas tiesību aktos paredzēto aizsardzību un vari celt prasību savas valsts tiesā.
+  - h: Šo noteikumu izmaiņas
+    p:
+    - Mēs varam atjaunināt šos noteikumus. Ja izmaiņas ir būtiskas, paziņosim par tām lietotnē, pirms tās stājas spēkā. Ja nepiekrīti, vari pārtraukt lietot {app} un eksportēt savu žurnālu.
+  - h: Saziņa
+    p:
+    - Raksti uz {email}.
+licence:
+  title: Licences
+  meta_title: Licences
+  meta_description: '{app} lietošanas licence un atvērtā koda programmatūra, fonti, fotoattēli un atvērtie dati, kas palīdz to veidot.'
+  lede: Līgums par lietotnes lietošanu un pateicība cilvēkiem, kuru darbs tajā iekļauts.
+  app_title: '{app} lietošana'
+  app_body: 'Lejupielādējot {app} no App Store, tu piekrīti Apple standarta gala lietotāja licences līgumam un šim dokumentam: {terms}. Īsumā, tu drīksti lietot lietotni Apple ierīcēs, kas tev pieder vai ir tavā pārziņā, un tā tev tiek licencēta, nevis pārdota.'
+  app_link: Lasīt Apple standarta līgumu
+  software_title: Atvērtā koda programmatūra
+  software_body: '{app} izmanto šos projektus. To licences prasa, lai mēs to norādītu, un mēs to darām ar prieku.'
+  source_offer: libdivecomputer un LibDCSwift tiek izmantoti saskaņā ar LGPL licenci. Lai saņemtu to pirmkodu, kāds izmantots lietotnē, vai to, kas vajadzīgs to atkārtotai sasaistīšanai, raksti uz {email}.
+  data_title: Atvērtie dati
+  photos_title: Fotoattēli un ilustrācijas
+  photos_body: 'Dzīvnieku ilustrācijas ir {app} pašas darbs, un daudzas balstītas uz fotoattēliem, kas kopīgoti ar atvērtām licencēm. Visi autori ir nosaukti šeit: {credits}. Niršanas fotoattēli šajā vietnē ir no Pexels, un to autori ir uzskaitīti tālāk.'
+  items:
+    libdivecomputer: Sazinās ar niršanas datoriem
+    libdcswift: Savieno libdivecomputer ar Apple ierīcēm
+    sentry: Ziņo par avārijām
+    font: Lietotnē un šajā vietnē izmantotais fonts
+    osm: Niršanas vietas. © OpenStreetMap autori
+    worms: Zinātniskie nosaukumi un klasifikācija
+    inaturalist: Kur un kad sugas redzētas, un to parastie nosaukumi
+    rls: Kuras sugas ieraksta rifu nirēji
+    wikidata: Nosaukumi daudzās valodās un aizsardzības statuss
+    wikipedia: Fakti par sugām, pārrakstīti un saīsināti
+    naturalearth: Kontinentu kontūras
+    copernicus: Jūras temperatūra, viļņi un straumes. Sagatavots, izmantojot E.U. Copernicus Marine Service informāciju
+    nasa: Laikapstākļi senākiem nirieniem no NASA Langley Research Center projekta POWER
+    appleweather: Laikapstākļi neseniem nirieniem un prognozes
+credits:
+  title: Attēlu autori
+  meta_title: Attēlu autori
+  meta_description: Fotogrāfi, kuru attēli ar atvērtām licencēm palīdzēja ilustrēt {app} jūras iemītnieku ceļvedi.
+  lede: '{app} dzīvnieku ilustrācijas zīmētas pēc fotoattēliem, un daudzus no tiem ar atvērtām licencēm kopīgojuši devīgi cilvēki. Šeit ir šie fotogrāfi un viņu nofotografētie dzīvnieki.'
+  search: Meklēt fotogrāfus vai dzīvniekus
+  count: 'Attēli: {n}'
+  loading: Ielādē sarakstu…
+signals:
+  ok:
+    t: OK
+    d: Īkšķis un rādītājpirksts aplī, pārējie pirksti taisni. Ar šo zīmi gan jautā, gan atbild.
+  okSurface:
+    t: OK virspusē
+    d: Abas rokas aplī virs galvas vai viena plauksta uz galvas virsas.
+  up:
+    t: Uz augšu
+    d: Īkšķis uz augšu. Tas nozīmē beigt nirienu, nevis „labi”.
+  down:
+    t: Uz leju
+    d: Īkšķis uz leju.
+  stop:
+    t: Stop
+    d: Pacelta plauksta ar iekšpusi uz priekšu.
+  slowDown:
+    t: Lēnāk
+    d: Taisna plauksta ar iekšpusi uz leju lēnām it kā piespiež ūdeni lejup.
+  level:
+    t: Paliec šajā dziļumā
+    d: Taisna plauksta ar iekšpusi uz leju kustas no vienas puses uz otru.
+  lookAtMe:
+    t: Skaties
+    d: Divi pirksti rāda uz tavām acīm, tad uz to, kas jāapskata.
+  stayTogether:
+    t: Turamies kopā
+    d: Abi rādītājpirksti cieši līdzās.
+  direction:
+    t: Uz šo pusi
+    d: Taisna plauksta ar kopā saliktiem pirkstiem rāda virzienu.
+  safetyStop:
+    t: Drošības pietura
+    d: 'Taisna plauksta ar iekšpusi uz leju, un zem tās trīs pacelti otras rokas pirksti: trīs minūtes šeit.'
+  followMe:
+    t: Seko man
+    d: Norādi uz sevi, tad ar roku pavēzē uz priekšu peldēšanas virzienā.
+  turnAround:
+    t: Griežamies atpakaļ
+    d: Uz augšu vērsts rādītājpirksts ūdenī zīmē apli.
+  comeHere:
+    t: Nāc šurp
+    d: Plauksta uz augšu, pirksti aicina pie sevis.
+  watchMe:
+    t: Skaties uz mani
+    d: Divi pirksti rāda uz pārinieka acīm, tad uz tavējām.
+  danger:
+    t: Briesmas
+    d: Izstiepta roka ar sažņaugtu dūri, tad norādi uz briesmām.
+  checkBuoyancy:
+    t: Pārbaudi peldspēju
+    d: Norādi uz pārinieka inflatoru, tad taisnu plaukstu ar iekšpusi uz leju viegli šūpo augšup un lejup. Dažādi instruktori šo signālu rāda atšķirīgi.
+  armsStill:
+    t: Nevicini rokas
+    d: Sakrusto rokas uz krūtīm un turi tās mierīgi, tad norādi uz pārinieku. Dažādi instruktori šo signālu rāda atšķirīgi.
+  checkAir:
+    t: Cik tev gaisa?
+    d: Divi pirksti piesit atvērtai plaukstai, vai arī norādi uz pārinieka manometru. Atbildi, ar pirkstiem parādot savu spiedienu.
+  barLeft:
+    t: Atlikušie bāri
+    d: Katrs pirksts ir 10 bar, tātad septiņi pirksti nozīmē 70 bar. Ja ir vairāk par 100 bar, vispirms parādi T, kas nozīmē 100, un tad pieliec desmitus.
+  halfTank:
+    t: 100 bar
+    d: 'Viena taisna plauksta pārlikta pāri otrai kā burts T: aptuveni puse balona jeb 1 500 psi. Bieži tas ir brīdis griezties atpakaļ.'
+  lowAir:
+    t: 50 bar
+    d: 'Dūre pie krūtīm: palikusi tikai rezerve, aptuveni 700 psi. Laiks kopā ar pārinieku doties augšup.'
+  outOfAir:
+    t: Beidzies gaiss
+    d: Taisna plauksta kā nazis pārvelk pāri kaklam. Dodies pie pārinieka rezerves regulatora.
+  shareAir:
+    t: Dalies ar gaisu
+    d: 'Pirksti piesit pie mutes: man vajag tavu rezerves regulatoru.'
+  problem:
+    t: Kaut kas nav kārtībā
+    d: Taisna plauksta šūpojas no vienas puses uz otru, tad norādi uz problēmu.
+  ears:
+    t: Problēma ar ausīm
+    d: 'Norādi uz ausi, tad pašūpo taisnu plaukstu: nevar izlīdzināt spiedienu.'
+  unwell:
+    t: Man ir slikti
+    d: Ar pirkstiem, kas vērsti pret sevi, galvas un ķermeņa priekšā uzzīmē lielu ovālu.
+  cold:
+    t: Man ir auksti
+    d: Rokas sakrustotas, it kā apskautu sevi.
+  cramp:
+    t: Krampis
+    d: Satver sāpošo muskuli un norādi uz to.
+  distressSurface:
+    t: Palīgā (virspusē)
+    d: Vicini vienu roku no vienas puses uz otru virs galvas.
+  shark:
+    t: Haizivs
+    d: Taisna plauksta stāvus pie pieres kā spura.
+  hammerhead:
+    t: Āmurhaizivs
+    d: Dūres abās galvas pusēs.
+  ray:
+    t: Mantas raja
+    d: Abas rokas izplestas sānis un lēnām vicinās kā spārni.
+  stingray:
+    t: Dzeloņraja
+    d: Viena taisna plauksta slīd pāri otrai, vai arī pirksts uz plaukstas virspuses piesit punktiņus, ja tā ir zilpunktu raja.
+  turtle:
+    t: Bruņurupucis
+    d: Viena plauksta uz otras, īkšķi airējas kā pleznas.
+  dolphin:
+    t: Delfīns
+    d: Rādītājpirksts viļņveidā virzās uz priekšu kā peldošs delfīns.
+  seal:
+    t: Ronis vai jūras lauva
+    d: Rokas izstieptas taisni uz priekšu un plaukšķina.
+  octopus:
+    t: Astoņkājis
+    d: No dūres uz leju nokareni pirksti, kas ķepurojas.
+  squid:
+    t: Kalmārs
+    d: Kā astoņkājis, tikai pirksti vērsti uz priekšu, tā, kā kalmārs peld.
+  moray:
+    t: Murēna
+    d: Plauksta atveras un aizveras kā mute.
+  crab:
+    t: Krabis
+    d: Abas plaukstas pagrieztas sānis, pirksti un īkšķi knaiba kā spīles.
+  lobster:
+    t: Omārs
+    d: Abu roku rādītājpirksti un vidējie pirksti atveras un aizveras kā šķēres.
+  shrimp:
+    t: Garnele
+    d: Rādītājpirksti uz augšu abās pieres pusēs kā garas ūsas.
+  nudibranch:
+    t: Kailžaungliemezis
+    d: Divi pirksti stāvus uz otras rokas virspuses kā tā radziņi.
+  seahorse:
+    t: Jūraszirdziņš
+    d: Abas rokas kustas augšup un lejup, it kā jātu uz koka zirdziņa.
+  jellyfish:
+    t: Medūza
+    d: Viena plauksta pulsē, pirksti atveras un aizveras kā taustekļi.
+  lionfish:
+    t: Lauvzivs
+    d: Abu roku pirksti izplesti un kustas kā tās adatas.
+  scorpionfish:
+    t: Skorpionzivs
+    d: Kā lauvzivs, tikai rokas uzliktas uz galvas.
+  stonefish:
+    t: Akmeņzivs
+    d: Dūre uzlikta uz otras rokas plaukstas.
+  barracuda:
+    t: Barakuda
+    d: Viena taisna plauksta kapājošām kustībām virzās gar otru roku.
+  pufferfish:
+    t: Puferzivs
+    d: Saliektas plaukstas kopā, attālinās un atkal satuvinās, it kā zivs piepūstos.
+  trumpetfish:
+    t: Trompetzivs
+    d: Pirksti pie mutes kustas, it kā spēlētu trompeti.
+  napoleonWrasse:
+    t: Napoleona lūpzivs
+    d: Dūre pie pieres kā tās pieres izcilnis.
+  triggerfish:
+    t: Balistzivs
+    d: Rādītājpirksts saliecas, it kā spiestu mēlīti.
+  angelfish:
+    t: Eņģeļzivs
+    d: Ar vienu pirkstu virs galvas uzzīmē nimbu.
+  tuna:
+    t: Tuncis
+    d: Viena roka griežas pret otru, it kā atvērtu konservu kārbu un noceltu vāciņu.
+  crocodilefish:
+    t: Krokodilzivs
+    d: Plaukstas kopā, pirkstu gali atveras un aizveras kā gari žokļi.

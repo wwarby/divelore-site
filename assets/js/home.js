@@ -63,7 +63,7 @@
     function entry(no, title, dep, min, faces, fresh) {
       var el = document.createElement('div'); el.className = 'entry' + (fresh ? ' is-new' : '');
       var a = document.createElement('small'), b = document.createElement('b'), p = document.createElement('p'), life = document.createElement('div');
-      a.textContent = d.number.replace('{n}', no); b.textContent = title; var n = faces.length; p.textContent = [dep + ' m', min + ' ' + d.unit].concat(n ? (n === 1 ? d.speciesOne : d.species.replace('{n}', n)) : []).join(' · ');
+      a.textContent = d.number.replace('{n}', no); b.textContent = title; var n = faces.length; p.textContent = [dep + ' m', min + ' ' + d.unit].concat(n ? (n === 1 ? d.speciesOne : d.species.replace('{n}', n)) : []).map(function (x) { return '\u2068' + x + '\u2069'; }).join(' · ');
       life.className = 'entry__life'; faces.slice(0, 3).forEach(function (s) { var i = new Image(); i.src = s; i.alt = ''; i.loading = 'lazy'; life.append(i); });
       el.append(a, b, p, life);
       el.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 300 46" preserveAspectRatio="none" aria-hidden="true"><path d="' + profile(dep, 300, 38, no) + '" fill="rgba(127,227,242,.3)" stroke="#fff" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>');

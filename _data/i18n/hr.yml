@@ -1,0 +1,1342 @@
+meta:
+  locale: hr
+  title: '{app}: ronilački dnevnik i vodič kroz morski život'
+  description: Ronilački dnevnik s vodičem kroz 13.000 morskih vrsta. Upiši zaron u nekoliko sekundi i saznaj što je proplivalo. Za iPhone, iPad, Mac i Apple Watch.
+  og_title: '{app}. Svaki zaron. Svaki susret.'
+  og_description: Ronilački dnevnik s vodičem kroz 13.000 morskih vrsta. Za iPhone, iPad, Mac i Apple Watch.
+  og_image_alt: 'Zelena želva pliva ispod površine, a pokraj nje piše: Svaki zaron. Svaki susret.'
+nav:
+  skip: Prijeđi na sadržaj
+  home: '{app}, početna'
+  main: Glavni izbornik
+  features: Mogućnosti
+  sealife: Morski život
+  signals: Ručni znakovi
+  price: Cijena
+  support: Podrška
+  menu: Izbornik
+  close: Zatvori
+  depth_unit: m
+  depth_label: Tvoja trenutačna dubina
+store:
+  get: Preuzmi {app}
+  long: Preuzmi u trgovini App Store
+  soon: Uskoro u trgovini App Store
+  trial: '{days} dana besplatno, bez podataka o plaćanju'
+  badge_alt: Preuzmi {app} u trgovini App Store
+  language: Jezik
+hero:
+  line1: Svaki zaron.
+  line2: Svaki susret.
+  lede: Ronilački dnevnik s ugrađenim vodičem kroz morski život. Upiši zaron u nekoliko sekundi, saznaj kako se zove ono što je proplivalo i čuvaj cijelu priču na iPhoneu, iPadu, Macu i Apple Watchu.
+  down: Kreni u dubinu
+  phone_alt: '{app} na iPhoneu: stranica o vatrenjači s veličinom, nazivima i zaronima na kojima je viđena'
+find:
+  title: Što je to *proplivalo*?
+  lede: Žuto s crnim prugama? Maleno, crveno, s hrpom nogu? Napiši to kao da prepričavaš na brodu.
+  label: Pretraži vodič kroz morski život
+  placeholder: Probaj „plava i žuta riba”
+  tries:
+  - narančasta riba
+  - plava i žuta riba
+  - pjegava raža
+  - kornjača
+  - ružičasti golać
+  - čekićar
+  count: 'Pronađene životinje: {n}'
+  count_one: Pronađena je 1 životinja
+  none: Pod tim imenom ovdje nema ničega. Vodič u aplikaciji zna ih mnogo više.
+  note: Ovo su ilustracije iz same aplikacije. Na ovoj ih je stranici {n}, a u aplikaciji te čeka više od 13.000 vrsta.
+  more: Istraži morski život
+log:
+  title: Upisano dok se *kava* skuha.
+  lede: Povuci oznaku niz konop. Dodirni što se vidjelo. I zaron je u dnevniku, a za sve ostalo ima mjesta kad poželiš.
+  card: Novi zaron
+  depth: Najveća dubina
+  depth_hint: Povuci po konopu
+  time: Vrijeme na dnu
+  time_unit: min
+  less: Pet minuta manje
+  more_time: Pet minuta više
+  saw: Što se vidjelo?
+  save: Upiši
+  again: Upiši još jedan
+  site: Barracuda Point
+  place: Sipadan, Malezija
+  number: '{n}. zaron'
+  species: 'Vrste: {n}'
+  species_one: 1 vrsta
+  saved: U dnevniku je.
+  book: Tvoj dnevnik
+  more: Sve što dnevnik zna
+  extras:
+  - icon: mic
+    t: Ili samo ispričaj
+    d: Ispričaj telefonu kako je bilo i gledaj kako se obrazac sam ispunjava.
+  - icon: camera
+    t: Ili fotografiraj
+    d: Usmjeri kameru u stari papirnati dnevnik i vrati svoje zarone, stranicu po stranicu.
+  - icon: bt
+    t: Ili prepusti računalu
+    d: Preuzmi zarone s većine ronilačkih računala s Bluetoothom ili izravno s Apple Watcha Ultra.
+replay:
+  title: A onda *zaron* ispočetka.
+  lede: Profil dubine s tvojeg računala, a na njemu svaka fotografija i životinja točno u svojoj minuti. Prijeđi prstom po njemu.
+  label: Kreći se kroz zaron
+  depth: Dubina
+  time: Minuta
+  temp: Voda
+  moments:
+  - t: Niz konop
+    d: Plina za četrdeset minuta i nikakve žurbe.
+  - t: Olupina izranja iz plavetnila
+    d: Pramac joj je na 27 metara.
+  - t: Karetna želva, posve mirna
+    d: Šest je minuta jela spužvu i nikoga nije udostojila pogleda.
+  - t: Španjolski šal na vrhu grebena
+    d: Tri centimetra puža golaća. Cijeli je brod stao u red.
+  - t: Sigurnosni zastoj
+    d: Tri minute na pet metara, s pogledom prema gore.
+  photo_alts:
+  - Manta ispred sunca
+  - Pramac olupine na bijelom pijesku
+  - Ronilac fotografira karetnu želvu
+  - Ljubičasto-narančasti gološkržnjak
+  - Sunčeve zrake iznad morskog psa
+  more: Svi načini upisa zarona
+colour:
+  title: Vrati *crvenu*.
+  lede: Voda prvo proguta tople boje. „Ispravi boje” izračuna što je more uzelo svakoj fotografiji i to joj vrati. Izvornik ostaje točno onakav kakav je snimljen.
+  before: Snimljeno
+  after: Ispravljeno
+  strength: Jačina
+  compare: Povuci za usporedbu
+  pick: Probaj drugu fotografiju
+  own: Probaj sa svojom
+  own_note: Tvoja fotografija ostaje na ovom uređaju. Ništa se ne prenosi na poslužitelj.
+  alts:
+  - Koralji na zelenkastom grebenu
+  - Kornjača se odmara na stanici za čišćenje
+  - Olupina na morskom dnu
+globe:
+  title: Tvoj svijet, uglavnom *pod vodom*.
+  lede: Svako svjetlo na ovom globusu prava je ronilačka lokacija. Upiši zaron i pojavit će se na tvojoj karti. Zatim pokreni reprodukciju i gledaj kako se godine putovanja nižu redom.
+  play: Pokreni ronilački život
+  stop: Pauziraj
+  drag: Povuci i zavrti globus
+  stops:
+  - Stoney Cove, Engleska
+  - Dahab, Egipat
+  - Marsa Alam, Egipat
+  - Kona, Havaji
+  - Sipadan, Malezija
+  - Palau
+  counter: 'Zaroni: {n}'
+  credit: Ronilačke lokacije © suradnici OpenStreetMapa
+  more: Karte, statistika i postignuća
+torch:
+  title: Uvijek ostane *još nešto za pronaći*.
+  lede: 'Na trideset metara svjetla više nema. Posvijetli lampom oko sebe: aplikacija vodi popis svega viđenog i nenametljivo ti pokazuje što još nedostaje.'
+  hint_mouse: Pomiči lampu mišem
+  hint_touch: Pomiči lampu prstom
+  found: 'Pronađeno: {n} od {x}'
+  all: Sve su tu. To je već postignuće.
+  medal_note: Jedno od 246 postignuća, a neka su i skrivena
+  reveal: Upali svjetla
+plan:
+  title: Sve spremno prije *velikog koraka*.
+  lede: Ponovi znakove u kombiju, provjeri vrijeme bez dekompresije na brodu i na palubi naglas prođi provjeru partnera.
+  quiz_title: Što ti partner pokazuje?
+  quiz_right: Točno. {x}
+  quiz_wrong: Ne baš. To je „{x}”.
+  quiz_next: Sljedeći znak
+  quiz_more: Svih 57 znakova na videu
+  planner_title: Koliko dugo možeš ostati?
+  planner_depth: Dubina
+  planner_gas: Plin
+  planner_gases:
+  - Zrak
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: vrijeme bez dekompresije
+  planner_deep: Preduboko za ovu mješavinu
+  planner_note: Za prvi zaron u danu, kao pomoć pri planiranju. Uvijek roni prema svojem računalu i u granicama svoje obuke.
+  check_title: Provjera partnera, pročitana naglas
+  check:
+  - Kompenzator
+  - Utezi
+  - Kopče
+  - Zrak
+  - Završna provjera
+  check_note: 'Mokre ruke dalje od telefona: aplikacija pročita svaki korak i pričeka te.'
+  more: Sve za planiranje putovanja
+devices:
+  title: Jedan dnevnik. *Svaki Appleov uređaj*.
+  lede: Ovo nije aplikacija za telefon rastegnuta na veći zaslon. Na iPadu zaron ima mjesta da se raširi, na Macu te čeka pravi radni stol, a Apple Watch Ultra svoje zarone donosi kući sam.
+  pick: Pokaži mi
+  views:
+  - Zaron
+  - Vrsta
+  - Tvoja statistika
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Tri stupca, tipkovni prečaci, povuci i ispusti.
+    ipad: Dvije stranice jedna uz drugu ili jedna visoka. Okreni ga i sve se presloži.
+    iphone: Sve nadohvat jednog palca, čak i mokrog.
+    duo: Otvara se kao dnevnik s dvije stranice.
+    watch: Dnevnik na prvi pogled, a na krunici provjera nitroksa.
+  alts:
+  - mac: '{app} na Macu: dnevnik, profil dubine i vrijeme toga dana jedno uz drugo'
+    ipad: Isti zaron na iPadu
+    iphone: Isti zaron na iPhoneu
+  - mac: Indijska vatrenjača na Macu, s veličinom, dubinom, rasprostranjenošću i statusom ugroženosti
+    ipad: Ista vrsta na iPadu
+    iphone: Ista vrsta na iPhoneu
+  - mac: 'Statistika na Macu: vrijeme pod vodom, rekordi i ono što se ističe'
+    ipad: Tvoj svijet u brojkama na iPadu
+    iphone: Pregled godine na iPhoneu
+  more: Kako izgleda na svakom uređaju
+watch:
+  title: Dnevnik
+  when: 214 · 9. pro
+  tiles:
+  - v: '214'
+    l: Zaroni
+  - v: '173'
+    l: Vrste
+  - v: 181 h
+    l: Pod vodom
+  - v: 38 m
+    l: Najdublje
+more:
+  title: I još *mnogo toga*.
+  lede: 'Zaviri u ono što te zanima. Ostalo preskoči: bit će tu kad ti zatreba.'
+  all: Pregledaj sve mogućnosti ({n})
+  ask:
+    t: Pitaj svoj dnevnik
+    d: Obična pitanja, a odgovori nastaju na tvojem uređaju.
+    q:
+    - Kad je zadnji put viđen morski konjić?
+    - Koliko imam zarona sa Samom ispod 30 metara?
+    - Koja mi je najhladnija voda dosad?
+    a:
+    - U uvali Blenny Bay, na 212. zaronu. Bio je to trnoviti morski konjić, na pijesku na 9 metara.
+    - Četrnaest. Najdublji je bio na Zenobiji, na 38 metara.
+    - '4 °C, u Stoney Coveu u veljači. U bilješci piše: „nikad više”.'
+  cards:
+    t: Kartice koje vrijedi nositi
+    d: Tvoji certifikati, svaki odjeven u skladu s tečajem i spreman za pult ronilačkog centra. Mogu i u Apple Wallet.
+    names:
+    - Open Water
+    - Greben
+    - Spašavanje
+    - Olupine
+    - Noćno
+    - Duboko
+    - Fotografija
+    - Kaverne
+    - Pod ledom
+    - Drift
+    - Na dah
+    - Divemaster
+  offline:
+    t: Nema signala? Nema problema.
+    d: Vodič, dnevnik i upis zarona rade i na ronilačkom krstarenju usred ničega. Sve se uskladi kad se vratiš u civilizaciju.
+  buddies:
+    t: Pošalji partnerima
+    d: Jedan zaron, svačiji dnevnik. Pošalji osnovne podatke i fotografije svakome tko ima {app}.
+  share:
+    t: Stvoreno za hvalisanje
+    d: Pretvori zaron ili životinju u karticu, priču ili kratak film, izrađen na tvojem uređaju.
+  emergency:
+    t: Pomoć u dva dodira
+    d: Brojevi za hitne slučajeve ondje gdje jesi, tvoje osiguranje i tvoji podaci, sve dostupno i bez signala.
+  gear:
+    t: Oprema koja ide na servis
+    d: Broji zarone svakog regulatora i javi ti kad je vrijeme za servis.
+  widgets:
+    t: Na početnom zaslonu
+    d: Tvoje sljedeće putovanje, posljednji zaron i znak dana.
+  yours:
+    t: Tvoje je, ponesi ga
+    d: Izvezi sve, ispiši pravi dnevnik ili svaki mjesec primi sigurnosnu kopiju e-poštom.
+price:
+  title: Jedna pretplata. *Sve* je u njoj.
+  lede: Bez paketa, bez zaključanih kutaka, bez oglasa. Isprobaj sve besplatno, {days} dana, pa odluči.
+  yearly: Godišnje
+  monthly: Mjesečno
+  per_year: godišnje
+  per_month: mjesečno
+  yearly_note: Povoljnije nego godinu dana plaćati mjesečno.
+  items:
+  - Sve mogućnosti, na iPhoneu, iPadu, Macu i Apple Watchu
+  - Neograničen broj zarona, životinja, fotografija i videa
+  - Sinkronizacija između svih tvojih uređaja
+  - Cijeli vodič kroz morski život, i izvan mreže
+  - Bez oglasa, i ništa se nikome ne prodaje
+  trial: Za probno razdoblje treba ti račun, ali ne i podaci o plaćanju, pa ne moraš pamtiti da nešto treba otkazati.
+  lapse: 'Ako prestaneš, dnevnik ostaje tvoj: i dalje ga možeš čitati i izvesti svaki zaron.'
+faq:
+  title: Prije skoka u vodu
+  items:
+  - q: Je li {app} ronilačko računalo?
+    a: Nije. To je dnevnik. Bilježi zarone nakon što se dogode i pomaže ti isplanirati sljedeći, ali nikad ne zamjenjuje tvoje ronilačko računalo, obuku ni prosudbu.
+  - q: Hoće li raditi s mojim ronilačkim računalom?
+    a: Vrlo vjerojatno. {app} preko Bluetootha preuzima zarone s mnogih modela proizvođača Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi i drugih. Zaroni s Garminovih satova uvoze se kao datoteke, a oni s Apple Watcha Ultra stižu sami.
+    link: features/dive-computers/#models
+  - q: Mogu li prenijeti stari dnevnik?
+    a: Da. Uvezi datoteke UDDF, Subsurface, FIT i tablice (CSV) ili fotografiraj stranice papirnatog dnevnika i prije spremanja provjeri što je pročitano.
+  - q: Radi li bez signala?
+    a: Da. Upis zarona, cijeli dnevnik i vodič kroz vrste rade izvan mreže, a sve se sinkronizira kad se vratiš. Veza je potrebna samo za ono što se dohvaća uživo, poput prognoze i pametnog pretraživanja.
+  - q: Što se događa nakon probnog razdoblja od {days} dana?
+    a: Možeš se pretplatiti za {yearly} godišnje ili {monthly} mjesečno. Ako to ne učiniš, dnevnik postaje samo za čitanje, a sve i dalje možeš izvesti kad god želiš.
+  - q: Kamo idu moje fotografije?
+    a: U tvoju aplikaciju Foto ili u tvoj iCloud, kako odabereš. Mi ne čuvamo kopije. Ako partneru uz zaron pošalješ fotografije, te se kopije brišu nakon 30 dana.
+  - q: Postoji li verzija za Android?
+    a: Trenutačno ne. {app} je za iPhone, iPad, Mac i Apple Watch.
+  more: Još pomoći
+end:
+  title: Gdje *roniš* sljedeći put?
+  lede: Ponesi dnevnik koji će to pošteno zapamtiti.
+footer:
+  features: Mogućnosti
+  explore: Istraži
+  help: Pomoć
+  legal: Pravne informacije
+  support: Podrška
+  privacy: Privatnost
+  terms: Uvjeti pružanja usluge
+  licence: Licence
+  credits: Autori slika
+  about: 'Više od autora: {developer}'
+  tagline: Djelo ronioca koji je stalno zaboravljao kako se ona riba zove.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch i App Store žigovi su tvrtke Apple Inc. Ostali nazivi pripadaju svojim vlasnicima, koji nisu povezani s aplikacijom {app}.
+notfound:
+  title: Struja te odnijela s lokacije
+  body: Ovdje nema stranice, samo vrlo uvjerljiva riba žaba koja glumi kamen. Izroni polako i kreni ispočetka.
+  back: Natrag na površinu
+chapters:
+  title: Sve što *zna*.
+  lede: Sve mogućnosti, njih {n}, u osam kratkih poglavlja. Potraži onu koja ti je važna ili samo lutaj.
+  meta_title: Sve mogućnosti
+  meta_description: 'Sve što nudi {app}, ronilački dnevnik za iPhone, iPad, Mac i Apple Watch: vodič kroz morski život, ronilačka računala, statistika i sigurnosne kopije.'
+  search: Pretraži mogućnosti
+  search_placeholder: Probaj „nitrox”, „fotografija” ili „Siri”
+  none: Za to nema rezultata. Na stranici za podršku napiši nam što ti nedostaje.
+  all: Sve
+  count: 'Mogućnosti: {n}'
+  next: Sljedeće poglavlje
+  open: Otvori poglavlje
+  star: Glavne zvijezde
+  rest: I sitnice
+  try_it: Isprobaj ovdje
+  sealife_demo: Istraži 2.280 životinja iz vodiča izravno u pregledniku.
+  signals_demo: Svih 57 znakova na videu, uz kviz da vidiš što je ostalo u glavi.
+  sea-life:
+    name: Morski život
+    title: Daj mu *ime*.
+    lede: Trinaest tisuća vrsta, nacrtanih, opisanih i dostupnih izvan mreže, uz pretraživanje koje ti oprašta kad pamtiš samo pruge.
+    meta_title: Vodič kroz morski život za ronioce
+    meta_description: Prepoznaj ribe i druge morske životinje među 13.000 vrsta. Pretraži po boji, opisu ili nazivu i vodi životnu listu s datumima, mjestima i brojem jedinki.
+  logbook:
+    name: Dnevnik
+    title: Zaron, pošteno *zapisan*.
+    lede: Trideset sekundi na brodu ili sat vremena na kauču. Primi onoliko detalja koliko želiš dati i nikad ne gnjavi za još.
+    meta_title: Aplikacija za ronilački dnevnik
+    meta_description: 'Upiši zaron u nekoliko sekundi: povuci oznaku dubine, izgovori ga ili fotografiraj papirnati dnevnik. Tu su i fotografije, plin, vrijeme i putovanja.'
+  dive-computers:
+    name: Ronilačka računala
+    title: Neka *piše* računalo.
+    lede: Preuzmi zarone preko Bluetootha, izravno s Apple Watcha Ultra ili iz datoteka koje ostave druge aplikacije.
+    meta_title: Prijenos zarona s ronilačkog računala na iPhone
+    meta_description: Preuzmi zarone preko Bluetootha s računala Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi i drugih ili ih uvezi iz Garmina, Subsurfacea i UDDF-a.
+  stats-and-map:
+    name: Statistika i karta
+    title: Pogledaj što se *nakupilo*.
+    lede: Gdje se ronilo, što se s godinama promijenilo i pokoje iznenađenje. Govori ti samo ono iza čega brojke mogu stati.
+    meta_title: Statistika ronjenja, karta i postignuća
+    meta_description: Sve tvoje ronilačke lokacije na karti, ronilački život od prvog zarona, potrošnja zraka, rekordi i 246 postignuća u jedanaest zbirki.
+  planning:
+    name: Planiranje
+    title: Sve *prije* pljuska.
+    lede: Putovanje, oprema, znakovi, plin i prognoza, redom kojim ti trebaju.
+    meta_title: Planer zarona, ručni znakovi i provjera partnera
+    meta_description: 'Isplaniraj ronilačko putovanje: vrijeme bez dekompresije, uvjeti na moru, 57 ručnih znakova, provjera partnera, pakiranje i brojevi za hitne slučajeve.'
+  sharing:
+    name: Dijeljenje i ljudi
+    title: Zaron je ljepši kad se *prepričava*.
+    lede: Kartice i filmovi koje vrijedi objaviti i brži put da jedan zaron završi u svačijem dnevniku.
+    meta_title: Dijeljenje zarona i razmjena s partnerima
+    meta_description: Pretvori zaron ili vrstu u karticu za dijeljenje, priču ili kratak video, pošalji zaron u dnevnike partnera i čuvaj stranicu za svakoga s kim roniš.
+  devices:
+    name: Na tvojim uređajima
+    title: Kod kuće na *svakom Appleovu zaslonu*.
+    lede: Osmišljeno za svaki uređaj posebno, a zatim povezano widgetima, Siri i ostalim pokućstvom.
+    meta_title: Ronilački dnevnik za iPad, Mac i Apple Watch
+    meta_description: '{app} je osmišljen za iPhone, iPad, Mac i Apple Watch, s widgetima, Siri, Spotlightom, Aktivnostima uživo, Handoffom i aplikacijom Zdravlje.'
+  your-data:
+    name: Tvoji podaci
+    title: Dnevnik je *tvoj*.
+    lede: Radi bez signala, sinkronizira se kad može i odlazi s tobom kad god kažeš.
+    meta_title: Ronilački dnevnik izvan mreže, sa sigurnosnim kopijama
+    meta_description: Upiši zarone bez signala i sinkroniziraj ih poslije. Fotografije ostaju u tvojoj aplikaciji Foto ili na iCloudu. Izvoz u UDDF, CSV ili PDF.
+features:
+  guide:
+    t: Vodič kroz 13.000 vrsta
+    d: Ribe, morski psi, raže, golaći, koralji, rakovi i sve između, odabrani zato što ih ronioci doista viđaju. Slike 3.000 najčešće upisanih već su ugrađene, pa su tu i na brodu bez signala.
+  describe:
+    t: Opiši, makar i loše
+    d: „Plosnato, sivo, zakopano u pijesak, rep kao bič.” Pametno pretraživanje pročita opis i vrati najbolje pretpostavke sa slikama. Ti odabereš onu pravu.
+  species-page:
+    t: Stranica za svaku životinju
+    d: Stvarna veličina pokraj ronioca, na kojoj dubini živi, gdje je u svijetu ima, što jede i grize li. Tvoja su opažanja na samom vrhu.
+  looks:
+    t: Mužjak, ženka i mlada jedinka
+    d: Neke ribe tijekom života izgledaju kao tri različite vrste. Slike svih izgleda stoje jedna do druge, a u dnevnik možeš upisati baš onaj viđeni.
+  any-name:
+    t: Može bilo koje ime
+    d: Traži po uobičajenom, lokalnom, znanstvenom ili starom znanstvenom nazivu, pa i po onome kako je zovu u trgovini akvarijima. Svi vode do iste životinje.
+  colour-search:
+    t: Pretraživanje po boji
+    d: Odaberi boje kojih se sjećaš i vodič će na početak staviti najizglednije životinje.
+  life-list:
+    t: Tvoja životna lista
+    d: Svaka vrsta iz tvojeg dnevnika, s podatkom kad je i gdje bio prvi susret i koliko ih je bilo otad.
+  to-find:
+    t: Još nepronađeno
+    d: 'Druga strana liste: česte životinje s mjesta na kojima roniš, a kojih još nema u tvojem dnevniku, prikazane kao tihe siluete.'
+  nearby:
+    t: Viđeno u blizini
+    d: Što su drugi ronioci zabilježili oko mjesta na kojem jesi. Opažanja se dijele anonimno, zaokružena na veliko područje i mjesec, a prikazuju se kad se dvoje ljudi slože.
+  seasons:
+    t: Pravi mjesec
+    d: Kad se koja vrsta obično viđa na kojem mjestu, da putovanje rezerviraš kad dolaze mante, a ne kad su već otišle.
+  wildlife:
+    t: Tko ondje živi
+    d: Odaberi bilo koje mjesto na svijetu i pogledaj pedeset životinja koje ronioci ondje najčešće bilježe. Kvačica stoji uz one koje već imaš.
+  count:
+    t: Jedna kornjača ili dvjesto trevalija
+    d: Broj viđenih jedinki upiši dodirom, a kad broj nije dovoljan, dodaj nešto svojim riječima.
+  hazards:
+    t: Pazi na ovu
+    d: Otrovne bodlje, žarenje, ugrizi i loša narav jasno su označeni na stranici.
+  conservation:
+    t: Kako joj ide
+    d: Status ugroženosti svake vrste, od najmanje zabrinjavajuće do kritično ugrožene, na ljestvici koju pročitaš jednim pogledom.
+  just-described:
+    t: Tajanstvene životinje
+    d: Upiši opis kad ne uspiješ otkriti što je to bilo. {app} čuva tvoje riječi i poslije predlaže moguće vrste.
+  ask-for-species:
+    t: Nema je na popisu?
+    d: Pošalji zahtjev iz izbornika životinja i razmotrit ćemo da je dodamo.
+  visual:
+    t: Kreni od fotografije
+    d: Upotrijebi Vizualnu inteligenciju na iPhoneu na slici životinje i potraži je u vodiču.
+  folklore:
+    t: Legende
+    d: Probaj potražiti sirenu. Ili jednu poznatu stanovnicu Loch Nessa.
+  quick-log:
+    t: Upis u nekoliko sekundi
+    d: Povuci oznaku niz konop za dubinu, dodirni trajanje, dodirni što se vidjelo. Tvoje uobičajene lokacije, partneri i plin već čekaju.
+  voice:
+    t: Radije ispričaj
+    d: „Dvadeset dva metra, pedeset minuta, na nitroxu sa Samom, vidjeli smo ribu žabu.” Obrazac se ispunjava dok govoriš i istakne ono što je čuo da možeš provjeriti.
+  paper:
+    t: Fotografiraj papirnati dnevnik
+    d: Usmjeri kameru u stranicu i aplikacija pročita rukopis, razdvoji zarone i pokaže ti svaki na odobrenje. Sve u što nije sigurna označeno je žutom bojom.
+  dive-page:
+    t: Stranica za svaki zaron
+    d: 'Profil, fotografije, životinje, vrijeme i tvoje bilješke, pod prizorom koji odgovara zaronu: greben, olupina, noć, led, kelp i drugi.'
+  photos:
+    t: Fotografije na svojem mjestu
+    d: Slike se sa zaronima povezuju prema vremenu snimanja i smjeste na profil dubine točno u onu minutu.
+  videos:
+    t: I videozapisi
+    d: Snimke stoje uz fotografije i reproduciraju se izravno u zaronu.
+  colour:
+    t: Ispravi boje
+    d: Vraća crvenu koju je voda progutala, a klizačem određuješ koliko. Za jednu fotografiju ili cijeli zaron. Izvornik se nikad ne mijenja.
+  weather:
+    t: Vrijeme koje se pamti
+    d: Sama upiše nebo, temperaturu zraka, zalazak sunca i Mjesec za svaki zaron, čak i za one iz osamdesetih.
+  gas:
+    t: Plin i boce
+    d: Zrak, nitrox i trimix, više boca, početni i završni tlak te potrošnja zraka koju ne moraš računati.
+  kinds:
+    t: S bocom, na dah i s disalicom
+    d: Svaka se vrsta ronjenja numerira i broji zasebno, a zaroni na dah čuvaju svako zadržavanje daha.
+  trips:
+    t: Putovanja i tečajevi
+    d: Zaroni se sami skupljaju u putovanja, pa se dva tjedna na Crvenom moru čitaju kao poglavlje, a ne kao popis.
+  site-suggestions:
+    t: Zna gdje se roni
+    d: 'Počni tipkati ili stani na obalu: tisuće ronilačkih lokacija s imenom i svaka koja je već u tvojem dnevniku.'
+  story:
+    t: Priča iz tvojih bilješki
+    d: Na uređajima s Apple Intelligenceom pretvori podatke i natuknice o zaronu u kratku, čitljivu priču. Nastaje na tvojem uređaju.
+  ask:
+    t: Pitaj svoj dnevnik
+    d: „Kad je zadnji put viđen morski konjić?” Na uređajima s Apple Intelligenceom pitaj običnim riječima. Odgovor dolazi iz tvojih zarona i nastaje na tvojem uređaju.
+  search-all:
+    t: Jedno pretraživanje za sve
+    d: Zaroni, lokacije, ljudi, životinje, fotografije, znakovi i postavke, sve iz jednog polja.
+  recents:
+    t: Pamti s kim i gdje
+    d: Posljednji partneri, vodiči, centri i lokacije na dodir su od svakog zarona.
+  merge:
+    t: Spoji i razdvoji
+    d: Dva računala, jedan zaron? Spoji ih i zadrži oba profila. Izron na pola puta? Razdvoji ga na dva. Oboje se može poništiti.
+  stickers:
+    t: Izradi naljepnicu
+    d: Pretvori zaron u malu sliku uz Image Playground, na uređajima koji ga imaju.
+  bluetooth:
+    t: Preuzimanje preko Bluetootha
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon i drugi. Upari jednom, a zatim je nakon svakog zarona dovoljan jedan dodir.
+  watch-ultra:
+    t: Apple Watch Ultra, automatski
+    d: Zaroni zabilježeni na satu stižu s dubinom i temperaturom, spremni za dodavanje. Bez kabela i bez izvoza.
+  import:
+    t: Ponesi stari dnevnik
+    d: UDDF, Subsurface, FIT i tablice prenose se u pozadini, i ništa se ne uvozi dvaput.
+  garmin:
+    t: Garminovi satovi
+    d: 'Izvezi zaron iz Garmin Connecta kao FIT datoteku i otvori ga u aplikaciji {app}: s profilom, plinovima i zadržavanjima daha.'
+  background:
+    t: Nastavlja i bez tebe
+    d: Duga preuzimanja i veliki uvozi nastavljaju se dok radiš nešto drugo, a napredak vidiš na zaključanom zaslonu.
+  matching:
+    t: Bez duplikata
+    d: Preuzeti zaron poveže se s onim koji već imaš upisan ručno i dopuni samo ono što nedostaje.
+  several:
+    t: Dva računala na istom zaronu
+    d: Zadrži oba očitanja i prebacuj grafikon s jednog na drugo.
+  open-in:
+    t: Otvori u aplikaciji {app}
+    d: Dodirni datoteku zarona u aplikaciji Mail, Datoteke ili Poruke i odmah je unutra.
+  journey:
+    t: Tvoj ronilački život, ispočetka
+    d: Pokreni reprodukciju i karta putuje od prvog zarona do posljednjeg, a brojač usput raste.
+  findings:
+    t: Što su brojke primijetile
+    d: „Jaka struja stoji te 9 % više zraka.” „Najviše viđaš s Alexom.” Uz svaki nalaz piše na koliko se zarona temelji, a nijedan se ne prikazuje dok ih nema dovoljno.
+  milestones:
+    t: 246 postignuća
+    d: Za hladnu vodu, rana jutra, nove zemlje, zajedničke zarone i oko za sitnice. Nikad za odlazak dublje nego što bi trebalo.
+  air-use:
+    t: Potrošnja zraka
+    d: 'Kako se mijenja s godinama i što na nju utječe: struja, hladnoća, dubina, društvo.'
+  world:
+    t: Tvoj svijet
+    d: Svaka zemlja i more u kojem imaš zaron, uspoređeni po vidljivosti, toplini, ocjenama i novim vrstama.
+  year:
+    t: Tvoja godina
+    d: Svaki dan pod vodom kao kvadratić, najbolji mjeseci i sve što je bilo novo.
+  buddies-stats:
+    t: Ti i oni
+    d: Koliko zajedničkih zarona imaš sa svakom osobom, gdje i što se usput vidjelo.
+  site-pages:
+    t: Stranica za svaku lokaciju
+    d: Svi tvoji zaroni ondje, viđene životinje, uobičajeni uvjeti i društvo.
+  your-sites:
+    t: Lokacije odasvud
+    d: Tisuće poznatih ronilačkih lokacija na karti, a nove se pojave kad ih upiše više od jednog ronioca.
+  hidden-medals:
+    t: Skrivene medalje
+    d: Nećemo ti pokvariti iznenađenje.
+  teaser:
+    t: Nešto novo za suhe dane
+    d: Kad neko vrijeme ne roniš, dnevnik se otvori malom zanimljivošću o tvojem ronjenju.
+  signals:
+    t: 57 ručnih znakova na videu
+    d: Pod vodom ih izvodi ronilac u pravoj opremi. Uspori ih ili zrcalno okreni da vidiš ono što vidi partner.
+  planner:
+    t: Planer zarona
+    d: Vrijeme bez dekompresije, tlak kisika i najbolja mješavina dok povlačiš dubinu, za zrak i nitrox, na nadmorskoj visini ili u slatkoj vodi. Služi za planiranje i nikad ne zamjenjuje tvoje računalo.
+  trip-plan:
+    t: Sljedeće putovanje na jednom mjestu
+    d: Datumi, odbrojavanje, kakvo je more obično u to doba, prognoza kad se približi i što bi se moglo vidjeti.
+  practise:
+    t: Vježbaj znakove
+    d: Telefon glumi partnera. Ti kažeš što znak znači.
+  buddy-check:
+    t: Provjera partnera koja govori
+    d: Svaki korak pročita naglas i čeka da kažeš da je gotov, pa mokre ruke nikad ne diraju telefon.
+  conditions:
+    t: More i nebo
+    d: Temperatura vode, valovi, struje i vjetar ondje kamo ideš, sada i u prosječnoj godini.
+  packing:
+    t: Popis za pakiranje
+    d: Razuman popis za početak, dopunjen tvojom opremom, a stavke označavaš kako ulaze u torbu.
+  emergency:
+    t: U hitnom slučaju
+    d: Pravi brojevi za mjesto na kojem jesi, uključujući ronilačke linije za hitne slučajeve, i što učiniti dok čekaš. Radi bez signala, s bilo kojeg mjesta u aplikaciji.
+  emergency-details:
+    t: Tvoji podaci pri ruci
+    d: Osiguranje, zdravstvene napomene i koga nazvati, na jednoj stranici koju možeš nekome pokazati. Ostaje na tvojem uređaju ako ne odabereš sinkronizaciju.
+  gear:
+    t: Oprema i servis
+    d: Svaki regulator, računalo i odijelo s brojem zarona, uz podsjetnik kad je vrijeme za servis ili novu bateriju.
+  renewals:
+    t: Ništa ne istječe neopaženo
+    d: Podsjetnik prije nego što isteknu osiguranje, zdravstveni upitnik ili certifikat.
+  cert-cards:
+    t: Certifikacijske kartice
+    d: Prednja i stražnja strana svake tvoje kartice, uz prizor koji odgovara tečaju i dovoljno velika da se pročita preko pulta.
+  wallet:
+    t: Kartice u Apple Walletu
+    d: Dodaj certifikat u Wallet i broj zarona na njemu uvijek će biti ažuran.
+  arrival:
+    t: Podsjetnik pri dolasku
+    d: Ako ga uključiš, {app} ti ponudi upis kad stigneš na lokaciju koju već imaš u dnevniku. Podatak o tome gdje jesi nikad ne napušta tvoj uređaj.
+  share-studio:
+    t: Studio za dijeljenje
+    d: Pretvori zaron, putovanje ili životinju u sliku za objavu, priču ili poruku. Biraš što je na njoj, a što nije.
+  send-dive:
+    t: Pošalji partnerima
+    d: Pošalji osnovne podatke o zaronu i odabrane fotografije svima koji su bili ondje, u blizini ili poveznicom. Pregledaju ga i ulazi u njihov dnevnik. I njima treba {app}.
+  buddy-swap:
+    t: Razmijeni kartice s partnerom
+    d: Približite dva telefona i već ste jedno drugome u dnevniku, zajedno s fotografijom.
+  share-video:
+    t: Kratak film o zaronu
+    d: Profil se iscrtava, životinje doplivaju, na kartu padne pribadača. Deset do trideset sekundi, izrađeno na tvojem uređaju.
+  species-cards:
+    t: Pohvali se opažanjem
+    d: Kartica same životinje, s nazivima, veličinom i mjestom susreta.
+  people:
+    t: Stranica za svaku osobu
+    d: Svi vaši zajednički zaroni, od prvog do posljednjeg. Dodaj fotografiju ili ispravi ime na svim zaronima odjednom.
+  contacts:
+    t: Odaberi iz kontakata
+    d: Dodaj partnera iz imenika, a da {app} pritom ne dobije pristup ostalim kontaktima.
+  share-from-photos:
+    t: Iz aplikacije Foto u zaron
+    d: Iz aplikacije Foto pošalji slike u {app} i one će prema vremenu snimanja pronaći pravi zaron.
+  community:
+    t: Korisno i drugim roniocima
+    d: Tvoja opažanja pomažu svima vidjeti čega ima u blizini, bez tvojeg imena, točnog mjesta i datuma. Isključi to ako ne želiš sudjelovati.
+  iphone:
+    t: iPhone
+    d: 'Napravljeno za jedan palac na brodu koji se ljulja, s velikim gumbima i jednim žutim koji uvijek znači: upiši zaron.'
+  ipad:
+    t: iPad
+    d: U vodoravnom položaju popis na jednoj strani i zaron na drugoj, u uspravnom uska traka sa strane, a potpisuje se Apple Pencilom.
+  mac:
+    t: Mac
+    d: 'Prava aplikacija za Mac: jedan prozor, bočni stupac, tipkovni prečaci, povuci i ispusti te kontrola u traci izbornika.'
+  watch-app:
+    t: Apple Watch
+    d: Dnevnik na prvi pogled, komplikacije za sljedeće putovanje i provjera dubine za nitrox koju okrećeš krunicom.
+  watch-site:
+    t: Lokacija na zapešću
+    d: Kad stigneš na lokaciju koju već imaš u dnevniku, sat ti može pokazati što se ondje vidjelo prošli put.
+  widgets:
+    t: Widgeti
+    d: Sljedeće putovanje, posljednji zaron, na današnji dan, sljedeće postignuće, vrsta i znak dana, u svim veličinama, na početnom i zaključanom zaslonu, u StandByju i na radnoj površini Maca.
+  live-activity:
+    t: Uživo na dan ronjenja
+    d: Između zarona na zaključanom zaslonu teče tvoj površinski interval.
+  siri:
+    t: Siri i Prečaci
+    d: Pitaj kad je bio posljednji zaron i s kim ili zatraži upis novog.
+  spotlight:
+    t: U Spotlightu
+    d: Tvoji zaroni, lokacije i životinje pojave se kad pretražuješ iPhone ili Mac.
+  controls:
+    t: Kontrolni centar
+    d: Upiši zaron ili otvori stranicu za hitne slučajeve iz Kontrolnog centra, sa zaključanog zaslona ili tipkom za radnje.
+  focus:
+    t: Fokus za ronilačka putovanja
+    d: Dok je uključen Fokus za putovanje, {app} se otvara na putovanju, a ostale obavijesti čuva za poslije.
+  handoff:
+    t: Handoff
+    d: Počni na telefonu, završi na Macu, točno ondje gdje je stalo.
+  health:
+    t: Apple Zdravlje
+    d: Spremi zarone kao podvodne treninge ako želiš da se broje. Isključeno je dok ne zatražiš.
+  translation:
+    t: Bilješke na svim jezicima
+    d: Bilješka ili opis na drugom jeziku može se prevesti na tvojem uređaju.
+  units:
+    t: Tvoje jedinice
+    d: Metri ili stope, bar ili psi, Celzij ili Fahrenheit, kilogrami ili funte. Kombiniraj kako želiš.
+  languages:
+    t: Životinje na tvojem jeziku
+    d: Nazivi vrsta na desecima jezika, pa i kako ih zovu u zemlji u kojoj su viđene.
+  offline:
+    t: Radi bez signala
+    d: Upis zarona, dnevnik, fotografije i vodič kroz vrste nalaze se na tvojem uređaju. Prognoza uživo i pametno pretraživanje pristojno čekaju da se vratiš.
+  sync:
+    t: Uvijek usklađeno
+    d: Uredi na iPadu, vidi na telefonu. Ako se isti zaron promijeni na dva uređaja, obje se promjene čuvaju.
+  own-cloud:
+    t: Tvoje fotografije ostaju tvoje
+    d: Nalaze se u tvojoj aplikaciji Foto ili na tvojem iCloudu, kako odabereš. Mi ih ne pohranjujemo i ne moraš kupovati prostor.
+  backups:
+    t: Sigurnosne kopije kod tebe
+    d: Potpuna kopija u mapi koju odabereš, trenutak nakon svake promjene.
+  email-backup:
+    t: Sigurnosna kopija e-poštom
+    d: Jednom mjesečno, ako želiš, stigne poveznica za preuzimanje svega.
+  export:
+    t: Otiđi kad god želiš
+    d: Izvezi sve zarone kao UDDF, koji čitaju i drugi ronilački dnevnici, ili kao tablicu.
+  printed:
+    t: Ispisani dnevnik
+    d: Složi sve zarone, jedno putovanje ili tečaj u pravi dnevnik formata A4 ili Letter, s fotografijama i mjestom za potpise.
+  bin:
+    t: Ako se predomisliš
+    d: Obrisani zaroni čekaju trideset dana, za svaki slučaj.
+  read-only:
+    t: Bez držanja u zatočeništvu
+    d: Ako pretplata istekne, i dalje možeš otvoriti svaki zaron i izvesti ih sve.
+  privacy-first:
+    t: Bez oglasa i praćenja
+    d: Ništa se ne prodaje i nitko te ne prati. Statistika upotrebe je anonimna i možeš je isključiti.
+  big-logbooks:
+    t: Za debele dnevnike
+    d: Testirano s 5.000 zarona, na starijim uređajima.
+animals:
+  '137206': Zelena želva
+  '220083': Maurski idol
+  '159559': Vatrenjača
+  '214557': Bjeloperajni grebenski morski pas
+  '217502': Divovska murina
+  '210788': Velika plava hobotnica
+  '764917': Plavi zmaj
+  '278243': Pjegava orlovska raža
+  '278400': Riba klaun
+  '220001': Carska riba anđeo
+  '219683': Žuti kirurg
+  '220317': Grebenska lignja
+  '212237': Obični morski konjić
+  '1667027': Mourning Cuttlefish
+  '217529': Trakasta murina
+  '217851': Oslikana riba žaba
+  '1026118': Oceanska manta
+  '273264': Mandarinska riba
+  '135301': Lavlja griva
+  '282248': Lisnati morski zmaj
+  '220297': Šareni rak bogomoljka
+search_words:
+  fish: riba, ribe, ribu, ribom, ribica, ribice, ribicu
+  shark: morski pas, morskog psa, morski psi, morskih pasa, morske pse, morskim psom, ajkula, ajkule, psina
+  ray: raža, raže, ražu, ražom, ražica, orlovska raža, golub
+  slug: golać, golaći, golaća, golaće, puž golać, puževi golaći, morski puž, morski puževi, morskog puža
+  nudibranch: gološkržnjak, gološkržnjaci, gološkržnjaka, gološkržnjake, nudibranch
+  crab: rakovica, rakovice, rakovicu, rak, raka, rakovi, rakove, račić, račići
+  shrimp: kozica, kozice, kozicu, škamp, škampi, škampa, gambor, gambori
+  lobster: jastog, jastoga, jastozi, jastoge, hlap, hlapa, hlapovi
+  octopus: hobotnica, hobotnice, hobotnicu, hobotnicom, oktopod
+  squid: lignja, lignje, lignju, lignjom, lignji, liganj, lignjun
+  cuttlefish: sipa, sipe, sipu, sipom, sipica
+  jellyfish: meduza, meduze, meduzu, meduzom, klobuk
+  coral: koralj, koralji, koralja, koralje, gorgonija, gorgonije
+  anemone: moruzgva, moruzgve, moruzgvu, vlasulja, vlasulje, vlasulju, anemona, anemone
+  starfish: zvjezdača, zvjezdače, zvjezdaču, morska zvijezda, morske zvijezde, morsku zvijezdu, zvijezda, zvijezde, zvijezdu, zmijača
+  urchin: ježinac, ježinca, ježinci, ježince, morski jež, morski ježevi, morskog ježa, jež
+  snail: puž, puža, puževi, puževe, pužić
+  shell: školjka, školjke, školjku, školjkaš, školjkaši, kućica
+  clam: tridakna, tridakne, divovska školjka, divovske školjke, vongola, vongole, kapica, periska, periske, dagnja, dagnje, kamenica
+  worm: crv, crva, crvi, crve, mnogočetinaš, mnogočetinaši, cjevaš, cjevaši
+  sponge: spužva, spužve, spužvu, spužvom
+  turtle: kornjača, kornjače, kornjaču, kornjačom, morska kornjača, morske kornjače, morsku kornjaču, želva, želve, želvu
+  snake: zmija, zmije, zmiju, morska zmija, morske zmije, morsku zmiju
+  whale: kit, kita, kitovi, kitove
+  dolphin: dupin, dupina, dupini, dupine, delfin, delfini, dobri dupin
+  seal: tuljan, tuljana, tuljani, tuljane, medvjedica, sredozemna medvjedica, morski lav, morski lavovi, morskog lava
+  eel: jegulja, jegulje, jegulju, ugor, ugora, ugori
+  seahorse: morski konjić, morski konjići, morskog konjića, morske konjiće, morski konjic, konjić, konjići, konjića
+  manta: manta, mante, mantu, mantom, manta raža
+  stingray: žutuga, žutuge, žutugu, bičaš, raža s bičem, raža žutulja, stingray
+  moray: murina, murine, murinu, murinom, murena, mrina
+  barracuda: barakuda, barakude, barakudu, barracuda, škaram, škarami
+  lionfish: vatrenjača, vatrenjače, vatrenjaču, riba lav, ribu lava, ribe lavovi, riba paun, lionfish
+  clownfish: riba klaun, ribe klaunovi, ribu klauna, klaun, klauna, klaunovi, nemo
+  butterflyfish: riba leptir, ribe leptiri, ribu leptira, leptir, leptirica, leptirice
+  parrotfish: papigača, papigače, papigaču, riba papiga, ribe papige, ribu papigu, papiga
+  pufferfish: napuhača, napuhače, napuhaču, riba napuhača, četverozupka, četverozupke, fugu, riba balon
+  hammerhead: čekićar, čekićara, čekićari, čekićare, morski pas čekićar, mlat, mlatovi, morski pas mlat, jaram
+  black: crna, crni, crno, crne, crnu, crnih, crnim, tamna, tamni, tamno, tamne, tamnu
+  white: bijela, bijeli, bijelo, bijele, bijelu, bijelih, bijelim
+  grey: siva, sivi, sivo, sive, sivu, sivih, sivim, srebrna, srebrni, srebrno, srebrne, srebrnu, srebrnasta
+  yellow: žuta, žuti, žuto, žute, žutu, žutih, žutim, zlatna, zlatni, zlatno, zlatne, zlatnu
+  orange: narančasta, narančasti, narančasto, narančaste, narančastu, narančastih, narančastim, naranđasta
+  red: crvena, crveni, crveno, crvene, crvenu, crvenih, crvenim
+  pink: ružičasta, ružičasti, ružičasto, ružičaste, ružičastu, ružičastih, ružičastim, roza, rozi, rozo, pink
+  purple: ljubičasta, ljubičasti, ljubičasto, ljubičaste, ljubičastu, ljubičastih, ljubičastim, lila
+  blue: plava, plavi, plavo, plave, plavu, plavih, plavim, modra, modri, modro, modre, tirkizna, tirkizni
+  green: zelena, zeleni, zeleno, zelene, zelenu, zelenih, zelenim
+  brown: smeđa, smeđi, smeđe, smeđu, smeđih, smeđim, smeđa boja, bež, kestenjasta
+  tiny: sićušna, sićušni, sićušno, sićušne, sićušnu, majušna, majušni, majušno, minijaturna
+  small: mala, mali, malo, male, malu, malih, malena, maleni, maleno, malene, sitna, sitni, sitno, sitne
+  big: velika, veliki, veliko, velike, veliku, velikih, krupna, krupni
+  huge: ogromna, ogromni, ogromno, ogromne, ogromnu, ogroman, divovska, divovski, divovsko, divovske, golema, golemi, golemo
+  long: duga, dugi, dugo, duge, dugu, dugih, dugim, dug, dugačka, dugački, dugačko, dugačke, dugačku, izdužena, izduženi
+  thin: tanka, tanki, tanko, tanke, tanku, tankih, tankim, tanak, vitka, vitki, vitko, uska, uski, usko, mršava
+  round: okrugla, okrugli, okruglo, okrugle, okruglu, okrugao, debela, debeli, debelo, bucmasta
+  flat: plosnata, plosnati, plosnato, plosnate, plosnatu, ravna, ravni, ravno, spljoštena, spljošteni, spljošteno
+  striped: prugasta, prugasti, prugasto, prugaste, prugastu, pruge, prugama, pruga, na pruge
+  spotted: pjegava, pjegavi, pjegavo, pjegave, pjegavu, točkasta, točkasti, točkasto, točkaste, istočkana, pjege, pjegama, točke, točkama, točkice, točkicama, mrlje, mrljama, na točke
+  spiky: bodljikava, bodljikavi, bodljikavo, bodljikave, bodljikavu, bodlje, bodljama, bodlja, trnovita, trnoviti, trnovito
+  transparent: prozirna, prozirni, prozirno, prozirne, prozirnu, prozirnih, prozirnim, providna, staklasta
+  legs: noge, noga, nogama, nogu, nožice, nožica, nožicama
+  claws: kliješta, kliještima, škare, štipaljke, štipaljkama
+  tentacles: ticala, ticalo, ticalima, pipci, pipcima, lovke, lovkama, krakovi, krakova, krakovima
+  arms: ruke, rukama, ruku
+  wings: krila, krilima, krilo
+  skip: i, ili, a, u, na, s, sa, od, za, je, su, to, ta, taj, ono, ona, neka, neki, nešto, jedna, jedan, jedno, koja, koji, koje, ima, imala, imao, imalo, bila, bio, bilo, vidio, vidjela, vidjeli, vidim, vrlo, jako, puno, mnogo, hrpa, hrpom, izgleda kao, kao, poput, životinja, životinje, životinju, stvar
+computers:
+  title: Je li tvoje *na popisu*?
+  lede: '{app} preuzima zarone s mnogih ronilačkih računala (modeli: {n}, proizvođači: {m}). Ako tvojeg nema, dovoljno je da njegova aplikacija može izvesti datoteke UDDF, FIT ili CSV.'
+  search: Pronađi svoje ronilačko računalo
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Ronilačka računala: {n}'
+  none: Još ga nema na popisu. Izvezi datoteku UDDF, FIT ili CSV iz njegove aplikacije ili piši podršci i zatraži ga.
+  bluetooth: Preko Bluetootha
+  garmin: Iz datoteka koje izvozi Garmin Connect
+  apple: Iz aplikacije Apple Zdravlje, samo od sebe
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Morski život: istraži 2.280 morskih životinja'
+  meta_description: Pretraži 2.280 ilustriranih morskih životinja po nazivu, boji ili opisu. Uz svaku su veličina, dubina, rasprostranjenost, prehrana i strani nazivi.
+  title: Upoznaj *domaće*.
+  lede: Dodirni životinju i gledaj je kako pliva. Ovo je tek zalogaj vodiča iz aplikacije {app}, koji zna više od 13.000 vrsta.
+  search: Traži po nazivu ili opisu
+  placeholder: Sićušna narančasta riba, orlovska raža…
+  colours: Boje
+  groups_label: Skupina
+  all: Sve
+  sort: Poredaj
+  sorts:
+  - Najčešće viđene
+  - Od A do Ž
+  - Najprije najveće
+  - Najprije najmanje
+  count: 'Životinje: {n}'
+  none: Ovdje ništa ne odgovara. U aplikaciji je možeš opisati rečenicom, a AI će odgonetnuti što je to bilo.
+  reset: Kreni ispočetka
+  surprise: Iznenadi me
+  close: Zatvori
+  previous: Prethodna životinja
+  next: Sljedeća životinja
+  also: Drugi nazivi
+  size: Naraste do
+  size_diver: Pokraj ronioca
+  size_hand: Pokraj ruke
+  depth: Uobičajena dubina
+  water: Voda
+  range: Zabilježena u svijetu
+  habitat: Stanište
+  life: Životni vijek
+  life_years: Najviše {n} god.
+  seen: Najčešće viđena
+  seen_rank: '{n}. od 2.280'
+  care: Oprez
+  assessed: Procjena iz {y}.
+  wiki: Više na Wikipediji
+  ai_title: U aplikaciji je samo opiši.
+  ai: „Plosnato, smeđe, s plavim točkama, zakopalo se u pijesak.” {app} pomoću AI-ja iz takve rečenice odgonetne koja je to životinja. Ova stranica pretražuje po nazivu, boji, veličini i skupini.
+  diet: Prehrana
+  looks: Drugi izgledi
+  names: Na drugim jezicima
+  names_more: Prikaži sve ({n})
+  status: Kako joj ide
+  photo: 'Ilustracija prema fotografiji, autor: {x}'
+  drawing: 'Ilustracija: {app}'
+  in_app: Već viđena? Upiši je u {app}.
+  link: Copy a link
+  copied: Kopirano
+  data: Podaci o vrstama potječu iz izvora Wikipedia, Wikidata, WoRMS i iNaturalist. Pogledaj stranicu s licencama.
+  group:
+    fish: Ribe
+    shark_ray: Morski psi i raže
+    nudibranch: Gološkržnjaci i drugi golaći
+    octopus_squid: Hobotnice, lignje i sipe
+    crustacean: Rakovi, kozice i jastozi
+    mammal: Kitovi, dupini i tuljani
+    reptile: Kornjače i morske zmije
+    cnidarian: Koralji, moruzgve i meduze
+    echinoderm: Zvjezdače i ježinci
+    snail: Morski puževi
+    bivalve: Školjkaši
+    worm: Crvi
+    sponge: Spužve
+    tunicate: Plaštenjaci
+    flatworm: Plošnjaci
+    bryozoan: Mahovnjaci
+    comb_jelly: Rebraši
+    chiton: Hitoni
+  colour:
+    black: Crna
+    white: Bijela
+    grey: Siva
+    yellow: Žuta
+    orange: Narančasta
+    red: Crvena
+    pink: Ružičasta
+    purple: Ljubičasta
+    blue: Plava
+    green: Zelena
+    brown: Smeđa
+  hab:
+    coral_reef: Koraljni greben
+    rocky_reef: Stjenoviti greben
+    sand: Pijesak
+    intertidal: Obala
+    open_water: Otvoreno more
+    estuary: Ušća
+    seagrass: Morska trava
+    rubble: Koraljni krš
+    mud: Mulj
+    mangrove: Mangrove
+    wall: Podmorski zidovi
+    kelp: Kelp
+    cave: Špilje
+    wreck: Olupine
+    deep_water: Duboka voda
+  diets:
+    invertebrates: Mali beskralježnjaci
+    fish: Ribe
+    algae: Alge
+    plankton: Plankton
+    detritus: Ostaci
+    filter_feeder: Što god naiđe sa strujom
+    sponges: Spužve
+    coral: Koralji
+    omnivore: Gotovo sve
+    seagrass: Morska trava
+    carrion: Strvine
+    jellyfish: Meduze
+    parasites: Nametnici
+  danger:
+    territorial: Brani teritorij
+    venomous_spines: Otrovne bodlje
+    may_bite: Može ugristi
+    stings: Žari
+    sharp_spines: Oštre bodlje
+    venomous_barb: Otrovni žalac na repu
+    venomous_bite: Otrovan ugriz
+    large_shark: Drži razmak
+    venomous_dart: Otrovna strelica
+    stinging_bristles: Čekinje koje žare
+  iucn:
+    LC: Najmanje zabrinjavajuća
+    NT: Gotovo ugrožena
+    VU: Osjetljiva
+    EN: Ugrožena
+    CR: Kritično ugrožena
+    DD: Nedovoljno poznata
+    EW: Izumrla u prirodi
+    EX: Izumrla
+  iucn_note:
+    LC: Rasprostranjena je i zasad joj ništa ne prijeti.
+    NT: Blizu je tome da postane ugrožena.
+    VU: Prijeti joj visok rizik od izumiranja u prirodi.
+    EN: Prijeti joj vrlo visok rizik od izumiranja u prirodi.
+    CR: Prijeti joj iznimno visok rizik od izumiranja u prirodi.
+    DD: Nitko ih nije prebrojio dovoljno da bi se moglo reći.
+    EW: U prirodi više nema nijedne.
+    EX: Više nema nijedne.
+  look:
+    male: Mužjak
+    female: Ženka
+    juvenile: Mlada jedinka
+signalpage:
+  meta_title: 'Ronilački ručni znakovi: 57 na videu'
+  meta_description: 'Nauči 57 ronilačkih znakova uz kratke podvodne videozapise: U redu, problem, malo zraka, sigurnosni zastoj te znakovi za morske pse, raže i kornjače.'
+  title: Reci to *rukama*.
+  lede: 57 podvodnih znakova na videu. Pogledaj znak, uspori ga, okreni ga, a onda provjeri prepoznaješ li ga i na 18 metara.
+  groups:
+    all: Svih 57
+    basics: Osnovno
+    air: Zrak
+    problems: Problemi
+    life: Morski život
+  mirror: Pogled partnera
+  mirror_off: Tvoj pogled
+  slow: Pola brzine
+  normal: Puna brzina
+  practise: Vježbaj
+  practise_lede: Deset znakova. Reci što ti partner pokazuje.
+  start: Kreni
+  score: '{n} od {x}'
+  score_all: Svi do jednog. S tobom bismo ronili.
+  score_most: Dobro. Ponovi one koji ti još bježe.
+  score_few: Vrijedi ih još jednom pogledati prije ulaska u vodu.
+  again: Još jednom
+  stop: Natrag na sve znakove
+  question: Znak {n} od {x}
+  note: Znakovi se razlikuju među zemljama, organizacijama i ronilačkim centrima. Uvijek ih dogovori s partnerom prije ulaska u vodu.
+  in_app: Tu su i u aplikaciji, izvan mreže, za vožnju kombijem do lokacije.
+support:
+  title: Podrška
+  meta_title: Podrška i kontakt
+  meta_description: Pomoć za {app}, ronilački dnevnik za iPhone, iPad, Mac i Apple Watch. Postavi pitanje, prijavi problem ili predloži ideju, a odgovorit će ti čovjek.
+  intro: Pošalji poruku i stići će ravno osobi koja izrađuje {app}. Odgovor obično stiže za dan-dva.
+  form_title: Piši nam
+  kind_label: O čemu je riječ?
+  kind_question: Pitanje
+  kind_idea: Ideja
+  kind_bug: Nešto ne radi
+  message_label: Tvoja poruka
+  message_placeholder: Što se dogodilo ili što te zanima?
+  email_label: Tvoja adresa e-pošte
+  email_hint: Služi samo za odgovor. Ostavi prazno ako ti odgovor ne treba.
+  send: Pošalji
+  sending: Slanje…
+  sent: Poslano. Hvala ti.
+  failed: Slanje nije uspjelo. Umjesto toga piši na {email}.
+  too_short: Napiši nam malo više.
+  bad_email: Ta adresa e-pošte ne izgleda ispravno.
+  email_us: Draža ti je e-pošta? Piši na {email}.
+  topics_title: Brzi odgovori
+  topics:
+  - q: Kako povezati ronilačko računalo?
+    a: Na računalu uključi način rada Bluetooth ili PC, zatim u aplikaciji {app} otvori „Ti”, pa „Ronilačka računala” i odaberi ga s popisa. Nakon prvog puta novi se zaroni preuzimaju jednim dodirom. Ako se ne pojavi, provjeri je li Bluetooth uključen i nije li računalo već povezano s aplikacijom proizvođača.
+  - q: Kako prenijeti zarone s Garmina?
+    a: Na webu Garmin Connect otvori zaron, zatim izbornik sa zupčanikom i odaberi izvoz izvorne datoteke (Export Original). Dobivenu datoteku otvori u aplikaciji {app} ili je odaberi u odjeljku „Uvoz i izvoz”.
+  - q: Kako prenijeti stari dnevnik?
+    a: Otvori „Ti”, pa „Uvoz i izvoz”. {app} čita datoteke UDDF, Subsurface, FIT i CSV. Za dnevnik na papiru odaberi „Papirnati dnevnik”, fotografiraj stranice i provjeri svaki zaron prije spremanja.
+  - q: Kako otkazati pretplatu?
+    a: Na iPhoneu ili iPadu otvori Postavke, dodirni svoje ime, zatim Pretplate i odaberi {app}. Na Macu otvori App Store, klikni svoje ime, a zatim Postavke računa. Sve ti ostaje dostupno do kraja plaćenog razdoblja.
+  - q: Pretplata je plaćena, ali se ne prikazuje
+    a: Provjeri koristiš li isti Apple račun kojim je pretplata kupljena i isti račun za {app}, zatim u odjeljku „Ti” otvori stranicu pretplate i dodirni „Obnovi kupnje”. Ako to ne pomogne, piši nam.
+  - q: Kako dobiti povrat novca?
+    a: Sva plaćanja u trgovini App Store vodi Apple. Zatraži povrat na reportaproblem.apple.com, a odluku donosi Apple.
+  - q: Kako izvesti ili obrisati sve?
+    a: „Uvoz i izvoz” sprema sve tvoje zarone u datoteku. Za brisanje računa i svega što imamo otvori „Ti”, pa „Račun i sinkronizacija” i odaberi „Obriši račun”.
+  - q: Nedostaje vrsta ili je neki podatak pogrešan
+    a: Javi nam obrascem iznad ili odaberi „Nema je na popisu?” u izborniku životinja u aplikaciji. Fotografija pomaže.
+  more_title: Svi to pitaju
+legal:
+  updated: 'Zadnja izmjena: {date}'
+  on_page: Na ovoj stranici
+privacy:
+  title: Pravila o privatnosti
+  meta_title: Pravila o privatnosti
+  meta_description: Što {app} čuva, gdje se to čuva, tko još sudjeluje i kako podatke pregledati, izvesti ili obrisati. Bez oglasa i praćenja, i ništa se ne prodaje.
+  lede: '{app} izrađuje {developer}, jedna osoba u Ujedinjenoj Kraljevini, koja je odgovorna za tvoje podatke. Ukratko: dnevnik je tvoj, nema oglasa ni alata za praćenje i ništa se nikad ne prodaje.'
+  sections:
+  - h: Tvoj račun
+    p:
+    - Račun ti treba da bi se dnevnik mogao sinkronizirati i vratiti. Prijavljuješ se putem Applea, Googlea ili svoje adrese e-pošte. Čuvamo tvoju adresu e-pošte, ime ako ga podijeliš s nama i podatak o načinu prijave. Upotrebljavamo ih za vođenje računa i za odgovore na tvoje poruke, nikad za marketing.
+  - h: Tvoj dnevnik
+    p:
+    - Zaroni, lokacije, imena ljudi, opažanja, certifikati, oprema i postavke koje uneseš čuvaju se na tvojim uređajima i, kako bi uređaji bili usklađeni i ništa se ne bi izgubilo, na našim poslužiteljima kod Cloudflarea. Šalju se šifriranom vezom i služe samo tome da ih vratimo tebi.
+    - Podaci za hitne slučajeve i zdravstveni podaci ostaju na tvojem uređaju, osim ako za njih uključiš sinkronizaciju. Fotografije koje dodaš partnerima i osobe koje povežeš sa svojim kontaktima ostaju na tvojem uređaju.
+  - h: Fotografije i videozapisi
+    p:
+    - 'Tvoje fotografije i videozapisi ostaju kod tebe. Biraš hoće li se {app} povezivati s njima u aplikaciji Apple Foto ili čuvati kopije na tvojem iCloudu. Mi ih nikad ne primamo, uz jednu iznimku: ako pri slanju zarona nekome označiš fotografije, male se kopije čuvaju na našim poslužiteljima da bi se mogle preuzeti, a brišu se nakon 30 dana.'
+    - Ispravljanje boja, čitanje papirnatog dnevnika, slušanje glasovnog upisa, pisanje priče o zaronu i odgovaranje na pitanja o dnevniku odvijaju se na tvojem uređaju.
+  - h: Slanje zarona
+    p:
+    - Ako zaron pošalješ poveznicom, osnovne podatke o zaronu (lokaciju, vrijeme, dubinu, životinje i fotografije koje označiš) 30 dana može vidjeti svatko tko ima poveznicu. Tvoje bilješke, ocjena i potpisi nisu uključeni. Slanje na telefone u blizini ide izravno s jednog telefona na drugi.
+  - h: Opažanja i ronilačke lokacije
+    p:
+    - Kako bi ronioci vidjeli čega ima u blizini, opažanja se dijele bez tvojeg imena, zaokružena na područje promjera oko 150 km i na mjesec, a prikazuju se tek kad su najmanje dva ronioca ondje prijavila istu vrstu. Naziv i položaj nove ronilačke lokacije drugi vide kad su je upisala dva ronioca. Dijeljenje možeš isključiti pod „Ti”, „Privatnost”.
+  - h: Pametno pretraživanje
+    p:
+    - Kad životinju opišeš svojim riječima, opis se preko našeg poslužitelja šalje tvrtki Anthropic, čiji model Claude predlaže o kojoj bi se vrsti moglo raditi. Ne šalje se s tvojim imenom, računom ni lokacijom, a Anthropic ga ne upotrebljava za učenje svojih modela. Obično pretraživanje po nazivu odvija se na tvojem uređaju.
+  - h: Lokacija
+    p:
+    - '{app} traži tvoju lokaciju samo da bi predložio ronilačke lokacije, prikazao što je u blizini i dohvatio uvjete. Ako uključiš podsjetnik pri dolasku, iPhone prati približavaš li se lokacijama na kojima već imaš zaron, i to nikad ne napušta uređaj. Za dohvaćanje vremena, uvjeta na moru i karata položaj se šalje uslugama Apple Weather, Apple Maps, NASA POWER ili Copernicus Marine Service, bez podatka o tome tko si.'
+  - h: Zdravlje, Wallet i druge Appleove značajke
+    p:
+    - Uz tvoje dopuštenje {app} iz aplikacije Apple Zdravlje čita zarone, dubinu i temperaturu vode koje je zabilježio tvoj Apple Watch te, samo ako to uključiš, ondje sprema tvoje zarone kao treninge. Zdravstveni podaci nikad se ne upotrebljavaju ni za što drugo i nikad se ne dijele. Kad certifikat dodaš u Apple Wallet, njegovi podaci odlaze na naš poslužitelj samo onoliko koliko je potrebno da se kartica potpiše i ne čuvaju se.
+  - h: Sigurnosne kopije e-poštom
+    p:
+    - Ako uključiš mjesečne sigurnosne kopije, kopija dnevnika prenosi se na poslužitelj, a tebi e-poštom stiže privatna poveznica za preuzimanje. Čuvamo deset najnovijih kopija i sve ih brišemo ako obrišeš račun. Svatko tko ima poveznicu može preuzeti tu kopiju, zato pažljivo postupaj s tom e-poštom.
+  - h: Plaćanja
+    p:
+    - Sva plaćanja vodi Apple. Primamo potvrdu da je pretplata aktivna, obnovljena ili da je novac vraćen, ali nikad podatke o tvojoj kartici, ime ni adresu.
+  - h: Izvješća o rušenju i statistika u aplikaciji
+    p:
+    - Ako se aplikacija sruši, izvješće odlazi Sentryju, u Europskoj uniji, s vrstom uređaja i onime što je aplikacija radila. Ne sadržava ništa iz tvojeg dnevnika.
+    - '{app} i anonimno broji koje se značajke upotrebljavaju, s pomoću naše vlastite usluge na Cloudflareu. To nikad ne uključuje ništa što upišeš, imena, mjesta ni išta što te identificira. Možeš to isključiti pod „Ti”, „Privatnost”.'
+  - h: Ova web-stranica
+    p:
+    - 'Web-stranica ne postavlja kolačiće i nema oglasa ni alata za praćenje. Posjete brojimo istom vlastitom uslugom: stranicu, web-mjesto s kojeg dolaziš, zemlju i vrstu uređaja, pri čemu se ništa ne pohranjuje na tvoj uređaj i ništa te ne identificira. Pogreške na stranici prijavljuju se Sentryju bez osobnih podataka. Ako odabereš jezik, preglednik ga pamti. Fotografija koju isprobaš u prikazu ispravljanja boja nikad ne napušta tvoj uređaj.'
+    opt_out: true
+  - h: Poruke koje nam šalješ
+    p:
+    - Ako nam pišeš, tvoju poruku i adresu e-pošte upotrebljavamo da ti odgovorimo, a razgovor čuvamo u svojoj e-pošti za slučaj da nam opet pišeš. Zatraži i obrisat ćemo ga.
+  - h: Tko još sudjeluje
+    p:
+    - Cloudflare (poslužitelji, pohrana i slanje e-pošte), Apple (prijava, plaćanja, karte, vrijeme), Google (prijava, ako je odabereš), Sentry (izvješća o pogreškama) i Anthropic (pametno pretraživanje) obrađuju podatke za nas, i to samo radi obavljanja tih poslova. Neki su izvan Ujedinjene Kraljevine i Europske unije, uz standardne ugovorne zaštite koje zakon zahtijeva.
+  - h: Koliko dugo čuvamo podatke
+    p:
+    - Dnevnik se čuva dok imaš račun, i nakon isteka pretplate, da mu se možeš vratiti. Obrisani zaroni mogu se vratiti 30 dana. Kad obrišeš račun, sve povezano s njim odmah se uklanja s naših poslužitelja, a iz sigurnosnih kopija baze podataka u roku od 30 dana.
+  - h: Tvoja prava
+    p:
+    - U aplikaciji možeš vidjeti i ispraviti sve, izvesti sve putem odjeljka „Uvoz i izvoz” te obrisati račun u odjeljku „Račun i sinkronizacija”. Od nas možeš zatražiti i kopiju, ispravak ili brisanje ili uložiti prigovor na način upotrebe podataka tako da pišeš na {email}. Ako te odgovor ne zadovolji, možeš se žaliti svojem tijelu za zaštitu podataka, a to je u Ujedinjenoj Kraljevini Information Commissioner's Office.
+  - h: Djeca
+    p:
+    - '{app} nije namijenjen djeci mlađoj od 13 godina i svjesno ne čuvamo podatke o njima. Ako misliš da ih imamo, piši nam i obrisat ćemo ih.'
+  - h: Promjene
+    p:
+    - Ako se ova pravila promijene, promijenit će se i datum na vrhu. Ako je promjena važna, aplikacija će te obavijestiti prije nego što stupi na snagu.
+privacy_opt:
+  counted: Posjeti iz ovog preglednika broje se, anonimno.
+  not_counted: Posjeti iz ovog preglednika ne broje se.
+  out: Ne broji moje posjete
+  in: Ponovno broji moje posjete
+terms:
+  title: Uvjeti pružanja usluge
+  meta_title: Uvjeti pružanja usluge
+  meta_description: 'Uvjeti upotrebe aplikacije {app}: tvoj račun, pretplata i besplatno probno razdoblje, sigurnost pri ronjenju, tvoj sadržaj i tko je za što odgovoran.'
+  lede: Ovo su uvjeti između tebe i osobe koja izrađuje {app} ({developer}) za upotrebu aplikacije, usluge koja stoji iza nje i ove web-stranice. Njihovom upotrebom prihvaćaš ove uvjete.
+  sections:
+  - h: Za ronjenje odgovaraš ti
+    p:
+    - '{app} je dnevnik i pomoć pri planiranju. Nije ronilačko računalo, planer dekompresije, medicinski uređaj ni hitna služba. Ronjenje može uzrokovati ozljedu ili smrt. Roni u granicama svoje obuke, upotrebljavaj ronilačko računalo i važeće tablice, provjeri svoj plin i nikad se ne oslanjaj na {app} pri odluci koja utječe na tvoju sigurnost.'
+    - Vrijeme bez dekompresije, podaci o plinu, prognoze, upozorenja o vrstama, brojevi za hitne slučajeve i sve ostalo u aplikaciji može biti pogrešno ili zastarjelo. Sve što je važno provjeri i drugdje. U hitnom slučaju najprije nazovi lokalne hitne službe.
+  - h: Tvoj račun
+    p:
+    - Treba ti račun i moraš imati najmanje 13 godina. Ako prema propisima mjesta u kojem živiš još nemaš status punoljetne osobe, roditelj ili skrbnik mora prihvatiti ove uvjete umjesto tebe. Čuvaj svoje podatke za prijavu i javi nam ako misliš da ih je upotrijebio netko drugi.
+  - h: Probno razdoblje i pretplata
+    p:
+    - Novi računi mogu upotrebljavati sve tijekom {days} dana bez unosa podataka o plaćanju. Nakon toga pretplata stoji {yearly} godišnje ili {monthly} mjesečno, odnosno onoliko koliko App Store prikaže za tvoju zemlju.
+    - Plaćaš putem svojeg Apple računa kad potvrdiš kupnju. Pretplata se automatski obnavlja na kraju svakog razdoblja, osim ako obnavljanje isključiš najmanje 24 sata prije toga u postavkama svojeg Apple računa. Vrijede Appleova pravila o povratu novca, kao i svako pravo na odustanak koje ti daje zakon.
+    - Bez pretplate dnevnik je samo za čitanje. I dalje ga možeš cijelog pregledavati i izvesti. Ako cijena poraste, Apple će te prethodno obavijestiti i zatražiti tvoj pristanak ondje gdje to zakon zahtijeva.
+  - h: Licenca za upotrebu aplikacije
+    p:
+    - '{app} smiješ upotrebljavati na Appleovim uređajima koji su u tvojem vlasništvu ili pod tvojom kontrolom, kako dopuštaju pravila trgovine App Store i Appleov standardni licencni ugovor. Aplikaciju ne smiješ kopirati, prodavati ni rastavljati, ne smiješ automatizirano prikupljati podatke iz usluge niti je upotrebljavati na način koji šteti drugima ili joj onemogućuje rad. Dijelovi otvorenog koda i podaci u aplikaciji imaju vlastite licence, navedene na stranici s licencama.'
+  - h: Ono što uneseš
+    p:
+    - Dnevnik, fotografije i bilješke pripadaju tebi. Daješ nam dopuštenje da ih pohranjujemo i obrađujemo samo koliko je potrebno da bi usluga radila za tebe. Opažanja i nazivi lokacija koji se dijele anonimno, kako je opisano u pravilima o privatnosti, mogu se objediniti i trajno prikazivati drugim roniocima.
+    - Dijeli samo ono što imaš pravo dijeliti i s poštovanjem se odnosi prema ljudima u tom sadržaju.
+  - h: Promjene i dostupnost
+    p:
+    - Trudimo se da {app} neprekidno radi, ali ne možemo obećati da će uvijek biti dostupan ili bez pogrešaka. Značajke se mogu mijenjati. Ako ikad ugasimo uslugu, obavijestit ćemo te u razumnom roku i ostaviti ti vremena da izvezeš dnevnik.
+  - h: Prekid
+    p:
+    - Račun možeš obrisati u bilo kojem trenutku. Možemo suspendirati račun koji krši ove uvjete ili ugrožava uslugu, a dopustit ćemo ti da izvezeš dnevnik, osim ako to zakon ne dopušta.
+  - h: Za što smo odgovorni mi
+    p:
+    - Ništa u ovim uvjetima ne ograničava našu odgovornost za smrt ili ozljedu prouzročenu našom nepažnjom, za prijevaru ni za bilo što drugo što nam zakon ne dopušta ograničiti, a tvoja potrošačka prava ostaju netaknuta. Osim toga, odgovaramo samo za gubitke koji su bili predvidljiva posljedica našeg kršenja ovih uvjeta, a ne za poslovne gubitke. U mjeri u kojoj zakon to dopušta, naša ukupna odgovornost prema tebi ograničena je na iznos koji je s tvoje strane plaćen za {app} u posljednjih dvanaest mjeseci.
+  - h: Mjerodavno pravo
+    p:
+    - Primjenjuje se pravo Engleske i Walesa. Ako si potrošač drugdje, zadržavaš zaštitu prava mjesta u kojem živiš i možeš podnijeti tužbu pred svojim sudovima.
+  - h: Promjene ovih uvjeta
+    p:
+    - Ove uvjete možemo ažurirati. Ako je promjena važna, obavijestit ćemo te u aplikaciji prije nego što stupi na snagu, a ako se ne slažeš, možeš prestati upotrebljavati {app} i izvesti dnevnik.
+  - h: Kontakt
+    p:
+    - Piši na {email}.
+licence:
+  title: Licence
+  meta_title: Licence
+  meta_description: Licenca za upotrebu aplikacije {app} te softver otvorenog koda, fontovi, fotografije i otvoreni podaci koji pomažu da nastane.
+  lede: Ugovor o upotrebi aplikacije i zahvala ljudima čiji je rad u njoj.
+  app_title: 'Upotreba: {app}'
+  app_body: Kad preuzmeš {app} iz trgovine App Store, prihvaćaš Appleov standardni licencni ugovor s krajnjim korisnikom, zajedno s našim dokumentom „{terms}”. Ukratko, aplikaciju smiješ upotrebljavati na Appleovim uređajima koji su u tvojem vlasništvu ili pod tvojom kontrolom, a ona ti se licencira, ne prodaje.
+  app_link: Pročitaj Appleov standardni ugovor
+  software_title: Softver otvorenog koda
+  software_body: '{app} upotrebljava ove projekte. Njihove licence zahtijevaju da to navedemo, a mi to rado činimo.'
+  source_offer: libdivecomputer i LibDCSwift upotrebljavaju se pod licencom LGPL. Ako želiš njihov izvorni kod u obliku u kojem se upotrebljava u aplikaciji ili ono što je potrebno za njihovo ponovno povezivanje, piši na {email}.
+  data_title: Otvoreni podaci
+  photos_title: Fotografije i ilustracije
+  photos_body: 'Ilustracije životinja izradio je {app}, a mnoge se temelje na fotografijama objavljenima pod otvorenim licencama. Svi su autori navedeni ovdje: {credits}. Ronilačke fotografije na ovoj web-stranici dolaze s Pexelsa, a snimili su ih fotografi navedeni u nastavku.'
+  items:
+    libdivecomputer: Komunicira s ronilačkim računalima
+    libdcswift: Povezuje libdivecomputer s Appleovim uređajima
+    sentry: Prijavljuje rušenja
+    font: Pismo upotrijebljeno u aplikaciji i na ovoj web-stranici
+    osm: Ronilačke lokacije. © suradnici OpenStreetMapa
+    worms: Znanstveni nazivi i klasifikacija
+    inaturalist: Gdje se i kada vrste viđaju te uobičajeni nazivi
+    rls: Koje vrste bilježe ronioci na grebenima
+    wikidata: Nazivi na mnogim jezicima i status ugroženosti
+    wikipedia: Podaci o vrstama, preoblikovani i skraćeni
+    naturalearth: Obrisi kontinenata
+    copernicus: Temperatura mora, valovi i struje. Izrađeno na temelju podataka usluge E.U. Copernicus Marine Service Information
+    nasa: Vrijeme za starije zarone, iz projekta POWER centra NASA Langley Research Center
+    appleweather: Vrijeme za nedavne zarone i prognoze
+credits:
+  title: Autori slika
+  meta_title: Autori slika
+  meta_description: Fotografi čije su slike pod otvorenim licencama pomogle ilustrirati vodič kroz morski život u aplikaciji {app}.
+  lede: Ilustracije životinja u aplikaciji {app} nacrtane su prema referentnim fotografijama, a mnoge su od njih velikodušni ljudi objavili pod otvorenim licencama. Ovo su ti fotografi i životinje koje su snimili.
+  search: Pretraži fotografe ili životinje
+  count: 'Slike: {n}'
+  loading: Dohvaćanje popisa…
+signals:
+  ok:
+    t: U redu
+    d: Palac i kažiprst spojeni u krug, ostali prsti ispruženi. Znak je i pitanje i odgovor.
+  okSurface:
+    t: U redu na površini
+    d: Obje ruke u krugu iznad glave ili dlan jedne ruke položen na tjeme.
+  up:
+    t: Idemo gore
+    d: Palac prema gore. Znači kraj zarona, a ne „dobro”.
+  down:
+    t: Idemo dolje
+    d: Palac prema dolje.
+  stop:
+    t: Stani
+    d: Podignuta ispružena šaka, dlan prema partneru.
+  slowDown:
+    t: Uspori
+    d: Ispružena šaka, dlan prema dolje, polako tapka prema dolje.
+  level:
+    t: Ostani na ovoj dubini
+    d: Ispružena šaka, dlan prema dolje, pomiče se lijevo-desno.
+  lookAtMe:
+    t: Gledaj
+    d: Dva prsta pokažu prema tvojim očima, a zatim prema onome što treba pogledati.
+  stayTogether:
+    t: Držimo se zajedno
+    d: Kažiprsti obiju ruku jedan uz drugi.
+  direction:
+    t: Idemo onamo
+    d: Ispružena šaka pokazuje smjer, prsti su skupljeni.
+  safetyStop:
+    t: Sigurnosni zastoj
+    d: 'Ispružena šaka, dlan prema dolje, a ispod nje tri podignuta prsta druge ruke: ovdje tri minute.'
+  followMe:
+    t: Slijedi me
+    d: Pokaži na sebe, a zatim zamahni rukom naprijed u smjeru u kojem ideš.
+  turnAround:
+    t: Okrećemo se
+    d: Kažiprst usmjeren prema gore crta krug u vodi.
+  comeHere:
+    t: Dođi ovamo
+    d: Dlan prema gore, prsti mame prema tebi.
+  watchMe:
+    t: Gledaj mene
+    d: Dva prsta pokažu prema partnerovim očima, a zatim prema tvojima.
+  danger:
+    t: Opasnost
+    d: Ispružena ruka sa stisnutom šakom, a zatim pokaži na opasnost.
+  checkBuoyancy:
+    t: Provjeri plovnost
+    d: Pokaži na partnerov inflator, a zatim ispruženu šaku, s dlanom prema dolje, lagano njiši gore-dolje. Ovaj se znak razlikuje od instruktora do instruktora.
+  armsStill:
+    t: Ne maši rukama
+    d: Prekriži ruke na prsima i drži ih mirno, a zatim pokaži na partnera. Ovaj se znak razlikuje od instruktora do instruktora.
+  checkAir:
+    t: Koliko zraka imaš?
+    d: Dva prsta tapkaju po otvorenom dlanu ili pokaži na partnerov manometar. Odgovara se prstima koji pokazuju tlak.
+  barLeft:
+    t: Preostali bari
+    d: Svaki prst je 10 bar, pa sedam prstiju znači 70 bar. Iznad 100 bar najprije pokaži slovo T za 100, a zatim dodaj desetice.
+  halfTank:
+    t: 100 bar
+    d: 'Jedna ispružena šaka položena na drugu u obliku slova T: otprilike pola boce ili 1.500 psi. Često je to trenutak za povratak.'
+  lowAir:
+    t: 50 bar
+    d: 'Stisnuta šaka prislonjena na prsa: na rezervi si, oko 700 psi. Vrijeme je da s partnerom kreneš gore.'
+  outOfAir:
+    t: Nemam zraka
+    d: Ispružena šaka reže preko grla. Kreni prema partnerovu rezervnom regulatoru.
+  shareAir:
+    t: Daj mi zraka
+    d: 'Prsti tapkaju po ustima: treba mi tvoj rezervni regulator.'
+  problem:
+    t: Nešto nije u redu
+    d: Ispružena šaka njiše se lijevo-desno, a zatim pokaži na problem.
+  ears:
+    t: Problem s uhom
+    d: 'Pokaži na uho, a zatim zanjiši ispruženu šaku: ne mogu izjednačiti tlak.'
+  unwell:
+    t: Nije mi dobro
+    d: Prstima usmjerenima prema sebi nacrtaj velik oval ispred glave i tijela.
+  cold:
+    t: Hladno mi je
+    d: Prekrižene ruke, kao da grliš sebe.
+  cramp:
+    t: Grč
+    d: Uhvati zgrčeni mišić i pokaži na njega.
+  distressSurface:
+    t: Upomoć (na površini)
+    d: Maši jednom rukom lijevo-desno iznad glave.
+  shark:
+    t: Morski pas
+    d: Ispružena šaka uspravno na čelu, poput peraje.
+  hammerhead:
+    t: Čekićar
+    d: Po jedna stisnuta šaka sa svake strane glave.
+  ray:
+    t: Manta
+    d: Obje ruke raširene u stranu polako mašu poput krila.
+  stingray:
+    t: Žutuga
+    d: Jedna ispružena šaka klizi nad drugom ili prst tapka točke po nadlanici za ražu s plavim pjegama.
+  turtle:
+    t: Kornjača
+    d: Jedna šaka položena na drugu, a palci veslaju poput peraja.
+  dolphin:
+    t: Dupin
+    d: Kažiprst valovito ide naprijed, kao dupin dok pliva.
+  seal:
+    t: Tuljan ili morski lav
+    d: Ruke ispružene naprijed plješću.
+  octopus:
+    t: Hobotnica
+    d: Prsti vise iz šake i migolje.
+  squid:
+    t: Lignja
+    d: Kao hobotnica, ali s prstima prema naprijed, onako kako lignja pliva.
+  moray:
+    t: Murina
+    d: Šaka se otvara i zatvara poput usta.
+  crab:
+    t: Rakovica
+    d: Obje šake okrenute postrance, prsti i palci štipaju poput kliješta.
+  lobster:
+    t: Jastog
+    d: Kažiprst i srednji prst obiju ruku otvaraju se i zatvaraju poput škara.
+  shrimp:
+    t: Kozica
+    d: Kažiprsti uspravno sa svake strane čela, poput dugih ticala.
+  nudibranch:
+    t: Gološkržnjak
+    d: Dva prsta uspravljena na nadlanici druge ruke, poput njegovih rogova.
+  seahorse:
+    t: Morski konjić
+    d: Obje šake idu gore-dolje, kao da jašeš drvenog konjića.
+  jellyfish:
+    t: Meduza
+    d: Jedna šaka pulsira, a prsti se šire i skupljaju poput lovki.
+  lionfish:
+    t: Vatrenjača
+    d: Prsti obiju ruku rašireni i trepere, poput njezinih bodlji.
+  scorpionfish:
+    t: Škrpina
+    d: Kao vatrenjača, ali s rukama naslonjenima na tjeme.
+  stonefish:
+    t: Riba kamen
+    d: Stisnuta šaka položena na dlan druge ruke.
+  barracuda:
+    t: Barakuda
+    d: Ispružena šaka sjecka duž druge ruke.
+  pufferfish:
+    t: Napuhača
+    d: Sklopljene šake odmiču se i vraćaju, kao da se napuhuju.
+  trumpetfish:
+    t: Riba truba
+    d: Prsti se pomiču pred ustima kao da sviraš trubu.
+  napoleonWrasse:
+    t: Napoleon
+    d: Stisnuta šaka na čelu, poput njegove grbe.
+  triggerfish:
+    t: Kostorog
+    d: Kažiprst se savija kao da povlači okidač.
+  angelfish:
+    t: Riba anđeo
+    d: Jednim prstom nacrtaj aureolu iznad glave.
+  tuna:
+    t: Tuna
+    d: Jedna se ruka okreće o drugu, kao da otvaraš konzervu i podižeš poklopac.
+  crocodilefish:
+    t: Riba krokodil
+    d: Dlanovi spojeni, a vrhovi prstiju otvaraju se i zatvaraju poput dugih čeljusti.

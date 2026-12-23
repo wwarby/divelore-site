@@ -6,7 +6,7 @@ scripts: [catalogue, sealife]
 <section class="top top--life" data-water style="--w1:#0D5CA6;--w2:#0B4F94;--depth:3">
   {% include swim.html name="eagle-ray" class="s-top" path="cross" haze="0.15" speed="32" %}
   <div class="wrap copy">
-    <h1 class="h1">{% include stars.html text=sw.title %}</h1>
+    <h1 class="h1" {% include fit.html text=sw.title %}>{% include stars.html text=sw.title %}</h1>
     <p class="lede">{{ sw.lede }}</p>
     <p class="hinted">{% include icon.html name="sparkle" size=34 stroke=2 %}<span><b>{{ sw.ai_title }}</b>{{ sw.ai }}</span></p>
   </div>

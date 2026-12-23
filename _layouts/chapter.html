@@ -9,7 +9,7 @@ layout: base
   {% include swim.html name=chap.swim class="s-chap" path="cross" haze="0.2" speed="34" %}
   <div class="wrap copy">
     <p class="crumb"><a href="{{ base }}/features/">{% include icon.html name="back" size=18 stroke=2.8 %}{{ t.nav.features }}</a></p>
-    <h1 class="h1">{% include stars.html text=cw.title %}</h1>
+    <h1 class="h1" {% include fit.html text=cw.title %}>{% include stars.html text=cw.title %}</h1>
     <p class="lede">{{ cw.lede }}</p>
   </div>
   <div class="duet">
@@ -32,7 +32,7 @@ layout: base
 {%- if page.chapter == "dive-computers" %}{% assign ph_n = "{n" | append: "}" %}{% assign ph_m = "{m" | append: "}" %}{% assign makers = site.data.computers | size %}{% assign models = 0 %}{% for m in site.data.computers %}{% assign models = m.models | size | plus: models %}{% endfor %}
 <section class="models" id="models" data-water style="--w1:{{ ws[1] }};--w2:{{ ws[1] }};--depth:14" data-models>
   <div class="wrap copy">
-    <h2 class="h1">{% include stars.html text=t.computers.title %}</h2>
+    <h2 class="h1" {% include fit.html text=t.computers.title %}>{% include stars.html text=t.computers.title %}</h2>
     <p class="lede">{{ t.computers.lede | replace: ph_n, models | replace: ph_m, makers }}</p>
     <div class="ask">{% include icon.html name="search" size=26 stroke=2.4 %}<label class="visually-hidden" for="mq">{{ t.computers.search }}</label><input id="mq" type="search" autocomplete="off" spellcheck="false" placeholder="{{ t.computers.placeholder }}" data-models-q></div>
     <p class="find__count" data-models-n data-text="{{ t.computers.count }}" data-none="{{ t.computers.none }}" role="status" aria-live="polite">{{ t.computers.count | replace: ph_n, models }}</p>

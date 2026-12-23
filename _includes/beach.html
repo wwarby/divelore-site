@@ -3,7 +3,7 @@
 <section class="end" aria-labelledby="end-title" data-water style="--w1:#8FDDF0;--w2:#DDF7F6;--depth:2">
   {% include swim.html name="turtle" class="s-end" path="cross" speed="46" haze="0.05" %}
   <div class="wrap copy">
-    <h2 class="h1 ink" id="end-title">{% include stars.html text=t.end.title %}</h2>
+    <h2 class="h1 ink" id="end-title" {% include fit.html text=t.end.title %}>{% include stars.html text=t.end.title %}</h2>
     <p class="lede ink">{{ t.end.lede }}</p>
     {% include store.html placement="end" class="get--ink" %}
   </div>

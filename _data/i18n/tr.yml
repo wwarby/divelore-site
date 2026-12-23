@@ -1,0 +1,1342 @@
+meta:
+  locale: tr
+  title: '{app}: iPhone için dalış kayıt defteri ve deniz rehberi'
+  description: İçinde deniz canlıları rehberi olan dalış kayıt defteri. Dalışını saniyeler içinde kaydet, gördüğünü 13.000 tür arasından bul. iPhone, iPad, Mac, Apple Watch.
+  og_title: '{app}. Her dalış. Gördüğün her şey.'
+  og_description: İçinde 13.000 türlük deniz canlıları rehberi olan dalış kayıt defteri. iPhone, iPad, Mac ve Apple Watch için.
+  og_image_alt: Yüzeyin altında yüzen bir yeşil deniz kaplumbağası, yanında “Her dalış. Gördüğün her şey.” yazısı
+nav:
+  skip: İçeriğe geç
+  home: '{app}, ana sayfa'
+  main: Ana menü
+  features: Özellikler
+  sealife: Deniz Canlıları
+  signals: El İşaretleri
+  price: Fiyat
+  support: Destek
+  menu: Menü
+  close: Kapat
+  depth_unit: m
+  depth_label: Bulunduğun derinlik
+store:
+  get: '{app} Uygulamasını İndir'
+  long: App Store’dan İndir
+  soon: Yakında App Store’da
+  trial: '{days} gün ücretsiz, ödeme bilgisi gerekmez'
+  badge_alt: '{app} uygulamasını App Store’dan indir'
+  language: Dil
+hero:
+  line1: Her dalış.
+  line2: Gördüğün her şey.
+  lede: İçinde deniz canlıları rehberi olan dalış kayıt defteri. Dalışını saniyeler içinde kaydet, yanından geçenin adını öğren, bütün hikâyeyi iPhone’unda, iPad’inde, Mac’inde ve Apple Watch’unda sakla.
+  down: Alçalmaya Başla
+  phone_alt: 'iPhone’da {app}: aslan balığının boyunu, adlarını ve görüldüğü dalışları gösteren sayfası'
+find:
+  title: Peki *sen* ne gördün?
+  lede: Sarı, siyah çizgili mi? Küçük, kırmızı, bir sürü bacaklı mı? Tekneye çıkınca nasıl anlatacaksan öyle yaz.
+  label: Deniz canlıları rehberinde ara
+  placeholder: “mavi sarı balık” yazıp dene
+  tries:
+  - turuncu balık
+  - mavi sarı balık
+  - benekli vatoz
+  - kaplumbağa
+  - pembe deniz tavşanı
+  - çekiç başlı
+  count: '{n} canlı eşleşiyor'
+  count_one: 1 canlı eşleşiyor
+  none: Burada bu adla bir şey yok. Uygulamadaki rehber çok daha fazlasını biliyor.
+  note: 'Bunlar uygulamanın kendi çizimleri: bu sitede {n}, uygulamada 13.000’den fazla tür var.'
+  more: Deniz Canlılarını Keşfet
+log:
+  title: Çay *demlenmeden* kaydedildi.
+  lede: İşareti ip boyunca aşağı sürükle. Gördüklerine dokun. Dalış deftere girdi bile. Geri kalan her şey için de yer var, canın isterse.
+  card: Yeni dalış
+  depth: Maks. derinlik
+  depth_hint: İpte sürükle
+  time: Dip zamanı
+  time_unit: dk
+  less: Beş dakika azalt
+  more_time: Beş dakika artır
+  saw: Ne gördün?
+  save: Kaydet
+  again: Bir Dalış Daha
+  site: Barracuda Point
+  place: Sipadan, Malezya
+  number: '{n}. dalış'
+  species: '{n} tür'
+  species_one: 1 tür
+  saved: Deftere girdi.
+  book: Kayıt defterin
+  more: Kayıt Defterinin Tüm Marifetleri
+  extras:
+  - icon: mic
+    t: Ya da anlat gitsin
+    d: Dalışı telefonuna anlat, formun kendi kendine dolmasını izle.
+  - icon: camera
+    t: Ya da fotoğrafını çek
+    d: Kamerayı eski kâğıt kayıt defterine tut, dalışların sayfa sayfa geri gelsin.
+  - icon: bt
+    t: Ya da bilgisayarın yazsın
+    d: Bluetooth’lu dalış bilgisayarlarının çoğundan ya da doğrudan Apple Watch Ultra’dan aktar.
+replay:
+  title: Sonra *dalışı* baştan izle.
+  lede: Bilgisayarının derinlik profili; her fotoğraf ve her canlı, tam dakikasına iğnelenmiş. Parmağını üzerinde gezdir.
+  label: Dalış boyunca ilerle
+  depth: Derinlik
+  time: Dakika
+  temp: Su
+  moments:
+  - t: Halat boyunca iniş
+    d: Kırk dakikalık gaz var, acelemiz yok.
+  - t: Mavinin içinden batık beliriyor
+    d: Pruvası 27 metrede.
+  - t: Şahin gagalı kaplumbağa, keyfi yerinde
+    d: Altı dakika sünger yedi, kimseyi umursamadı.
+  - t: Resifin üstünde İspanyol şalı
+    d: Boyu üç santim. Bütün tekne sıraya girdi.
+  - t: Emniyet beklemesi
+    d: Beş metrede üç dakika, gözler yukarıda.
+  photo_alts:
+  - Güneşin önünden geçen bir manta
+  - Beyaz kumun üzerinde bir batığın pruvası
+  - Şahin gagalı kaplumbağanın fotoğrafını çeken bir dalgıç
+  - Mor ve turuncu bir deniz tavşanı
+  - Bir köpek balığının üzerinde güneş ışınları
+  more: Dalışlar Deftere Nasıl Giriyor?
+colour:
+  title: '*Kırmızıyı* geri getir.'
+  lede: Su önce sıcak renkleri yutar. Rengi düzelt, denizin her fotoğraftan ne aldığını hesaplayıp geri verir. Orijinali çektiğin gibi kalır.
+  before: Çekildiği gibi
+  after: Düzeltilmiş
+  strength: Yoğunluk
+  compare: Karşılaştırmak için sürükle
+  pick: Başka Fotoğraf Dene
+  own: Kendi Fotoğrafını Dene
+  own_note: Fotoğrafın bu aygıtta kalır. Hiçbir şey yüklenmez.
+  alts:
+  - Yeşile çalan bir resifte mercanlar
+  - Temizlik istasyonunda dinlenen bir kaplumbağa
+  - Deniz tabanında bir batık
+globe:
+  title: Senin dünyan, çoğu *su altında*.
+  lede: Bu küredeki her ışık gerçek bir dalış noktası. Bir dalış kaydet, kendi haritana eklensin. Sonra oynat’a bas, yılların gezileri sırayla geçsin.
+  play: Bir Dalış Hayatını Oynat
+  stop: Duraklat
+  drag: Küreyi çevirmek için sürükle
+  stops:
+  - Stoney Cove, İngiltere
+  - Dahab, Mısır
+  - Marsa Alam, Mısır
+  - Kona, Hawaii
+  - Sipadan, Malezya
+  - Palau
+  counter: '{n} dalış'
+  credit: Dalış noktaları © OpenStreetMap katkıda bulunanları
+  more: Harita, İstatistikler ve Kilometre Taşları
+torch:
+  title: Her zaman *bulunacak bir şey* vardır.
+  lede: 'Otuz metredesin, ışık kalmadı. Fenerini etrafta gezdir: uygulama gördüklerinin listesini tutar, görmediklerini de usulca gösterir.'
+  hint_mouse: Fenerini fareyle gezdir
+  hint_touch: Fenerini parmağınla gezdir
+  found: 'Bulunan: {n} / {x}'
+  all: Hepsini buldun. Bu bir kilometre taşı.
+  medal_note: 246 kilometre taşından biri, bazıları gizli
+  reveal: Işıkları Aç
+plan:
+  title: '*Suya atlamadan* önce hazırsın.'
+  lede: Yolda el işaretlerini tazele, teknede dekompresyonsuz süreni kontrol et, güvertede eş kontrolünü sesli yap.
+  quiz_title: Dalış eşin sana ne diyor?
+  quiz_right: Doğru. {x}
+  quiz_wrong: 'Pek değil. Doğrusu: “{x}”.'
+  quiz_next: Sonraki İşaret
+  quiz_more: 57 İşaretin Hepsi, Videolu
+  planner_title: Ne kadar kalabilirsin?
+  planner_depth: Derinlik
+  planner_gas: Gaz
+  planner_gases:
+  - Hava
+  - EAN32
+  - EAN36
+  planner_unit: dk
+  planner_label: dekompresyonsuz süre
+  planner_deep: Bu karışım için fazla derin
+  planner_note: Günün ilk dalışı içindir, planlamana yardımcı olur. Her zaman bilgisayarına ve eğitimine göre dal.
+  check_title: Eş kontrolü, sesli
+  check:
+  - Yüzerlik
+  - Ağırlıklar
+  - Tokalar
+  - Hava
+  - Son kontrol
+  check_note: 'Islak eller telefona değmez: her adımı okur ve seni bekler.'
+  more: Gezi Planlamak İçin Her Şey
+devices:
+  title: Tek kayıt defteri. *Bütün Apple aygıtların*.
+  lede: Ekrana sığsın diye çekiştirilmiş bir telefon uygulaması değil. iPad’de dalışı boylu boyunca sermeye yer var, Mac’te doğru düzgün bir masa, Apple Watch Ultra ise dalışlarını eve kendi getiriyor.
+  pick: Göster
+  views:
+  - Bir dalış
+  - Bir tür
+  - İstatistiklerin
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Üç sütun, klavye kestirmeleri, sürükle ve bırak.
+    ipad: Yan yana iki sayfa ya da tek uzun sayfa. Çevir, kendini yeniden düzenlesin.
+    iphone: Her şey tek başparmağın altında, ellerin ıslakken bile.
+    duo: Açılınca iki sayfalık bir kayıt defteri olur.
+    watch: Kayıt defterin bir bakışta, nitroks kontrolü Digital Crown’da.
+  alts:
+  - mac: 'Mac’te {app}: kayıt defteri, derinlik profili ve günün hava durumu yan yana'
+    ipad: Aynı dalış iPad’de
+    iphone: Aynı dalış iPhone’da
+  - mac: 'Mac’te Hint aslan balığı: boyu, derinliği, yayılışı ve koruma durumu'
+    ipad: Aynı tür iPad’de
+    iphone: Aynı tür iPhone’da
+  - mac: 'Mac’te istatistikler: su altında geçen süre, rekorlar ve öne çıkanlar'
+    ipad: iPad’de istatistiklerle senin dünyan
+    iphone: iPhone’da yılın özeti
+  more: Her Aygıta Nasıl Uyuyor?
+watch:
+  title: Kayıt defteri
+  when: 214 · 9 Ara
+  tiles:
+  - v: '214'
+    l: Dalış
+  - v: '173'
+    l: Tür
+  - v: 181 sa
+    l: Su altında
+  - v: 38 m
+    l: En derin
+more:
+  title: Ve çok, çok *daha fazlası*.
+  lede: Merak ettiğini seç, gerisini atla. İhtiyacın olduğunda orada olacak.
+  all: '{n} Özelliğin Hepsine Göz At'
+  ask:
+    t: Kayıt defterine sor
+    d: Düz sorular, aygıtında bulunan yanıtlar.
+    q:
+    - En son ne zaman denizatı gördüm?
+    - Sam ile 30 metrenin altında kaç dalış yaptım?
+    - Daldığım en soğuk su kaç dereceydi?
+    a:
+    - Blenny Bay’de, 212. dalışında. Dikenli bir denizatıydı, 9 metrede, kumun üzerinde.
+    - On dört. En derini 38 metreyle Zenobia’ydı.
+    - '4 °C, şubatta, Stoney Cove’da. Not düşmüşsün: “bir daha asla”.'
+  cards:
+    t: Taşımaya değer kartlar
+    d: Sertifikaların, kursuna yakışan bir görünümle, dalış merkezinin bankosunda hazır. Apple Cüzdan’a da girerler.
+    names:
+    - Open Water
+    - Resif
+    - Kurtarma
+    - Batık
+    - Gece
+    - Derin
+    - Fotoğrafçı
+    - Kovuk
+    - Buz
+    - Akıntı
+    - Serbest dalgıç
+    - Divemaster
+  offline:
+    t: Sinyal yok mu? Dert değil.
+    d: Rehber, kayıt defterin ve dalış kaydetmek, denizin ortasındaki bir safari teknesinde bile çalışır. Sen sinyale kavuşunca o da arayı kapatır.
+  buddies:
+    t: Dalış eşlerine gönder
+    d: Tek dalış, herkesin defterine. Özetini ve fotoğraflarını {app} kullanan herkese gönder.
+  share:
+    t: Hava atmak için yapıldı
+    d: Bir dalışı ya da canlıyı karta, hikâyeye veya kısa bir filme dönüştür. Hepsi aygıtında hazırlanır.
+  emergency:
+    t: İki dokunuşta yardım
+    d: Bulunduğun yerin acil numaraları, sigortan ve bilgilerin, hepsi sinyal olmadan da elinin altında.
+  gear:
+    t: Bakımı aksamayan ekipman
+    d: Her regülatörün dalışlarını sayar, bakım zamanı gelince haber verir.
+  widgets:
+    t: Ana Ekranında
+    d: Sıradaki gezin, son dalışın, günün el işareti.
+  yours:
+    t: Senin, al götür
+    d: Her şeyi dışa aktar, gerçek bir kayıt defteri bastır ya da her ay e-postana bir yedek gelsin.
+price:
+  title: Tek abonelik. *Her şey* içinde.
+  lede: Kademe yok, kilitli köşe yok, reklam yok. Karar vermeden önce hepsini {days} gün dene.
+  yearly: Yıllık
+  monthly: Aylık
+  per_year: / yıl
+  per_month: / ay
+  yearly_note: Bir yıl boyunca aylık ödemekten daha ucuza gelir.
+  items:
+  - iPhone, iPad, Mac ve Apple Watch’ta bütün özellikler
+  - Sınırsız dalış, canlı, fotoğraf ve video
+  - Bütün aygıtların arasında eşzamanlama
+  - Deniz canlıları rehberinin tamamı, çevrimdışıyken de
+  - Reklam yok, kimseye satılan bir şey de yok
+  trial: Deneme için hesap gerekir ama ödeme bilgisi gerekmez. Yani iptal etmeyi hatırlaman gereken bir şey yok.
+  lapse: 'Bırakırsan kayıt defterin yine senin: okumaya devam edebilir, her dalışı dışa aktarabilirsin.'
+faq:
+  title: Suya girmeden önce
+  items:
+  - q: '{app} bir dalış bilgisayarı mı?'
+    a: Hayır, bir kayıt defteri. Dalışları olup bittikten sonra kaydeder ve sıradakini planlamana yardım eder. Dalış bilgisayarının, eğitiminin ya da muhakemenin yerini asla tutmaz.
+  - q: Dalış bilgisayarım onunla çalışır mı?
+    a: Büyük olasılıkla evet. {app}; Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi ve başka markaların birçok modelinden Bluetooth ile dalış indirir. Garmin saatlerinin dalışları dosya olarak alınır, Apple Watch Ultra dalışları kendiliğinden gelir.
+    link: features/dive-computers/#models
+  - q: Eski kayıt defterimi getirebilir miyim?
+    a: Evet. UDDF, Subsurface, FIT ve tablo (CSV) dosyalarını içe aktar ya da kâğıt kayıt defterinin sayfalarını fotoğrafla ve okuduklarını kaydetmeden önce kontrol et.
+  - q: Sinyal olmadan çalışır mı?
+    a: Evet. Dalış kaydetme, kayıt defterinin tamamı ve tür rehberi çevrimdışı çalışır, bağlantı gelince her şey eşzamanlanır. Yalnızca hava ve deniz tahmini ile akıllı arama gibi canlı şeyler bağlantı ister.
+  - q: '{days} günlük deneme bitince ne olur?'
+    a: 'Abone olabilirsin: yıllık {yearly} veya aylık {monthly}. Olmazsan kayıt defterin salt okunur olur, yine de istediğin zaman tamamını dışa aktarabilirsin.'
+  - q: Fotoğraflarım nereye gidiyor?
+    a: Hangisini seçersen, kendi Apple Fotoğraflar arşivine ya da iCloud’una. Biz kopya tutmayız. Bir dalış eşine dalışla birlikte fotoğraf gönderirsen o kopyalar 30 gün sonra silinir.
+  - q: Android sürümü var mı?
+    a: Şu an yok. {app} iPhone, iPad, Mac ve Apple Watch için yapıldı.
+  more: Daha Fazla Yardım
+end:
+  title: Sırada *nereye* dalıyorsun?
+  lede: Yanına, orayı hakkıyla hatırlayacak bir kayıt defteri al.
+footer:
+  features: Özellikler
+  explore: Keşfet
+  help: Yardım
+  legal: Yasal
+  support: Destek
+  privacy: Gizlilik
+  terms: Kullanım Şartları
+  licence: Lisanslar
+  credits: Görsel Kaynakları
+  about: '{developer}: diğer işleri'
+  tagline: Gördüğü balığın adını sürekli unutan bir dalgıç yaptı.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch ve App Store, Apple Inc. şirketinin ticari markalarıdır. Diğer adlar kendi sahiplerine aittir ve bu sahiplerin {app} ile hiçbir bağlantısı yoktur.
+notfound:
+  title: Akıntı seni sitenin dışına atmış
+  body: Burada sayfa yok, yalnızca kaya taklidi yapan çok başarılı bir kurbağa balığı var. Yavaşça yüzeye çık ve baştan başla.
+  back: Yüzeye Dön
+chapters:
+  title: Yaptığı *her şey*.
+  lede: '{n} özelliğin hepsi, sekiz kısa bölümde. Merak ettiğini ara ya da öylece dolaş.'
+  meta_title: Tüm özellikler
+  meta_description: 'iPhone, iPad, Mac ve Apple Watch için dalış kayıt defteri {app}: deniz canlıları rehberi, dalış bilgisayarı, istatistik, planlama, paylaşım, yedekleme.'
+  search: Özelliklerde ara
+  search_placeholder: “nitroks”, “fotoğraf” veya “Siri” dene
+  none: Buna uyan bir şey yok. Ne aradığını destek sayfasından bize yaz.
+  all: Tümü
+  count: '{n} özellik'
+  next: Sonraki Bölüm
+  open: Bu Bölümü Aç
+  star: En büyükleri
+  rest: Ve ayrıntılar
+  try_it: Burada Dene
+  sealife_demo: Rehberdeki canlılardan 2.280 tanesini doğrudan tarayıcında keşfet.
+  signals_demo: 57 işaretin hepsi videolu, aklında ne kaldığını görmen için bir de test var.
+  sea-life:
+    name: Deniz canlıları
+    title: Gördüğünün *adını* koy.
+    lede: On üç bin tür; çizilmiş, anlatılmış ve çevrimdışı hazır. Araması da yalnızca çizgilerini hatırlıyorsun diye sana kızmaz.
+    meta_title: Dalgıçlar için deniz canlıları rehberi ve balık tanıma
+    meta_description: Dalışta gördüğün canlıyı 13.000 tür arasından bul. Renk, tarif ya da yaygın adla ara; tarih, yer ve sayılarıyla yaşam listeni tut.
+  logbook:
+    name: Kayıt defteri
+    title: Hakkıyla *yazılmış* bir dalış.
+    lede: Teknede otuz saniye ya da koltukta bir saat. Ne kadar ayrıntı verirsen o kadarını alır, fazlası için başının etini yemez.
+    meta_title: Dalış kayıt defteri uygulaması
+    meta_description: Dalışını derinlik işaretini sürükleyerek, sesle ya da kâğıt defterini fotoğraflayarak saniyeler içinde kaydet. Fotoğraf, gaz, hava durumu, gezi ve arama.
+  dive-computers:
+    name: Dalış bilgisayarları
+    title: '*Yazma işini* bilgisayarına bırak.'
+    lede: Bluetooth ile, doğrudan Apple Watch Ultra’dan ya da başka uygulamalardan kalan dosyalardan al.
+    meta_title: Dalış bilgisayarından iPhone’a dalış aktarma
+    meta_description: Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi ve dahasından Bluetooth ile dalış indir; Apple Watch Ultra, Garmin, Subsurface ve UDDF’den aktar.
+  stats-and-map:
+    name: İstatistikler ve harita
+    title: Hepsi *toplanınca* ne ediyor, gör.
+    lede: Nerelere gittin, nasıl değiştin, arada bir de sürpriz. Sana yalnızca sayıların arkasında durabildiği şeyleri söyler.
+    meta_title: Dalış istatistikleri, harita ve kilometre taşları
+    meta_description: Daldığın her noktayı haritada gör, dalış hayatını baştan izle, hava tüketimini ve rekorlarını takip et, on bir koleksiyonda 246 kilometre taşı kazan.
+  planning:
+    name: Planlama
+    title: Suya atlamadan *önceki* her şey.
+    lede: Gezi, ekipman, işaretler, gaz ve hava tahmini; hepsi ihtiyaç duyacağın sırayla.
+    meta_title: Dalış planlayıcı, el işaretleri ve eş kontrolü
+    meta_description: 'Dalış gezini planla: dekompresyonsuz süre, deniz koşulları, videolu 57 el işareti, sesli eş kontrolü, çanta listesi, ekipman bakımı ve acil numaralar.'
+  sharing:
+    name: Paylaşım ve insanlar
+    title: Dalış *anlatınca* güzel.
+    lede: Paylaşmaya değer kartlar ve filmler, bir de tek dalışı herkesin defterine sokmanın kısa yolu.
+    meta_title: Dalış paylaşma ve dalış eşleriyle kart değişimi
+    meta_description: Bir dalışı ya da türü paylaşım kartına, hikâyeye veya kısa videoya dönüştür, dalışı eşlerinin defterine gönder, birlikte daldığın herkese bir sayfa aç.
+  devices:
+    name: Aygıtlarında
+    title: '*Her Apple ekranında* evinde.'
+    lede: Her biri için ayrı tasarlandı; sonra araç takımları, Siri ve evin geri kalan eşyasıyla birbirine bağlandı.
+    meta_title: iPad, Mac ve Apple Watch için dalış kayıt defteri
+    meta_description: '{app} iPhone, iPad, Mac ve Apple Watch için tasarlandı. Araç takımları, Siri, Spotlight, Canlı Etkinlikler, Handoff ve Sağlık desteği içinde.'
+  your-data:
+    name: Verilerin
+    title: Bu *senin* kayıt defterin.
+    lede: Sinyal olmadan çalışır, fırsat bulunca eşzamanlar, sen ne zaman istersen seninle gelir.
+    meta_title: Çevrimdışı dalış kaydı, eşzamanlama ve yedekleme
+    meta_description: Dalışını sinyalsiz kaydet, sonra eşzamanla. Fotoğrafların kendi Apple Fotoğraflar’ında ya da iCloud’unda. UDDF, CSV, PDF dışa aktarma ve aylık yedek.
+features:
+  guide:
+    t: 13.000 türlük rehber
+    d: Balıklar, köpek balıkları, vatozlar, deniz tavşanları, mercanlar, yengeçler ve aradaki her şey; dalgıçlar gerçekten gördüğü için seçildi. En çok kaydedilen 3.000 türün resmi uygulamanın içinde, sinyalsiz teknede de yanında.
+  describe:
+    t: Kötü anlat, olsun
+    d: “Kuma gömülmüş yassı gri bir şey, kuyruğu kırbaç gibi.” Akıllı arama tarifini okur, en olası eşleşmeleri resimleriyle getirir. Gördüğünü sen seçersin.
+  species-page:
+    t: Her canlıya bir sayfa
+    d: Bir dalgıcın yanında gerçek boyu, hangi derinlikte yaşadığı, dünyanın neresinde bulunduğu, ne yediği ve ısırıp ısırmadığı. En üstte de senin gözlemlerin.
+  looks:
+    t: Erkek, dişi ve yavru
+    d: Bazı balıklar tek ömürde üç ayrı tür gibi görünür. Her hâlinin resmi yan yana durur, hangisini gördüysen onu kaydedebilirsin.
+  any-name:
+    t: Hangi adı biliyorsan
+    d: Yaygın adıyla, yerel adıyla, bilimsel adıyla, eski bilimsel adıyla ya da akvaryumcunun taktığı adla ara. Hepsi aynı canlıya çıkar.
+  colour-search:
+    t: Renge göre ara
+    d: Hatırladığın renkleri seç, rehber en olası canlıları öne alsın.
+  life-list:
+    t: Yaşam listen
+    d: Bugüne dek kaydettiğin her tür; ilk ne zaman, nerede karşılaştığın ve o günden beri kaç kez gördüğünle birlikte.
+  to-find:
+    t: Henüz görmediklerin
+    d: 'Listenin öbür yüzü: daldığın yerlerde sık görülen ama henüz kaydetmediğin canlılar, sessiz birer siluet olarak.'
+  nearby:
+    t: Yakında görülenler
+    d: Bulunduğun yerin çevresinde diğer dalgıçların kaydettikleri. Gözlemler anonim paylaşılır, geniş bir bölgeye ve aya yuvarlanır, iki kişi aynı şeyi bildirince görünür.
+  seasons:
+    t: Doğru ay
+    d: Bir türün her yerde genellikle ne zaman görüldüğü. Böylece mantalar gittikten sonra değil, oradayken yer ayırtırsın.
+  wildlife:
+    t: Orada kimler yaşıyor
+    d: Dünyada herhangi bir yeri seç, dalgıçların orada en çok kaydettiği elli canlıyı gör. Daha önce gördüklerin işaretli gelir.
+  count:
+    t: Bir kaplumbağa ya da iki yüz akya
+    d: Kaç tane gördüğünü bir dokunuşla kaydet, sayı yetmezse kendi sözlerini ekle.
+  hazards:
+    t: Şuna dikkat
+    d: Zehirli dikenler, yakanlar, ısıranlar ve huysuzlar sayfasında açıkça işaretlidir.
+  conservation:
+    t: Hâli nasıl
+    d: Her türün koruma durumu, asgari endişeden kritik tehlikeye, bir bakışta okunan bir ölçekte.
+  just-described:
+    t: Meçhul canlılar
+    d: Ne olduğunu bir türlü çözemediysen tarifini kaydet. {app} sözlerini saklar, sonra eşleşme önerir.
+  ask-for-species:
+    t: Bulamadın mı?
+    d: Canlı seçme ekranından bize bir istek gönder, eklemeye bakalım.
+  visual:
+    t: Fotoğraftan başla
+    d: Bir canlının resminde iPhone’un Görsel Zekâ özelliğini kullan, onu rehberde ara.
+  folklore:
+    t: Efsaneler
+    d: Denizkızı diye aramayı dene. Ya da Loch Ness’in malum sakinini.
+  quick-log:
+    t: Saniyeler içinde kaydet
+    d: Derinlik için işareti ip boyunca sürükle, süreye dokun, gördüğüne dokun. Her zamanki noktaların, eşlerin ve gazın zaten hazır bekliyor.
+  voice:
+    t: Yazma, söyle
+    d: “Yirmi iki metre, elli dakika, nitroksla, Sam ile, kurbağa balığı gördük.” Sen konuştukça form dolar, duyduklarını kontrol edebilmen için vurgular.
+  paper:
+    t: Kâğıt kayıt defterini fotoğrafla
+    d: 'Kamerayı bir sayfaya tut: el yazısını okur, sayfayı dalışlara böler, her birini onayına sunar. Emin olamadığı her şeyi sarıyla işaretler.'
+  dive-page:
+    t: Her dalışa bir sayfa
+    d: 'Profil, fotoğraflar, canlılar, hava durumu ve notların, dalışa uyan bir manzaranın altında: resif, batık, gece, buz, kelp ve dahası.'
+  photos:
+    t: Fotoğraflar çekildikleri yerde
+    d: Resimler çekilme saatine göre dalışlarla eşleşir ve derinlik profilinde o dakikaya iğnelenir.
+  videos:
+    t: Videolar da
+    d: Klipler fotoğraflarının yanında durur ve dalışın içinde oynar.
+  colour:
+    t: Rengi düzelt
+    d: Suyun aldığı kırmızıları geri koyar, ne kadar olacağını sürgüyle sen ayarlarsın. Tek fotoğrafa ya da bütün dalışa uygula. Orijinalin asla değişmez.
+  weather:
+    t: Havayı da hatırlar
+    d: Her dalışın gökyüzünü, hava sıcaklığını, gün batımını ve ayını doldurur. 1980’lerden kalanlarınkini bile.
+  gas:
+    t: Gaz ve tüpler
+    d: Hava, nitroks ve trimiks, birden fazla tüp, başlangıç ve bitiş basıncı; hava tüketimin de senin için hesaplanır.
+  kinds:
+    t: Tüplü dalış, serbest dalış ve şnorkel
+    d: Her tür ayrı numaralanır ve ayrı sayılır, serbest dalışlar da her nefes tutuşunu saklar.
+  trips:
+    t: Geziler ve kurslar
+    d: Dalışlar kendiliğinden gezilerde toplanır. Kızıldeniz’deki iki hafta liste gibi değil, bir bölüm gibi okunur.
+  site-suggestions:
+    t: Dalış noktasını tanır
+    d: 'Yazmaya başla ya da kıyıda dur: adı bilinen binlerce dalış noktası ve şimdiye dek kaydettiklerinin hepsi hazır.'
+  story:
+    t: Notlarından bir hikâye
+    d: Apple Intelligence olan aygıtlarda, bir dalışın verilerini ve karalamalarını kısa, okunası bir anlatıya dönüştür. Aygıtında yazılır.
+  ask:
+    t: Kayıt defterine sor
+    d: “En son ne zaman denizatı gördüm?” Apple Intelligence olan aygıtlarda düz cümlelerle sor. Yanıt kendi dalışlarından gelir, aygıtında bulunur.
+  search-all:
+    t: Her şey için tek arama
+    d: Dalışlar, noktalar, insanlar, canlılar, fotoğraflar, işaretler ve ayarlar, tek bir kutudan.
+  recents:
+    t: Kimi, nereyi unutmaz
+    d: Son daldığın eşler, rehberler, dalış merkezleri ve noktalar her dalışta bir dokunuş uzağında.
+  merge:
+    t: Birleştir ve böl
+    d: İki bilgisayar, tek dalış mı? Birleştir, iki profil de kalsın. Yarısında yüzeye mi çıktın? İkiye böl. İkisi de geri alınabilir.
+  stickers:
+    t: Çıkartma yap
+    d: Image Playground olan aygıtlarda bir dalışı küçük bir resme dönüştür.
+  bluetooth:
+    t: Bluetooth ile indir
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon ve dahası. Bir kez eşleştir, sonra her dalışın ardından tek dokunuş.
+  watch-ultra:
+    t: Apple Watch Ultra, kendiliğinden
+    d: Watch’unda kaydedilen dalışlar derinliği ve sıcaklığıyla gelir, eklenmeye hazırdır. Kablo yok, dışa aktarma yok.
+  import:
+    t: Eski kayıt defterini getir
+    d: UDDF, Subsurface, FIT ve tablolar; hepsi arka planda aktarılır, hiçbir dalış iki kez gelmez.
+  garmin:
+    t: Garmin saatleri
+    d: 'Dalışı Garmin Connect’ten FIT dosyası olarak dışa aktar ve {app} ile aç: profil, gazlar ve nefes tutuşları dahil.'
+  background:
+    t: Sen yokken de sürer
+    d: Uzun indirmeler ve büyük aktarımlar sen başka işe bakarken devam eder, ilerleme Kilitli Ekran’da görünür.
+  matching:
+    t: Çift kayıt yok
+    d: İndirilen dalış, elle kaydettiğin dalışla eşleştirilir ve yalnızca eksikleri doldurur.
+  several:
+    t: Bir dalışta iki bilgisayar
+    d: İkisinin de ölçümlerini sakla, grafikte aralarında geçiş yap.
+  open-in:
+    t: '{app} ile aç'
+    d: Mail, Dosyalar veya Mesajlar’da bir dalış dosyasına dokun, doğrudan deftere girsin.
+  journey:
+    t: Dalış hayatını oynat
+    d: Oynat’a bas; harita ilk dalışından sonuncusuna yol alsın, sayaç da yol boyunca tırmansın.
+  findings:
+    t: Sayıların fark ettikleri
+    d: “Güçlü akıntı sana %9 daha fazla havaya mal oluyor.” “En çok Alex ile dalarken görüyorsun.” Her bulgu kaç dalışa dayandığını söyler, yeterince dalış birikmeden hiçbiri görünmez.
+  milestones:
+    t: 246 kilometre taşı
+    d: Soğuk su, erken sabahlar, yeni ülkeler, birlikte yapılan dalışlar ve ufaklıkları görmek için. Gereğinden derine inmek için asla.
+  air-use:
+    t: Hava tüketimi
+    d: 'Yıllar içinde nasıl değiştiği ve onu neyin değiştirdiği: akıntı, soğuk, derinlik, yanındakiler.'
+  world:
+    t: Senin dünyan
+    d: Daldığın her ülke ve deniz; görüş, sıcaklık, puan ve yeni türlere göre karşılaştırılmış.
+  year:
+    t: Senin yılın
+    d: Su altında geçen her gün bir kare, en iyi ayların ve yılın yenilikleri.
+  buddies-stats:
+    t: Sen ve onlar
+    d: Her bir kişiyle kaç dalış yaptığın, nerede daldığınız ve birlikte neler gördüğünüz.
+  site-pages:
+    t: Her dalış noktasına bir sayfa
+    d: Oradaki bütün dalışların, gördüklerin, genelde nasıl olduğu ve kiminle daldığın.
+  your-sites:
+    t: Dünyanın her yerinden noktalar
+    d: Haritada bilinen binlerce dalış noktası var. Birden fazla dalgıç kaydedince yenileri de belirir.
+  hidden-medals:
+    t: Gizli madalyalar
+    d: Sürprizi bozmayalım.
+  teaser:
+    t: Kuru günlere yeni bir şey
+    d: Bir süre dalmadıysan kayıt defteri, kendi dalışların hakkında küçük bir bilgiyle açılır.
+  signals:
+    t: 57 el işareti, videolu
+    d: Su altında, tam ekipmanlı bir dalgıç gösteriyor. Yavaşlat ya da çevir, dalış eşinin gözünden gör.
+  planner:
+    t: Dalış planlayıcı
+    d: Derinliği sürükledikçe dekompresyonsuz süre, oksijen basıncı ve en uygun karışım; hava ve nitroksta, yüksek irtifada ya da tatlı suda. Planlama içindir, bilgisayarının yerini asla tutmaz.
+  trip-plan:
+    t: Sıradaki gezin, tek yerde
+    d: Tarihler, geri sayım, denizin o dönemde genelde nasıl olduğu, yaklaşınca hava tahmini ve neler görebileceğin.
+  practise:
+    t: İşaretleri çalış
+    d: Telefonun dalış eşi olur. Sen ne demek istediğini söylersin.
+  buddy-check:
+    t: Konuşan eş kontrolü
+    d: Her adımı sesli okur, tamam demeni bekler. Islak eller telefona hiç değmez.
+  conditions:
+    t: Deniz ve gökyüzü
+    d: Gideceğin yerin su sıcaklığı, dalgaları, akıntıları ve rüzgârı; hem şu an hem de tipik bir yılda.
+  packing:
+    t: Çanta listesi
+    d: Aklı başında bir başlangıç listesi. Kendi ekipmanını ekle, çantaya girdikçe işaretle.
+  emergency:
+    t: Acil durumda
+    d: Dalış acil hatları dahil, bulunduğun yerin doğru numaraları ve beklerken ne yapman gerektiği. Sinyal olmadan, uygulamanın her yerinden açılır.
+  emergency-details:
+    t: Bilgilerin elinin altında
+    d: Sigorta, sağlık notları ve kimin aranacağı, birine gösterebileceğin tek sayfada. Eşzamanlamayı seçmedikçe aygıtında kalır.
+  gear:
+    t: Ekipman ve bakım
+    d: Her regülatör, bilgisayar ve elbise, dalış sayısıyla birlikte. Bakım ya da pil zamanı gelince dürtülürsün.
+  renewals:
+    t: Hiçbir şeyin süresi kaçmaz
+    d: Sigortan, sağlık formun ya da sertifikanın süresi dolmadan önce bir hatırlatma.
+  cert-cards:
+    t: Sertifika kartları
+    d: Sahip olduğun her kartın önü ve arkası, kursa yakışan bir manzarada, bankonun öbür yanından okunacak kadar büyük.
+  wallet:
+    t: Apple Cüzdan’da kartlar
+    d: Bir sertifikayı Cüzdan’a ekle, dalış sayını güncel tutsun.
+  arrival:
+    t: Varış hatırlatması
+    d: Açarsan {app}, daha önce daldığın bir noktaya vardığında kayda başlamayı önerir. Nerede olduğun aygıtından asla çıkmaz.
+  share-studio:
+    t: Paylaşım stüdyosu
+    d: Bir dalışı, geziyi ya da canlıyı gönderi, hikâye veya mesaj için resme dönüştür. Üzerinde ne olacağını, ne olmayacağını sen seç.
+  send-dive:
+    t: Dalış eşlerine gönder
+    d: Dalışın özetini ve seçtiğin fotoğrafları orada olan herkesle paylaş, yakındaysa doğrudan, değilse bağlantıyla. İnceler, onaylar, kendi defterlerine katarlar. Onlarda da {app} olmalı.
+  buddy-swap:
+    t: Dalış eşinle kart değiş
+    d: İki telefonu yan yana tutun, fotoğrafınızla birlikte birbirinizin defterindesiniz.
+  share-video:
+    t: Dalışın kısa filmi
+    d: Profil çizilir, canlılar yüzerek girer, haritaya bir iğne düşer. On ila otuz saniye, aygıtında hazırlanır.
+  species-cards:
+    t: Gözleminle hava at
+    d: Canlının kendisi için bir kart; adları, boyu ve onunla nerede karşılaştığın.
+  people:
+    t: Herkese bir sayfa
+    d: İlkinden sonuncusuna, birlikte yaptığınız her dalış. Fotoğraf ekle ya da bir adı bütün dalışlarda tek seferde düzelt.
+  contacts:
+    t: Kişilerinden seç
+    d: Rehberinden bir dalış eşi ekle, {app} geri kalanına erişemez.
+  share-from-photos:
+    t: Fotoğraflar’dan dalışa
+    d: Fotoğraflar uygulamasından {app} ile resim paylaş, saatlerine bakıp doğru dalışı bulsunlar.
+  community:
+    t: Diğer dalgıçlara faydası var
+    d: Gözlemlerin çevrede ne olduğunu herkese göstermeye yardım eder; adın, tam yer ve tarih çıkarılır. İstemezsen kapat.
+  iphone:
+    t: iPhone
+    d: Sallanan teknede tek başparmak için yapıldı. Hedefler büyük, sarı düğme de her zaman dalış kaydet demek.
+  ipad:
+    t: iPad
+    d: Yatayda bir yanda liste, bir yanda dalış; dikeyde ince bir kenar çubuğu. İmzalar Apple Pencil ile.
+  mac:
+    t: Mac
+    d: 'Gerçek bir Mac uygulaması: tek pencere, kenar çubuğu, klavye kestirmeleri, sürükle ve bırak, menü çubuğunda bir denetim.'
+  watch-app:
+    t: Apple Watch
+    d: Kayıt defterin bir bakışta, sıradaki gezin için komplikasyonlar ve Digital Crown’la çevirdiğin bir nitroks derinlik kontrolü.
+  watch-site:
+    t: Dalış noktası bileğinde
+    d: Daha önce daldığın bir noktaya var, Watch’un geçen sefer orada ne gördüğünü gösterebilsin.
+  widgets:
+    t: Araç takımları
+    d: Sıradaki gezi, son dalış, tarihte bugün, sıradaki kilometre taşı, günün türü ve günün işareti; her boyutta, Ana Ekran’da, Kilitli Ekran’da, StandBy’da ve Mac masaüstünde.
+  live-activity:
+    t: Dalış günlerinde canlı
+    d: Dalışlar arasında yüzey aralığın Kilitli Ekran’da sayar.
+  siri:
+    t: Siri ve Kestirmeler
+    d: En son ne zaman, kiminle daldığını sor ya da dalış kaydetmesini söyle.
+  spotlight:
+    t: Spotlight’ta
+    d: iPhone’unda ya da Mac’inde arama yaptığında dalışların, noktaların ve canlıların da çıkar.
+  controls:
+    t: Denetim Merkezi
+    d: Denetim Merkezi’nden, Kilitli Ekran’dan ya da Eylem düğmesinden dalış kaydet veya acil durum sayfasını aç.
+  focus:
+    t: Dalış gezileri için Odak
+    d: Gezi Odağın açıkken {app} doğrudan geziyle açılır, diğer bildirimleri sonraya saklar.
+  handoff:
+    t: Handoff
+    d: Telefonda başla, Mac’te bitir, tam kaldığın yerden.
+  health:
+    t: Apple Sağlık
+    d: Sayılsın istersen dalışları su altı antrenmanı olarak kaydet. Sen açana kadar kapalıdır.
+  translation:
+    t: Her dilde notlar
+    d: Başka dildeki bir not ya da açıklama aygıtında çevrilebilir.
+  units:
+    t: Kendi birimlerin
+    d: Metre veya fit, bar veya psi, Celsius veya Fahrenheit, kilogram veya libre. İstediğin gibi karıştır.
+  languages:
+    t: Canlılar kendi dilinde
+    d: Onlarca dilde tür adları; canlıyı gördüğün ülkede ona ne dendiği de dahil.
+  offline:
+    t: Sinyal olmadan çalışır
+    d: Dalış kaydetme, kayıt defterin, fotoğraflar ve tür rehberi, hepsi aygıtında. Canlı hava tahmini ve akıllı arama, sen dönene kadar uslu uslu bekler.
+  sync:
+    t: Hep uyum içinde
+    d: iPad’de düzenle, telefonda gör. İki aygıt aynı dalışı değiştirirse iki değişiklik de korunur.
+  own-cloud:
+    t: Fotoğrafların sende kalır
+    d: Hangisini seçersen, kendi Apple Fotoğraflar arşivinde ya da iCloud’unda dururlar. Biz saklamayız, satın alman gereken depolama da yok.
+  backups:
+    t: Yedekler senin elinde
+    d: Her değişiklikten az sonra, seçtiğin herhangi bir klasöre tam bir kopya kaydedilir.
+  email-backup:
+    t: E-postayla yedek
+    d: İstersen ayda bir, her şeyi indirebileceğin bir bağlantı.
+  export:
+    t: İstediğin an git
+    d: Her dalışı, diğer dalış uygulamalarının okuyabildiği UDDF olarak ya da tablo olarak dışa aktar.
+  printed:
+    t: Basılı kayıt defteri
+    d: Bütün dalışlarını, bir geziyi ya da kursu A4 veya Letter boyutunda gerçek bir kayıt defteri gibi düzenle. Fotoğraflı, imza yeri de hazır.
+  bin:
+    t: Ya pişman olursan
+    d: Fikrini değiştirirsin diye, silinen dalışlar otuz gün bekler.
+  read-only:
+    t: Rehin alınmaz
+    d: Aboneliğin biterse de her dalışı açabilir, hepsini dışa aktarabilirsin.
+  privacy-first:
+    t: Reklam yok, takipçi yok
+    d: Hiçbir şey satılmaz, kimse peşine düşmez. Kullanım istatistikleri anonimdir, istersen kapatırsın.
+  big-logbooks:
+    t: Kalın defterler için yapıldı
+    d: 5.000 dalışla, eski aygıtlarda denendi.
+animals:
+  '137206': Yeşil deniz kaplumbağası
+  '220083': Moorish Idol
+  '159559': Aslan balığı
+  '214557': Beyaz uçlu resif köpek balığı
+  '217502': Dev müren
+  '210788': Gündüz ahtapotu
+  '764917': Mavi ejder
+  '278243': Benekli kartal vatozu
+  '278400': Palyaço balığı
+  '220001': İmparator melek balığı
+  '219683': Sarı tang
+  '220317': Büyük yüzgeçli resif kalamarı
+  '212237': Denizatı
+  '1667027': Mourning Cuttlefish
+  '217529': Kurdele müren
+  '217851': Boyalı kurbağa balığı
+  '1026118': Okyanus mantası
+  '273264': Mandalina balığı
+  '135301': Aslan yelesi denizanası
+  '282248': Yapraklı deniz ejderi
+  '220297': Tavus kuşu mantis karidesi
+search_words:
+  fish: balık, balik, balığı, baligi, balıklar, baliklar, balıkları, balığa, balıktı
+  shark: köpek balığı, köpekbalığı, köpek baligi, köpekbaligi, köpek balıkları, köpekbalıkları, köpek balık, camgöz
+  ray: vatoz, vatozu, vatozlar, vatozları, kartal vatozu, elektrik balığı
+  slug: sümüklü böcek, sümüklüböcek, deniz sümüklü böceği, deniz sümüklüböceği, sümüklü, sümüksü
+  nudibranch: deniz tavşanı, deniz tavsani, deniz tavşanları, deniztavşanı, tavşan, tavşanı, nudibranch, nudi, nudibranş
+  crab: yengeç, yengeci, yengeçler, yengeçleri, pavurya, çağanoz
+  shrimp: karides, karidesi, karidesler, karidesleri, mantis karidesi
+  lobster: ıstakoz, istakoz, ıstakozu, istakozu, ıstakozlar, istakozlar, böcek, langust
+  octopus: ahtapot, ahtapotu, ahtapotlar, ahtapotları
+  squid: kalamar, kalamarı, kalamari, kalamarlar
+  cuttlefish: mürekkep balığı, mürekkep baligi, mürekkep balıkları, mürekkepbalığı, sübye, supya, sübyeler
+  jellyfish: denizanası, deniz anası, denizanasi, deniz anasi, denizanaları, deniz anaları, medüz, medüzler
+  coral: mercan, mercanı, mercani, mercanlar, mercanları, gorgon, gorgonya
+  anemone: anemon, anemonu, anemonlar, deniz şakayığı, deniz sakayigi, deniz şakayıkları, denizşakayığı, deniz lalesi
+  starfish: deniz yıldızı, deniz yildizi, denizyıldızı, denizyildizi, deniz yıldızları, denizyıldızları, yıldız, yildiz, yılan yıldızı
+  urchin: deniz kestanesi, denizkestanesi, deniz kestaneleri, denizkestaneleri, kestane, kestanesi
+  snail: salyangoz, salyangozu, salyangozlar, deniz salyangozu, deniz salyangozları, deniz minaresi
+  shell: kabuk, kabuklu, kabuğu, kabugu, kabuklar, deniz kabuğu, deniz kabugu, deniz kabukları, kavkı
+  clam: midye, midyesi, midyeler, istiridye, tarak, deniz tarağı, deniz taragi, tridakna, dev midye
+  worm: solucan, solucanı, solucani, solucanlar, kurt, deniz kurdu, deniz solucanı, tüp kurdu, tüylü solucan
+  sponge: sünger, süngeri, süngerler, deniz süngeri
+  turtle: kaplumbağa, kaplumbağası, kaplumbagasi, kaplumbağalar, kaplumbağaları, deniz kaplumbağası, deniz kaplumbagasi, deniz kaplumbağaları, caretta
+  snake: yılan, yilan, yılanı, yilani, yılanlar, yilanlar, deniz yılanı, deniz yilani, deniz yılanları
+  whale: balina, balinası, balinasi, balinalar, balinaları
+  dolphin: yunus, yunusu, yunuslar, yunus balığı, yunus baligi, yunus balıkları
+  seal: fok, foku, foklar, fok balığı, fok baligi, akdeniz foku, deniz aslanı, deniz aslani, deniz aslanları
+  eel: yılan balığı, yilan baligi, yılanbalığı, yılan balıkları, mığrı, migri
+  seahorse: denizatı, deniz atı, denizati, deniz ati, denizatları, deniz atları
+  manta: manta, mantası, mantasi, mantalar, manta vatozu, manta vatoz, deniz şeytanı
+  stingray: dikenli vatoz, iğneli vatoz, igneli vatoz, dikenli vatozu, iğneli vatozu, rina, rina balığı
+  moray: müren, müreni, mürenler, müren balığı, müren baligi, merina, murana
+  barracuda: barakuda, barakudalar, barracuda, iskarmoz, ıskarmoz
+  lionfish: aslan balığı, aslan baligi, aslanbalığı, aslan balıkları, aslanbalıkları
+  clownfish: palyaço balığı, palyaço baligi, palyaçobalığı, palyaço balıkları, palyaço, nemo, kayıp balık nemo
+  butterflyfish: kelebek balığı, kelebek baligi, kelebekbalığı, kelebek balıkları, kelebek
+  parrotfish: papağan balığı, papagan baligi, papağanbalığı, papağan balıkları, papağan, iskaroz
+  pufferfish: balon balığı, balon baligi, balonbalığı, balon balıkları, balon, kirpi balığı
+  hammerhead: çekiç başlı, çekiç basli, çekiçbaşlı, çekiç, çekiç kafa, çekiç başlı köpek balığı, çekiç başlı köpekbalığı, çekiç balığı
+  black: siyah, siyahı, siyahlı, siyahli, kara, koyu, simsiyah
+  white: beyaz, beyazı, beyazlı, beyazli, ak, bembeyaz
+  grey: gri, grisi, grili, gümüş, gümüşi, gümüş rengi, boz
+  yellow: sarı, sari, sarılı, sarili, sarımsı, sapsarı, altın, altin, altın sarısı
+  orange: turuncu, turunculu, portakal rengi, oranj
+  red: kırmızı, kirmizi, kırmızılı, kirmizili, kızıl, kizil, kıpkırmızı, bordo
+  pink: pembe, pembeli, pembemsi, fuşya
+  purple: mor, morlu, mosmor, eflatun, lila, menekşe
+  blue: mavi, mavili, masmavi, lacivert, turkuaz
+  green: yeşil, yeşilli, yemyeşil, yeşilimsi
+  brown: kahverengi, kahve rengi, kahverengili, kahve, bej, taba
+  tiny: minik, minicik, mini, küçücük, ufacık, ufacik, minnacık
+  small: küçük, ufak, ufak tefek
+  big: büyük, iri, kocaman, koca
+  huge: dev, devasa, dev gibi, çok büyük
+  long: uzun, upuzun, uzunca
+  thin: ince, incecik, zayıf, zayif, narin
+  round: yuvarlak, yusyuvarlak, tombul, şişman, şişko, top gibi
+  flat: yassı, yassi, düz, yamyassı, yassıca
+  striped: çizgili, çizgileri, çizgi, çizgiler, çizgilisi, şeritli, bantlı, bantli
+  spotted: benekli, benek, benekleri, benekler, noktalı, noktali, nokta, noktaları, puantiyeli, lekeli
+  spiky: dikenli, diken, dikenleri, dikenler, sivri, iğneli, igneli
+  transparent: saydam, şeffaf, transparan, içi görünen, cam gibi
+  legs: bacak, bacaklı, bacakli, bacakları, bacaklari, bacaklar, ayak, ayaklı, ayakli, ayakları
+  claws: kıskaç, kiskaç, kıskaçlı, kiskaçli, kıskaçları, kiskaçlari, kıskaçlar, pençe, pençeli
+  tentacles: dokunaç, dokunaçlı, dokunaçli, dokunaçları, dokunaçlar, tentakül, tentaküllü
+  arms: kol, kollu, kolları, kollari, kollar
+  wings: kanat, kanatlı, kanatli, kanatları, kanatlari, kanatlar
+  skip: bir, ve, ile, çok, bir sürü, birsürü, çok sayıda, gibi, benzeyen, benziyor, benziyordu, gördüm, gördük, vardı, vardi, var, idi, üzerinde, üstünde, içinde, altında, kumda, resifte, olan, daha, biraz, hafif, sanki, renkli, renk, renkte, rengi, deniz, denizde, hayvan, hayvanı, hayvani, canlı, canlısı, canlisi, yaratık, şey, bu, şu, o, ben, da, de, mi, mı
+computers:
+  title: Seninki *listede* mi?
+  lede: '{app}, {m} üreticinin toplam {n} dalış bilgisayarını okur. Seninki burada yoksa da dert değil: uygulaması UDDF, FIT ya da CSV dosyası dışa aktarabilen her bilgisayar işe yarar.'
+  search: Dalış bilgisayarını bul
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} dalış bilgisayarı'
+  none: Henüz listede yok. Kendi uygulamasından UDDF, FIT ya da CSV dosyası olarak dışa aktar veya desteğe yazıp eklenmesini iste.
+  bluetooth: Bluetooth ile
+  garmin: Garmin Connect’in dışa aktardığı dosyalardan
+  apple: Apple Sağlık’tan, kendiliğinden
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Deniz canlıları rehberi: 2.280 deniz canlısı'
+  meta_description: Çizimli 2.280 deniz canlısını adıyla, rengiyle ya da tarifiyle ara. Boyunu, derinliğini, yayılışını, beslenmesini ve başka dillerdeki adlarını gör.
+  title: '*Yerlilerle* tanış.'
+  lede: 'Bir canlıya dokun, yüzüşünü izle. Bu yalnızca küçük bir tadımlık: {app} içindeki rehber 13.000’den fazla türü tanıyor.'
+  search: Adıyla ya da tarifle ara
+  placeholder: Minik turuncu balık, kartal vatozu, uzun ince balık…
+  colours: Renkler
+  groups_label: Grup
+  all: Hepsi
+  sort: Sırala
+  sorts:
+  - En sık görülenler
+  - A’dan Z’ye
+  - Önce en büyük
+  - Önce en küçük
+  count: '{n} canlı'
+  none: Burada buna uyan bir şey yok. Uygulamada bir cümleyle tarif edersin, yapay zekâ ne olduğunu çözer.
+  reset: Baştan Başla
+  surprise: Beni Şaşırt
+  close: Kapat
+  previous: Önceki canlı
+  next: Sonraki canlı
+  also: Diğer adları
+  size: Ulaştığı boy
+  size_diver: Bir dalgıcın yanında
+  size_hand: Bir elin yanında
+  depth: Olağan derinliği
+  water: Su
+  range: Dünyada kaydedildiği yerler
+  habitat: Yaşam alanı
+  life: Ömrü
+  life_years: En fazla {n} yıl
+  seen: Görülme sıklığı
+  seen_rank: 2.280 canlı arasında {n}. sırada
+  care: Dikkat et
+  assessed: 'Değerlendirme yılı: {y}.'
+  wiki: Wikipedia’da devamını oku
+  ai_title: Uygulamada tarif etmen yeter.
+  ai: “Kahverengi yassı bir şey, mavi benekli, kuma gömüldü.” {app} böyle bir cümleden ne gördüğünü yapay zekâyla bulur. Bu sayfa ada, renge, boyuta ve gruba göre arar.
+  diet: Beslenme
+  looks: Diğer görünümleri
+  names: Başka dillerde
+  names_more: Tümünü Göster ({n})
+  status: Koruma durumu
+  photo: 'Çizimin dayandığı fotoğraf: {x}'
+  drawing: 'Çizim: {app}'
+  in_app: Bundan gördün mü? {app} ile kaydet.
+  link: Copy a link
+  copied: Kopyalandı
+  data: Tür bilgileri Wikipedia, Wikidata, WoRMS ve iNaturalist kaynaklıdır. Lisanslar sayfasına bak.
+  group:
+    fish: Balıklar
+    shark_ray: Köpek balıkları ve vatozlar
+    nudibranch: Deniz tavşanları ve deniz sümüklü böcekleri
+    octopus_squid: Ahtapot, kalamar ve mürekkep balıkları
+    crustacean: Yengeç, karides ve ıstakozlar
+    mammal: Balinalar, yunuslar ve foklar
+    reptile: Kaplumbağalar ve deniz yılanları
+    cnidarian: Mercanlar, anemonlar ve denizanaları
+    echinoderm: Deniz yıldızları ve kestaneleri
+    snail: Deniz salyangozları
+    bivalve: Midyeler ve deniz tarakları
+    worm: Solucanlar
+    sponge: Süngerler
+    tunicate: Tulumlular
+    flatworm: Yassı solucanlar
+    bryozoan: Yosun hayvancıkları
+    comb_jelly: Taraklı medüzler
+    chiton: Kitonlar
+  colour:
+    black: Siyah
+    white: Beyaz
+    grey: Gri
+    yellow: Sarı
+    orange: Turuncu
+    red: Kırmızı
+    pink: Pembe
+    purple: Mor
+    blue: Mavi
+    green: Yeşil
+    brown: Kahverengi
+  hab:
+    coral_reef: Mercan resifi
+    rocky_reef: Kayalık resif
+    sand: Kum
+    intertidal: Kıyı
+    open_water: Açık deniz
+    estuary: Nehir ağızları
+    seagrass: Deniz çayırı
+    rubble: Mercan kırıkları
+    mud: Çamur
+    mangrove: Mangrovlar
+    wall: Duvarlar
+    kelp: Kelp
+    cave: Mağaralar
+    wreck: Batıklar
+    deep_water: Derin sular
+  diets:
+    invertebrates: Küçük omurgasızlar
+    fish: Balık
+    algae: Algler
+    plankton: Plankton
+    detritus: Döküntüler
+    filter_feeder: Önünden ne geçerse
+    sponges: Süngerler
+    coral: Mercan
+    omnivore: Neredeyse her şey
+    seagrass: Deniz çayırı
+    carrion: Leş
+    jellyfish: Denizanası
+    parasites: Parazitler
+  danger:
+    territorial: Bölgesini savunur
+    venomous_spines: Zehirli dikenler
+    may_bite: Isırabilir
+    stings: Yakar
+    sharp_spines: Keskin dikenler
+    venomous_barb: Zehirli kuyruk iğnesi
+    venomous_bite: Zehirli ısırık
+    large_shark: Mesafeni koru
+    venomous_dart: Zehirli zıpkın
+    stinging_bristles: Yakıcı kıllar
+  iucn:
+    LC: Asgari endişe
+    NT: Neredeyse tehdit altında
+    VU: Hassas
+    EN: Nesli tehlike altında
+    CR: Nesli kritik tehlike altında
+    DD: Yetersiz veri
+    EW: Doğada tükenmiş
+    EX: Tükenmiş
+  iucn_note:
+    LC: Yaygın, şimdilik bir derdi yok.
+    NT: Tehdit altına girmeye yakın.
+    VU: Doğada tükenme riski yüksek.
+    EN: Doğada tükenme riski çok yüksek.
+    CR: Doğada tükenme riski son derece yüksek.
+    DD: Bir şey söylemeye yetecek kadarını kimse saymadı.
+    EW: Doğada hiç kalmadı.
+    EX: Hiç kalmadı.
+  look:
+    male: Erkek
+    female: Dişi
+    juvenile: Yavru
+signalpage:
+  meta_title: 'Dalış el işaretleri: 57 işaret, videolu'
+  meta_description: '57 dalış el işaretini kısa su altı videolarıyla öğren: tamam, sorun var, havam azaldı, emniyet beklemesi, köpek balığı, vatoz, kaplumbağa ve dahası.'
+  title: '*Ellerinle* söyle.'
+  lede: 57 su altı işareti, videolu. Birini izle, yavaşlat, çevir, sonra bak bakalım 18 metrede tanıyabilecek misin.
+  groups:
+    all: 57 işaret
+    basics: Temel
+    air: Hava
+    problems: Sorunlar
+    life: Deniz canlıları
+  mirror: Eşinin gözünden
+  mirror_off: Senin gözünden
+  slow: Yarı hız
+  normal: Tam hız
+  practise: Alıştırma
+  practise_lede: On işaret. Dalış eşinin ne dediğini bil.
+  start: Başla
+  score: '{x} soruda {n} doğru'
+  score_all: Hepsi doğru. Seninle dalarız.
+  score_most: İyi. Kaçırdıklarının üzerinden bir geç.
+  score_few: Suya girmeden bir daha baksan iyi olur.
+  again: Bir Daha
+  stop: Tüm İşaretlere Dön
+  question: İşaret {n} / {x}
+  note: İşaretler ülkeye, eğitim kuruluşuna ve dalış merkezine göre değişir. Suya girmeden önce dalış eşinle mutlaka üzerinde anlaş.
+  in_app: Uygulamada da varlar, çevrimdışı. Yolda bakarsın.
+support:
+  title: Destek
+  meta_title: Destek ve iletişim
+  meta_description: iPhone, iPad, Mac ve Apple Watch için dalış kayıt defteri {app} hakkında yardım. Soru sor, sorun bildir, fikir ver; yanıtı bir insan yazar.
+  intro: Mesajın doğrudan {app} uygulamasını yapan kişiye gider. Genellikle birkaç gün içinde yanıt alırsın.
+  form_title: Bize yaz
+  kind_label: Konu ne?
+  kind_question: Bir soru
+  kind_idea: Bir fikir
+  kind_bug: Bir şey bozuk
+  message_label: Mesajın
+  message_placeholder: Ne oldu ya da neyi öğrenmek istersin?
+  email_label: E-posta adresin
+  email_hint: Yalnızca sana yanıt vermek için kullanılır. Yanıt gerekmiyorsa boş bırak.
+  send: Gönder
+  sending: Gönderiliyor…
+  sent: Gönderildi. Teşekkürler.
+  failed: 'Gönderilemedi. Lütfen bunun yerine şu adrese e-posta at: {email}'
+  too_short: Lütfen biraz daha yaz.
+  bad_email: Bu e-posta adresi doğru görünmüyor.
+  email_us: 'E-postayı mı yeğlersin? Adresimiz: {email}'
+  topics_title: Hızlı yanıtlar
+  topics:
+  - q: Dalış bilgisayarımı nasıl bağlarım?
+    a: Bilgisayarı Bluetooth ya da PC moduna al, sonra {app} içinde Sen › Dalış bilgisayarları bölümüne git ve listeden seç. İlk seferden sonra yeni dalışlar tek dokunuşla iner. Görünmüyorsa Bluetooth’un açık olduğunu ve üreticinin kendi uygulamasının ona bağlı olmadığını kontrol et.
+  - q: Garmin dalışlarımı nasıl aktarırım?
+    a: Web’de Garmin Connect’te dalışı aç, dişli menüsünden “Orijinali Dışa Aktar” (Export Original) seçeneğini seç. İnen dosyayı {app} ile aç ya da İçe ve dışa aktarma bölümünden seç.
+  - q: Eski kayıt defterimi nasıl getiririm?
+    a: Sen › İçe ve dışa aktarma bölümüne git. {app} UDDF, Subsurface, FIT ve CSV dosyalarını okur. Kâğıt defter için Kâğıt kayıt defteri’ni seç, sayfaları fotoğrafla ve her dalışı kaydedilmeden önce kontrol et.
+  - q: Aboneliğimi nasıl iptal ederim?
+    a: iPhone ya da iPad’inde Ayarlar’ı aç, adına, sonra Abonelikler’e dokun ve {app} aboneliğini seç. Mac’te App Store’u aç, adını, sonra Hesap Ayarları’nı tıkla. Ödediğin sürenin sonuna kadar her şey açık kalır.
+  - q: Abone oldum ama görünmüyor
+    a: Satın alırken kullandığın Apple Hesabı’na ve aynı {app} hesabına giriş yaptığından emin ol, sonra Sen bölümünden abonelik sayfasını açıp Satın Alınanları Geri Yükle’ye dokun. İşe yaramazsa bize yaz.
+  - q: Nasıl para iadesi alırım?
+    a: Bütün App Store ödemelerini Apple yürütür. reportaproblem.apple.com adresinden talep et, kararı Apple verir.
+  - q: Her şeyi nasıl dışa aktarır ya da silerim?
+    a: İçe ve dışa aktarma, bütün dalışlarını bir dosyaya kaydeder. Hesabını ve bizde duran her şeyi silmek için Sen › Hesap ve eşzamanlama bölümüne git ve Hesabı Sil’i seç.
+  - q: Bir tür eksik ya da bir bilgi yanlış
+    a: Yukarıdaki formla bize bildir ya da uygulamada canlı seçerken “Bulamadın mı?” seçeneğini kullan. Bir fotoğraf işimizi kolaylaştırır.
+  more_title: Herkesin sorduğu
+legal:
+  updated: 'Son güncelleme: {date}'
+  on_page: Bu sayfada
+privacy:
+  title: Gizlilik politikası
+  meta_title: Gizlilik politikası
+  meta_description: '{app} neyi saklar, nerede saklar, başka kimler dahil olur; verilerini nasıl görür, dışa aktarır ya da silersin. Reklam yok, takip yok, satış yok.'
+  lede: '{app}, Birleşik Krallık’ta tek bir kişi olan {developer} tarafından yapılır; bilgilerinden de o sorumludur. Kısacası: kayıt defterin senindir, reklam ve takip aracı yoktur, hiçbir şey asla satılmaz.'
+  sections:
+  - h: Hesabın
+    p:
+    - Kayıt defterinin eşzamanlanabilmesi ve kurtarılabilmesi için bir hesap gerekir. Apple ile, Google ile ya da e-posta adresinle giriş yaparsın. E-posta adresini, paylaşırsan adını ve hangi giriş yöntemini kullandığını saklarız. Bunları hesabını işletmek ve sana yanıt vermek için kullanırız, pazarlama için asla kullanmayız.
+  - h: Kayıt defterin
+    p:
+    - Girdiğin dalışlar, dalış noktaları, kişi adları, gözlemler, sertifikalar, ekipman ve ayarlar aygıtlarında saklanır; aygıtların birbirini tutsun ve hiçbir şey kaybolmasın diye Cloudflare’deki sunucularımızda da saklanır. Şifreli bağlantı üzerinden gönderilir ve yalnızca sana geri vermek için kullanılır.
+    - Acil durum ve sağlık bilgileri, sen onlar için eşzamanlamayı açmadıkça aygıtında kalır. Dalış eşlerine eklediğin fotoğraflar ve kişilerinle ilişkilendirdiğin insanlar aygıtında kalır.
+  - h: Fotoğraflar ve videolar
+    p:
+    - 'Fotoğrafların ve videoların sende kalır. {app} onlara Apple Fotoğraflar’da mı bağlansın, yoksa kopyalarını kendi iCloud’unda mı tutsun, sen seçersin. Bize hiç ulaşmazlar. Tek istisna şudur: birine dalış gönderirken fotoğraf işaretlersen, alınabilmeleri için küçük kopyaları sunucularımızda tutulur ve 30 gün sonra silinir.'
+    - Renk düzeltme, kâğıt kayıt defterini okuma, sesli kaydı dinleme, dalış hikâyesi yazma ve kayıt defterinle ilgili soruları yanıtlama işlemlerinin hepsi aygıtında yapılır.
+  - h: Dalış gönderme
+    p:
+    - Bir dalışı bağlantıyla gönderirsen, dalışın özetini (dalış noktası, saat, derinlik, canlılar ve işaretlediğin fotoğraflar) bağlantıya sahip olan herkes 30 gün boyunca görebilir. Notların, puanın ve imzalar buna dahil değildir. Yakındaki telefonlara gönderim doğrudan bir telefondan diğerine yapılır.
+  - h: Gözlemler ve dalış noktaları
+    p:
+    - Dalgıçlara çevrede ne olduğunu göstermek için gözlemler adın olmadan, yaklaşık 150 km genişliğinde bir alana ve aya yuvarlanarak paylaşılır; ancak en az iki dalgıç orada aynı türü bildirdikten sonra görünür. Yeni bir dalış noktasının adı ve konumu, iki dalgıç kaydettikten sonra başkalarına görünür. Paylaşımı Sen › Gizlilik bölümünden kapatabilirsin.
+  - h: Akıllı arama
+    p:
+    - Bir canlıyı kendi sözlerinle tarif ettiğinde, tarif sunucumuz üzerinden Anthropic’e gönderilir ve onun Claude modeli hangi türler olabileceğini önerir. Tarifle birlikte adın, hesabın ya da konumun gönderilmez ve Anthropic bunu modellerini eğitmek için kullanmaz. Olağan ad aramaları aygıtında yapılır.
+  - h: Konum
+    p:
+    - '{app} konumunu yalnızca dalış noktası önermek, yakında ne olduğunu göstermek ve koşulları almak için ister. Varış hatırlatmasını açarsan iPhone’un daha önce daldığın noktaları gözetir ve bu bilgi aygıttan asla çıkmaz. Hava durumunu, deniz koşullarını ve haritaları almak için Apple Hava Durumu, Apple Harita, NASA POWER ya da Copernicus Marine Service’e kim olduğun belirtilmeden bir konum gönderilir.'
+  - h: Sağlık, Cüzdan ve diğer Apple özellikleri
+    p:
+    - '{app}, izin verirsen Apple Watch’unun kaydettiği dalışları, derinliği ve su sıcaklığını Apple Sağlık’tan okur; yalnızca sen açarsan dalışlarını oraya antrenman olarak kaydeder. Sağlık bilgileri asla başka bir şey için kullanılmaz ve asla paylaşılmaz. Apple Cüzdan’a bir sertifika eklediğinde bilgileri yalnızca kartı imzalamaya yetecek süre için sunucumuza gider ve saklanmaz.'
+  - h: E-postayla yedek
+    p:
+    - Aylık yedekleri açarsan kayıt defterinin bir kopyası yüklenir ve sana e-postayla özel bir indirme bağlantısı gönderilir. En yeni on kopyayı saklarız, hesabını silersen hepsini sileriz. Bağlantıya sahip olan herkes o kopyayı indirebilir, bu yüzden e-postaya dikkat et.
+  - h: Ödemeler
+    p:
+    - Bütün ödemeleri Apple yürütür. Bize bir aboneliğin etkin olduğu, yenilendiği ya da iade edildiği bildirilir; kart bilgilerin, adın ya da adresin asla iletilmez.
+  - h: Uygulamadaki çökme raporları ve istatistikler
+    p:
+    - Uygulama çökerse Avrupa Birliği’ndeki Sentry’ye, aygıtın türünü ve uygulamanın o sırada ne yaptığını içeren bir rapor gider. Raporda kayıt defterinden hiçbir şey bulunmaz.
+    - '{app} ayrıca hangi özelliklerin kullanıldığını Cloudflare üzerindeki kendi hizmetimizle anonim olarak sayar. Bu sayım yazdığın hiçbir şeyi, adları, yerleri ya da seni tanımlayan herhangi bir şeyi asla içermez. Sen › Gizlilik bölümünden kapatabilirsin.'
+  - h: Bu web sitesi
+    p:
+    - 'Web sitesi çerez kullanmaz, reklam ya da takip aracı içermez. Ziyaretleri yine kendi hizmetimizle sayarız: sayfa, geldiğin site, ülke ve aygıtın türü. Aygıtında hiçbir şey saklanmaz ve seni tanımlayan hiçbir şey kaydedilmez. Sayfadaki hatalar Sentry’ye kişisel bilgi olmadan bildirilir. Bir dil seçersen tarayıcın bunu hatırlar. Renk denemesinde kullandığın fotoğraf aygıtından asla çıkmaz.'
+    opt_out: true
+  - h: Bize gönderdiğin mesajlar
+    p:
+    - Bize yazarsan mesajını ve e-posta adresini sana yanıt vermek için kullanırız, yeniden yazarsın diye yazışmayı e-postamızda saklarız. İstersen sileriz.
+  - h: Başka kimler dahil
+    p:
+    - Cloudflare (sunucular, depolama ve e-posta gönderimi), Apple (giriş, ödemeler, haritalar, hava durumu), Google (seçersen giriş), Sentry (hata raporları) ve Anthropic (akıllı arama) bilgileri bizim adımıza, yalnızca bu işleri yapmak için işler. Bazıları Birleşik Krallık’ın ve Avrupa Birliği’nin dışındadır ve yasanın gerektirdiği standart sözleşme güvencelerine tabidir.
+  - h: Bilgileri ne kadar saklarız
+    p:
+    - Kayıt defterin, hesabın olduğu sürece saklanır; geri dönebilmen için abonelik bittikten sonra da buna devam edilir. Silinen dalışlar 30 gün boyunca kurtarılabilir. Hesabını sildiğinde ona bağlı her şey sunucularımızdan hemen, veritabanı yedeklerinden ise 30 gün içinde kaldırılır.
+  - h: Hakların
+    p:
+    - 'Uygulamada her şeyi görüp düzeltebilir, İçe ve dışa aktarma bölümünden hepsini dışa aktarabilir, Hesap ve eşzamanlama bölümünden hesabını silebilirsin. Ayrıca şu adrese yazarak bizden bir kopya, düzeltme ya da silme isteyebilir veya bir bilginin kullanılma biçimine itiraz edebilirsin: {email}. Yanıttan memnun kalmazsan veri koruma kurumuna şikâyette bulunabilirsin; Birleşik Krallık’ta bu kurum Information Commissioner’s Office’tir.'
+  - h: Çocuklar
+    p:
+    - '{app} 13 yaşından küçük çocuklara yönelik değildir ve onlar hakkında bilerek bilgi saklamayız. Sakladığımızı düşünüyorsan bize yaz, sileriz.'
+  - h: Değişiklikler
+    p:
+    - Bu politika değişirse üstteki tarih de değişir. Değişiklik önemliyse uygulama, yürürlüğe girmeden önce sana bildirir.
+privacy_opt:
+  counted: Bu tarayıcının ziyaretleri anonim olarak sayılıyor.
+  not_counted: Bu tarayıcının ziyaretleri sayılmıyor.
+  out: Ziyaretlerimi Sayma
+  in: Ziyaretlerimi Yeniden Say
+terms:
+  title: Kullanım şartları
+  meta_title: Kullanım şartları
+  meta_description: '{app} kullanım şartları: hesabın, abonelik ve ücretsiz deneme, dalış emniyeti, içeriğin ve karşılıklı sorumluluklarımız.'
+  lede: Bunlar, uygulamanın, arkasındaki hizmetin ve bu web sitesinin kullanımı için seninle {app} uygulamasını yapan {developer} arasındaki şartlardır. Bunları kullanarak bu şartları kabul edersin.
+  sections:
+  - h: Dalış senin sorumluluğundadır
+    p:
+    - '{app} bir kayıt defteri ve planlama yardımcısıdır. Dalış bilgisayarı, dekompresyon planlayıcısı, tıbbi cihaz ya da acil yardım hizmeti değildir. Dalış yaralanmana ya da ölümüne yol açabilir. Eğitiminin sınırları içinde dal, dalış bilgisayarı ve güncel tablolar kullan, gazını kontrol et ve emniyetini etkileyen bir kararda asla {app} uygulamasına güvenme.'
+    - Dekompresyonsuz süreler, gaz değerleri, hava ve deniz tahminleri, tür uyarıları, acil numaralar ve uygulamadaki diğer her şey yanlış ya da güncelliğini yitirmiş olabilir. Önemli olan her şeyi başka bir yerden doğrula. Acil durumda önce yerel acil yardım hizmetlerini ara.
+  - h: Hesabın
+    p:
+    - Bir hesabının olması ve 13 yaşında ya da daha büyük olman gerekir. Yaşadığın yerde reşit sayılmıyorsan bu şartları senin adına bir ebeveynin ya da vasin kabul etmelidir. Giriş bilgilerini güvende tut, başkasının kullandığını düşünüyorsan bize bildir.
+  - h: Deneme ve abonelik
+    p:
+    - Yeni hesaplar {days} gün boyunca ödeme bilgisi vermeden her şeyi kullanabilir. Sonrasında aboneliğin fiyatı yıllık {yearly} veya aylık {monthly} ya da App Store’un ülken için gösterdiği fiyattır.
+    - Satın almayı onayladığında ödemeyi Apple Hesabın üzerinden yaparsın. Yenilemeyi Apple Hesabının ayarlarından dönem bitiminden en az 24 saat önce kapatmazsan abonelik her dönemin sonunda kendiliğinden yenilenir. Yasanın sana tanıdığı cayma hakkıyla birlikte Apple’ın iade kuralları geçerlidir.
+    - Abonelik olmadan kayıt defterin salt okunurdur. Yine de tamamını görebilir ve dışa aktarabilirsin. Fiyat artarsa Apple sana önceden bildirir ve yasanın gerektirdiği yerlerde onayını ister.
+  - h: Uygulamayı kullanma lisansı
+    p:
+    - '{app} uygulamasını, App Store kurallarının ve Apple’ın standart lisans sözleşmesinin izin verdiği şekilde, sahibi olduğun ya da denetimindeki Apple aygıtlarında kullanabilirsin. Uygulamayı kopyalayamaz, satamaz ya da parçalarına ayıramazsın (tersine mühendislik); hizmetten otomatik yollarla veri toplayamazsın; hizmeti başkalarına zarar verecek ya da çalışmasını engelleyecek şekilde kullanamazsın. Uygulamadaki açık kaynaklı bölümlerin ve verilerin kendi lisansları vardır; bunlar lisanslar sayfasında listelenir.'
+  - h: Girdiklerin
+    p:
+    - Kayıt defterin, fotoğrafların ve notların sana aittir. Bunları yalnızca hizmeti sana sunmak için gerektiği ölçüde saklamamıza ve işlememize izin verirsin. Gizlilik politikasında anlatıldığı gibi anonim paylaşılan gözlemler ve dalış noktası adları birleştirilebilir ve diğer dalgıçlara süresiz olarak gösterilebilir.
+    - Yalnızca paylaşmaya hakkın olan şeyleri paylaş ve içlerindeki insanlara karşı nazik ol.
+  - h: Değişiklikler ve erişilebilirlik
+    p:
+    - '{app} çalışmaya devam etsin diye çok uğraşırız ama her zaman erişilebilir ya da hatasız olacağına söz veremeyiz. Özellikler değişebilir. Hizmeti bir gün kapatırsak sana makul bir süre önceden haber verir ve kayıt defterini dışa aktarman için zaman tanırız.'
+  - h: Sona erdirme
+    p:
+    - Hesabını istediğin zaman silebilirsin. Bu şartları ihlal eden ya da hizmeti riske atan bir hesabı askıya alabiliriz; yasa engellemedikçe kayıt defterini dışa aktarmana izin veririz.
+  - h: Nelerden sorumluyuz
+    p:
+    - Bu şartlardaki hiçbir hüküm, ihmalimizden kaynaklanan ölüm ya da yaralanma, dolandırıcılık veya yasanın sınırlamamıza izin vermediği başka herhangi bir şey için sorumluluğumuzu sınırlamaz; tüketici olarak hakların da etkilenmez. Bunun dışında yalnızca bu şartları ihlal etmemizin öngörülebilir sonucu olan kayıplardan sorumluyuz, ticari kayıplardan sorumlu değiliz. Yasanın izin verdiği ölçüde, sana karşı toplam sorumluluğumuz son on iki ayda {app} için ödediğin tutarla sınırlıdır.
+  - h: Geçerli hukuk
+    p:
+    - İngiltere ve Galler hukuku geçerlidir. Başka bir yerde yaşayan bir tüketiciysen yaşadığın yerin yasalarının sağladığı korumalar geçerliliğini sürdürür ve kendi mahkemelerinde dava açabilirsin.
+  - h: Bu şartlardaki değişiklikler
+    p:
+    - Bu şartları güncelleyebiliriz. Değişiklik önemliyse yürürlüğe girmeden önce uygulamada sana bildiririz. Kabul etmezsen {app} uygulamasını kullanmayı bırakabilir ve kayıt defterini dışa aktarabilirsin.
+  - h: İletişim
+    p:
+    - 'Bize yaz: {email}'
+licence:
+  title: Lisanslar
+  meta_title: Lisanslar
+  meta_description: '{app} kullanım lisansı ve yapımına katkı sağlayan açık kaynaklı yazılımlar, yazı tipleri, fotoğraflar ve açık veriler.'
+  lede: Uygulamayı kullanma sözleşmesi ve içinde emeği olanlara teşekkür.
+  app_title: '{app} kullanımı'
+  app_body: '{app} uygulamasını App Store’dan indirdiğinde Apple’ın standart Son Kullanıcı Lisans Sözleşmesi’ni ve şu belgemizi kabul edersin: {terms}. Kısacası uygulamayı sahibi olduğun ya da denetimindeki Apple aygıtlarında kullanabilirsin; uygulama sana satılmaz, lisanslanır.'
+  app_link: Apple’ın standart sözleşmesini oku
+  software_title: Açık kaynaklı yazılımlar
+  software_body: '{app} bu projeleri kullanır. Lisansları bunu belirtmemizi gerektiriyor, biz de seve seve belirtiyoruz.'
+  source_offer: 'libdivecomputer ve LibDCSwift, LGPL kapsamında kullanılır. Uygulamada kullanılan hâliyle kaynak kodlarını ya da onları yeniden bağlamak (relink) için gerekenleri istemek için şu adrese yaz: {email}'
+  data_title: Açık veriler
+  photos_title: Fotoğraflar ve çizimler
+  photos_body: 'Canlı çizimleri {app} uygulamasının kendisine aittir, birçoğu açık lisanslarla paylaşılan fotoğraflara dayanır. Herkesin adı şu sayfada yer alır: {credits}. Bu sitedeki dalış fotoğrafları Pexels’tendir ve aşağıdaki fotoğrafçılara aittir.'
+  items:
+    libdivecomputer: Dalış bilgisayarlarıyla konuşur
+    libdcswift: libdivecomputer’ı Apple aygıtlarına bağlar
+    sentry: Çökmeleri bildirir
+    font: Uygulamada ve bu sitede kullanılan yazı tipi
+    osm: Dalış noktaları. © OpenStreetMap katkıda bulunanları
+    worms: Bilimsel adlar ve sınıflandırma
+    inaturalist: Türlerin nerede ve ne zaman görüldüğü, yaygın adlar
+    rls: Resif dalgıçlarının hangi türleri kaydettiği
+    wikidata: Birçok dilde adlar ve koruma durumu
+    wikipedia: Tür bilgileri, yeniden yazılmış ve kısaltılmış
+    naturalearth: Kıtaların ana hatları
+    copernicus: Deniz sıcaklığı, dalgalar ve akıntılar. E.U. Copernicus Marine Service Information kullanılarak üretilmiştir
+    nasa: Eski dalışların hava durumu, NASA Langley Research Center POWER projesinden
+    appleweather: Yakın tarihli dalışların hava durumu ve tahminler
+credits:
+  title: Görsel kaynakları
+  meta_title: Görsel kaynakları
+  meta_description: Açık lisanslı fotoğraflarıyla {app} deniz canlıları rehberinin çizimlerine yardım eden fotoğrafçılar.
+  lede: '{app} uygulamasındaki canlı çizimleri referans fotoğraflardan yapıldı. Bunların birçoğunu cömert insanlar açık lisanslarla paylaştı. İşte o fotoğrafçılar ve fotoğrafladıkları canlılar.'
+  search: Fotoğrafçı ya da canlı ara
+  count: '{n} resim'
+  loading: Liste alınıyor…
+signals:
+  ok:
+    t: Tamam
+    d: Başparmak ve işaret parmağı halka, diğer parmaklar düz. Soru olarak sorulur, aynı işaretle yanıtlanır.
+  okSurface:
+    t: Yüzeyde tamam
+    d: İki kol başın üzerinde halka ya da bir el düz şekilde başın tepesinde.
+  up:
+    t: Yukarı
+    d: Başparmak yukarıyı gösterir. Dalışı bitirir, “iyi” demek değildir.
+  down:
+    t: Aşağı
+    d: Başparmak aşağıyı gösterir.
+  stop:
+    t: Dur
+    d: El düz ve yukarıda, avuç karşıya bakar.
+  slowDown:
+    t: Yavaşla
+    d: El düz, avuç aşağıda, yavaşça aşağı doğru bastırır.
+  level:
+    t: Bu derinlikte kal
+    d: El düz, avuç aşağıda, bir yandan öbür yana hareket eder.
+  lookAtMe:
+    t: Bak
+    d: İki parmakla gözlerini, sonra bakılacak şeyi göster.
+  stayTogether:
+    t: Birlikte kalalım
+    d: İki elin işaret parmakları yan yana tutulur.
+  direction:
+    t: Bu yöne git
+    d: El düz, parmaklar bitişik, yönü gösterir.
+  safetyStop:
+    t: Emniyet beklemesi
+    d: 'El düz, avuç aşağıda; altında diğer elin üç parmağı kalkık: burada üç dakika.'
+  followMe:
+    t: Beni takip et
+    d: Kendini göster, sonra elini gideceğin yöne doğru ileri savur.
+  turnAround:
+    t: Geri dönelim
+    d: İşaret parmağı yukarıda, suda bir daire çizer.
+  comeHere:
+    t: Buraya gel
+    d: Avuç yukarıda, parmaklar kendine doğru çağırır.
+  watchMe:
+    t: Beni izle
+    d: İki parmakla dalış eşinin gözlerini, sonra kendi gözlerini göster.
+  danger:
+    t: Tehlike
+    d: Sıkılmış yumruğu ileri uzat, sonra tehlikeyi göster.
+  checkBuoyancy:
+    t: Yüzerliğini kontrol et
+    d: Dalış eşinin şişirme düğmesini göster, sonra düz elini avuç aşağıda hafifçe yukarı aşağı oynat. Bu işaret eğitmenden eğitmene değişir.
+  armsStill:
+    t: Kollarını kullanma
+    d: Kollarını göğsünde kavuşturup kıpırdatmadan tut, sonra dalış eşini göster. Bu işaret eğitmenden eğitmene değişir.
+  checkAir:
+    t: Ne kadar havan var?
+    d: İki parmağınla açık avucuna vur ya da dalış eşinin basınç göstergesini göster. Yanıt, parmakla verilen basınçtır.
+  barLeft:
+    t: Kalan bar
+    d: Her parmak 10 bar, yani yedi parmak 70 bar demek. 100 barın üzerinde önce 100 için T yap, sonra onlukları ekle.
+  halfTank:
+    t: 100 bar
+    d: 'Bir elini düz şekilde diğerinin üzerine koyup T yap: yaklaşık yarım tüp ya da 1.500 psi. Çoğu zaman dalışta geri dönme vakti.'
+  lowAir:
+    t: 50 bar
+    d: 'Göğse dayanmış yumruk: rezervine indin, yaklaşık 700 psi. Dalış eşinle yukarı çıkma vakti.'
+  outOfAir:
+    t: Havam bitti
+    d: Düz el boğazın önünden keser gibi geçer. Dalış eşinin yedek regülatörüne git.
+  shareAir:
+    t: Hava paylaşalım
+    d: 'Parmaklar ağza vurur: yedek regülatörüne ihtiyacım var.'
+  problem:
+    t: Bir sorun var
+    d: Düz eli iki yana salla, sonra sorunu göster.
+  ears:
+    t: Kulak sorunu
+    d: 'Kulağını göster, sonra düz elini iki yana salla: kulağımı eşitleyemiyorum.'
+  unwell:
+    t: İyi hissetmiyorum
+    d: Parmaklar kendini gösterir, başının ve gövdenin önünde büyük bir oval çiz.
+  cold:
+    t: Üşüyorum
+    d: Kollar çapraz, kendine sarıl.
+  cramp:
+    t: Kramp
+    d: Kramp giren kası tut ve göster.
+  distressSurface:
+    t: İmdat (yüzeyde)
+    d: Bir kolunu başının üzerinde iki yana salla.
+  shark:
+    t: Köpek balığı
+    d: Düz eli alnında dik tut, yüzgeç gibi.
+  hammerhead:
+    t: Çekiç başlı
+    d: Başının iki yanında birer yumruk.
+  ray:
+    t: Manta
+    d: İki kol yanlara açık, kanat gibi yavaşça çırpar.
+  stingray:
+    t: Dikenli vatoz
+    d: Düz bir el diğerinin üzerinde süzülür. Mavi benekli vatoz için parmağınla elinin sırtına benekler kondur.
+  turtle:
+    t: Kaplumbağa
+    d: Bir el düz şekilde diğerinin üzerinde, başparmaklar yüzgeç gibi kürek çeker.
+  dolphin:
+    t: Yunus
+    d: İşaret parmağı dalgalanarak ilerler, yüzen bir yunus gibi.
+  seal:
+    t: Fok ya da deniz aslanı
+    d: Kollar öne dümdüz uzanır, el çırpar.
+  octopus:
+    t: Ahtapot
+    d: Parmaklar yumruktan aşağı sarkar ve kıvrılır.
+  squid:
+    t: Kalamar
+    d: Ahtapot gibi ama parmaklar ileri bakar, kalamarın yüzdüğü gibi.
+  moray:
+    t: Müren
+    d: El, ağız gibi açılıp kapanır.
+  crab:
+    t: Yengeç
+    d: İki el yan döner, parmaklar ve başparmaklar kıskaç gibi kapanır.
+  lobster:
+    t: Istakoz
+    d: İki elin işaret ve orta parmakları makas gibi açılıp kapanır.
+  shrimp:
+    t: Karides
+    d: İşaret parmakları alnın iki yanında yukarıda, uzun antenler gibi.
+  nudibranch:
+    t: Deniz tavşanı
+    d: İki parmak diğer elin sırtında dikilir, boynuzları gibi.
+  seahorse:
+    t: Denizatı
+    d: İki el yukarı aşağı oynar, oyuncak ata biner gibi.
+  jellyfish:
+    t: Denizanası
+    d: Bir el nabız gibi atar, parmaklar dokunaç gibi açılıp kapanır.
+  lionfish:
+    t: Aslan balığı
+    d: İki elin parmakları açık ve kıpır kıpır, dikenleri gibi.
+  scorpionfish:
+    t: İskorpit
+    d: Aslan balığı gibi ama eller başın tepesinde durur.
+  stonefish:
+    t: Taş balığı
+    d: Bir yumruk diğer elin avucuna konur.
+  barracuda:
+    t: Barakuda
+    d: Düz bir el diğer kol boyunca doğrar gibi vurur.
+  pufferfish:
+    t: Balon balığı
+    d: Avuçlar çukur ve bitişik; şişer gibi açılır, sonra kapanır.
+  trumpetfish:
+    t: Trompet balığı
+    d: Parmaklar ağzın önünde trompet çalar gibi oynar.
+  napoleonWrasse:
+    t: Napolyon balığı
+    d: Alna dayanmış yumruk, alnındaki kambur gibi.
+  triggerfish:
+    t: Tetik balığı
+    d: İşaret parmağı tetik çeker gibi bükülür.
+  angelfish:
+    t: Melek balığı
+    d: Tek parmakla başının üzerine bir hale çiz.
+  tuna:
+    t: Ton balığı
+    d: Bir el diğerinin üzerinde döner, konserve açıp kapağını kaldırır gibi.
+  crocodilefish:
+    t: Timsah balığı
+    d: Avuçlar bitişik, parmak uçlarından uzun bir çene gibi açılıp kapanır.

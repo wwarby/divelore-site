@@ -1,0 +1,1342 @@
+meta:
+  locale: pt_BR
+  title: '{app}: logbook de mergulho e guia de vida marinha'
+  description: Logbook de mergulho com guia de 13.000 espécies. Registre em segundos, descubra o que passou nadando e reviva tudo no iPhone, iPad, Mac e Apple Watch.
+  og_title: '{app}. Cada mergulho. Tudo o que você viu.'
+  og_description: O logbook de mergulho com um guia de 13.000 espécies dentro. Para iPhone, iPad, Mac e Apple Watch.
+  og_image_alt: Uma tartaruga-verde nadando sob a superfície, ao lado das palavras Cada mergulho. Tudo o que você viu.
+nav:
+  skip: Ir para o conteúdo
+  home: '{app}, página inicial'
+  main: Principal
+  features: Recursos
+  sealife: Vida marinha
+  signals: Sinais de mão
+  price: Preço
+  support: Suporte
+  menu: Menu
+  close: Fechar
+  depth_unit: m
+  depth_label: A sua profundidade
+store:
+  get: Baixar o {app}
+  long: Baixar na App Store
+  soon: Em breve na App Store
+  trial: '{days} dias grátis, sem dados de pagamento'
+  badge_alt: Baixar o {app} na App Store
+  language: Idioma
+hero:
+  line1: Cada mergulho.
+  line2: Tudo o que você viu.
+  lede: O logbook de mergulho que já vem com um guia de vida marinha. Registre um mergulho em segundos, descubra o nome do que passou nadando e guarde a história toda no iPhone, iPad, Mac e Apple Watch.
+  down: Comece a descida
+  phone_alt: O {app} em um iPhone, na página do peixe-leão, com o tamanho, os nomes e os mergulhos em que ele foi visto
+find:
+  title: E *você*, viu o quê?
+  lede: Amarelo com listras pretas? Pequeno, vermelho, cheio de pernas? Escreva do jeito que você contaria na volta, no barco.
+  label: Buscar no guia de vida marinha
+  placeholder: Tente “peixe azul e amarelo”
+  tries:
+  - peixe laranja
+  - peixe azul e amarelo
+  - raia pintada
+  - tartaruga
+  - lesma rosa
+  - tubarão-martelo
+  count: '{n} animais encontrados'
+  count_one: 1 animal encontrado
+  none: Nada com esse nome por aqui. O guia do app conhece muitos outros.
+  note: 'Estas são ilustrações do próprio app: {n} neste site e mais de 13.000 espécies no app.'
+  more: Explorar a vida marinha
+log:
+  title: Registrado antes de o café *passar*.
+  lede: Arraste o marcador pelo cabo. Toque no que você viu. Pronto, o mergulho está no logbook, e sobra espaço para todo o resto quando você quiser.
+  card: Novo mergulho
+  depth: Prof. máxima
+  depth_hint: Arraste pelo cabo
+  time: Tempo de fundo
+  time_unit: min
+  less: Cinco minutos a menos
+  more_time: Cinco minutos a mais
+  saw: O que você viu?
+  save: Registrar
+  again: Registrar outro
+  site: Barracuda Point
+  place: Sipadan, Malásia
+  number: Mergulho {n}
+  species: '{n} espécies'
+  species_one: 1 espécie
+  saved: Está no logbook.
+  book: Seu logbook
+  more: Tudo o que o logbook faz
+  extras:
+  - icon: mic
+    t: Ou é só falar
+    d: Conte o mergulho para o celular e veja o formulário se preencher sozinho.
+  - icon: camera
+    t: Ou fotografar
+    d: Aponte a câmera para um logbook de papel antigo e recupere seus mergulhos, página por página.
+  - icon: bt
+    t: Ou deixar com o computador
+    d: Baixe da maioria dos computadores de mergulho com Bluetooth ou direto do Apple Watch Ultra.
+replay:
+  title: Depois, *reviva* o mergulho.
+  lede: O perfil de profundidade do seu computador, com cada foto e cada animal marcados no minuto em que apareceram. Passe o dedo por ele.
+  label: Percorrer o mergulho
+  depth: Profundidade
+  time: Minuto
+  temp: Água
+  moments:
+  - t: Descendo pelo cabo
+    d: Gás para quarenta minutos e nenhuma pressa.
+  - t: O naufrágio surge do azul
+    d: A proa está a 27 metros.
+  - t: Tartaruga-de-pente, nem aí
+    d: Comeu esponja por seis minutos e ignorou todo mundo.
+  - t: Nudibrânquio no topo do recife
+    d: Três centímetros. O barco inteiro fez fila.
+  - t: Parada de segurança
+    d: Três minutos a cinco metros, olhando para cima.
+  photo_alts:
+  - Uma raia-manta contra o sol
+  - A proa de um naufrágio na areia branca
+  - Um mergulhador fotografando uma tartaruga-de-pente
+  - Um nudibrânquio roxo e laranja
+  - Raios de sol acima de um tubarão
+  more: Veja todas as formas de trazer um mergulho
+colour:
+  title: Traga o *vermelho* de volta.
+  lede: A água engole primeiro as cores quentes. O Corrigir cor calcula o que o mar tirou de cada foto e devolve. O original fica exatamente como você fotografou.
+  before: Original
+  after: Corrigida
+  strength: Intensidade
+  compare: Arraste para comparar
+  pick: Testar outra foto
+  own: Testar uma das suas
+  own_note: Sua foto fica neste dispositivo. Nada é enviado.
+  alts:
+  - Corais em um recife esverdeado
+  - Uma tartaruga descansando em uma estação de limpeza
+  - Um naufrágio no fundo do mar
+globe:
+  title: Seu mundo, quase todo *debaixo d’água*.
+  lede: Cada luz deste globo é um ponto de mergulho de verdade. Registre um mergulho e ele entra no seu próprio mapa. Depois é só dar play e ver anos de viagens passarem em ordem.
+  play: Ver uma vida de mergulhos
+  stop: Pausar
+  drag: Arraste para girar o globo
+  stops:
+  - Stoney Cove, Inglaterra
+  - Dahab, Egito
+  - Marsa Alam, Egito
+  - Kona, Havaí
+  - Sipadan, Malásia
+  - Palau
+  counter: '{n} mergulhos'
+  credit: Pontos de mergulho © colaboradores do OpenStreetMap
+  more: Mapas, estatísticas e marcos
+torch:
+  title: Sempre *falta encontrar* alguma coisa.
+  lede: 'A trinta metros, a luz já foi embora. Passe a lanterna por aí: o app guarda a lista do que você viu e, sem alarde, mostra o que ainda falta.'
+  hint_mouse: Mova a lanterna com o mouse
+  hint_touch: Mova a lanterna com o dedo
+  found: 'Encontrados: {n} de {x}'
+  all: Todos eles. Isso vale um marco.
+  medal_note: Um dos 246 marcos, alguns deles secretos
+  reveal: Acender as luzes
+plan:
+  title: Tudo pronto antes do *passo de gigante*.
+  lede: Relembre os sinais na van, confira o tempo sem descompressão no barco e faça a checagem de dupla em voz alta no convés.
+  quiz_title: O que sua dupla está dizendo?
+  quiz_right: Isso mesmo. {x}
+  quiz_wrong: Quase. Esse sinal é “{x}”.
+  quiz_next: Próximo sinal
+  quiz_more: Todos os 57 sinais, em vídeo
+  planner_title: Quanto tempo dá para ficar?
+  planner_depth: Profundidade
+  planner_gas: Gás
+  planner_gases:
+  - Ar
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: tempo sem descompressão
+  planner_deep: Fundo demais para esta mistura
+  planner_note: Para o primeiro mergulho do dia, como ajuda no planejamento. Siga sempre seu computador e seu treinamento.
+  check_title: A checagem de dupla, em voz alta
+  check:
+  - Colete
+  - Lastro
+  - Fechos
+  - Ar
+  - OK final
+  check_note: 'Mãos molhadas longe do celular: ele lê cada passo e espera por você.'
+  more: Tudo para planejar uma viagem
+devices:
+  title: Um logbook. *Todos os dispositivos Apple*.
+  lede: Nada de app de celular esticado. O iPad tem espaço para abrir o mergulho inteiro, o Mac é uma mesa de trabalho de verdade e o Apple Watch Ultra traz os mergulhos para casa sozinho.
+  pick: Quero ver
+  views:
+  - Um mergulho
+  - Uma espécie
+  - Suas estatísticas
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Três colunas, atalhos de teclado, arrastar e soltar.
+    ipad: Duas páginas lado a lado ou uma só, bem alta. Gire e tudo se reorganiza.
+    iphone: Tudo ao alcance do polegar, mesmo com as mãos molhadas.
+    duo: Abre como um logbook de duas páginas.
+    watch: Seu logbook num relance e uma conferência de nitrox na coroa.
+  alts:
+  - mac: 'O {app} em um Mac: o logbook, o perfil de profundidade e o tempo que fazia no dia, lado a lado'
+    ipad: O mesmo mergulho em um iPad
+    iphone: O mesmo mergulho em um iPhone
+  - mac: O peixe-leão-indiano em um Mac, com tamanho, profundidade, distribuição e estado de conservação
+    ipad: A mesma espécie em um iPad
+    iphone: A mesma espécie em um iPhone
+  - mac: 'Estatísticas em um Mac: tempo debaixo d’água, recordes e o que chama a atenção'
+    ipad: Seu mundo em números em um iPad
+    iphone: A retrospectiva do ano em um iPhone
+  more: Como ele se adapta a cada dispositivo
+watch:
+  title: Logbook
+  when: 214 · 9 dez.
+  tiles:
+  - v: '214'
+    l: Mergulhos
+  - v: '173'
+    l: Espécies
+  - v: 181 h
+    l: Na água
+  - v: 38 m
+    l: Mais profundo
+more:
+  title: E *muito mais*.
+  lede: 'Escolha o que despertar sua curiosidade. O resto pode pular: vai estar lá quando você precisar.'
+  all: Ver todos os {n} recursos
+  ask:
+    t: Pergunte ao seu logbook
+    d: Perguntas simples, respondidas no seu dispositivo.
+    q:
+    - Quando vi um cavalo-marinho pela última vez?
+    - Quantos mergulhos fiz com Sam abaixo de 30 metros?
+    - Qual foi a água mais fria em que já mergulhei?
+    a:
+    - Em Blenny Bay, no mergulho 212. Era um cavalo-marinho-espinhoso, na areia, a 9 metros.
+    - Quatorze. O mais profundo foi no Zenobia, a 38 metros.
+    - '4 °C, em Stoney Cove, em fevereiro. Você escreveu: “nunca mais”.'
+  cards:
+    t: Cartões que dá gosto mostrar
+    d: Suas certificações, vestidas a caráter para cada curso e prontas para o balcão da operadora. Também vão para a Carteira da Apple.
+    names:
+    - Open Water
+    - Recife
+    - Rescue
+    - Naufrágio
+    - Noturno
+    - Profundo
+    - Fotografia
+    - Gruta
+    - Gelo
+    - Correnteza
+    - Apneia
+    - Divemaster
+  offline:
+    t: Sem sinal? Sem problema.
+    d: O guia, o logbook e o registro de mergulhos funcionam em um liveaboard no meio do nada. Quando o sinal volta, tudo se atualiza.
+  buddies:
+    t: Envie para a sua dupla
+    d: Um mergulho, o logbook de todo mundo. Envie o resumo e as fotos para quem tiver o {app}.
+  share:
+    t: Feito para se exibir
+    d: Transforme um mergulho ou um animal em cartão, story ou filminho, tudo criado no seu dispositivo.
+  emergency:
+    t: Ajuda em dois toques
+    d: Os números de emergência de onde você está, seu seguro e seus dados, tudo à mão mesmo sem sinal.
+  gear:
+    t: Revisão em dia
+    d: Ele conta os mergulhos de cada regulador e avisa quando está na hora da revisão.
+  widgets:
+    t: Na sua Tela de Início
+    d: Sua próxima viagem, seu último mergulho, o sinal do dia.
+  yours:
+    t: É seu, pode levar
+    d: Exporte tudo, imprima um logbook de verdade ou receba um backup por e-mail todo mês.
+price:
+  title: Uma assinatura. *Tudo* incluído.
+  lede: Sem planos diferentes, sem áreas trancadas, sem anúncios. Experimente tudo por {days} dias antes de decidir.
+  yearly: Anual
+  monthly: Mensal
+  per_year: por ano
+  per_month: por mês
+  yearly_note: Sai mais barato do que pagar mês a mês por um ano.
+  items:
+  - Todos os recursos, no iPhone, iPad, Mac e Apple Watch
+  - Mergulhos, animais, fotos e vídeos sem limite
+  - Sincronização entre todos os seus dispositivos
+  - O guia de vida marinha completo, também offline
+  - Sem anúncios, e nada é vendido a ninguém
+  trial: O teste grátis pede uma conta, mas nenhum dado de pagamento. Você não precisa se lembrar de cancelar nada.
+  lapse: 'Se você parar, o logbook continua seu: dá para ler tudo e exportar todos os mergulhos.'
+faq:
+  title: Antes de cair na água
+  items:
+  - q: O {app} é um computador de mergulho?
+    a: Não. É um logbook. Ele registra os mergulhos depois que acontecem e ajuda a planejar o próximo, mas nunca substitui seu computador de mergulho, seu treinamento nem seu bom senso.
+  - q: Meu computador de mergulho funciona com ele?
+    a: É bem provável. O {app} baixa mergulhos por Bluetooth de muitos modelos da Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi e outras marcas. Os relógios Garmin entram por arquivo, e os mergulhos do Apple Watch Ultra chegam sozinhos.
+    link: features/dive-computers/#models
+  - q: Posso trazer meu logbook antigo?
+    a: Sim. Importe arquivos UDDF, Subsurface, FIT e planilhas (CSV) ou fotografe as páginas de um logbook de papel e confira o que foi lido antes de salvar.
+  - q: Funciona sem sinal?
+    a: Sim. O registro, o logbook inteiro e o guia de espécies funcionam offline, e tudo sincroniza quando a conexão volta. Só o que é ao vivo, como a previsão e a busca inteligente, precisa de conexão.
+  - q: O que acontece depois dos {days} dias de teste?
+    a: Você pode fazer a assinatura por {yearly} ao ano ou {monthly} ao mês. Se não assinar, seu logbook fica somente para leitura, e você ainda pode exportar tudo quando quiser.
+  - q: Para onde vão minhas fotos?
+    a: Para o seu próprio app Fotos da Apple ou para o seu iCloud, como você preferir. Nós não guardamos cópias. Se você enviar fotos junto com um mergulho para a sua dupla, essas cópias são apagadas depois de 30 dias.
+  - q: Existe versão para Android?
+    a: No momento, não. O {app} é feito para iPhone, iPad, Mac e Apple Watch.
+  more: Mais ajuda
+end:
+  title: Onde vai ser o próximo *mergulho*?
+  lede: Leve um logbook que se lembre dele direito.
+footer:
+  features: Recursos
+  explore: Explorar
+  help: Ajuda
+  legal: Informações legais
+  support: Suporte
+  privacy: Privacidade
+  terms: Termos de serviço
+  licence: Licenças
+  credits: Créditos das imagens
+  about: Também de {developer}
+  tagline: Feito por um mergulhador que vivia esquecendo o nome do peixe.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch e App Store são marcas comerciais da Apple Inc. Os demais nomes pertencem aos respectivos proprietários, que não têm nenhuma ligação com o {app}.
+notfound:
+  title: A correnteza levou você para fora do site
+  body: Não há página nenhuma aqui, só um peixe-sapo muito bom em se fingir de pedra. Suba devagar e comece de novo.
+  back: Voltar à superfície
+chapters:
+  title: Tudo o que ele *faz*.
+  lede: Todos os {n} recursos, em oito capítulos curtos. Busque o que interessa a você ou passeie sem rumo.
+  meta_title: Todos os recursos
+  meta_description: 'Todos os recursos do {app}, o logbook de mergulho para iPhone, iPad, Mac e Apple Watch: vida marinha, computadores, estatísticas, planejamento e backups.'
+  search: Buscar recursos
+  search_placeholder: Tente “nitrox”, “foto” ou “Siri”
+  none: Nada corresponde a isso. Conte para a gente, na página de suporte, o que você esperava encontrar.
+  all: Todos
+  count: '{n} recursos'
+  next: Próximo capítulo
+  open: Abrir este capítulo
+  star: Os principais
+  rest: E os detalhes
+  try_it: Experimente aqui
+  sealife_demo: Explore 2.280 animais do guia, direto no navegador.
+  signals_demo: Todos os 57 sinais em vídeo, com um quiz para ver o que ficou na memória.
+  sea-life:
+    name: Vida marinha
+    title: Dê *nome* ao que você viu.
+    lede: Treze mil espécies, ilustradas, descritas e disponíveis offline, com uma busca que perdoa quem só se lembra das listras.
+    meta_title: Guia de vida marinha e identificação de peixes
+    meta_description: Identifique o que você viu no mergulho entre 13.000 espécies. Busque por cor, descrição ou nome popular e monte sua lista de vida com datas e lugares.
+  logbook:
+    name: Logbook
+    title: Um mergulho *registrado* como se deve.
+    lede: Trinta segundos no barco ou uma hora no sofá. Ele aceita todos os detalhes que você quiser dar e nunca fica cobrando mais.
+    meta_title: App de logbook de mergulho
+    meta_description: Registre mergulhos em segundos arrastando um marcador, por voz ou fotografando seu logbook de papel. Com fotos, gás, tempo, viagens e busca.
+  dive-computers:
+    name: Computadores de mergulho
+    title: Deixe o computador *escrever por você*.
+    lede: Baixe por Bluetooth, direto do Apple Watch Ultra ou dos arquivos que outros apps deixam para trás.
+    meta_title: Baixe mergulhos do seu computador no iPhone
+    meta_description: Baixe mergulhos por Bluetooth de Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi e mais, ou importe do Apple Watch Ultra, Garmin, Subsurface e UDDF.
+  stats-and-map:
+    name: Estatísticas e mapa
+    title: Veja no que *tudo isso dá*.
+    lede: Por onde você andou, o que mudou e uma surpresa ou outra. Ele só diz o que os números conseguem sustentar.
+    meta_title: Estatísticas de mergulho, mapa e marcos
+    meta_description: Veja no mapa todos os pontos de mergulho que você visitou, reviva sua história, acompanhe consumo de ar e recordes e conquiste 246 marcos em onze coleções.
+  planning:
+    name: Planejamento
+    title: Tudo *antes* de cair na água.
+    lede: A viagem, o equipamento, os sinais, o gás e a previsão, na ordem em que você vai precisar.
+    meta_title: Planejador de mergulho, sinais e checagem de dupla
+    meta_description: 'Planeje a viagem de mergulho: tempo sem descompressão, condições do mar, 57 sinais de mão em vídeo, checagem de dupla, bagagem, revisões e emergência.'
+  sharing:
+    name: Compartilhamento e pessoas
+    title: Mergulho bom é mergulho *contado*.
+    lede: Cartões e vídeos que merecem ser postados e um jeito mais rápido de colocar um mergulho no logbook de todo mundo.
+    meta_title: Compartilhe mergulhos com sua dupla
+    meta_description: Transforme um mergulho ou uma espécie em cartão, story ou vídeo curto, envie mergulhos para o logbook da sua dupla e tenha uma página para cada pessoa.
+  devices:
+    name: Nos seus dispositivos
+    title: Em casa em *todas as telas da Apple*.
+    lede: Projetado separadamente para cada uma e depois integrado com widgets, Siri e o resto da casa.
+    meta_title: Logbook de mergulho para iPad, Mac e Apple Watch
+    meta_description: O {app} foi projetado para iPhone, iPad, Mac e Apple Watch, com widgets, Siri, Spotlight, Atividades ao Vivo, Handoff e Saúde integrados.
+  your-data:
+    name: Seus dados
+    title: O logbook é *seu*.
+    lede: Funciona sem sinal, sincroniza quando dá e vai embora com você quando você mandar.
+    meta_title: Logbook de mergulho offline, sincronizado e com backup
+    meta_description: Registre mergulhos sem sinal e sincronize depois. As fotos ficam no seu app Fotos ou iCloud. Exporte em UDDF, CSV ou PDF e receba backups por e-mail.
+features:
+  guide:
+    t: Um guia de 13.000 espécies
+    d: Peixes, tubarões, raias, lesmas, corais, caranguejos e muito mais, escolhidos porque os mergulhadores realmente os veem. As 3.000 espécies mais registradas já vêm com as imagens, então aparecem até no barco sem sinal.
+  describe:
+    t: Descreva, mesmo que mal
+    d: “Um negócio chato e cinza enterrado na areia, com rabo de chicote.” A busca inteligente lê sua descrição e traz os melhores palpites com imagens. Você escolhe o que viu.
+  species-page:
+    t: Uma página para cada animal
+    d: O tamanho real ao lado de um mergulhador, a que profundidade vive, onde no mundo é encontrado, o que come e se morde. Seus próprios avistamentos ficam no topo.
+  looks:
+    t: Macho, fêmea e juvenil
+    d: Alguns peixes parecem três espécies diferentes ao longo da vida. As imagens de cada fase ficam lado a lado, e você registra a que viu.
+  any-name:
+    t: Qualquer nome serve
+    d: Busque pelo nome popular, regional ou científico, por um nome científico antigo ou pelo que a loja de aquário usa. Todos levam ao mesmo animal.
+  colour-search:
+    t: Busca por cor
+    d: Escolha as cores de que se lembra e o guia mostra primeiro os animais mais prováveis.
+  life-list:
+    t: Sua lista de vida
+    d: Todas as espécies que você já registrou, com quando e onde foi o primeiro encontro e quantas vezes vocês se viram desde então.
+  to-find:
+    t: Ainda por encontrar
+    d: 'O outro lado da lista: animais comuns nos lugares onde você mergulha e que ainda não registrou, mostrados como silhuetas discretas.'
+  nearby:
+    t: Vistos por perto
+    d: O que outros mergulhadores registraram perto de onde você está. Os avistamentos são compartilhados de forma anônima, arredondados para uma área grande e um mês, e só aparecem quando duas pessoas registram a mesma espécie.
+  seasons:
+    t: O mês certo
+    d: Quando cada espécie costuma ser vista em cada lugar, para você reservar a viagem na época das mantas, e não logo depois.
+  wildlife:
+    t: Quem mora lá
+    d: Escolha qualquer lugar do mundo e veja os cinquenta animais que os mergulhadores mais registram ali, com os que você já viu marcados.
+  count:
+    t: Uma tartaruga ou duzentos xaréus
+    d: Registre quantos você viu com um toque e acrescente suas próprias palavras quando um número não bastar.
+  hazards:
+    t: Cuidado com esse
+    d: Espinhos venenosos, queimaduras, mordidas e mau humor aparecem bem sinalizados na página.
+  conservation:
+    t: Como a espécie está
+    d: O estado de conservação de cada espécie, de pouco preocupante a criticamente em perigo, em uma escala que se entende num relance.
+  just-described:
+    t: Animais misteriosos
+    d: Registre uma descrição quando não descobrir o que era. O {app} guarda suas palavras e sugere candidatos depois.
+  ask-for-species:
+    t: Não encontrou?
+    d: Envie um pedido pela tela de escolha de animais e vamos ver se dá para incluir.
+  visual:
+    t: Comece por uma foto
+    d: Use a Inteligência Visual do iPhone na imagem de um animal para procurá-lo no guia.
+  folklore:
+    t: Folclore
+    d: Tente buscar uma sereia. Ou certa moradora do Lago Ness.
+  quick-log:
+    t: Registre em segundos
+    d: Arraste o marcador pelo cabo até a profundidade, toque no tempo, toque no que viu. Seus pontos, duplas e gases de sempre já estão esperando.
+  voice:
+    t: Prefere falar?
+    d: “Vinte e dois metros, cinquenta minutos, com nitrox, com Sam, vi um peixe-sapo.” O formulário se preenche enquanto você fala e destaca o que ouviu para você conferir.
+  paper:
+    t: Fotografe seu logbook de papel
+    d: 'Aponte a câmera para uma página: ele lê a letra de mão, separa os mergulhos e mostra cada um para você aprovar. O que gerar dúvida fica marcado em amarelo.'
+  dive-page:
+    t: Uma página para cada mergulho
+    d: 'O perfil, as fotos, os animais, o tempo e suas notas, sob um cenário que combina com o mergulho: recife, naufrágio, noturno, gelo, kelp e outros.'
+  photos:
+    t: Fotos onde aconteceram
+    d: As fotos encontram o mergulho certo pela hora em que foram tiradas e ficam marcadas naquele minuto do perfil de profundidade.
+  videos:
+    t: Vídeos também
+    d: Os vídeos ficam junto das fotos e tocam ali mesmo, no mergulho.
+  colour:
+    t: Corrigir cor
+    d: Devolve os vermelhos que a água levou, com um controle para ajustar a intensidade. Vale para uma foto ou para o mergulho inteiro. O original nunca é alterado.
+  weather:
+    t: O tempo que fazia
+    d: Ele preenche o céu, a temperatura do ar, o pôr do sol e a lua de qualquer mergulho, até dos anos 1980.
+  gas:
+    t: Gás e cilindros
+    d: Ar, nitrox e trimix, vários cilindros, pressões inicial e final e o seu consumo de ar já calculado.
+  kinds:
+    t: Autônomo, apneia e snorkel
+    d: Cada modalidade tem numeração e contagem próprias, e no mergulho em apneia cada retenção fica guardada.
+  trips:
+    t: Viagens e cursos
+    d: Os mergulhos se juntam em viagens sozinhos. Duas semanas no Mar Vermelho viram um capítulo, não uma lista.
+  site-suggestions:
+    t: Ele conhece o ponto
+    d: 'Comece a digitar ou chegue à beira da praia: são milhares de pontos de mergulho com nome, além de todos os que você já registrou.'
+  story:
+    t: Uma história a partir das suas notas
+    d: Em dispositivos com Apple Intelligence, transforme os dados e os rabiscos de um mergulho em um relato curto e gostoso de ler. O texto é escrito no seu dispositivo.
+  ask:
+    t: Pergunte ao seu logbook
+    d: “Quando vi um cavalo-marinho pela última vez?” Pergunte com suas palavras em dispositivos com Apple Intelligence. A resposta vem dos seus próprios mergulhos e é calculada no seu dispositivo.
+  search-all:
+    t: Uma busca para tudo
+    d: Mergulhos, pontos, pessoas, animais, fotos, sinais e ajustes, em um único campo.
+  recents:
+    t: Ele se lembra de quem e de onde
+    d: Suas últimas duplas, guias, operadoras e pontos ficam a um toque em cada mergulho.
+  merge:
+    t: Unir e dividir
+    d: Dois computadores, um mergulho? Una os dois e guarde ambos os perfis. Subiu no meio? Divida em dois. Dá para desfazer nos dois casos.
+  stickers:
+    t: Crie um adesivo
+    d: Transforme um mergulho em uma figurinha com o Image Playground, nos dispositivos que têm o recurso.
+  bluetooth:
+    t: Baixe por Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon e outras. Emparelhe uma vez e, depois, é um toque a cada mergulho.
+  watch-ultra:
+    t: Apple Watch Ultra, automático
+    d: Os mergulhos gravados no Watch chegam com profundidade e temperatura, prontos para adicionar. Sem cabos, sem exportar nada.
+  import:
+    t: Traga seu logbook antigo
+    d: UDDF, Subsurface, FIT e planilhas entram em segundo plano, e nada é importado duas vezes.
+  garmin:
+    t: Relógios Garmin
+    d: 'Exporte o mergulho do Garmin Connect como arquivo FIT e abra no {app}: perfil, gases e apneias incluídos.'
+  background:
+    t: Continua sem você
+    d: Downloads longos e importações grandes seguem enquanto você usa outra coisa, com o progresso na Tela Bloqueada.
+  matching:
+    t: Sem duplicatas
+    d: O que vem do computador é associado ao mergulho que você já registrou à mão e preenche só o que falta.
+  several:
+    t: Dois computadores em um mergulho
+    d: Guarde as duas leituras e alterne o gráfico entre elas.
+  open-in:
+    t: Abrir no {app}
+    d: Toque em um arquivo de mergulho no Mail, em Arquivos ou em Mensagens e ele entra direto.
+  journey:
+    t: Reveja sua vida de mergulhos
+    d: Dê play e o mapa viaja do seu primeiro mergulho até o último, com a contagem subindo pelo caminho.
+  findings:
+    t: O que os números notaram
+    d: “Correnteza forte faz você gastar 9% mais ar.” “Você vê mais coisas com Alex.” Cada destaque diz em quantos mergulhos se baseia, e nenhum aparece antes de haver o suficiente.
+  milestones:
+    t: 246 marcos
+    d: Por água fria, manhãs bem cedo, países novos, mergulhos em boa companhia e olho para as coisas pequenas. Nunca por ir mais fundo do que deveria.
+  air-use:
+    t: Consumo de ar
+    d: 'Como ele muda ao longo dos anos e o que mexe com ele: correnteza, frio, profundidade, companhia.'
+  world:
+    t: Seu mundo
+    d: Todos os países e mares onde você mergulhou, comparados por visibilidade, temperatura, avaliação e espécies novas.
+  year:
+    t: Seu ano
+    d: Cada dia debaixo d’água em um quadradinho, seus melhores meses e o que houve de novo.
+  buddies-stats:
+    t: Você e sua dupla
+    d: Quantos mergulhos você fez com cada pessoa, onde foram e o que vocês viram juntos.
+  site-pages:
+    t: Uma página para cada ponto
+    d: Todos os seus mergulhos ali, o que você viu, como costuma ser e com quem você foi.
+  your-sites:
+    t: Pontos do mundo todo
+    d: Milhares de pontos de mergulho conhecidos no mapa, e novos aparecem quando mais de um mergulhador os registra.
+  hidden-medals:
+    t: Medalhas secretas
+    d: Sem spoilers.
+  teaser:
+    t: Novidade para os dias secos
+    d: Quando faz tempo que você não mergulha, o logbook abre com uma pequena curiosidade sobre os seus próprios mergulhos.
+  signals:
+    t: 57 sinais de mão em vídeo
+    d: Feitos debaixo d’água por um mergulhador equipado de verdade. Passe em câmera lenta ou espelhe para ver do ponto de vista da sua dupla.
+  planner:
+    t: Um planejador de mergulho
+    d: Tempo sem descompressão, pressão de oxigênio e melhor mistura enquanto você arrasta a profundidade, com ar ou nitrox, em altitude ou em água doce. Serve para planejar e nunca substitui seu computador.
+  trip-plan:
+    t: Sua próxima viagem em um só lugar
+    d: Datas, contagem regressiva, como o mar costuma estar na época, a previsão quando a data chega perto e o que você pode ver.
+  practise:
+    t: Treine os sinais
+    d: O celular faz o papel da sua dupla. Você diz o que cada sinal significa.
+  buddy-check:
+    t: Uma checagem de dupla que fala
+    d: Lê cada passo em voz alta e espera você dizer que está feito. As mãos molhadas nem encostam no celular.
+  conditions:
+    t: Mar e céu
+    d: Temperatura da água, ondas, correntezas e vento de onde você vai mergulhar, agora e em um ano típico.
+  packing:
+    t: Lista de bagagem
+    d: Uma lista sensata para começar, mais o seu próprio equipamento, para ir marcando conforme entra na mala.
+  emergency:
+    t: Em uma emergência
+    d: Os números certos para onde você está, incluindo as linhas de emergência de mergulho, e o que fazer enquanto espera. Funciona sem sinal, de qualquer parte do app.
+  emergency-details:
+    t: Seus dados à mão
+    d: Seguro, informações médicas e para quem ligar, em uma página que você pode mostrar a alguém. Fica no seu dispositivo, a menos que você escolha sincronizar.
+  gear:
+    t: Equipamento e revisões
+    d: Cada regulador, computador e roupa com seus mergulhos contados e um lembrete quando chega a hora da revisão ou de trocar a bateria.
+  renewals:
+    t: Nada vence sem aviso
+    d: Um lembrete antes que o seguro, a declaração médica ou a certificação vençam.
+  cert-cards:
+    t: Cartões de certificação
+    d: Frente e verso de todos os seus cartões, em um cenário que combina com o curso, grandes o bastante para ler do outro lado do balcão.
+  wallet:
+    t: Cartões na Carteira da Apple
+    d: Adicione uma certificação à Carteira e ela mantém sua contagem de mergulhos em dia.
+  arrival:
+    t: Lembrete de chegada
+    d: Se você ativar, o {app} oferece começar um registro quando você chega a um ponto onde já mergulhou. Sua localização nunca sai do dispositivo.
+  share-studio:
+    t: O estúdio de compartilhamento
+    d: Transforme um mergulho, uma viagem ou um animal em imagem para um post, um story ou uma mensagem. Você escolhe o que aparece e o que fica de fora.
+  send-dive:
+    t: Envie para a sua dupla
+    d: Compartilhe o resumo do mergulho e as fotos que escolher com todos que estavam lá, direto para os celulares próximos ou por link. Cada um confere e o mergulho entra no logbook. Também é preciso ter o {app}.
+  buddy-swap:
+    t: Troque cartões com sua dupla
+    d: 'Aproxime os dois celulares e pronto: um entra no logbook do outro, com foto e tudo.'
+  share-video:
+    t: Um filminho do mergulho
+    d: O perfil se desenha, os animais entram nadando, o mapa marca o ponto. De dez a trinta segundos, criados no seu dispositivo.
+  species-cards:
+    t: Exiba um avistamento
+    d: Um cartão só para o animal, com os nomes, o tamanho e onde vocês se encontraram.
+  people:
+    t: Uma página para cada pessoa
+    d: Todos os mergulhos que vocês fizeram juntos, do primeiro ao último. Adicione uma foto ou corrija um nome em todos os mergulhos de uma vez.
+  contacts:
+    t: Escolha nos seus contatos
+    d: Adicione sua dupla a partir dos contatos sem dar ao {app} acesso ao resto da agenda.
+  share-from-photos:
+    t: Do app Fotos para o mergulho
+    d: Compartilhe imagens do app Fotos com o {app} e elas encontram o mergulho certo pelo horário.
+  community:
+    t: Útil para outros mergulhadores
+    d: Seus avistamentos ajudam a mostrar a todos o que há por perto, sem seu nome, o local exato nem a data. Se preferir não participar, é só desativar.
+  iphone:
+    t: iPhone
+    d: Feito para usar com um polegar em um barco balançando, com botões grandes e um amarelo que sempre quer dizer registrar um mergulho.
+  ipad:
+    t: iPad
+    d: Na horizontal, a lista de um lado e o mergulho do outro; na vertical, uma barra lateral fininha. E assinaturas com o Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Um app de Mac de verdade: uma janela, barra lateral, atalhos de teclado, arrastar e soltar e um controle na barra de menus.'
+  watch-app:
+    t: Apple Watch
+    d: Seu logbook num relance, complicações para a próxima viagem e uma conferência de profundidade para nitrox que você ajusta girando a coroa.
+  watch-site:
+    t: O ponto, no seu pulso
+    d: Chegue a um ponto onde já mergulhou e o Watch pode mostrar o que você viu ali da última vez.
+  widgets:
+    t: Widgets
+    d: Próxima viagem, último mergulho, neste dia, próximo marco, espécie e sinal do dia, em todos os tamanhos, na Tela de Início, na Tela Bloqueada, no StandBy e na mesa do Mac.
+  live-activity:
+    t: Ao vivo nos dias de mergulho
+    d: Seu intervalo de superfície vai contando na Tela Bloqueada entre um mergulho e outro.
+  siri:
+    t: Siri e Atalhos
+    d: Pergunte quando foi seu último mergulho e com quem, ou peça para registrar um novo.
+  spotlight:
+    t: No Spotlight
+    d: Seus mergulhos, pontos e animais aparecem quando você busca no iPhone ou no Mac.
+  controls:
+    t: Central de Controle
+    d: Registre um mergulho ou abra a página de emergência pela Central de Controle, pela Tela Bloqueada ou pelo botão de Ação.
+  focus:
+    t: Um Foco para viagens de mergulho
+    d: Enquanto o Foco da viagem estiver ativo, o {app} abre direto na viagem e deixa as outras notificações para depois.
+  handoff:
+    t: Handoff
+    d: Comece no celular e termine no Mac, exatamente de onde parou.
+  health:
+    t: Saúde da Apple
+    d: Salve mergulhos como exercícios subaquáticos, se quiser que eles contem. Vem desativado até você pedir.
+  translation:
+    t: Notas em qualquer idioma
+    d: Uma nota ou descrição em outro idioma pode ser traduzida no seu dispositivo.
+  units:
+    t: Suas unidades
+    d: Metros ou pés, bar ou psi, Celsius ou Fahrenheit, quilos ou libras. Misture como quiser.
+  languages:
+    t: Animais no seu idioma
+    d: Nomes de espécies em dezenas de idiomas, incluindo como elas são chamadas no país onde você as viu.
+  offline:
+    t: Funciona sem sinal
+    d: O registro, o logbook, as fotos e o guia de espécies ficam no seu dispositivo. A previsão ao vivo e a busca inteligente esperam educadamente a conexão voltar.
+  sync:
+    t: Tudo em sincronia
+    d: Edite no iPad, veja no celular. Se dois dispositivos alterarem o mesmo mergulho, as duas alterações são mantidas.
+  own-cloud:
+    t: Suas fotos continuam suas
+    d: Elas ficam no seu próprio app Fotos da Apple ou no iCloud, como você preferir. Nós não as armazenamos, e não há espaço extra para comprar.
+  backups:
+    t: Backups nas suas mãos
+    d: Uma cópia completa salva na pasta que você escolher, instantes depois de cada alteração.
+  email-backup:
+    t: Backup por e-mail
+    d: Uma vez por mês, se quiser, um link para baixar tudo.
+  export:
+    t: Saia quando quiser
+    d: Exporte todos os mergulhos em UDDF, que outros logbooks conseguem ler, ou como planilha.
+  printed:
+    t: Um logbook impresso
+    d: Monte todos os seus mergulhos, uma viagem ou um curso como um logbook de verdade, em A4 ou Carta, com fotos e espaço para as assinaturas da dupla e do instrutor.
+  bin:
+    t: Mudou de ideia?
+    d: Os mergulhos apagados esperam trinta dias, caso você se arrependa.
+  read-only:
+    t: Sem reféns
+    d: Se sua assinatura paga terminar, você ainda pode abrir todos os mergulhos e exportar tudo.
+  privacy-first:
+    t: Sem anúncios, sem rastreadores
+    d: Nada é vendido e ninguém segue você por aí. As estatísticas de uso são anônimas, e você pode desativá-las.
+  big-logbooks:
+    t: Feito para logbooks enormes
+    d: Testado com 5.000 mergulhos, em dispositivos mais antigos.
+animals:
+  '137206': Tartaruga-verde
+  '220083': Ídolo-mourisco
+  '159559': Peixe-leão
+  '214557': Tubarão-de-pontas-brancas-de-recife
+  '217502': Moreia-gigante
+  '210788': Polvo-diurno
+  '764917': Dragão-azul
+  '278243': Raia-chita
+  '278400': Peixe-palhaço
+  '220001': Peixe-anjo-imperador
+  '219683': Cirurgião-amarelo
+  '220317': Lula-de-recife
+  '212237': Cavalo-marinho-comum
+  '1667027': Mourning Cuttlefish
+  '217529': Moreia-fita
+  '217851': Peixe-sapo-pintado
+  '1026118': Raia-manta-oceânica
+  '273264': Peixe-mandarim
+  '135301': Água-viva-juba-de-leão
+  '282248': Dragão-marinho-folhado
+  '220297': Tamarutaca-pavão
+search_words:
+  fish: peixe, peixes, peixinho, peixinhos, peixão
+  shark: tubarão, tubarões, cação, cações
+  ray: raia, raias, arraia, arraias
+  slug: lesma, lesmas, lesma do mar, lesmas do mar, lesminha, lesminhas
+  nudibranch: nudibrânquio, nudibrânquios, nudi, nudis
+  crab: caranguejo, caranguejos, siri, siris, ermitão, ermitões
+  shrimp: camarão, camarões, camarãozinho, tamarutaca, tamarutacas
+  lobster: lagosta, lagostas, lagostim, lagostins
+  octopus: polvo, polvos
+  squid: lula, lulas
+  cuttlefish: sépia, sépias, siba, sibas, choco, chocos
+  jellyfish: água viva, águas vivas, viva, vivas, medusa, medusas, caravela, caravelas
+  coral: coral, corais, gorgônia, gorgônias
+  anemone: anêmona, anêmonas
+  starfish: estrela do mar, estrelas do mar, estrela, estrelas
+  urchin: ouriço, ouriços, ouriço do mar, ouriços do mar
+  snail: caracol, caracóis, caramujo, caramujos, búzio, búzios
+  shell: concha, conchas
+  clam: marisco, mariscos, mexilhão, mexilhões, vieira, vieiras, ostra, ostras, tridacna, tridacnas
+  worm: verme, vermes, poliqueta, poliquetas, minhoca, minhocas
+  sponge: esponja, esponjas
+  turtle: tartaruga, tartarugas, tartaruguinha
+  snake: cobra, cobras, cobra do mar, cobras do mar, serpente, serpentes
+  whale: baleia, baleias, jubarte, jubartes
+  dolphin: golfinho, golfinhos, boto, botos
+  seal: foca, focas, leão marinho, leões marinhos, lobo marinho, lobos marinhos
+  eel: enguia, enguias
+  seahorse: cavalo marinho, cavalos marinhos, cavalo, cavalos, cavalinho, cavalinhos
+  manta: manta, mantas, jamanta, jamantas, raia manta, raias manta
+  stingray: raia prego, raias prego, raia de ferrão, raias de ferrão, arraia de ferrão, ferrão, prego
+  moray: moreia, moreias, moréia, caramuru
+  barracuda: barracuda, barracudas, bicuda, bicudas
+  lionfish: peixe leão, peixes leão, leão
+  clownfish: peixe palhaço, peixes palhaço, palhaço, palhaços, nemo
+  butterflyfish: peixe borboleta, peixes borboleta, borboleta, borboletas
+  parrotfish: peixe papagaio, peixes papagaio, papagaio, papagaios, budião, budiões
+  pufferfish: baiacu, baiacus, peixe balão, balão
+  hammerhead: tubarão martelo, tubarões martelo, martelo, martelos, cabeça de martelo
+  black: preto, preta, pretos, pretas, negro, negra, negros, negras, escuro, escura, escuros, escuras, pretinho, pretinha
+  white: branco, branca, brancos, brancas, branquinho, branquinha
+  grey: cinza, cinzas, cinzento, cinzenta, cinzentos, cinzentas, prateado, prateada, prateados, prateadas, prata
+  yellow: amarelo, amarela, amarelos, amarelas, dourado, dourada, dourados, douradas, amarelinho, amarelinha
+  orange: laranja, laranjas, alaranjado, alaranjada, alaranjados, alaranjadas, laranjinha
+  red: vermelho, vermelha, vermelhos, vermelhas, avermelhado, avermelhada, vermelhinho, vermelhinha
+  pink: rosa, rosas, cor de rosa, rosado, rosada, rosados, rosadas, magenta, pink
+  purple: roxo, roxa, roxos, roxas, violeta, violetas, lilás, lilases, púrpura
+  blue: azul, azuis, azulado, azulada, azulados, azuladas, azulzinho, azulzinha, turquesa
+  green: verde, verdes, esverdeado, esverdeada, esverdeados, esverdeadas, verdinho, verdinha
+  brown: marrom, marrons, castanho, castanha, castanhos, castanhas, bege, beges
+  tiny: minúsculo, minúscula, minúsculos, minúsculas, pequenininho, pequenininha, pequeníssimo, miudinho, miudinha, bem pequeno, bem pequena, muito pequeno, muito pequena
+  small: pequeno, pequena, pequenos, pequenas, pequenino, pequenina, miúdo, miúda
+  big: grande, grandes, grandão, grandona
+  huge: enorme, enormes, gigante, gigantes, gigantesco, gigantesca, imenso, imensa, muito grande
+  long: comprido, comprida, compridos, compridas, longo, longa, longos, longas, alongado, alongada
+  thin: fino, fina, finos, finas, fininho, fininha, magro, magra, delgado, delgada, esguio, esguia
+  round: redondo, redonda, redondos, redondas, redondinho, redondinha, arredondado, arredondada, gordo, gorda, gordinho, gordinha
+  flat: achatado, achatada, achatados, achatadas, chato, chata, chatos, chatas, plano, plana
+  striped: listrado, listrada, listrados, listradas, listra, listras, lista, listas, listrinhas, faixa, faixas, riscado, riscada, zebrado, zebrada
+  spotted: pintado, pintada, pintados, pintadas, pinta, pintas, pintinhas, mancha, manchas, manchado, manchada, bolinha, bolinhas, malhado, malhada
+  spiky: espinhoso, espinhosa, espinhosos, espinhosas, espinho, espinhos, espinhudo, espetado
+  transparent: transparente, transparentes, translúcido, translúcida, translúcidos, translúcidas
+  legs: perna, pernas, perninhas, pata, patas, patinhas
+  claws: garra, garras, pinça, pinças
+  tentacles: tentáculo, tentáculos
+  arms: braço, braços, bracinhos
+  wings: asa, asas, asinhas
+  skip: um, uma, uns, umas, o, a, os, as, com, e, de, do, da, dos, das, no, na, nos, nas, em, ele, ela, eu, vi, vimos, era, eram, foi, é, tinha, tem, muito, muita, muitos, muitas, bem, cheio de, cheia de, parece, parecia, parecido com, tipo, que, animal, animais, bicho, bichos, bichinho, coisa, negócio, mar, marinho, marinha, água, cor, quase
+computers:
+  title: O seu está *na lista*?
+  lede: O {app} lê {n} computadores de mergulho de {m} fabricantes. Se o seu não estiver aqui, qualquer computador cujo app exporte arquivos UDDF, FIT ou CSV também funciona.
+  search: Encontre seu computador de mergulho
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} computadores de mergulho'
+  none: Ainda não está na lista. Exporte um arquivo UDDF, FIT ou CSV pelo app do fabricante ou escreva para o suporte e peça a inclusão.
+  bluetooth: Por Bluetooth
+  garmin: Pelos arquivos que o Garmin Connect exporta
+  apple: Pelo app Saúde da Apple, automaticamente
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Explorador da vida marinha: 2.280 animais'
+  meta_description: Busque entre 2.280 animais marinhos ilustrados por nome, cor ou descrição. Veja tamanho, profundidade, distribuição, alimentação e nomes em outros idiomas.
+  title: Conheça os *moradores*.
+  lede: Toque em um animal e veja-o nadar. É uma amostra do guia que vem no {app}, que conhece mais de 13.000 espécies.
+  search: Busque por nome ou descrição
+  placeholder: Peixe laranja minúsculo, raia-chita, peixe comprido e fino…
+  colours: Cores
+  groups_label: Tipo
+  all: Todos
+  sort: Ordenar
+  sorts:
+  - Mais vistos
+  - De A a Z
+  - Maiores primeiro
+  - Menores primeiro
+  count: '{n} animais'
+  none: Nada aqui corresponde a isso. No app, você descreve em uma frase e a IA descobre o que era.
+  reset: Recomeçar
+  surprise: Surpreenda-me
+  close: Fechar
+  previous: Animal anterior
+  next: Próximo animal
+  also: Outros nomes
+  size: Chega a
+  size_diver: Ao lado de um mergulhador
+  size_hand: Ao lado de uma mão
+  depth: Profundidade usual
+  water: Água
+  range: Registros pelo mundo
+  habitat: Onde vive
+  life: Tempo de vida
+  life_years: Até {n} anos
+  seen: Entre os mais vistos
+  seen_rank: Número {n} de 2.280
+  care: Cuidado
+  assessed: Avaliada em {y}.
+  wiki: Leia mais na Wikipédia
+  ai_title: No app, é só descrever.
+  ai: “Uma coisa chata e marrom, com pintas azuis, que se enterrou na areia.” O {app} usa IA para descobrir o que você viu a partir de uma frase assim. Esta página busca por nome, cor, tamanho e tipo.
+  diet: Alimentação
+  looks: Outras aparências
+  names: Em outros idiomas
+  names_more: Mostrar todos ({n})
+  status: Como a espécie está
+  photo: Ilustração baseada em uma foto de {x}
+  drawing: 'Ilustração: {app}'
+  in_app: Viu um? Registre no {app}.
+  link: Copy a link
+  copied: Copiado
+  data: 'Dados das espécies: Wikipédia, Wikidata, WoRMS e iNaturalist. Veja a página de licenças.'
+  group:
+    fish: Peixes
+    shark_ray: Tubarões e raias
+    nudibranch: Nudibrânquios e lesmas-do-mar
+    octopus_squid: Polvos, lulas e sépias
+    crustacean: Caranguejos, camarões e lagostas
+    mammal: Baleias, golfinhos e focas
+    reptile: Tartarugas e cobras-do-mar
+    cnidarian: Corais, anêmonas e águas-vivas
+    echinoderm: Estrelas-do-mar e ouriços
+    snail: Caracóis marinhos
+    bivalve: Mariscos e vieiras
+    worm: Vermes
+    sponge: Esponjas
+    tunicate: Ascídias
+    flatworm: Planárias
+    bryozoan: Briozoários
+    comb_jelly: Ctenóforos
+    chiton: Quítons
+  colour:
+    black: Preto
+    white: Branco
+    grey: Cinza
+    yellow: Amarelo
+    orange: Laranja
+    red: Vermelho
+    pink: Rosa
+    purple: Roxo
+    blue: Azul
+    green: Verde
+    brown: Marrom
+  hab:
+    coral_reef: Recife de coral
+    rocky_reef: Recife rochoso
+    sand: Areia
+    intertidal: Beira-mar
+    open_water: Mar aberto
+    estuary: Estuários
+    seagrass: Capim-marinho
+    rubble: Cascalho
+    mud: Lama
+    mangrove: Manguezais
+    wall: Paredões
+    kelp: Kelp
+    cave: Cavernas
+    wreck: Naufrágios
+    deep_water: Águas profundas
+  diets:
+    invertebrates: Pequenos invertebrados
+    fish: Peixes
+    algae: Algas
+    plankton: Plâncton
+    detritus: Restos
+    filter_feeder: O que a correnteza trouxer
+    sponges: Esponjas
+    coral: Coral
+    omnivore: Quase tudo
+    seagrass: Capim-marinho
+    carrion: Animais mortos
+    jellyfish: Águas-vivas
+    parasites: Parasitas
+  danger:
+    territorial: Territorial
+    venomous_spines: Espinhos venenosos
+    may_bite: Pode morder
+    stings: Causa queimaduras
+    sharp_spines: Espinhos afiados
+    venomous_barb: Ferrão venenoso
+    venomous_bite: Mordida venenosa
+    large_shark: Mantenha distância
+    venomous_dart: Dardo venenoso
+    stinging_bristles: Cerdas urticantes
+  iucn:
+    LC: Pouco preocupante
+    NT: Quase ameaçada
+    VU: Vulnerável
+    EN: Em perigo
+    CR: Criticamente em perigo
+    DD: Dados insuficientes
+    EW: Extinta na natureza
+    EX: Extinta
+  iucn_note:
+    LC: Bem distribuída e, por enquanto, sem problemas.
+    NT: Perto de ficar ameaçada.
+    VU: Risco alto de desaparecer da natureza.
+    EN: Risco muito alto de desaparecer da natureza.
+    CR: Risco extremamente alto de desaparecer da natureza.
+    DD: Ninguém contou o suficiente para dizer.
+    EW: Não resta nenhum exemplar na natureza.
+    EX: Não resta nenhum exemplar.
+  look:
+    male: Macho
+    female: Fêmea
+    juvenile: Juvenil
+signalpage:
+  meta_title: 'Sinais de mão do mergulho: 57 em vídeo'
+  meta_description: 'Aprenda 57 sinais de mão do mergulho em vídeos curtos debaixo d’água: OK, problema, pouco ar, parada de segurança, tubarão, raia, tartaruga e mais.'
+  title: Fale com as *mãos*.
+  lede: 57 sinais subaquáticos, em vídeo. Assista a um, passe em câmera lenta, espelhe e veja se você o reconheceria a 18 metros.
+  groups:
+    all: Todos os 57
+    basics: Básicos
+    air: Ar
+    problems: Problemas
+    life: Vida marinha
+  mirror: Visão da dupla
+  mirror_off: Sua visão
+  slow: Meia velocidade
+  normal: Velocidade normal
+  practise: Treinar
+  practise_lede: Dez sinais. Diga o que sua dupla está falando.
+  start: Começar
+  score: '{n} de {x}'
+  score_all: Todos certos. A gente mergulharia com você.
+  score_most: Muito bem. Reveja os que você errou.
+  score_few: Vale mais uma olhada antes de cair na água.
+  again: De novo
+  stop: Voltar a todos os sinais
+  question: Sinal {n} de {x}
+  note: Os sinais variam entre países, agências e operadoras. Combine-os sempre com sua dupla antes de entrar na água.
+  in_app: Eles também estão no app, offline, para o caminho na van.
+support:
+  title: Suporte
+  meta_title: Suporte e contato
+  meta_description: 'Ajuda com o {app}, o logbook de mergulho para iPhone, iPad, Mac e Apple Watch. Pergunte, relate um problema ou sugira algo: uma pessoa responde.'
+  intro: Sua mensagem vai para a pessoa que faz o {app}. A resposta costuma chegar em um ou dois dias.
+  form_title: Escreva para a gente
+  kind_label: Qual é o assunto?
+  kind_question: Uma pergunta
+  kind_idea: Uma ideia
+  kind_bug: Algo não funciona
+  message_label: Sua mensagem
+  message_placeholder: O que aconteceu ou o que você gostaria de saber?
+  email_label: Seu e-mail
+  email_hint: Usado só para responder a você. Deixe em branco se não precisar de resposta.
+  send: Enviar
+  sending: Enviando…
+  sent: Enviada. Agradecemos.
+  failed: Não foi possível enviar. Escreva para {email}, por favor.
+  too_short: Escreva um pouco mais, por favor.
+  bad_email: Esse endereço de e-mail não parece correto.
+  email_us: Prefere e-mail? Escreva para {email}.
+  topics_title: Respostas rápidas
+  topics:
+  - q: Como conecto meu computador de mergulho?
+    a: Coloque o computador no modo Bluetooth ou PC. Depois, no {app}, vá em Você, Computadores de mergulho e escolha-o na lista. Após a primeira vez, um toque baixa os mergulhos novos. Se ele não aparecer, confira se o Bluetooth está ativado e se o app do fabricante já não está conectado a ele.
+  - q: Como trago meus mergulhos da Garmin?
+    a: No Garmin Connect na web, abra o mergulho, clique no menu de engrenagem e escolha Exportar original. Abra o arquivo no {app} ou selecione-o em Importar e exportar.
+  - q: Como trago meu logbook antigo?
+    a: Vá em Você, Importar e exportar. O {app} lê arquivos UDDF, Subsurface, FIT e CSV. Para um logbook de papel, escolha Logbook de papel, fotografe as páginas e confira cada mergulho antes de salvar.
+  - q: Como cancelo minha assinatura do Divelore?
+    a: No iPhone ou iPad, abra Ajustes, toque no seu nome, depois em Assinaturas e escolha {app}. No Mac, abra a App Store, clique no seu nome e depois em Ajustes da Conta. Você mantém tudo até o fim do período que já pagou.
+  - q: Assinei o Divelore, mas não aparece
+    a: Confira se você entrou com a mesma Conta Apple usada na compra e com a mesma conta do {app}. Depois abra a página da assinatura do {app} em Você e toque em Restaurar compras. Se não resolver, escreva para nós.
+  - q: Como peço reembolso?
+    a: A Apple cuida de todos os pagamentos da App Store. Faça o pedido em reportaproblem.apple.com e a Apple decidirá.
+  - q: Como exporto ou apago tudo?
+    a: Importar e exportar salva todos os seus mergulhos em um arquivo. Para apagar sua conta e tudo o que guardamos, vá em Você, Conta e sincronização e escolha Apagar conta.
+  - q: Falta uma espécie ou há uma informação errada
+    a: Conte para nós pelo formulário acima ou use Não encontrou? na tela de escolha de animais do app. Uma foto ajuda.
+  more_title: Todo mundo pergunta
+legal:
+  updated: 'Última atualização: {date}'
+  on_page: Nesta página
+privacy:
+  title: Política de privacidade
+  meta_title: Política de privacidade
+  meta_description: O que o {app} guarda, onde guarda, quem mais participa e como ver, exportar ou apagar seus dados. Sem anúncios, sem rastreadores e nada é vendido.
+  lede: 'O {app} é feito por {developer}, uma única pessoa no Reino Unido, responsável pelas suas informações. Em resumo: seu logbook é seu, não há anúncios nem rastreadores e nada é vendido, nunca.'
+  sections:
+  - h: Sua conta
+    p:
+    - Você precisa de uma conta para que seu logbook possa ser sincronizado e recuperado. Você entra com a Apple, com o Google ou com seu endereço de e-mail. Guardamos seu endereço de e-mail, seu nome, se você o compartilhar, e qual forma de acesso você usou. Usamos esses dados para manter sua conta e responder a você, nunca para marketing.
+  - h: Seu logbook
+    p:
+    - Os mergulhos, pontos, nomes de pessoas, avistamentos, certificações, equipamentos e ajustes que você insere ficam nos seus dispositivos e, para que seus dispositivos estejam iguais e nada se perca, nos nossos servidores na Cloudflare. Eles são enviados por uma conexão criptografada e usados apenas para devolvê-los a você.
+    - Os dados médicos e de emergência ficam no seu dispositivo, a menos que você ative a sincronização deles. As fotos que você adiciona às suas duplas e as pessoas que você vincula aos seus contatos ficam no seu dispositivo.
+  - h: Fotos e vídeos
+    p:
+    - 'Suas fotos e seus vídeos ficam com você. Você escolhe se o {app} cria vínculos com eles no app Fotos da Apple ou guarda cópias no seu próprio iCloud. Nós nunca os recebemos, com uma exceção: se você marcar fotos ao enviar um mergulho a alguém, cópias pequenas ficam nos nossos servidores para que possam ser recebidas e são apagadas após 30 dias.'
+    - Corrigir cores, ler um logbook de papel, ouvir um registro por voz, escrever a história de um mergulho e responder a perguntas sobre seu logbook são tarefas feitas no seu dispositivo.
+  - h: Envio de um mergulho
+    p:
+    - Se você enviar um mergulho por link, o resumo dele (ponto, horário, profundidade, animais e as fotos que você marcou) pode ser visto por qualquer pessoa que tenha o link durante 30 dias. Suas notas, sua avaliação e as assinaturas do mergulho não são incluídas. O envio para celulares próximos vai diretamente de um aparelho para o outro.
+  - h: Avistamentos e pontos de mergulho
+    p:
+    - Para mostrar aos mergulhadores o que há por perto, os avistamentos são compartilhados sem seu nome, arredondados para uma área de cerca de 150 km de extensão e para o mês, e só aparecem quando pelo menos dois mergulhadores informaram a mesma espécie ali. O nome e a posição de um novo ponto de mergulho aparecem para outras pessoas quando dois mergulhadores o registraram. Você pode desativar o compartilhamento em Você, Privacidade.
+  - h: Busca inteligente
+    p:
+    - Quando você descreve um animal com suas próprias palavras, a descrição é enviada por meio do nosso servidor à Anthropic, cujo modelo Claude sugere quais espécies podem ser. Ela não é enviada com seu nome, sua conta nem sua localização, e a Anthropic não a usa para treinar seus modelos. As buscas comuns por nome acontecem no seu dispositivo.
+  - h: Localização
+    p:
+    - O {app} pede sua localização apenas para sugerir pontos de mergulho, mostrar o que há por perto e buscar as condições. Se você ativar o lembrete de chegada, seu iPhone verifica se você está em pontos onde já mergulhou, e essa informação nunca sai do dispositivo. Para obter o tempo, as condições do mar e os mapas, uma posição é enviada ao Apple Weather, ao Apple Maps, ao NASA POWER ou ao Copernicus Marine Service, sem dizer quem você é.
+  - h: Saúde, Carteira e outros recursos da Apple
+    p:
+    - Com sua permissão, o {app} lê no app Saúde da Apple os mergulhos, a profundidade e a temperatura da água gravados pelo seu Apple Watch e, somente se você ativar, salva ali seus mergulhos como exercícios. As informações de saúde nunca são usadas para outra finalidade nem compartilhadas. Quando você adiciona uma certificação à Carteira da Apple, os dados dela vão para o nosso servidor apenas pelo tempo necessário para assinar digitalmente o cartão e não são guardados.
+  - h: Backups por e-mail
+    p:
+    - Se você ativar os backups mensais, uma cópia do seu logbook é enviada aos nossos servidores e você recebe por e-mail um link privado para baixá-la. Guardamos as dez cópias mais recentes e apagamos todas se você apagar sua conta. Qualquer pessoa que tenha o link pode baixar essa cópia, portanto trate o e-mail com cuidado.
+  - h: Pagamentos
+    p:
+    - A Apple processa todos os pagamentos. Recebemos a confirmação de que uma assinatura paga está ativa, foi renovada ou reembolsada, mas nunca os dados do seu cartão de pagamento, seu nome ou seu endereço.
+  - h: Relatórios de falhas e estatísticas no app
+    p:
+    - Se o app falhar, um relatório é enviado ao Sentry, na União Europeia, com o tipo de dispositivo e o que o app estava fazendo. Ele não contém nada do seu logbook.
+    - O {app} também conta, de forma anônima, quais recursos são usados, por meio de um serviço nosso na Cloudflare. Essa contagem nunca inclui nada que você digitou, nomes, lugares ou qualquer coisa que identifique você. Você pode desativá-la em Você, Privacidade.
+  - h: Este site
+    p:
+    - 'O site não cria cookies e não tem anúncios nem rastreadores. Contamos as visitas com o mesmo serviço nosso: a página, o site de onde você veio, o país e o tipo de dispositivo, sem armazenar nada no seu dispositivo e sem nada que identifique você. Os erros de uma página são informados ao Sentry sem dados pessoais. Se você escolher um idioma, seu navegador se lembra dele. Uma foto que você testar na demonstração de cor nunca sai do seu dispositivo.'
+    opt_out: true
+  - h: Mensagens que você nos envia
+    p:
+    - Se você escrever para nós, usamos sua mensagem e seu endereço de e-mail para responder e guardamos a conversa no nosso e-mail, caso você escreva de novo. Se você pedir, nós a apagamos.
+  - h: Quem mais participa
+    p:
+    - Cloudflare (servidores, armazenamento e envio de e-mails), Apple (acesso à conta, pagamentos, mapas, tempo), Google (acesso à conta, se você o escolher), Sentry (relatórios de erros) e Anthropic (busca inteligente) processam informações para nós, apenas para realizar essas tarefas. Alguns ficam fora do Reino Unido e da União Europeia, sob as proteções contratuais padrão que a lei exige.
+  - h: Por quanto tempo guardamos os dados
+    p:
+    - Seu logbook é mantido enquanto você tiver uma conta, inclusive depois que uma assinatura paga terminar, para que você possa voltar a ele. Mergulhos apagados podem ser recuperados por 30 dias. Quando você apaga sua conta, tudo o que está vinculado a ela é removido dos nossos servidores imediatamente e dos backups do banco de dados em até 30 dias.
+  - h: Seus direitos
+    p:
+    - Você pode ver e corrigir tudo no app, exportar tudo em Importar e exportar e apagar sua conta em Conta e sincronização. Você também pode nos pedir uma cópia, uma correção ou a exclusão dos dados, ou se opor à forma como algo é usado, escrevendo para {email}. Se não ficar satisfeito com a resposta, você pode apresentar uma reclamação à autoridade de proteção de dados do seu país, que no Reino Unido é o Information Commissioner’s Office.
+  - h: Crianças
+    p:
+    - O {app} não se destina a crianças com menos de 13 anos, e não guardamos conscientemente informações sobre elas. Se você acha que guardamos, escreva para nós e apagaremos tudo.
+  - h: Alterações
+    p:
+    - Se esta política mudar, a data no topo também muda. Se uma alteração for importante, o app avisará você antes que ela entre em vigor.
+privacy_opt:
+  counted: As visitas deste navegador são contadas, de forma anônima.
+  not_counted: As visitas deste navegador não são contadas.
+  out: Não contar minhas visitas
+  in: Voltar a contar minhas visitas
+terms:
+  title: Termos de serviço
+  meta_title: Termos de serviço
+  meta_description: 'Os termos de uso do {app}: sua conta, a assinatura e o teste grátis, a segurança no mergulho, seu conteúdo e as responsabilidades de cada parte.'
+  lede: Estes são os termos entre você e {developer}, que faz o {app}, para o uso do app, do serviço por trás dele e deste site. Ao usá-los, você concorda com estes termos.
+  sections:
+  - h: O mergulho é responsabilidade sua
+    p:
+    - O {app} é um logbook e uma ajuda para o planejamento. Ele não é um computador de mergulho, um planejador de descompressão, um dispositivo médico nem um serviço de emergência. Mergulhar pode causar lesões ou morte. Mergulhe dentro dos limites do seu treinamento, use um computador de mergulho e tabelas atualizadas, confira seu gás e nunca dependa do {app} para uma decisão que afete sua segurança.
+    - Os tempos sem descompressão, os cálculos de gás, as previsões, os avisos sobre espécies, os números de emergência e tudo o mais no app podem estar errados ou desatualizados. Confirme em outra fonte tudo o que for importante. Em uma emergência, ligue primeiro para os serviços de emergência locais.
+  - h: Sua conta
+    p:
+    - Você precisa ter uma conta e 13 anos ou mais. Se você for menor de idade onde mora, um dos pais ou responsável legal deve concordar com estes termos por você. Mantenha seus dados de acesso em segurança e avise-nos se achar que outra pessoa os usou.
+  - h: Teste grátis e assinatura paga
+    p:
+    - Contas novas podem usar tudo por {days} dias sem fornecer dados de pagamento. Depois disso, a assinatura custa {yearly} por ano ou {monthly} por mês, ou o preço que a App Store mostrar para o seu país.
+    - Você paga com sua Conta Apple ao confirmar a compra. A assinatura se renova automaticamente no fim de cada período, a menos que você desative a renovação pelo menos 24 horas antes, nos ajustes da sua Conta Apple. Aplicam-se as regras da Apple sobre reembolsos, além de qualquer direito de cancelamento que a lei conceda a você.
+    - Sem uma assinatura, seu logbook fica somente para leitura. Você ainda pode ver e exportar tudo. Se o preço subir, a Apple avisará você antes e pedirá sua concordância quando a lei exigir.
+  - h: A licença de uso do app
+    p:
+    - Você pode usar o {app} nos dispositivos Apple que possui ou controla, conforme permitem as regras da App Store e o contrato de licença padrão da Apple. Você não pode copiar, vender ou desmontar o app, extrair dados do serviço de forma automatizada nem usá-lo de maneira que prejudique outras pessoas ou impeça seu funcionamento. As partes de código aberto e os dados do app têm suas próprias licenças, listadas na página de licenças.
+  - h: O que você coloca no app
+    p:
+    - Seu logbook, suas fotos e suas notas pertencem a você. Você nos dá permissão para armazená-los e processá-los apenas na medida necessária para prestar o serviço a você. Avistamentos e nomes de pontos compartilhados anonimamente, como descreve a política de privacidade, podem ser combinados e mostrados a outros mergulhadores de forma permanente.
+    - Compartilhe apenas o que você tem o direito de compartilhar e respeite as pessoas que aparecem ali.
+  - h: Alterações e disponibilidade
+    p:
+    - Trabalhamos muito para manter o {app} funcionando, mas não podemos prometer que ele estará sempre disponível ou livre de falhas. Os recursos podem mudar. Se um dia encerrarmos o serviço, avisaremos você com antecedência razoável e daremos tempo para exportar seu logbook.
+  - h: Encerramento
+    p:
+    - Você pode apagar sua conta a qualquer momento. Podemos suspender uma conta que viole estes termos ou coloque o serviço em risco, e deixaremos você exportar seu logbook, a menos que a lei impeça.
+  - h: Pelo que somos responsáveis
+    p:
+    - Nada nestes termos limita nossa responsabilidade por morte ou lesões causadas por nossa negligência, por fraude ou por qualquer outra coisa que a lei não nos permita limitar, e seus direitos como consumidor não são afetados. Além disso, somos responsáveis apenas por perdas que sejam resultado previsível do nosso descumprimento destes termos, e não por perdas comerciais. Na medida permitida por lei, nossa responsabilidade total perante você se limita ao que você pagou pelo {app} nos últimos doze meses.
+  - h: A lei aplicável
+    p:
+    - Aplica-se a lei da Inglaterra e do País de Gales. Se você for consumidor em outro lugar, mantém as proteções da lei de onde mora e pode entrar com uma ação nos tribunais do seu próprio país.
+  - h: Alterações nestes termos
+    p:
+    - Podemos atualizar estes termos. Se uma alteração for importante, avisaremos você no app antes que ela entre em vigor. Se não concordar, você pode parar de usar o {app} e exportar seu logbook.
+  - h: Contato
+    p:
+    - Escreva para {email}.
+licence:
+  title: Licenças
+  meta_title: Licenças
+  meta_description: A licença de uso do {app} e os softwares de código aberto, fontes, fotografias e dados abertos que ajudam a fazê-lo.
+  lede: O contrato de uso do app e um agradecimento às pessoas cujo trabalho está dentro dele.
+  app_title: Uso do {app}
+  app_body: Ao baixar o {app} da App Store, você concorda com o Contrato de Licença de Usuário Final padrão da Apple, junto com os nossos {terms}. Em resumo, você pode usar o app nos dispositivos Apple que possui ou controla, e ele é licenciado a você, não vendido.
+  app_link: Leia o contrato padrão da Apple
+  software_title: Software de código aberto
+  software_body: O {app} usa estes projetos. As licenças deles exigem que digamos isso, e fazemos isso com prazer.
+  source_offer: libdivecomputer e LibDCSwift são usados sob a LGPL. Para pedir o código-fonte deles tal como é usado no app, ou o que for necessário para vinculá-los novamente, escreva para {email}.
+  data_title: Dados abertos
+  photos_title: Fotografias e ilustrações
+  photos_body: As ilustrações de animais são do próprio {app}, muitas delas baseadas em fotografias compartilhadas sob licenças abertas. Todos os nomes estão em {credits}. As fotografias de mergulho deste site são do Pexels, dos fotógrafos listados abaixo.
+  items:
+    libdivecomputer: Comunica-se com os computadores de mergulho
+    libdcswift: Conecta a libdivecomputer aos dispositivos Apple
+    sentry: Informa falhas do app
+    font: A fonte usada no app e neste site
+    osm: Pontos de mergulho. © colaboradores do OpenStreetMap
+    worms: Nomes científicos e classificação
+    inaturalist: Onde e quando as espécies são vistas, e nomes populares
+    rls: Quais espécies os mergulhadores de recife registram
+    wikidata: Nomes em muitos idiomas e estado de conservação
+    wikipedia: Dados das espécies, reescritos e resumidos
+    naturalearth: Os contornos dos continentes
+    copernicus: Temperatura do mar, ondas e correntezas. Gerado usando E.U. Copernicus Marine Service Information
+    nasa: Tempo dos mergulhos mais antigos, do projeto POWER do NASA Langley Research Center
+    appleweather: Tempo dos mergulhos recentes e previsões
+credits:
+  title: Créditos das imagens
+  meta_title: Créditos das imagens
+  meta_description: Os fotógrafos cujas imagens com licença aberta ajudaram o {app} a ilustrar seu guia de vida marinha.
+  lede: As ilustrações de animais do {app} foram desenhadas a partir de fotografias de referência, muitas delas compartilhadas por pessoas generosas sob licenças abertas. Estes são os fotógrafos e os animais que eles fotografaram.
+  search: Buscar fotógrafos ou animais
+  count: '{n} imagens'
+  loading: Carregando a lista…
+signals:
+  ok:
+    t: OK
+    d: Polegar e indicador em círculo, os outros dedos esticados. Serve de pergunta e se responde do mesmo jeito.
+  okSurface:
+    t: OK na superfície
+    d: Os dois braços em círculo acima da cabeça ou uma mão aberta sobre o topo da cabeça.
+  up:
+    t: Subir
+    d: Polegar para cima. Encerra o mergulho e não quer dizer “beleza”.
+  down:
+    t: Descer
+    d: Polegar para baixo.
+  stop:
+    t: Parar
+    d: Mão aberta erguida, com a palma para a frente.
+  slowDown:
+    t: Mais devagar
+    d: Mão aberta, palma para baixo, fazendo movimentos lentos para baixo.
+  level:
+    t: Manter a profundidade
+    d: Mão aberta, palma para baixo, movendo-se de um lado para o outro.
+  lookAtMe:
+    t: Olhe
+    d: Dois dedos apontando para os seus olhos e depois para o que é para olhar.
+  stayTogether:
+    t: Fiquem juntos
+    d: Os dois indicadores lado a lado.
+  direction:
+    t: Vá por aqui
+    d: Mão aberta apontando o caminho, dedos unidos.
+  safetyStop:
+    t: Parada de segurança
+    d: 'Mão aberta, palma para baixo, com três dedos da outra mão erguidos embaixo dela: três minutos aqui.'
+  followMe:
+    t: Siga-me
+    d: Aponte para você e depois mova a mão para a frente, na direção em que vai.
+  turnAround:
+    t: Dar meia-volta
+    d: Indicador para cima, desenhando um círculo na água.
+  comeHere:
+    t: Venha aqui
+    d: Palma para cima, dedos chamando na sua direção.
+  watchMe:
+    t: Olhe para mim
+    d: Dois dedos apontando para os olhos da sua dupla e depois para os seus.
+  danger:
+    t: Perigo
+    d: Punho fechado estendido e, em seguida, aponte para o perigo.
+  checkBuoyancy:
+    t: Controle a flutuabilidade
+    d: Aponte para o inflador da sua dupla e depois balance a mão aberta, palma para baixo, suavemente para cima e para baixo. Este sinal varia de instrutor para instrutor.
+  armsStill:
+    t: Pare de usar os braços
+    d: Cruze os braços sobre o peito, mantenha-os parados e depois aponte para a sua dupla. Este sinal varia de instrutor para instrutor.
+  checkAir:
+    t: Quanto ar?
+    d: Dois dedos batendo na palma aberta, ou aponte para o manômetro da sua dupla. A resposta é a pressão, mostrada nos dedos.
+  barLeft:
+    t: Bar restantes
+    d: 'Cada dedo vale 10 bar: sete dedos são 70 bar. Acima de 100 bar, faça primeiro o T de 100 e depois some as dezenas.'
+  halfTank:
+    t: 100 bar
+    d: 'Uma mão aberta apoiada sobre a outra formando um T: cerca de meio cilindro, ou 1.500 psi. Costuma ser a hora de iniciar a volta.'
+  lowAir:
+    t: 50 bar
+    d: 'Punho fechado contra o peito: você chegou à reserva, cerca de 700 psi. Hora de subir com a sua dupla.'
+  outOfAir:
+    t: Estou sem ar
+    d: Mão aberta cortando na frente da garganta. Vá para o regulador reserva da sua dupla.
+  shareAir:
+    t: Compartilhar ar
+    d: 'Dedos batendo na boca: preciso do seu regulador reserva.'
+  problem:
+    t: Algo errado
+    d: Mão aberta balançando de um lado para o outro e, depois, aponte para o problema.
+  ears:
+    t: Problema no ouvido
+    d: 'Aponte para o ouvido e depois balance a mão aberta: não consigo equalizar.'
+  unwell:
+    t: Não me sinto bem
+    d: Com os dedos apontando para você, desenhe um oval grande na frente da cabeça e do corpo.
+  cold:
+    t: Estou com frio
+    d: Braços cruzados, abraçando a si mesmo.
+  cramp:
+    t: Cãibra
+    d: Segure o músculo com cãibra e aponte para ele.
+  distressSurface:
+    t: Socorro (na superfície)
+    d: Acene com um braço de um lado para o outro acima da cabeça.
+  shark:
+    t: Tubarão
+    d: Mão aberta em pé na testa, como uma nadadeira.
+  hammerhead:
+    t: Tubarão-martelo
+    d: Punhos fechados, um de cada lado da cabeça.
+  ray:
+    t: Raia-manta
+    d: Os dois braços abertos para os lados, batendo devagar como asas.
+  stingray:
+    t: Raia-prego
+    d: Uma mão aberta deslizando sobre a outra, ou um dedo marcando pintas no dorso da mão para uma raia de pintas azuis.
+  turtle:
+    t: Tartaruga
+    d: Uma mão aberta sobre a outra, com os polegares remando como nadadeiras.
+  dolphin:
+    t: Golfinho
+    d: Indicador ondulando para a frente, como um golfinho nadando.
+  seal:
+    t: Foca ou leão-marinho
+    d: Braços esticados para a frente, batendo palmas.
+  octopus:
+    t: Polvo
+    d: Dedos pendurados do punho, se mexendo.
+  squid:
+    t: Lula
+    d: Como o polvo, mas com os dedos apontando para a frente, do jeito que a lula nada.
+  moray:
+    t: Moreia
+    d: Mão abrindo e fechando como uma boca.
+  crab:
+    t: Caranguejo
+    d: As duas mãos de lado, com dedos e polegares beliscando como pinças.
+  lobster:
+    t: Lagosta
+    d: Indicador e médio das duas mãos abrindo e fechando como tesouras.
+  shrimp:
+    t: Camarão
+    d: Indicadores erguidos dos dois lados da testa, como antenas compridas.
+  nudibranch:
+    t: Nudibrânquio
+    d: Dois dedos em pé no dorso da outra mão, como os chifrinhos dele.
+  seahorse:
+    t: Cavalo-marinho
+    d: As duas mãos subindo e descendo, como quem brinca de cavalinho de pau.
+  jellyfish:
+    t: Água-viva
+    d: Uma mão pulsando, com os dedos abrindo e fechando como tentáculos.
+  lionfish:
+    t: Peixe-leão
+    d: Dedos das duas mãos abertos e se mexendo, como os espinhos dele.
+  scorpionfish:
+    t: Peixe-escorpião
+    d: Como o peixe-leão, mas com as mãos apoiadas no topo da cabeça.
+  stonefish:
+    t: Peixe-pedra
+    d: Um punho fechado sobre a palma da outra mão.
+  barracuda:
+    t: Barracuda
+    d: Uma mão aberta dando golpes de corte ao longo do outro braço.
+  pufferfish:
+    t: Baiacu
+    d: Mãos em concha, juntas, se afastando e voltando, como quem infla.
+  trumpetfish:
+    t: Peixe-trombeta
+    d: Dedos se mexendo diante da boca, como se tocasse trombeta.
+  napoleonWrasse:
+    t: Peixe-napoleão
+    d: Um punho fechado contra a testa, como o calombo dele.
+  triggerfish:
+    t: Peixe-porco
+    d: Indicador dobrando, como se puxasse um gatilho.
+  angelfish:
+    t: Peixe-anjo
+    d: Desenhe uma auréola acima da cabeça com um dedo.
+  tuna:
+    t: Atum
+    d: Uma mão girando contra a outra, como quem abre uma lata e levanta a tampa.
+  crocodilefish:
+    t: Peixe-crocodilo
+    d: Palmas juntas, abrindo e fechando nas pontas dos dedos, como mandíbulas compridas.

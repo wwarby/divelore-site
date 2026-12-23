@@ -1,0 +1,1342 @@
+meta:
+  locale: es_419
+  title: '{app}: diario de buceo y guía de vida marina para iPhone'
+  description: Diario de buceo con guía de vida marina. Registra inmersiones en segundos e identifica lo que viste entre 13,000 especies. iPhone, iPad, Mac y Apple Watch.
+  og_title: '{app}. Cada inmersión. Todo lo que viste.'
+  og_description: El diario de buceo que lleva dentro una guía de 13,000 especies. Para iPhone, iPad, Mac y Apple Watch.
+  og_image_alt: Una tortuga verde nadando bajo la superficie junto a las palabras “Cada inmersión. Todo lo que viste”.
+nav:
+  skip: Ir al contenido
+  home: '{app}, inicio'
+  main: Principal
+  features: Funciones
+  sealife: Vida marina
+  signals: Señales manuales
+  price: Precio
+  support: Ayuda
+  menu: Menú
+  close: Cerrar
+  depth_unit: m
+  depth_label: A qué profundidad estás
+store:
+  get: Descargar {app}
+  long: Descárgalo en el App Store
+  soon: Muy pronto en el App Store
+  trial: '{days} días gratis, sin datos de pago'
+  badge_alt: Descargar {app} en el App Store
+  language: Idioma
+hero:
+  line1: Cada inmersión.
+  line2: Todo lo que viste.
+  lede: El diario de buceo que lleva dentro una guía de vida marina. Registra una inmersión en segundos, ponle nombre a eso que pasó nadando a tu lado y guarda la historia completa en tu iPhone, iPad, Mac y Apple Watch.
+  down: Empieza el descenso
+  phone_alt: '{app} en un iPhone, con la página del pez león: su tamaño, sus nombres y las inmersiones en las que se vio'
+find:
+  title: ¿Y *tú* qué viste?
+  lede: ¿Amarillo con rayas negras? ¿Pequeño, rojo y con muchas patas? Escríbelo tal como lo contarías al volver al barco.
+  label: Buscar en la guía de vida marina
+  placeholder: Prueba con “pez azul y amarillo”
+  tries:
+  - pez naranja
+  - pez azul y amarillo
+  - raya con manchas
+  - tortuga
+  - babosa rosa
+  - pez martillo
+  count: '{n} animales coinciden'
+  count_one: 1 animal coincide
+  none: Aquí no hay nada con ese nombre. La guía de la app conoce muchos más.
+  note: 'Son las ilustraciones de la propia app: {n} en este sitio y más de 13,000 especies en la app.'
+  more: Abrir el explorador de vida marina
+log:
+  title: En el diario antes de que salga el *café*.
+  lede: Arrastra el marcador por el cabo. Toca lo que viste. Ya tienes la inmersión en el diario, y espacio de sobra para todo lo demás cuando te apetezca.
+  card: Nueva inmersión
+  depth: Profundidad máx.
+  depth_hint: Arrastra por el cabo
+  time: Tiempo de fondo
+  time_unit: min
+  less: Cinco minutos menos
+  more_time: Cinco minutos más
+  saw: ¿Qué viste?
+  save: Registrar
+  again: Registrar otra
+  site: Barracuda Point
+  place: Sipadan, Malasia
+  number: Inmersión {n}
+  species: '{n} especies'
+  species_one: 1 especie
+  saved: Ya está en el diario.
+  book: Tu diario de buceo
+  more: Todo lo que hace el diario
+  extras:
+  - icon: mic
+    t: O díctala
+    d: Cuéntale la inmersión al teléfono y mira cómo el formulario se rellena solo.
+  - icon: camera
+    t: O tómale una foto
+    d: Apunta con la cámara a tu viejo diario en papel y recupera tus inmersiones, página a página.
+  - icon: bt
+    t: O que lo haga tu computadora
+    d: Descarga desde la mayoría de las computadoras de buceo con Bluetooth o directamente desde el Apple Watch Ultra.
+replay:
+  title: Y luego, *revive* la inmersión.
+  lede: El perfil de profundidad de tu computadora, con cada foto y cada animal en el minuto exacto en que ocurrió. Recórrelo con el dedo.
+  label: Moverse por la inmersión
+  depth: Profundidad
+  time: Minuto
+  temp: Agua
+  moments:
+  - t: Bajando por el cabo
+    d: Gas para cuarenta minutos y ninguna prisa.
+  - t: El naufragio asoma en el azul
+    d: La proa está a 27 metros.
+  - t: Una carey, en lo suyo
+    d: Estuvo seis minutos comiendo esponja sin hacer caso a nadie.
+  - t: Una flabelina en lo alto del arrecife
+    d: Tres centímetros de largo. Todo el barco hizo cola.
+  - t: Parada de seguridad
+    d: Tres minutos a cinco metros, mirando hacia arriba.
+  photo_alts:
+  - Una manta a contraluz
+  - La proa de un naufragio sobre arena blanca
+  - Un buceador fotografiando una tortuga carey
+  - Un nudibranquio morado y naranja
+  - Rayos de sol sobre un tiburón
+  more: Todas las formas de agregar inmersiones
+colour:
+  title: Devuélvele el *rojo*.
+  lede: Lo primero que se traga el agua son los colores cálidos. “Corregir color” calcula lo que el mar le quitó a cada foto y se lo devuelve. La original se queda tal como la tomaste.
+  before: Original
+  after: Corregida
+  strength: Intensidad
+  compare: Arrastra para comparar
+  pick: Prueba con otra foto
+  own: Prueba con una tuya
+  own_note: Tu foto no sale de este dispositivo. No se sube nada.
+  alts:
+  - Coral en un arrecife teñido de verde
+  - Una tortuga descansando en una estación de limpieza
+  - Un naufragio en el fondo del mar
+globe:
+  title: Tu mundo, casi todo *bajo el agua*.
+  lede: Cada luz de este globo es un sitio de buceo real. Registra una inmersión y se sumará a tu propio mapa. Después dale play y mira pasar años de viajes, uno tras otro.
+  play: Reproducir una vida de buceo
+  stop: Pausa
+  drag: Arrastra para girar el globo
+  stops:
+  - Stoney Cove, Inglaterra
+  - Dahab, Egipto
+  - Marsa Alam, Egipto
+  - Kona, Hawái
+  - Sipadan, Malasia
+  - Palau
+  counter: '{n} inmersiones'
+  credit: Sitios de buceo © colaboradores de OpenStreetMap
+  more: Mapas, estadísticas e hitos
+torch:
+  title: Siempre queda algo *por encontrar*.
+  lede: 'A treinta metros ya no hay luz. Pasea el foco: la app lleva la lista de lo que has visto y, con discreción, te muestra lo que te falta.'
+  hint_mouse: Mueve el foco con el mouse
+  hint_touch: Mueve el foco con el dedo
+  found: 'Encontrados: {n} de {x}'
+  all: Todos. Eso es un hito.
+  medal_note: Uno de los 246 hitos, algunos de ellos ocultos
+  reveal: Encender las luces
+plan:
+  title: Todo listo antes del *paso de gigante*.
+  lede: Repasa las señales en la camioneta, consulta tu tiempo sin paradas en el barco y haz el chequeo de compañeros en voz alta en cubierta.
+  quiz_title: ¿Qué te dice tu compañero?
+  quiz_right: Eso es. {x}
+  quiz_wrong: Casi. Eso es “{x}”.
+  quiz_next: Siguiente señal
+  quiz_more: Las 57 señales, en video
+  planner_title: ¿Cuánto puedes quedarte?
+  planner_depth: Profundidad
+  planner_gas: Gas
+  planner_gases:
+  - Aire
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: tiempo sin paradas
+  planner_deep: Demasiado profundo para esta mezcla
+  planner_note: Para la primera inmersión del día y solo como ayuda para planificar. Bucea siempre según tu computadora y tu formación.
+  check_title: El chequeo de compañeros, en voz alta
+  check:
+  - Chaleco
+  - Lastre
+  - Cierres
+  - Aire
+  - OK final
+  check_note: 'Con las manos mojadas, ni tocar el teléfono: lee cada paso y te espera.'
+  more: Todo para planificar un viaje
+devices:
+  title: Un solo diario. *Todos tus dispositivos Apple*.
+  lede: No es una app de celular estirada. El iPad tiene espacio para desplegar una inmersión entera, el Mac es un escritorio de verdad y el Apple Watch Ultra se trae él solo las inmersiones a casa.
+  pick: Muéstrame
+  views:
+  - Una inmersión
+  - Una especie
+  - Tus estadísticas
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Tres columnas, atajos de teclado, arrastrar y soltar.
+    ipad: Dos páginas una al lado de la otra o una sola en vertical. Gíralo y se recoloca.
+    iphone: Todo al alcance del pulgar, incluso con las manos mojadas.
+    duo: Se abre como un diario a doble página.
+    watch: Tu diario de un vistazo y una consulta de nitrox en la corona.
+  alts:
+  - mac: '{app} en un Mac: el diario, el perfil de profundidad y el clima de ese día, uno al lado del otro'
+    ipad: La misma inmersión en un iPad
+    iphone: La misma inmersión en un iPhone
+  - mac: El pez león índico en un Mac, con su tamaño, profundidad, distribución y estado de conservación
+    ipad: La misma especie en un iPad
+    iphone: La misma especie en un iPhone
+  - mac: 'Estadísticas en un Mac: tiempo bajo el agua, récords y lo más destacado'
+    ipad: Tu mundo en cifras en un iPad
+    iphone: El resumen del año en un iPhone
+  more: Cómo se adapta a cada dispositivo
+watch:
+  title: Diario
+  when: 214 · 9 dic
+  tiles:
+  - v: '214'
+    l: Inmersiones
+  - v: '173'
+    l: Especies
+  - v: 181 h
+    l: Bajo el agua
+  - v: 38 m
+    l: Más profunda
+more:
+  title: Y mucho, mucho *más*.
+  lede: 'Elige lo que te pique la curiosidad. Sáltate el resto: ahí seguirá cuando te haga falta.'
+  all: Ver las {n} funciones
+  ask:
+    t: Pregúntale a tu diario
+    d: Preguntas normales, respondidas en tu dispositivo.
+    q:
+    - ¿Cuándo vi un caballito de mar por última vez?
+    - ¿Cuántas inmersiones he hecho con Sam a más de 30 metros?
+    - ¿Cuál es el agua más fría en la que he buceado?
+    a:
+    - En Blenny Bay, en la inmersión 212. Era un caballito de mar espinoso, sobre la arena, a 9 metros.
+    - Catorce. La más profunda fue en el Zenobia, a 38 metros.
+    - '4 °C, en Stoney Cove, en febrero. Anotaste: “nunca más”.'
+  cards:
+    t: Tarjetas que da gusto mostrar
+    d: Tus certificaciones, vestidas según el curso y listas para el mostrador del centro de buceo. También van en Apple Wallet.
+    names:
+    - Open Water
+    - Arrecife
+    - Rescate
+    - Naufragios
+    - Nocturna
+    - Profunda
+    - Fotografía
+    - Caverna
+    - Hielo
+    - Deriva
+    - Apnea
+    - Divemaster
+  offline:
+    t: ¿Sin señal? Sin problema.
+    d: La guía, tu diario y el propio registro funcionan en un vida a bordo en medio de la nada. Cuando vuelvas a tener conexión, se pone al día.
+  buddies:
+    t: Envíasela a tus compañeros
+    d: Una inmersión, en el diario de todos. Envía los datos básicos y las fotos a cualquiera que tenga {app}.
+  share:
+    t: Hecho para presumir
+    d: Convierte una inmersión o un animal en una tarjeta, una historia o un video corto, creados en tu dispositivo.
+  emergency:
+    t: Ayuda, en dos toques
+    d: Los números de emergencia del lugar donde estás, tu seguro y tus datos, a mano aunque no haya señal.
+  gear:
+    t: Equipo con el mantenimiento al día
+    d: Cuenta las inmersiones de cada regulador y te avisa cuando le toca mantenimiento.
+  widgets:
+    t: En tu pantalla de inicio
+    d: Tu próximo viaje, tu última inmersión, la señal del día.
+  yours:
+    t: Tuyo, para llevar
+    d: Expórtalo todo, imprime un diario de verdad o recibe cada mes una copia de seguridad por correo.
+price:
+  title: Una suscripción. Con *todo* dentro.
+  lede: Sin niveles, sin rincones bajo llave, sin anuncios. Pruébalo entero durante {days} días antes de decidir.
+  yearly: Anual
+  monthly: Mensual
+  per_year: al año
+  per_month: al mes
+  yearly_note: Sale más barata que pagar un año mes a mes.
+  items:
+  - Todas las funciones, en iPhone, iPad, Mac y Apple Watch
+  - Inmersiones, animales, fotos y videos sin límite
+  - Sincronización entre todos tus dispositivos
+  - La guía de vida marina completa, también sin conexión
+  - Sin anuncios y sin vender nada a nadie
+  trial: Para la prueba necesitas una cuenta, pero no datos de pago, así que no hay nada que acordarse de cancelar.
+  lapse: 'Si lo dejas, tu diario sigue siendo tuyo: podrás leerlo y exportar todas las inmersiones.'
+faq:
+  title: Antes de saltar al agua
+  items:
+  - q: ¿{app} es una computadora de buceo?
+    a: No. Es un diario de buceo. Registra las inmersiones una vez hechas y te ayuda a planificar la siguiente, pero nunca sustituye a tu computadora de buceo, tu formación ni tu criterio.
+  - q: ¿Funcionará con mi computadora de buceo?
+    a: Es muy probable. {app} descarga por Bluetooth desde muchos modelos de Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi y otros. Las inmersiones de los relojes Garmin se importan como archivos y las del Apple Watch Ultra llegan solas.
+    link: features/dive-computers/#models
+  - q: ¿Puedo traerme mi diario de siempre?
+    a: Sí. Importa archivos UDDF, Subsurface, FIT y hojas de cálculo (CSV), o fotografía las páginas de un diario en papel y revisa lo que leyó antes de guardar.
+  - q: ¿Funciona sin señal?
+    a: Sí. Registrar inmersiones, consultar todo tu diario y usar la guía de especies funciona sin conexión, y todo se sincroniza cuando la recuperas. Solo necesita conexión lo que es en vivo, como los pronósticos y la búsqueda inteligente.
+  - q: ¿Qué pasa después de la prueba de {days} días?
+    a: Puedes suscribirte por {yearly} al año o {monthly} al mes. Si no lo haces, tu diario pasa a ser de solo lectura y puedes seguir exportándolo entero cuando quieras.
+  - q: ¿Dónde van mis fotos?
+    a: A tu propia app Fotos de Apple o a tu iCloud, lo que elijas. Nosotros no guardamos copias. Si envías fotos con una inmersión a un compañero, esas copias se eliminan a los 30 días.
+  - q: ¿Hay versión para Android?
+    a: Por ahora, no. {app} está hecha para iPhone, iPad, Mac y Apple Watch.
+  more: Más ayuda
+end:
+  title: ¿Dónde será la próxima *inmersión*?
+  lede: Llévate un diario que la recuerde como merece.
+footer:
+  features: Funciones
+  explore: Explorar
+  help: Ayuda
+  legal: Legal
+  support: Soporte
+  privacy: Privacidad
+  terms: Condiciones del servicio
+  licence: Licencias
+  credits: Créditos de las imágenes
+  about: Más de {developer}
+  tagline: Hecho por un buceador al que siempre se le olvidaba cómo se llamaba el pez.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch y App Store son marcas comerciales de Apple Inc. Los demás nombres pertenecen a sus propietarios, que no tienen relación alguna con {app}.
+notfound:
+  title: Te llevó la corriente
+  body: Aquí no hay ninguna página, solo un pez sapo que se hace pasar por roca, y muy bien. Sube despacio y vuelve a empezar.
+  back: Volver a la superficie
+chapters:
+  title: Todo lo que *hace*.
+  lede: Las {n} funciones, en ocho capítulos cortos. Busca la que te interesa o date una vuelta.
+  meta_title: Todas las funciones
+  meta_description: 'Todo lo que hace {app}, el diario de buceo para iPhone, iPad, Mac y Apple Watch: vida marina, computadoras, estadísticas, viajes y copias de seguridad.'
+  search: Buscar funciones
+  search_placeholder: Prueba con “nitrox”, “foto” o “Siri”
+  none: No hay nada que coincida. Cuéntanos qué esperabas encontrar en la página de ayuda.
+  all: Todas
+  count: '{n} funciones'
+  next: Siguiente capítulo
+  open: Abrir este capítulo
+  star: Las grandes
+  rest: Y los detalles
+  try_it: Pruébalo aquí
+  sealife_demo: Explora 2,280 animales de la guía en tu propio navegador.
+  signals_demo: Las 57 señales en video, con un test para ver cuáles se te quedaron.
+  sea-life:
+    name: Vida marina
+    title: Ponle *nombre*.
+    lede: Trece mil especies, dibujadas, descritas y disponibles sin conexión, con un buscador que te perdona si solo recuerdas las rayas.
+    meta_title: Guía de vida marina e identificación de peces
+    meta_description: Identifica lo que viste buceando entre 13,000 especies. Busca por color, descripción o nombre común y lleva tu lista de especies con fechas y lugares.
+  logbook:
+    name: Diario de buceo
+    title: Una inmersión, *bien contada*.
+    lede: Treinta segundos en el barco o una hora en el sofá. Admite tanto detalle como quieras darle y nunca te insiste para que pongas más.
+    meta_title: App de diario de buceo
+    meta_description: 'Registra una inmersión en segundos: arrastra el marcador, díctala o fotografía tu diario en papel. Con fotos, gas, clima, viajes y búsqueda.'
+  dive-computers:
+    name: Computadoras de buceo
+    title: Que *escriba* tu computadora.
+    lede: Descarga por Bluetooth, directamente desde el Apple Watch Ultra o a partir de los archivos que dejan otras apps.
+    meta_title: Descarga tu computadora de buceo en el iPhone
+    meta_description: Descarga por Bluetooth de Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi y más, o importa de Apple Watch Ultra, Garmin, Subsurface y UDDF.
+  stats-and-map:
+    name: Estadísticas y mapa
+    title: Mira todo lo que *suma*.
+    lede: Dónde has estado, cómo has cambiado y alguna que otra sorpresa. Solo te cuenta lo que los números pueden respaldar.
+    meta_title: Estadísticas de buceo, mapa e hitos
+    meta_description: Tus sitios de buceo en un mapa, tu vida de buceo de principio a fin, consumo de aire, récords y 246 hitos en once colecciones.
+  planning:
+    name: Planificación
+    title: Todo lo que va *antes* del salto.
+    lede: El viaje, el equipo, las señales, el gas y el pronóstico, en el orden en que los vas a necesitar.
+    meta_title: Planificador de buceo, señales y chequeo de compañeros
+    meta_description: 'Planifica tu viaje de buceo: tiempos sin paradas, estado del mar, 57 señales en video, chequeo de compañeros, equipaje, mantenimiento y emergencias.'
+  sharing:
+    name: Compartir y compañeros
+    title: Las inmersiones ganan al *contarlas*.
+    lede: Tarjetas y videos que vale la pena publicar, y una forma más rápida de que una inmersión llegue al diario de todos.
+    meta_title: Comparte inmersiones con tus compañeros
+    meta_description: Convierte una inmersión o una especie en tarjeta, historia o video corto, envíala al diario de tus compañeros y ten una página de cada uno.
+  devices:
+    name: En tus dispositivos
+    title: Como en casa en *cada pantalla de Apple*.
+    lede: Diseñada por separado para cada una y luego conectada con widgets, Siri y el resto del mobiliario.
+    meta_title: Diario de buceo para iPad, Mac y Apple Watch
+    meta_description: '{app} está diseñada para iPhone, iPad, Mac y Apple Watch, con widgets, Siri, Spotlight, actividades en vivo, Handoff y Salud.'
+  your-data:
+    name: Tus datos
+    title: El diario es *tuyo*.
+    lede: Funciona sin señal, se sincroniza cuando puede y se va contigo cuando tú digas.
+    meta_title: Diario de buceo sin conexión y con copias de seguridad
+    meta_description: Registra inmersiones sin señal y sincroniza después. Tus fotos, en Fotos de Apple o en tu iCloud. Exporta a UDDF, CSV o PDF y recibe copias cada mes.
+features:
+  guide:
+    t: Una guía de 13,000 especies
+    d: Peces, tiburones, rayas, babosas, corales, cangrejos y todo lo que hay en medio, elegidos porque los buceadores los ven de verdad. Las 3,000 especies más registradas llevan la imagen incorporada, así que las tienes en el barco aunque no haya señal.
+  describe:
+    t: Descríbelo, aunque sea mal
+    d: “Una cosa gris y plana enterrada en la arena, con la cola como un látigo”. La búsqueda inteligente lee tu descripción y te trae sus mejores candidatos con imágenes. Tú eliges el que viste.
+  species-page:
+    t: Una página para cada animal
+    d: Su tamaño real al lado de un buceador, a qué profundidad vive, en qué partes del mundo está, qué come y si muerde. Tus propios avistamientos, en primer lugar.
+  looks:
+    t: Macho, hembra y juvenil
+    d: Hay peces que en una sola vida parecen tres especies distintas. Tienes las imágenes de cada aspecto una al lado de la otra y puedes registrar el que viste.
+  any-name:
+    t: Cualquier nombre sirve
+    d: Busca por nombre común, nombre local, nombre científico, un nombre científico antiguo o como lo llamen en la tienda de acuarios. Todos llevan al mismo animal.
+  colour-search:
+    t: Buscar por color
+    d: Elige los colores que recuerdas y la guía pone primero los animales más probables.
+  life-list:
+    t: Tu lista de especies
+    d: Todas las especies que has registrado, con cuándo y dónde viste cada una por primera vez y cuántas veces más desde entonces.
+  to-find:
+    t: Por encontrar
+    d: 'La otra cara de la lista: animales comunes de los lugares donde buceas que aún no has registrado, en discretas siluetas.'
+  nearby:
+    t: Vistos cerca
+    d: Lo que otros buceadores han registrado cerca de donde estás. Los avistamientos se comparten de forma anónima, redondeados a una zona amplia y a un mes, y aparecen cuando dos personas coinciden.
+  seasons:
+    t: El mes adecuado
+    d: En qué época suele verse una especie en cada lugar, para que reserves cuando están las mantas y no cuando ya se han ido.
+  wildlife:
+    t: Quién vive allí
+    d: Elige cualquier lugar del mundo y mira los cincuenta animales que más registran allí los buceadores, con los que ya has visto marcados.
+  count:
+    t: Una tortuga o doscientos jureles
+    d: Registra cuántos viste con un toque y agrega tus propias palabras cuando un número se quede corto.
+  hazards:
+    t: Cuidado con ese
+    d: Espinas venenosas, picaduras, mordeduras y mal genio, bien señalados en la página.
+  conservation:
+    t: Cómo le va
+    d: El estado de conservación de cada especie, de preocupación menor a en peligro crítico, en una escala que se entiende de un vistazo.
+  just-described:
+    t: Animales misteriosos
+    d: Registra una descripción cuando no llegaste a saber qué era. {app} guarda tus palabras y te propone candidatos más adelante.
+  ask-for-species:
+    t: ¿No lo encuentras?
+    d: Envía una petición desde el selector de animales y estudiaremos agregarlo.
+  visual:
+    t: Empieza por una foto
+    d: Usa la inteligencia visual del iPhone con la imagen de un animal para buscarlo en la guía.
+  folklore:
+    t: Folclore
+    d: Prueba a buscar una sirena. O a cierto vecino del lago Ness.
+  quick-log:
+    t: Regístrala en segundos
+    d: Arrastra el marcador por el cabo para la profundidad, toca el tiempo, toca lo que viste. Tus sitios, compañeros y gas habituales ya te están esperando.
+  voice:
+    t: Mejor, cuéntalo
+    d: “Veintidós metros, cincuenta minutos, con nitrox y con Sam, vimos un pez sapo”. El formulario se rellena mientras hablas e ilumina lo que escuchó para que lo revises.
+  paper:
+    t: Fotografía tu diario en papel
+    d: 'Apunta con la cámara a una página: lee la letra, separa las inmersiones y te muestra cada una para que le des el visto bueno. Lo que no tiene claro lo marca en amarillo.'
+  dive-page:
+    t: Una página para cada inmersión
+    d: 'El perfil, las fotos, los animales, el clima y tus notas, bajo una escena a juego con la inmersión: arrecife, naufragio, noche, hielo, kelp y más.'
+  photos:
+    t: Cada foto, en su momento
+    d: Cada imagen se asigna a su inmersión por la hora en que se tomó y se coloca en ese minuto del perfil de profundidad.
+  videos:
+    t: Los videos también
+    d: Los clips van junto a tus fotos y se reproducen en la propia inmersión.
+  colour:
+    t: Corregir color
+    d: Recupera los rojos que se llevó el agua, con un regulador para decidir cuánto. Hazlo con una foto o con toda la inmersión. El original no se modifica nunca.
+  weather:
+    t: El clima de ese día
+    d: Rellena el cielo, la temperatura del aire, la puesta de sol y la luna de cualquier inmersión, incluso de los años ochenta.
+  gas:
+    t: Gas y tanques
+    d: Aire, nitrox y trimix, varios tanques, presión inicial y final, y tu consumo de aire ya calculado.
+  kinds:
+    t: Tanque, apnea y esnórquel
+    d: Cada modalidad se numera y se cuenta por separado, y las sesiones de apnea guardan cada retención.
+  trips:
+    t: Viajes y cursos
+    d: Las inmersiones se agrupan solas en viajes, y así dos semanas en el mar Rojo se leen como un capítulo y no como una lista.
+  site-suggestions:
+    t: Se sabe el sitio
+    d: 'Empieza a escribir o párate en la orilla: miles de sitios de buceo con nombre, más todos los que has registrado tú.'
+  story:
+    t: Tus notas, hechas relato
+    d: En dispositivos con Apple Intelligence, convierte los datos y garabatos de una inmersión en un relato corto que da gusto leer. Se escribe en tu dispositivo.
+  ask:
+    t: Pregúntale a tu diario
+    d: “¿Cuándo vi un caballito de mar por última vez?”. Pregunta con tus palabras en dispositivos con Apple Intelligence. La respuesta sale de tus propias inmersiones y se elabora en tu dispositivo.
+  search-all:
+    t: Un buscador para todo
+    d: Inmersiones, sitios, personas, animales, fotos, señales y configuración, desde un solo campo.
+  recents:
+    t: Recuerda con quién y dónde
+    d: Tus últimos compañeros, guías, centros y sitios, a un toque en cada inmersión.
+  merge:
+    t: Fusionar y dividir
+    d: ¿Dos computadoras y una sola inmersión? Fusiona los dos registros y conserva ambos perfiles. ¿Saliste a superficie a mitad de la inmersión? Divídela en dos. Ambas cosas se pueden deshacer.
+  stickers:
+    t: Crear un sticker
+    d: Convierte una inmersión en un dibujito con Image Playground, en los dispositivos que lo tienen.
+  bluetooth:
+    t: Descarga por Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon y más. Vincúlala una vez y después basta un toque tras cada inmersión.
+  watch-ultra:
+    t: Apple Watch Ultra, automático
+    d: Las inmersiones que graba tu Watch llegan con su profundidad y su temperatura, listas para agregar. Sin cables y sin exportar nada.
+  import:
+    t: Tráete tu diario de siempre
+    d: 'UDDF, Subsurface, FIT y hojas de cálculo: se importa todo, en segundo plano y sin repetir nada.'
+  garmin:
+    t: Relojes Garmin
+    d: Exporta la inmersión desde Garmin Connect como archivo FIT y ábrela en {app}, con perfil, gases y apneas incluidos.
+  background:
+    t: Sigue sin ti
+    d: Las descargas largas y las importaciones grandes continúan mientras usas otra cosa, con el progreso en la pantalla bloqueada.
+  matching:
+    t: Sin duplicados
+    d: Cada descarga se asocia a la inmersión que ya habías registrado a mano y rellena solo lo que falta.
+  several:
+    t: Dos computadoras, una inmersión
+    d: Conserva las dos lecturas y cambia de una a otra en la gráfica.
+  open-in:
+    t: Abrir en {app}
+    d: Toca un archivo de inmersión en Mail, Archivos o Mensajes y entra directo.
+  journey:
+    t: Reproduce tu vida de buceo
+    d: Dale play y el mapa viaja de tu primera inmersión a la última, con el contador subiendo por el camino.
+  findings:
+    t: Lo que notaron los números
+    d: “Con corriente fuerte gastas un 9% más de aire”. “Con quien más ves es con Alex”. Cada dato dice en cuántas inmersiones se basa, y no aparece ninguno hasta que hay suficientes.
+  milestones:
+    t: 246 hitos
+    d: Por el agua fría, las madrugadas, los países nuevos, las inmersiones compartidas y fijarse en lo pequeño. Nunca por bajar más de lo debido.
+  air-use:
+    t: Consumo de aire
+    d: 'Cómo va cambiando con los años y qué lo cambia: la corriente, el frío, la profundidad, la compañía.'
+  world:
+    t: Tu mundo
+    d: Todos los países y mares en los que has buceado, comparados por visibilidad, temperatura, valoración y especies nuevas.
+  year:
+    t: Tu año
+    d: Cada día bajo el agua es un cuadrado; además, tus mejores meses y las novedades.
+  buddies-stats:
+    t: Tú y los demás
+    d: Cuántas inmersiones has compartido con cada persona, dónde y qué vieron juntos.
+  site-pages:
+    t: Una página para cada sitio
+    d: Todas tus inmersiones allí, lo que has visto, cómo suele estar y con quién fuiste.
+  your-sites:
+    t: Sitios de todas partes
+    d: Miles de sitios de buceo conocidos en el mapa, y otros nuevos que aparecen cuando los registra más de un buceador.
+  hidden-medals:
+    t: Medallas ocultas
+    d: No te vamos a arruinar la sorpresa.
+  teaser:
+    t: Algo nuevo en los días secos
+    d: Cuando llevas un tiempo sin bucear, el diario se abre con un pequeño dato sobre tus propias inmersiones.
+  signals:
+    t: 57 señales manuales en video
+    d: Hechas bajo el agua por un buceador con el equipo completo. Ponlas en cámara lenta o gíralas para verlas como las ve tu compañero.
+  planner:
+    t: Un planificador de inmersiones
+    d: Tiempo sin paradas, presión parcial de oxígeno y mejor mezcla mientras arrastras la profundidad, con aire o nitrox, y también en altitud o en agua dulce. Es para planificar y nunca sustituye a tu computadora.
+  trip-plan:
+    t: Tu próximo viaje, en un solo lugar
+    d: Fechas, cuenta regresiva, cómo suele estar el mar en esa época, el pronóstico cuando se acerca y lo que podrías ver.
+  practise:
+    t: Practica las señales
+    d: El teléfono hace de compañero. Tú dices qué significan.
+  buddy-check:
+    t: Un chequeo que habla
+    d: 'El chequeo de compañeros, leído paso a paso: espera a que digas que está hecho, y las manos mojadas no tocan el teléfono.'
+  conditions:
+    t: Mar y cielo
+    d: Temperatura del agua, olas, corrientes y viento del lugar al que vas, ahora y en un año normal.
+  packing:
+    t: Lista de equipaje
+    d: Una lista sensata para empezar, con tu propio equipo agregado, que vas marcando según entra en la bolsa.
+  emergency:
+    t: En una emergencia
+    d: Los números correctos del lugar donde estás, incluidas las líneas de emergencia de buceo, y qué hacer mientras esperas. Funciona sin señal y desde cualquier parte de la app.
+  emergency-details:
+    t: Tus datos, a mano
+    d: Seguro, información médica y a quién llamar, en una sola página que puedes mostrar. No sale de tu dispositivo a menos que decidas sincronizarla.
+  gear:
+    t: Equipo y mantenimiento
+    d: Cada regulador, computadora y traje con sus inmersiones contadas, y un aviso cuando toca mantenimiento o cambio de pila.
+  renewals:
+    t: Que no se venza nada
+    d: Un recordatorio antes de que venza tu seguro, tu cuestionario médico o tu certificación.
+  cert-cards:
+    t: Tarjetas de certificación
+    d: Las dos caras de todas tus tarjetas, sobre una escena acorde con el curso y en grande, para que se lean desde el otro lado del mostrador.
+  wallet:
+    t: Tarjetas en Apple Wallet
+    d: Agrega una certificación a Wallet y mantendrá al día tu número de inmersiones.
+  arrival:
+    t: Recordatorio al llegar
+    d: Si lo activas, {app} te propone registrar una inmersión cuando llegas a un sitio donde ya buceaste. Tu ubicación no sale nunca de tu dispositivo.
+  share-studio:
+    t: El estudio para compartir
+    d: Convierte una inmersión, un viaje o un animal en una imagen para una publicación, una historia o un mensaje. Tú eliges lo que sale y lo que no.
+  send-dive:
+    t: Envíasela a tus compañeros
+    d: Comparte los datos básicos de la inmersión y las fotos que elijas con todos los que estuvieron, directamente si están cerca o con un enlace. La revisan y pasa a su diario. También necesitan {app}.
+  buddy-swap:
+    t: Intercambio de tarjetas
+    d: Junta dos teléfonos y cada uno aparece en el diario del otro, con foto incluida.
+  share-video:
+    t: Un video corto de la inmersión
+    d: Se dibuja el perfil, entran nadando los animales, cae el pin en el mapa. De diez a treinta segundos, creados en tu dispositivo.
+  species-cards:
+    t: Presume de avistamiento
+    d: Una tarjeta para el propio animal, con sus nombres, su tamaño y dónde lo encontraste.
+  people:
+    t: Una página para cada persona
+    d: Todas las inmersiones que han compartido, de la primera a la última. Agrega una foto o corrige un nombre en todas a la vez.
+  contacts:
+    t: Elige de tus contactos
+    d: Agrega a un compañero desde tu agenda sin dar a {app} acceso al resto.
+  share-from-photos:
+    t: De Fotos a la inmersión
+    d: Comparte imágenes con {app} desde la app Fotos y encuentran su inmersión por la hora.
+  community:
+    t: Útil para otros buceadores
+    d: Tus avistamientos ayudan a mostrar a todos lo que hay por la zona, sin tu nombre, el lugar exacto ni la fecha. Desactívalo si lo prefieres.
+  iphone:
+    t: iPhone
+    d: Pensada para un solo pulgar en un barco que se mueve, con botones grandes y uno amarillo que siempre significa registrar una inmersión.
+  ipad:
+    t: iPad
+    d: En horizontal, la lista a un lado y la inmersión al otro; en vertical, una barra lateral estrecha; y firmas con el Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Una app de Mac de verdad: una ventana, barra lateral, atajos de teclado, arrastrar y soltar, y un control en la barra de menús.'
+  watch-app:
+    t: Apple Watch
+    d: Tu diario de un vistazo, complicaciones para tu próximo viaje y la profundidad máxima de tu nitrox girando la corona.
+  watch-site:
+    t: El sitio, en tu muñeca
+    d: Llega a un sitio donde ya buceaste y tu Watch puede mostrarte lo que viste allí la última vez.
+  widgets:
+    t: Widgets
+    d: Próximo viaje, última inmersión, un día como hoy, próximo hito, especie y señal del día, en todos los tamaños, en la pantalla de inicio, la pantalla bloqueada, En reposo y el escritorio del Mac.
+  live-activity:
+    t: En vivo los días de buceo
+    d: Tu intervalo en superficie va corriendo en la pantalla bloqueada entre inmersión e inmersión.
+  siri:
+    t: Siri y Atajos
+    d: Pregúntale cuándo buceaste por última vez o con quién, o pídele que registre una inmersión.
+  spotlight:
+    t: En Spotlight
+    d: Tus inmersiones, sitios y animales aparecen cuando buscas en el iPhone o el Mac.
+  controls:
+    t: Centro de control
+    d: Registra una inmersión o abre la página de emergencia desde el centro de control, la pantalla bloqueada o el botón de acción.
+  focus:
+    t: Enfoque para viajes de buceo
+    d: Mientras tienes activo el modo Enfoque del viaje, {app} se abre en ese viaje y deja las demás notificaciones para luego.
+  handoff:
+    t: Handoff
+    d: Empieza en el teléfono y termina en el Mac, justo donde lo dejaste.
+  health:
+    t: Salud de Apple
+    d: Guarda las inmersiones como entrenamientos subacuáticos si quieres que cuenten. Está desactivado hasta que tú lo pidas.
+  translation:
+    t: Notas en cualquier idioma
+    d: Una nota o descripción en otro idioma se puede traducir en tu dispositivo.
+  units:
+    t: Tus unidades
+    d: Metros o pies, bar o psi, Celsius o Fahrenheit, kilos o libras. Combínalas como quieras.
+  languages:
+    t: Los animales, en tu idioma
+    d: Nombres de especies en decenas de idiomas, incluido cómo se llaman en el país donde las viste.
+  offline:
+    t: Funciona sin señal
+    d: El registro, tu diario, las fotos y la guía de especies están en tu dispositivo. Los pronósticos en vivo y la búsqueda inteligente esperan educadamente a que vuelvas.
+  sync:
+    t: Siempre al día
+    d: Edita en el iPad y míralo en el teléfono. Si dos dispositivos modifican la misma inmersión, se conservan los dos cambios.
+  own-cloud:
+    t: Tus fotos siguen siendo tuyas
+    d: Viven en tu propia app Fotos de Apple o en tu iCloud, lo que elijas. Nosotros no las almacenamos y no hay que comprar espacio.
+  backups:
+    t: Copias de seguridad en tu poder
+    d: Una copia completa en la carpeta que elijas, un momento después de cada cambio.
+  email-backup:
+    t: Una copia por correo
+    d: Una vez al mes, si quieres, un enlace para descargarlo todo.
+  export:
+    t: Vete cuando quieras
+    d: Exporta todas las inmersiones en UDDF, que otros diarios de buceo saben leer, o como hoja de cálculo.
+  printed:
+    t: Un diario impreso
+    d: Convierte todas tus inmersiones, un viaje o un curso en un diario como es debido, en A4 o Carta, con fotos y espacio para las firmas.
+  bin:
+    t: Por si te arrepientes
+    d: Las inmersiones eliminadas esperan treinta días por si cambias de idea.
+  read-only:
+    t: Nunca de rehén
+    d: Si se acaba tu suscripción, podrás seguir abriendo cualquier inmersión y exportarlas todas.
+  privacy-first:
+    t: Sin anuncios ni rastreadores
+    d: No se vende nada y nadie te sigue. Las estadísticas de uso son anónimas y puedes desactivarlas.
+  big-logbooks:
+    t: Hecha para diarios grandes
+    d: Probada con 5,000 inmersiones, en dispositivos antiguos.
+animals:
+  '137206': Tortuga verde
+  '220083': Ídolo moro
+  '159559': Pez león común
+  '214557': Tiburón de puntas blancas de arrecife
+  '217502': Morena gigante
+  '210788': Pulpo diurno
+  '764917': Dragón azul
+  '278243': Raya águila moteada
+  '278400': Pez payaso ocellaris
+  '220001': Pez ángel emperador
+  '219683': Cirujano amarillo
+  '220317': Calamar de arrecife
+  '212237': Caballito de mar común
+  '1667027': Mourning cuttlefish
+  '217529': Morena cinta
+  '217851': Pez sapo pintado
+  '1026118': Manta oceánica
+  '273264': Pez mandarín
+  '135301': Medusa melena de león
+  '282248': Dragón de mar foliáceo
+  '220297': Camarón mantis arlequín
+search_words:
+  fish: pez, peces, pescado, pececito, pececillo
+  shark: tiburón, tiburones, escualo, escualos
+  ray: raya, pez raya, peces raya, chucho, chuchos, raya águila
+  slug: babosa, babosas, babosa de mar, babosas de mar, babosa marina, babosas marinas
+  nudibranch: nudibranquio, nudibranquios, nudi, nudis
+  crab: cangrejo, cangrejos, cangrejito, jaiba, jaibas, centolla, centollas
+  shrimp: camarón, camarones, camaroncito, gamba, gambas, langostino, langostinos
+  lobster: langosta, langostas, bogavante, bogavantes, cigarra de mar
+  octopus: pulpo, pulpos, pulpito
+  squid: calamar, calamares, calamarcito
+  cuttlefish: sepia, sepias, jibia, jibias, choco, chocos
+  jellyfish: medusa, medusas, aguamala, aguamalas, aguaviva, aguavivas, malagua, malaguas
+  coral: coral, corales, gorgonia, gorgonias
+  anemone: anémona, anémonas, anémona de mar, anémonas de mar
+  starfish: estrella de mar, estrellas de mar, estrella, estrellas
+  urchin: erizo, erizos, erizo de mar, erizos de mar
+  snail: caracol, caracoles, caracol de mar, caracola, caracolas
+  shell: concha, conchas
+  clam: almeja, almejas, almeja gigante, almejas gigantes, tridacna, bivalvo
+  worm: gusano, gusanos, gusano de mar, gusanos de mar
+  sponge: esponja, esponjas
+  turtle: tortuga, tortugas, tortuga marina, tortugas marinas
+  snake: serpiente, serpientes, serpiente de mar, serpientes de mar, serpiente marina, serpientes marinas
+  whale: ballena, ballenas
+  dolphin: delfín, delfines
+  seal: foca, focas, león marino, leones marinos, lobo marino, lobos marinos
+  eel: anguila, anguilas, congrio, congrios
+  seahorse: caballito de mar, caballitos de mar, caballito, caballitos, caballo de mar, hipocampo
+  manta: manta, mantas, mantarraya, mantarrayas, manta raya, mantas raya
+  stingray: pastinaca, pastinacas, raya látigo, rayas látigo
+  moray: morena, morenas
+  barracuda: barracuda, barracudas, picuda, picudas
+  lionfish: pez león, peces león, pez escorpión volador
+  clownfish: pez payaso, peces payaso, payaso, payasos, nemo
+  butterflyfish: pez mariposa, peces mariposa, mariposa, mariposas
+  parrotfish: pez loro, peces loro, loro, loros
+  pufferfish: pez globo, peces globo, botete, botetes, tamboril, tamboriles, globo, globos
+  hammerhead: pez martillo, peces martillo, tiburón martillo, tiburones martillo, martillo, martillos
+  black: negro, negra, negros, negras, oscuro, oscura, oscuros, oscuras
+  white: blanco, blanca, blancos, blancas
+  grey: gris, grises, plateado, plateada, plateados, plateadas, plata
+  yellow: amarillo, amarilla, amarillos, amarillas, dorado, dorada, dorados, doradas
+  orange: naranja, naranjas, anaranjado, anaranjada, anaranjados, anaranjadas
+  red: rojo, roja, rojos, rojas, rojizo, rojiza, colorado, colorada
+  pink: rosa, rosas, rosado, rosada, rosados, rosadas, fucsia
+  purple: morado, morada, morados, moradas, violeta, violetas, púrpura, lila
+  blue: azul, azules, azulado, azulada, celeste, turquesa
+  green: verde, verdes, verdoso, verdosa
+  brown: café, cafés, marrón, marrones, pardo, parda, pardos, pardas, castaño, castaña, beige
+  tiny: diminuto, diminuta, diminutos, diminutas, minúsculo, minúscula, enano, enana, muy pequeño, muy pequeña
+  small: pequeño, pequeña, pequeños, pequeñas, pequeñito, pequeñita, chico, chica, chicos, chicas, chiquito, chiquita
+  big: grande, grandes, gran, grandote
+  huge: enorme, enormes, gigante, gigantes, gigantesco, gigantesca, muy grande, inmenso, inmensa
+  long: largo, larga, largos, largas, alargado, alargada, alargados, alargadas
+  thin: fino, fina, finos, finas, delgado, delgada, delgados, delgadas, estrecho, estrecha
+  round: redondo, redonda, redondos, redondas, gordo, gorda, gordos, gordas, redondeado, redondeada
+  flat: plano, plana, planos, planas, aplanado, aplanada, aplastado, aplastada
+  striped: a rayas, de rayas, rayas, rayado, rayada, rayados, rayadas, franjas, líneas, listado, listada, bandas
+  spotted: manchas, mancha, con manchas, manchado, manchada, manchados, manchadas, moteado, moteada, moteados, moteadas, motas, lunares, puntos, puntitos, pintas
+  spiky: espinas, espinoso, espinosa, espinosos, espinosas, púas, pinchos, pincha, puntiagudo, puntiaguda
+  transparent: transparente, transparentes, translúcido, translúcida, translúcidos, translúcidas
+  legs: patas, pata, patitas, piernas
+  claws: pinzas, pinza, tenazas
+  tentacles: tentáculos, tentáculo
+  arms: brazos, brazo
+  wings: alas, ala
+  skip: un, una, unos, unas, el, la, los, las, lo, con, y, e, o, de, del, en, a, al, es, era, que, yo, vi, vimos, he visto, muy, mucho, mucha, muchos, muchas, parece, parecía, parecido a, como, tipo, color, de color, animal, bicho, cosa, algo, tenía, tiene
+computers:
+  title: ¿Está la tuya *en la lista*?
+  lede: '{app} lee {n} computadoras de buceo de {m} fabricantes. Si la tuya no está, también sirve cualquiera cuya app pueda exportar archivos UDDF, FIT o CSV.'
+  search: Busca tu computadora de buceo
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} computadoras de buceo'
+  none: Aún no está en la lista. Exporta un archivo UDDF, FIT o CSV desde su propia app o escríbenos y pídelo.
+  bluetooth: Por Bluetooth
+  garmin: Desde los archivos que exporta Garmin Connect
+  apple: Desde Salud de Apple, automáticamente
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Explorador de vida marina: 2,280 animales'
+  meta_description: Busca entre 2,280 animales marinos ilustrados por nombre, color o descripción. Mira su tamaño, profundidad, distribución, dieta y nombres en otros idiomas.
+  title: Conoce a los *vecinos*.
+  lede: Toca un animal y míralo nadar. Es solo una muestra de la guía que lleva {app}, que conoce más de 13,000 especies.
+  search: Buscar por nombre o descripción
+  placeholder: Pez naranja diminuto, raya águila, pez largo y fino…
+  colours: Colores
+  groups_label: Tipo
+  all: Todo
+  sort: Ordenar
+  sorts:
+  - Más vistos
+  - De la A a la Z
+  - Primero los más grandes
+  - Primero los más pequeños
+  count: '{n} animales'
+  none: Aquí no hay nada que coincida. En la app puedes describirlo con una frase y la IA averigua qué era.
+  reset: Empezar de nuevo
+  surprise: Sorpréndeme
+  close: Cerrar
+  previous: Animal anterior
+  next: Animal siguiente
+  also: También llamado
+  size: Alcanza
+  size_diver: Junto a un buceador
+  size_hand: Junto a una mano
+  depth: Profundidad habitual
+  water: Agua
+  range: Dónde se ha registrado
+  habitat: Vive en
+  life: Longevidad
+  life_years: Hasta {n} años
+  seen: Más vistos
+  seen_rank: Número {n} de 2,280
+  care: Ten cuidado
+  assessed: Evaluación de {y}.
+  wiki: Leer más en Wikipedia
+  ai_title: En la app, solo tienes que describirlo.
+  ai: “Una cosa marrón y plana, con manchas azules, que se enterró en la arena”. {app} usa IA para averiguar lo que viste a partir de una frase así. Esta página busca por nombre, color, tamaño y tipo.
+  diet: Come
+  looks: Sus otros aspectos
+  names: En otros idiomas
+  names_more: Mostrar los {n}
+  status: Cómo le va
+  photo: Ilustración basada en una foto de {x}
+  drawing: Ilustración de {app}
+  in_app: ¿Viste uno? Regístralo en {app}.
+  link: Copy a link
+  copied: Copiado
+  data: 'Datos de las especies: Wikipedia, Wikidata, WoRMS e iNaturalist. Consulta la página de licencias.'
+  group:
+    fish: Peces
+    shark_ray: Tiburones y rayas
+    nudibranch: Nudibranquios y babosas de mar
+    octopus_squid: Pulpos, calamares y sepias
+    crustacean: Cangrejos, camarones y langostas
+    mammal: Ballenas, delfines y focas
+    reptile: Tortugas y serpientes marinas
+    cnidarian: Corales, anémonas y medusas
+    echinoderm: Estrellas y erizos de mar
+    snail: Caracoles marinos
+    bivalve: Almejas y vieiras
+    worm: Gusanos
+    sponge: Esponjas
+    tunicate: Ascidias
+    flatworm: Gusanos planos
+    bryozoan: Briozoos
+    comb_jelly: Ctenóforos
+    chiton: Quitones
+  colour:
+    black: Negro
+    white: Blanco
+    grey: Gris
+    yellow: Amarillo
+    orange: Naranja
+    red: Rojo
+    pink: Rosa
+    purple: Morado
+    blue: Azul
+    green: Verde
+    brown: Marrón
+  hab:
+    coral_reef: Arrecife de coral
+    rocky_reef: Arrecife rocoso
+    sand: Arena
+    intertidal: La orilla
+    open_water: Mar abierto
+    estuary: Estuarios
+    seagrass: Praderas marinas
+    rubble: Cascajo
+    mud: Fango
+    mangrove: Manglares
+    wall: Paredes
+    kelp: Kelp
+    cave: Cuevas
+    wreck: Naufragios
+    deep_water: Aguas profundas
+  diets:
+    invertebrates: Pequeños invertebrados
+    fish: Peces
+    algae: Algas
+    plankton: Plancton
+    detritus: Las sobras
+    filter_feeder: Lo que traiga la corriente
+    sponges: Esponjas
+    coral: Coral
+    omnivore: Casi cualquier cosa
+    seagrass: Plantas marinas
+    carrion: Carroña
+    jellyfish: Medusas
+    parasites: Parásitos
+  danger:
+    territorial: Territorial
+    venomous_spines: Espinas venenosas
+    may_bite: Puede morder
+    stings: Pica
+    sharp_spines: Espinas afiladas
+    venomous_barb: Aguijón venenoso
+    venomous_bite: Mordedura venenosa
+    large_shark: Dale espacio
+    venomous_dart: Dardo venenoso
+    stinging_bristles: Cerdas urticantes
+  iucn:
+    LC: Preocupación menor
+    NT: Casi amenazado
+    VU: Vulnerable
+    EN: En peligro
+    CR: En peligro crítico
+    DD: Datos insuficientes
+    EW: Extinto en estado silvestre
+    EX: Extinto
+  iucn_note:
+    LC: Muy extendido y, por ahora, sin problemas.
+    NT: Cerca de estar amenazado.
+    VU: Con riesgo alto de extinguirse en estado silvestre.
+    EN: Con riesgo muy alto de extinguirse en estado silvestre.
+    CR: Con riesgo extremadamente alto de extinguirse en estado silvestre.
+    DD: Nadie ha contado suficientes como para saberlo.
+    EW: No queda ninguno en estado silvestre.
+    EX: No queda ninguno.
+  look:
+    male: Macho
+    female: Hembra
+    juvenile: Juvenil
+signalpage:
+  meta_title: 'Señales de buceo: 57 señales manuales en video'
+  meta_description: 'Aprende 57 señales manuales de buceo con videos cortos bajo el agua: OK, problema, poco aire, parada de seguridad, tiburón, raya, tortuga y más.'
+  title: Dilo con las *manos*.
+  lede: 57 señales submarinas, en video. Mira una, ponla en cámara lenta, dale la vuelta y comprueba si la reconocerías a 18 metros.
+  groups:
+    all: Las 57
+    basics: Básicas
+    air: Aire
+    problems: Problemas
+    life: Vida marina
+  mirror: Vista del compañero
+  mirror_off: Tu vista
+  slow: En cámara lenta
+  normal: Velocidad normal
+  practise: Practicar
+  practise_lede: Diez señales. Di qué te está contando tu compañero.
+  start: Empezar
+  score: '{n} de {x}'
+  score_all: Todas. Contigo sí que buceábamos.
+  score_most: Bien. Repasa las que fallaste.
+  score_few: Convendría un repaso antes de entrar al agua.
+  again: Otra vez
+  stop: Volver a todas las señales
+  question: Señal {n} de {x}
+  note: Las señales varían según el país, la agencia y el centro de buceo. Acuérdalas siempre con tu compañero antes de entrar al agua.
+  in_app: También están en la app, sin conexión, para la camioneta de camino.
+support:
+  title: Ayuda
+  meta_title: Ayuda y contacto
+  meta_description: 'Ayuda con {app}, el diario de buceo para iPhone, iPad, Mac y Apple Watch. Pregunta, avisa de un problema o propón una idea: te responde una persona.'
+  intro: Envía un mensaje y le llegará a la persona que hace {app}. Lo normal es recibir respuesta en un par de días.
+  form_title: Escríbenos
+  kind_label: ¿De qué se trata?
+  kind_question: Una pregunta
+  kind_idea: Una idea
+  kind_bug: Algo no funciona
+  message_label: Tu mensaje
+  message_placeholder: ¿Qué pasó o qué te gustaría saber?
+  email_label: Tu correo
+  email_hint: Solo se usa para responderte. Déjalo en blanco si no necesitas respuesta.
+  send: Enviar
+  sending: Enviando…
+  sent: Enviado. Gracias.
+  failed: No se pudo enviar. Escribe a {email}, por favor.
+  too_short: Escribe un poco más, por favor.
+  bad_email: Esa dirección de correo no parece correcta.
+  email_us: ¿Prefieres el correo? Escribe a {email}.
+  topics_title: Respuestas rápidas
+  topics:
+  - q: ¿Cómo conecto mi computadora de buceo?
+    a: Pon la computadora en modo Bluetooth o PC, ve en {app} a “Tú > Computadoras de buceo” y elígela en la lista. Después de la primera vez, basta un toque para descargar las inmersiones nuevas. Si no aparece, verifica que el Bluetooth esté activado y que la app del fabricante no esté ya conectada a ella.
+  - q: ¿Cómo importo mis inmersiones de Garmin?
+    a: En el sitio web de Garmin Connect, abre la inmersión y elige “Exportar original” en el menú del engranaje. Abre en {app} el archivo que obtengas o elígelo desde “Importar y exportar”.
+  - q: ¿Cómo traigo mi diario anterior?
+    a: Ve a “Tú > Importar y exportar”. {app} lee archivos UDDF, Subsurface, FIT y CSV. Para un diario en papel, elige “Diario en papel”, fotografía las páginas y revisa cada inmersión antes de guardarla.
+  - q: ¿Cómo cancelo mi suscripción?
+    a: En el iPhone o el iPad, abre Configuración, toca tu nombre, después “Suscripciones” y elige {app}. En el Mac, abre el App Store, haz clic en tu nombre y después en “Configuración de la cuenta”. Lo conservas todo hasta que termine el periodo que has pagado.
+  - q: Me suscribí, pero no aparece
+    a: Verifica que iniciaste sesión con la misma cuenta de Apple con la que la compraste y con la misma cuenta de {app}; después abre la página de la suscripción desde “Tú” y toca “Restaurar compras”. Si no funciona, escríbenos.
+  - q: ¿Cómo pido un reembolso?
+    a: Apple gestiona todos los pagos del App Store. Solicítalo en reportaproblem.apple.com y Apple decidirá.
+  - q: ¿Cómo lo exporto o lo elimino todo?
+    a: “Importar y exportar” guarda todas tus inmersiones en un archivo. Para eliminar tu cuenta y todo lo que conservamos, ve a “Tú > Cuenta y sincronización” y elige “Eliminar cuenta”.
+  - q: Falta una especie o hay un dato incorrecto
+    a: Cuéntanoslo con el formulario de arriba o usa “¿No lo encuentras?” en el selector de animales de la app. Una foto ayuda.
+  more_title: Preguntas frecuentes
+legal:
+  updated: 'Última actualización: {date}'
+  on_page: En esta página
+privacy:
+  title: Política de privacidad
+  meta_title: Política de privacidad
+  meta_description: Qué guarda {app}, dónde, quién más interviene y cómo consultarlo, exportarlo o eliminarlo. Sin anuncios, sin rastreadores y sin vender nada.
+  lede: '{app} es obra de {developer}, una sola persona en el Reino Unido, que es responsable de tu información. En pocas palabras: tu diario es tuyo, no hay anuncios ni rastreadores y nunca se vende nada.'
+  sections:
+  - h: Tu cuenta
+    p:
+    - Necesitas una cuenta para que tu diario pueda sincronizarse y recuperarse. Inicias sesión con Apple, con Google o con tu dirección de correo electrónico. Guardamos tu dirección de correo, tu nombre si lo compartes y qué método de inicio de sesión usaste. Los utilizamos para gestionar tu cuenta y responderte, nunca con fines de marketing.
+  - h: Tu diario de buceo
+    p:
+    - Las inmersiones, los sitios de buceo, los nombres de personas, los avistamientos, las certificaciones, el equipo y las opciones de configuración que introduces se guardan en tus dispositivos y, para que todos coincidan y no se pierda nada, en nuestros servidores de Cloudflare. Se envían mediante una conexión cifrada y solo se usan para devolvértelos.
+    - Los datos médicos y de emergencia permanecen en tu dispositivo, salvo que actives su sincronización. Las fotos que agregas a tus compañeros y las personas que vinculas con tus contactos permanecen en tu dispositivo.
+  - h: Fotos y videos
+    p:
+    - 'Tus fotos y videos se quedan contigo. Tú eliges si {app} los enlaza en la app Fotos de Apple o guarda copias en tu propio iCloud. Nosotros no los recibimos nunca, con una excepción: si marcas fotos al enviar una inmersión a alguien, se guardan copias pequeñas en nuestros servidores para que puedan recogerse y se eliminan a los 30 días.'
+    - Corregir colores, leer un diario en papel, escuchar un registro por voz, escribir el relato de una inmersión y responder a preguntas sobre tu diario son procesos que se realizan en tu dispositivo.
+  - h: Enviar una inmersión
+    p:
+    - Si envías una inmersión mediante un enlace, cualquiera que lo tenga podrá ver durante 30 días sus datos básicos (sitio, hora, profundidad, animales y las fotos que marcaste). No se incluyen tus notas, tu valoración ni las firmas. El envío a teléfonos cercanos va directamente de un teléfono al otro.
+  - h: Avistamientos y sitios de buceo
+    p:
+    - Para mostrar a los buceadores lo que hay por la zona, los avistamientos se comparten sin tu nombre, redondeados a un área de unos 150 km de ancho y al mes, y solo aparecen cuando al menos dos buceadores han comunicado la misma especie allí. El nombre y la posición de un sitio de buceo nuevo aparecen para los demás cuando dos buceadores lo han registrado. Puedes dejar de compartirlos en “Tú > Privacidad”.
+  - h: Búsqueda inteligente
+    p:
+    - Cuando describes un animal con tus palabras, la descripción se envía a través de nuestro servidor a Anthropic, cuyo modelo Claude sugiere qué especies podrían ser. No se envía con tu nombre, tu cuenta ni tu ubicación, y Anthropic no la usa para entrenar sus modelos. Las búsquedas normales por nombre se hacen en tu dispositivo.
+  - h: Ubicación
+    p:
+    - '{app} solicita tu ubicación solo para sugerir sitios de buceo, mostrar lo que hay cerca y obtener las condiciones. Si activas el recordatorio al llegar, tu iPhone detecta los sitios donde ya buceaste, y esa información nunca sale del dispositivo. Para obtener el clima, el estado del mar y los mapas, se envía una posición a Apple Weather, Mapas de Apple, NASA POWER o Copernicus Marine Service, sin decir quién eres.'
+  - h: Salud, Wallet y otras funciones de Apple
+    p:
+    - Con tu permiso, {app} lee de la app Salud de Apple las inmersiones, la profundidad y la temperatura del agua que ha grabado tu Apple Watch y, solo si lo activas, guarda en ella tus inmersiones como entrenamientos. La información de salud nunca se usa para nada más ni se comparte. Cuando agregas una certificación a Apple Wallet, sus datos pasan por nuestro servidor solo el tiempo necesario para firmar la tarjeta y no se conservan.
+  - h: Copias de seguridad por correo
+    p:
+    - Si activas las copias de seguridad mensuales, se sube una copia de tu diario y se te envía por correo un enlace de descarga privado. Conservamos las diez copias más recientes y las eliminamos todas si eliminas tu cuenta. Cualquiera que tenga el enlace puede descargar esa copia, así que trata ese correo con cuidado.
+  - h: Pagos
+    p:
+    - Apple gestiona todos los pagos. Recibimos la confirmación de que una suscripción está activa, se ha renovado o se ha reembolsado, pero nunca los datos de tu tarjeta, tu nombre ni tu dirección.
+  - h: Informes de errores y estadísticas en la app
+    p:
+    - Si la app se cierra por un error, se envía un informe a Sentry, en la Unión Europea, con el tipo de dispositivo y lo que estaba haciendo la app. No contiene nada de tu diario.
+    - '{app} también cuenta qué funciones se usan, de forma anónima, con nuestro propio servicio en Cloudflare. Nunca incluye nada que hayas escrito, nombres, lugares ni nada que te identifique. Puedes desactivarlo en “Tú > Privacidad”.'
+  - h: Este sitio web
+    p:
+    - 'El sitio web no instala cookies y no tiene anuncios ni rastreadores. Contamos las visitas con ese mismo servicio propio: la página, el sitio desde el que llegaste, el país y el tipo de dispositivo, sin guardar nada en tu dispositivo y sin nada que te identifique. Los errores de una página se comunican a Sentry sin datos personales. Si eliges un idioma, tu navegador lo recuerda. La foto que pruebes en la demostración de color no sale nunca de tu dispositivo.'
+    opt_out: true
+  - h: Los mensajes que nos envías
+    p:
+    - Si nos escribes, usamos tu mensaje y tu dirección de correo para responderte y conservamos la conversación en nuestro correo por si vuelves a escribir. Pídenoslo y la eliminaremos.
+  - h: Quién más interviene
+    p:
+    - Cloudflare (servidores, almacenamiento y envío de correos), Apple (inicio de sesión, pagos, mapas, clima), Google (inicio de sesión, si lo eliges), Sentry (informes de errores) y Anthropic (búsqueda inteligente) tratan información por encargo nuestro, solo para realizar esas tareas. Algunas de estas empresas están fuera del Reino Unido y de la Unión Europea, con las garantías contractuales estándar que exige la ley.
+  - h: Cuánto tiempo conservamos los datos
+    p:
+    - Tu diario se conserva mientras tengas una cuenta, incluso después de que termine una suscripción, para que puedas volver a él. Las inmersiones eliminadas se pueden recuperar durante 30 días. Cuando eliminas tu cuenta, todo lo vinculado a ella se elimina de nuestros servidores de inmediato y de las copias de seguridad de la base de datos en un plazo de 30 días.
+  - h: Tus derechos
+    p:
+    - Puedes ver y corregir todo en la app, exportarlo entero desde “Importar y exportar” y eliminar tu cuenta desde “Cuenta y sincronización”. También puedes pedirnos una copia, una corrección o la eliminación, u oponerte a cómo se usa algo, escribiendo a {email}. Si la respuesta no te satisface, puedes reclamar ante tu autoridad de protección de datos, que en el Reino Unido es la Information Commissioner's Office.
+  - h: Menores
+    p:
+    - '{app} no está dirigida a menores de 13 años y no conservamos a sabiendas información sobre ellos. Si crees que la tenemos, escríbenos y la eliminaremos.'
+  - h: Cambios
+    p:
+    - Si esta política cambia, también cambia la fecha del principio. Si un cambio es importante, la app te avisará antes de que entre en vigor.
+privacy_opt:
+  counted: Las visitas de este navegador se cuentan, de forma anónima.
+  not_counted: Las visitas de este navegador no se cuentan.
+  out: No contar mis visitas
+  in: Volver a contar mis visitas
+terms:
+  title: Condiciones del servicio
+  meta_title: Condiciones del servicio
+  meta_description: 'Las condiciones de uso de {app}: tu cuenta, la suscripción y la prueba gratuita, la seguridad en el buceo, tu contenido y las responsabilidades.'
+  lede: Estas son las condiciones entre tú y {developer}, que hace {app}, para usar la app, el servicio que hay detrás y este sitio web. Al usarlos, aceptas estas condiciones.
+  sections:
+  - h: Bucear es responsabilidad tuya
+    p:
+    - '{app} es un diario de buceo y una ayuda para planificar. No es una computadora de buceo, ni un planificador de descompresión, ni un dispositivo médico, ni un servicio de emergencias. El buceo puede causarte lesiones o la muerte. Bucea dentro de los límites de tu formación, usa una computadora de buceo y tablas actualizadas, verifica tu gas y no te bases nunca en {app} para una decisión que afecte a tu seguridad.'
+    - Los tiempos sin paradas, los cálculos de gas, los pronósticos, las advertencias sobre especies, los números de emergencia y todo lo demás que contiene la app pueden ser incorrectos o estar desactualizados. Verifica en otra fuente todo lo que sea importante. En una emergencia, llama primero a los servicios de emergencia locales.
+  - h: Tu cuenta
+    p:
+    - Necesitas una cuenta y tener 13 años o más. Si no has alcanzado la mayoría de edad donde vives, tu padre, tu madre o tu tutor legal debe aceptar estas condiciones por ti. Mantén seguros tus datos de inicio de sesión y avísanos si crees que otra persona los ha usado.
+  - h: Prueba y suscripción
+    p:
+    - Las cuentas nuevas pueden usarlo todo durante {days} días sin dar datos de pago. Después, la suscripción cuesta {yearly} al año o {monthly} al mes, o el precio que muestre el App Store para tu país.
+    - Pagas a través de tu cuenta de Apple cuando confirmas la compra. La suscripción se renueva automáticamente al final de cada periodo, salvo que desactives la renovación al menos 24 horas antes en la configuración de tu cuenta de Apple. Se aplican las normas de Apple sobre reembolsos, además de cualquier derecho de desistimiento o cancelación que te reconozca la ley.
+    - Sin suscripción, tu diario es de solo lectura. Puedes seguir viéndolo y exportándolo entero. Si el precio sube, Apple te avisará antes y te pedirá que lo aceptes cuando la ley lo exija.
+  - h: La licencia de uso de la app
+    p:
+    - Puedes usar {app} en los dispositivos Apple que poseas o controles, según lo permitan las normas del App Store y el contrato de licencia estándar de Apple. No puedes copiar, vender ni desmontar la app, extraer datos del servicio de forma automatizada ni usarlo de un modo que perjudique a otras personas o impida su funcionamiento. Las partes de código abierto y los datos de la app tienen sus propias licencias, que se enumeran en la página de licencias.
+  - h: Lo que introduces
+    p:
+    - Tu diario, tus fotos y tus notas te pertenecen. Nos das permiso para almacenarlos y tratarlos solo en la medida necesaria para prestarte el servicio. Los avistamientos y los nombres de sitios de buceo compartidos de forma anónima, como describe la política de privacidad, pueden combinarse y mostrarse a otros buceadores de forma permanente.
+    - Comparte solo aquello que tengas derecho a compartir y sé amable con las personas que aparecen.
+  - h: Cambios y disponibilidad
+    p:
+    - Nos esforzamos por mantener {app} en funcionamiento, pero no podemos prometer que esté siempre disponible ni libre de errores. Las funciones pueden cambiar. Si alguna vez cerramos el servicio, te avisaremos con una antelación razonable y te daremos tiempo para exportar tu diario.
+  - h: Fin del servicio
+    p:
+    - Puedes eliminar tu cuenta en cualquier momento. Podemos suspender una cuenta que incumpla estas condiciones o ponga en riesgo el servicio, y te permitiremos exportar tu diario salvo que la ley lo impida.
+  - h: De qué somos responsables
+    p:
+    - Nada en estas condiciones limita nuestra responsabilidad por muerte o lesiones causadas por nuestra negligencia, por fraude ni por cualquier otra cosa que la ley no nos permita limitar, y tus derechos como consumidor no se ven afectados. Más allá de eso, solo respondemos de las pérdidas que fueran una consecuencia previsible de nuestro incumplimiento de estas condiciones, y no de las pérdidas empresariales. En la medida en que la ley lo permita, nuestra responsabilidad total ante ti se limita a lo que hayas pagado por {app} en los últimos doce meses.
+  - h: La ley aplicable
+    p:
+    - Se aplica la ley de Inglaterra y Gales. Si eres consumidor en otro lugar, conservas la protección de la ley de donde vives y puedes presentar una reclamación ante tus propios tribunales.
+  - h: Cambios en estas condiciones
+    p:
+    - Podemos actualizar estas condiciones. Si un cambio es importante, te lo diremos en la app antes de que entre en vigor y, si no estás de acuerdo, puedes dejar de usar {app} y exportar tu diario.
+  - h: Contacto
+    p:
+    - Escribe a {email}.
+licence:
+  title: Licencias
+  meta_title: Licencias
+  meta_description: La licencia de uso de {app} y el software de código abierto, las tipografías, las fotografías y los datos abiertos que ayudan a hacerla posible.
+  lede: El contrato para usar la app y nuestro agradecimiento a las personas cuyo trabajo lleva dentro.
+  app_title: Usar {app}
+  app_body: Al descargar {app} del App Store aceptas el contrato de licencia de usuario final estándar de Apple, junto con nuestras {terms}. En resumen, puedes usar la app en los dispositivos Apple que poseas o controles, y se te concede bajo licencia, no se te vende.
+  app_link: Leer el contrato estándar de Apple
+  software_title: Software de código abierto
+  software_body: '{app} usa estos proyectos. Sus licencias nos obligan a decirlo, y lo hacemos con gusto.'
+  source_offer: libdivecomputer y LibDCSwift se usan bajo la licencia LGPL. Para solicitar su código fuente tal como se usa en la app, o lo necesario para volver a enlazarlos, escribe a {email}.
+  data_title: Datos abiertos
+  photos_title: Fotografías e ilustraciones
+  photos_body: Las ilustraciones de animales son de {app}, muchas de ellas basadas en fotografías compartidas con licencias abiertas. Todos los autores figuran en los {credits}. Las fotografías de buceo de este sitio son de Pexels, de los fotógrafos que se indican abajo.
+  items:
+    libdivecomputer: Se comunica con las computadoras de buceo
+    libdcswift: Conecta libdivecomputer con los dispositivos Apple
+    sentry: Informa de los errores
+    font: La tipografía de la app y de este sitio
+    osm: Sitios de buceo. © colaboradores de OpenStreetMap
+    worms: Nombres científicos y clasificación
+    inaturalist: Dónde y cuándo se ven las especies, y nombres comunes
+    rls: Qué especies registran los buceadores de arrecife
+    wikidata: Nombres en muchos idiomas y estado de conservación
+    wikipedia: Datos de las especies, reescritos y abreviados
+    naturalearth: Los contornos de los continentes
+    copernicus: Temperatura del mar, olas y corrientes. Generado con información del E.U. Copernicus Marine Service
+    nasa: El clima de inmersiones antiguas, del proyecto POWER del NASA Langley Research Center
+    appleweather: El clima de inmersiones recientes y los pronósticos
+credits:
+  title: Créditos de las imágenes
+  meta_title: Créditos de las imágenes
+  meta_description: Los fotógrafos cuyas imágenes con licencia abierta ayudaron a {app} a ilustrar su guía de vida marina.
+  lede: Las ilustraciones de animales de {app} se dibujaron a partir de fotografías de referencia, muchas compartidas por gente generosa con licencias abiertas. Estos son los fotógrafos y los animales que fotografiaron.
+  search: Buscar fotógrafos o animales
+  count: '{n} imágenes'
+  loading: Cargando la lista…
+signals:
+  ok:
+    t: OK
+    d: Pulgar e índice formando un círculo, los demás dedos estirados. Se pregunta y se responde con el mismo gesto.
+  okSurface:
+    t: OK en superficie
+    d: Los dos brazos en círculo sobre la cabeza, o una mano plana encima de la cabeza.
+  up:
+    t: Subir
+    d: Pulgar hacia arriba. Pone fin a la inmersión; no significa “bien”.
+  down:
+    t: Bajar
+    d: Pulgar hacia abajo.
+  stop:
+    t: Alto
+    d: Mano plana levantada, con la palma hacia fuera.
+  slowDown:
+    t: Más despacio
+    d: Mano plana, palma hacia abajo, bajándola despacio con toques suaves.
+  level:
+    t: Mantén esta profundidad
+    d: Mano plana, palma hacia abajo, moviéndola de lado a lado.
+  lookAtMe:
+    t: Mira
+    d: Dos dedos señalando tus ojos y después lo que hay que mirar.
+  stayTogether:
+    t: Permanecer juntos
+    d: Los dos índices juntos, uno al lado del otro.
+  direction:
+    t: En esta dirección
+    d: Mano plana señalando la dirección, con los dedos juntos.
+  safetyStop:
+    t: Parada de seguridad
+    d: 'Mano plana, palma hacia abajo, y debajo tres dedos de la otra mano levantados: tres minutos aquí.'
+  followMe:
+    t: Sígueme
+    d: Señálate y después lleva la mano hacia delante, en la dirección en la que vas.
+  turnAround:
+    t: Dar la vuelta
+    d: Índice hacia arriba, dibujando un círculo en el agua.
+  comeHere:
+    t: Ven aquí
+    d: Palma hacia arriba, llamando con los dedos hacia ti.
+  watchMe:
+    t: Obsérvame
+    d: Dos dedos señalando los ojos de tu compañero y después los tuyos.
+  danger:
+    t: Peligro
+    d: Puño cerrado con el brazo extendido y después señala el peligro.
+  checkBuoyancy:
+    t: Controla tu flotabilidad
+    d: Señala el inflador del chaleco de tu compañero y después balancea la mano plana, palma hacia abajo, suavemente arriba y abajo. Esta señal varía según el instructor.
+  armsStill:
+    t: No uses los brazos
+    d: Cruza los brazos sobre el pecho y mantenlos quietos; después señala a tu compañero. Esta señal varía según el instructor.
+  checkAir:
+    t: ¿Cuánto aire te queda?
+    d: Dos dedos dando toques en la palma abierta, o señala el manómetro de tu compañero. Responde con tu presión en dedos.
+  barLeft:
+    t: Bares restantes
+    d: Cada dedo son 10 bar, así que siete dedos significan 70 bar. Por encima de 100 bar, haz primero la T de 100 y después agrega las decenas.
+  halfTank:
+    t: 100 bar
+    d: 'Una mano plana sobre la otra formando una T: más o menos medio tanque, o 1,500 psi. A menudo, el momento de iniciar el regreso.'
+  lowAir:
+    t: 50 bar
+    d: 'Un puño contra el pecho: estás en la reserva, unos 700 psi. Es hora de subir con tu compañero.'
+  outOfAir:
+    t: Sin aire
+    d: Mano plana cortando a la altura de la garganta. Ve al regulador de emergencia de tu compañero.
+  shareAir:
+    t: Compartir aire
+    d: 'Dedos dando toques en la boca: necesito tu regulador de emergencia.'
+  problem:
+    t: Algo va mal
+    d: Mano plana oscilando de lado a lado y después señala el problema.
+  ears:
+    t: Problema de oídos
+    d: 'Señala el oído y después haz oscilar la mano plana: no puedo compensar.'
+  unwell:
+    t: No me siento bien
+    d: Con los dedos apuntando hacia ti, dibuja un óvalo grande delante de la cabeza y el cuerpo.
+  cold:
+    t: Tengo frío
+    d: Brazos cruzados, como abrazándote.
+  cramp:
+    t: Calambre
+    d: Agarra el músculo acalambrado y señálalo.
+  distressSurface:
+    t: Ayuda (en superficie)
+    d: Mueve un brazo de lado a lado por encima de la cabeza.
+  shark:
+    t: Tiburón
+    d: Mano plana en vertical sobre la frente, como una aleta.
+  hammerhead:
+    t: Pez martillo
+    d: Un puño a cada lado de la cabeza.
+  ray:
+    t: Manta
+    d: Los dos brazos abiertos a los lados, aleteando despacio como alas.
+  stingray:
+    t: Raya látigo
+    d: Una mano plana deslizándose sobre la otra, o un dedo marcando puntos en el dorso de la mano si es una raya de puntos azules.
+  turtle:
+    t: Tortuga
+    d: Una mano plana sobre la otra, con los pulgares remando como aletas.
+  dolphin:
+    t: Delfín
+    d: El índice avanzando en ondas, como un delfín al nadar.
+  seal:
+    t: Foca o león marino
+    d: Brazos estirados al frente, dando palmadas.
+  octopus:
+    t: Pulpo
+    d: Dedos colgando del puño y retorciéndose.
+  squid:
+    t: Calamar
+    d: Como el pulpo, pero con los dedos hacia delante, tal como nada un calamar.
+  moray:
+    t: Morena
+    d: Mano que se abre y se cierra como una boca.
+  crab:
+    t: Cangrejo
+    d: Las dos manos de lado, con los dedos y los pulgares pellizcando como pinzas.
+  lobster:
+    t: Langosta
+    d: Índice y dedo medio de las dos manos abriéndose y cerrándose como tijeras.
+  shrimp:
+    t: Camarón
+    d: Los índices levantados a ambos lados de la frente, como antenas largas.
+  nudibranch:
+    t: Nudibranquio
+    d: Dos dedos levantados sobre el dorso de la otra mano, como sus cuernecitos.
+  seahorse:
+    t: Caballito de mar
+    d: Las dos manos subiendo y bajando, como si montaras un caballito de palo.
+  jellyfish:
+    t: Medusa
+    d: Una mano que se contrae a pulsos, con los dedos abriéndose y cerrándose como tentáculos.
+  lionfish:
+    t: Pez león
+    d: Los dedos de las dos manos abiertos y moviéndose, como sus espinas.
+  scorpionfish:
+    t: Pez escorpión
+    d: Como el pez león, pero con las manos apoyadas encima de la cabeza.
+  stonefish:
+    t: Pez piedra
+    d: Un puño apoyado en la palma de la otra mano.
+  barracuda:
+    t: Barracuda
+    d: Una mano plana dando golpes de canto a lo largo del otro brazo.
+  pufferfish:
+    t: Pez globo
+    d: Las manos ahuecadas y juntas, separándose y volviendo, como si se inflara.
+  trumpetfish:
+    t: Pez trompeta
+    d: Dedos moviéndose ante la boca, como si tocaras la trompeta.
+  napoleonWrasse:
+    t: Pez napoleón
+    d: Un puño contra la frente, como su joroba.
+  triggerfish:
+    t: Pez ballesta
+    d: El índice doblándose, como si apretaras un gatillo.
+  angelfish:
+    t: Pez ángel
+    d: Dibuja una aureola sobre la cabeza con un dedo.
+  tuna:
+    t: Atún
+    d: Una mano girando contra la otra, como si abrieras una lata y levantaras la tapa.
+  crocodilefish:
+    t: Pez cocodrilo
+    d: Palmas juntas, abriendo y cerrando las puntas de los dedos como unas mandíbulas largas.

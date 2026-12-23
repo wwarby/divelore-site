@@ -1,0 +1,1342 @@
+meta:
+  locale: et
+  title: '{app}: sukeldumiste logiraamat ja mereelu teejuht'
+  description: Logiraamat, mille sees on mereelu teejuht. Logi sukeldumine sekunditega ja leia 13 000 liigi seast, kes mööda ujus. iPhone, iPad, Mac ja Apple Watch.
+  og_title: '{app}. Iga sukeldumine. Kõik, mida nägid.'
+  og_description: Sukeldumiste logiraamat, mille sees on 13 000 liigiga mereelu teejuht. iPhone'ile, iPadile, Macile ja Apple Watchile.
+  og_image_alt: Roheline merikilpkonn ujub veepinna all, kõrval sõnad Iga sukeldumine. Kõik, mida nägid.
+nav:
+  skip: Otse sisu juurde
+  home: '{app}, avaleht'
+  main: Peamenüü
+  features: Funktsioonid
+  sealife: Mereelu
+  signals: Käemärgid
+  price: Hind
+  support: Tugi
+  menu: Menüü
+  close: Sule
+  depth_unit: m
+  depth_label: Kui sügaval sa oled
+store:
+  get: Hangi {app}
+  long: Laadi alla App Store'ist
+  soon: Varsti App Store'is
+  trial: '{days} päeva tasuta, makseandmeid ei küsi'
+  badge_alt: Laadi {app} alla App Store'ist
+  language: Keel
+hero:
+  line1: Iga sukeldumine.
+  line2: Kõik, mida nägid.
+  lede: Sukeldumiste logiraamat, mille sees on mereelu teejuht. Logi sukeldumine sekunditega, anna möödaujujale nimi ja hoia kogu lugu alles oma iPhone'is, iPadis, Macis ja Apple Watchis.
+  down: Alusta laskumist
+  phone_alt: '{app} iPhone''is: lõvikala leht, kus on kirjas suurus, nimed ja sukeldumised, kus teda nähti'
+find:
+  title: Mida *sina* nägid?
+  lede: Kollane, mustad triibud? Väike, punane, jalgu kõvasti? Kirjuta nii, nagu räägiksid sellest paadis.
+  label: Otsi mereelu teejuhist
+  placeholder: Proovi „sinine ja kollane kala“
+  tries:
+  - oranž kala
+  - sinine ja kollane kala
+  - täpiline rai
+  - kilpkonn
+  - roosa nälkjas
+  - vasarhai
+  count: 'Sobivaid loomi: {n}'
+  count_one: Sobib 1 loom
+  none: Sellise nimega siin kedagi pole. Äpi teejuht tunneb palju rohkem loomi.
+  note: 'Need on äpi enda joonistused: sellel lehel {n}, äpis üle 13 000 liigi.'
+  more: Ava mereelu avastaja
+log:
+  title: Logitud enne, kui teevesi *keema* läheb.
+  lede: Lohista märgist mööda köit alla. Puuduta loomi, keda nägid. Ongi sukeldumine kirjas, ja kui tahad rohkem lisada, on ruumi küllaga.
+  card: Uus sukeldumine
+  depth: Suurim sügavus
+  depth_hint: Lohista mööda köit
+  time: Põhjaaeg
+  time_unit: min
+  less: Viis minutit vähem
+  more_time: Viis minutit rohkem
+  saw: Mida sa nägid?
+  save: Logi
+  again: Logi veel üks
+  site: Barracuda Point
+  place: Sipadan, Malaisia
+  number: Sukeldumine nr {n}
+  species: '{n} liiki'
+  species_one: 1 liik
+  saved: Kirjas.
+  book: Sinu logiraamat
+  more: Kõik, mida logiraamat oskab
+  extras:
+  - icon: mic
+    t: Või lihtsalt räägi
+    d: Räägi telefonile sukeldumisest ja vaata, kuidas väljad ise täituvad.
+  - icon: camera
+    t: Või tee pilt
+    d: Suuna kaamera vanale paberlogiraamatule ja saa oma sukeldumised lehekülghaaval tagasi.
+  - icon: bt
+    t: Või jäta see arvuti hooleks
+    d: Laadi andmed alla enamikust Bluetoothiga sukeldumisarvutitest või otse Apple Watch Ultrast.
+replay:
+  title: Ja siis kogu *sukeldumine* uuesti.
+  lede: Sukeldumisarvuti sügavusprofiil, kus iga foto ja loom on just selle minuti küljes, mil kõik juhtus. Libista sõrmega mööda joont.
+  label: Liigu läbi sukeldumise
+  depth: Sügavus
+  time: Minut
+  temp: Vesi
+  moments:
+  - t: Mööda köit alla
+    d: Gaasi neljakümneks minutiks ja kiiret pole kuhugi.
+  - t: Sinisest kerkib vrakk
+    d: Vööriosa on 27 meetril.
+  - t: Bissa, täiesti ükskõikne
+    d: Kilpkonn sõi kuus minutit käsna ega teinud kellestki välja.
+  - t: Spanish shawl riffi peal
+    d: Kolm sentimeetrit pikk nälkjas. Terve paaditäis seisis järjekorras.
+  - t: Ohutuspeatus
+    d: Kolm minutit viiel meetril, pilk üles.
+  photo_alts:
+  - Manta vastu päikest
+  - Vraki vöör valgel liival
+  - Sukelduja pildistab bissa-kilpkonna
+  - Lillat ja oranži värvi merinälkjas
+  - Päikesekiired hai kohal
+  more: Vaata, kuidas sukeldumised äppi jõuavad
+colour:
+  title: Too *punane* tagasi.
+  lede: Vesi neelab esimesena soojad toonid. „Paranda värve“ arvutab välja, mida meri igalt fotolt võttis, ja annab selle tagasi. Originaal jääb täpselt selliseks, nagu sa selle pildistasid.
+  before: Originaal
+  after: Parandatud
+  strength: Tugevus
+  compare: Lohista ja võrdle
+  pick: Proovi teist fotot
+  own: Proovi enda fotoga
+  own_note: Sinu foto jääb sellesse seadmesse. Midagi ei laadita üles.
+  alts:
+  - Korallid roheka tooniga riffil
+  - Kilpkonn puhkab puhastusjaamas
+  - Vrakk merepõhjas
+globe:
+  title: Sinu maailm, enamjaolt *vee all*.
+  lede: Iga tuluke sellel gloobusel on päris sukeldumiskoht. Logi sukeldumine ja see ilmub ka sinu enda kaardile. Siis vajuta esitusnuppu ja vaata, kuidas aastate reisid järjest mööduvad.
+  play: Mängi sukelduja elu
+  stop: Peata
+  drag: Lohista, et gloobust keerutada
+  stops:
+  - Stoney Cove, Inglismaa
+  - Dahab, Egiptus
+  - Marsa Alam, Egiptus
+  - Kona, Hawaii
+  - Sipadan, Malaisia
+  - Belau
+  counter: 'Sukeldumisi: {n}'
+  credit: Sukeldumiskohad © OpenStreetMapi kaastöölised
+  more: Kaardid, statistika ja verstapostid
+torch:
+  title: Alati on midagi *veel leidmata*.
+  lede: 'Kolmkümmend meetrit ja valgus on kadunud. Lase lambivihul ringi käia: äpp peab arvet selle üle, mida oled näinud, ja näitab vaikselt ka seda, mida veel mitte.'
+  hint_mouse: Liiguta lampi hiirega
+  hint_touch: Liiguta lampi sõrmega
+  found: 'Leitud: {n} / {x}'
+  all: Kõik käes. See on juba verstapost.
+  medal_note: Üks 246 verstapostist, millest mõned on peidus
+  reveal: Pane tuled põlema
+plan:
+  title: Valmis enne *suurt sammu*.
+  lede: Korda käemärke bussis, vaata peatusteta aega paadis ja tee paarilise kontroll tekil valju häälega läbi.
+  quiz_title: Mida paariline sulle ütleb?
+  quiz_right: Õige. {x}
+  quiz_wrong: Päris nii mitte. See on „{x}“.
+  quiz_next: Järgmine märk
+  quiz_more: Kõik 57 käemärki videos
+  planner_title: Kui kaua võid alla jääda?
+  planner_depth: Sügavus
+  planner_gas: Gaas
+  planner_gases:
+  - Õhk
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: peatusteta aeg
+  planner_deep: Selle segu jaoks liiga sügav
+  planner_note: Kehtib päeva esimese sukeldumise kohta ja on mõeldud planeerimise abiks. Vee all järgi alati oma sukeldumisarvutit ja väljaõpet.
+  check_title: Paarilise kontroll, ette loetud
+  check:
+  - Ujuvusvest
+  - Raskused
+  - Kinnitused
+  - Õhk
+  - Lõppkontroll
+  check_note: 'Märjad käed jäävad telefonist eemale: äpp loeb iga sammu ette ja ootab sind.'
+  more: Kõik reisi planeerimiseks
+devices:
+  title: Üks logiraamat. *Kõik Apple'i seadmed*.
+  lede: See pole suuremaks venitatud telefoniäpp. iPadis mahub sukeldumine korralikult laiali, Macis on päris töölaud ja Apple Watch Ultra toob oma sukeldumised ise koju.
+  pick: Näita mulle
+  views:
+  - Sukeldumine
+  - Liik
+  - Statistika
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Kolm veergu, kiirklahvid, lohistamine.
+    ipad: Kaks lehte kõrvuti või üks kõrge. Pööra iPadi ja kõik seab end ümber.
+    iphone: Kõik ühe pöidla ulatuses, ka märgade kätega.
+    duo: Avaneb kahe leheküljega logiraamatuks.
+    watch: Logiraamat ühe pilguga ja nitroxi kontroll Digital Crowni keerates.
+  alts:
+  - mac: '{app} Macis: logiraamat, sügavusprofiil ja päeva ilm kõrvuti'
+    ipad: Sama sukeldumine iPadis
+    iphone: Sama sukeldumine iPhone'is
+  - mac: India lõvikala Macis koos suuruse, sügavuse, levila ja kaitsestaatusega
+    ipad: Sama liik iPadis
+    iphone: Sama liik iPhone'is
+  - mac: 'Statistika Macis: vee all oldud aeg, rekordid ja see, mis silma torkab'
+    ipad: Sinu maailm arvudes iPadis
+    iphone: Aasta kokkuvõte iPhone'is
+  more: Kuidas see igas seadmes töötab
+watch:
+  title: Logiraamat
+  when: 214 · 9. dets
+  tiles:
+  - v: '214'
+    l: Sukeldumist
+  - v: '173'
+    l: Liiki
+  - v: 181 h
+    l: Vee all
+  - v: 38 m
+    l: Sügavaim
+more:
+  title: Ja veel *palju muud*.
+  lede: 'Vaata seda, mis huvitab. Ülejäänu jäta vahele: see on olemas, kui vaja läheb.'
+  all: Sirvi kõiki funktsioone ({n})
+  ask:
+    t: Küsi oma logiraamatult
+    d: Tavalised küsimused, vastused otse sinu seadmest.
+    q:
+    - Millal ma viimati merihobukest nägin?
+    - Mitu korda olen Samiga alla 30 meetri käinud?
+    - Mis on kõige külmem vesi, kus olen sukeldunud?
+    a:
+    - Kohas nimega Blenny Bay, sukeldumisel nr 212. See oli ogaline merihobuke, liival 9 meetri sügavusel.
+    - Neliteist. Sügavaim oli Zenobia, 38 meetrit.
+    - '4 °C, Stoney Cove''is veebruaris. Kirjutasid: „mitte iialgi enam“.'
+  cards:
+    t: Kaardid, mida tasub kaasas kanda
+    d: Sinu sertifikaadid kursusele vastavas kujunduses, sukeldumiskeskuse letis kohe käepärast. Need saab lisada ka Apple Walletisse.
+    names:
+    - Open Water
+    - Riff
+    - Pääste
+    - Vrakk
+    - Öö
+    - Sügav
+    - Fotograaf
+    - Koopasuu
+    - Jää
+    - Triiv
+    - Vabasukelduja
+    - Divemaster
+  offline:
+    t: Levi pole? Pole hullu.
+    d: Teejuht, logiraamat ja logimine töötavad ka safarilaeval keset suurt sinist mitte midagi. Kui levi tagasi tuleb, jõuab äpp ise järele.
+  buddies:
+    t: Saada paarilistele
+    d: Üks sukeldumine, kõigi logiraamatud. Saada põhiandmed ja fotod igaühele, kellel on {app}.
+  share:
+    t: Tehtud uhkustamiseks
+    d: Tee sukeldumisest või loomast jagamiskaart, story või lühifilm. Kõik valmib sinu seadmes.
+  emergency:
+    t: Abi kahe puudutusega
+    d: Sinu asukoha hädaabinumbrid, kindlustus ja sinu andmed. Kõik olemas ka ilma levita.
+  gear:
+    t: Hooldatud varustus
+    d: Äpp loeb iga regulaatori sukeldumisi ja annab teada, kui hooldus on käes.
+  widgets:
+    t: Sinu avakuval
+    d: Järgmine reis, viimane sukeldumine, päeva käemärk.
+  yours:
+    t: Sinu oma, võta kaasa
+    d: Ekspordi kõik, prindi päris logiraamat või lase varukoopia iga kuu e-postiga saata.
+price:
+  title: Üks tellimus. *Kõik* on sees.
+  lede: Ei mingeid pakette, lukus nurki ega reklaame. Proovi kõike {days} päeva ja otsusta siis.
+  yearly: Aastatellimus
+  monthly: Kuutellimus
+  per_year: aastas
+  per_month: kuus
+  yearly_note: Tuleb odavam kui aasta otsa kuukaupa maksta.
+  items:
+  - Kõik funktsioonid iPhone'is, iPadis, Macis ja Apple Watchis
+  - Piiramatult sukeldumisi, loomi, fotosid ja videoid
+  - Sünkroonimine kõigi sinu seadmete vahel
+  - Kogu mereelu teejuht, ka ilma levita
+  - Ei reklaame ega andmete müüki kellelegi
+  trial: Prooviajaks on vaja kontot, aga mitte makseandmeid. Seega pole midagi, mida peaks meeles pidama tühistada.
+  lapse: 'Kui lõpetad, jääb logiraamat sinule: saad seda endiselt lugeda ja kõik sukeldumised eksportida.'
+faq:
+  title: Enne kui vette hüppad
+  items:
+  - q: Kas {app} on sukeldumisarvuti?
+    a: Ei. See on logiraamat. Siia paned sukeldumised kirja pärast nende toimumist ja siit saad abi järgmise planeerimisel, aga see ei asenda kunagi sinu sukeldumisarvutit, väljaõpet ega tervet mõistust.
+  - q: Kas minu sukeldumisarvuti töötab sellega?
+    a: Väga tõenäoliselt. {app} laadib andmed Bluetoothi kaudu alla paljudest mudelitest, mille tootjad on Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi ja teised. Garmini kelladest tulevad sukeldumised failidena ja Apple Watch Ultrast täiesti ise.
+    link: features/dive-computers/#models
+  - q: Kas saan oma vana logiraamatu kaasa võtta?
+    a: Jah. Impordi UDDF-, Subsurface'i, FIT- ja tabelifaile (CSV) või pildista paberlogiraamatu leheküljed üles ja kontrolli enne salvestamist, mida äpp neist välja luges.
+  - q: Kas see töötab ilma levita?
+    a: Jah. Logimine, kogu logiraamat ja liikide teejuht töötavad võrguühenduseta ning kõik sünkroonitakse, kui oled tagasi levis. Ühendust on vaja ainult reaalajas asjadeks, näiteks prognoosideks ja nutiotsinguks.
+  - q: Mis saab pärast prooviaega ({days} päeva)?
+    a: Saad tellida hinnaga {yearly} aastas või {monthly} kuus. Kui sa ei telli, saab logiraamatut ainult lugeda, kuid kõik saad endiselt eksportida, millal tahad.
+  - q: Kuhu mu fotod lähevad?
+    a: Sinu enda Apple Photosisse või iCloudi, kumma ise valid. Meie koopiaid ei hoia. Kui saadad fotod koos sukeldumisega paarilisele, kustutatakse need koopiad 30 päeva pärast.
+  - q: Kas Androidi versioon on ka olemas?
+    a: Praegu ei ole. {app} on tehtud iPhone'ile, iPadile, Macile ja Apple Watchile.
+  more: Rohkem abi
+end:
+  title: Kuhu sa järgmisena *sukeldud*?
+  lede: Võta kaasa logiraamat, mis kõike korralikult mäletab.
+footer:
+  features: Funktsioonid
+  explore: Avasta
+  help: Abi
+  legal: Õigusteave
+  support: Tugi
+  privacy: Privaatsus
+  terms: Kasutustingimused
+  licence: Litsentsid
+  credits: Piltide autorid
+  about: 'Veel samalt tegijalt: {developer}'
+  tagline: Teinud sukelduja, kellel kala nimi kogu aeg meelest läks.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch ja App Store on ettevõtte Apple Inc. kaubamärgid. Muud nimed kuuluvad nende omanikele, kellel ei ole rakendusega {app} mingit seost.
+notfound:
+  title: Triivisid kohast mööda
+  body: Siin ei ole lehte, on ainult üks väga osav konnkala, kes teeskleb kivi. Tõuse aeglaselt pinnale ja alusta uuesti.
+  back: Tagasi pinnale
+chapters:
+  title: Kõik, mida see *oskab*.
+  lede: Kõik {n} funktsiooni kaheksas lühikeses peatükis. Otsi seda, mis sulle korda läheb, või uita niisama ringi.
+  meta_title: Kõik funktsioonid
+  meta_description: 'Kõik, mida {app} oskab: sukeldumiste logiraamat, mereelu teejuht, sukeldumisarvuti andmed, statistika, planeerimine, jagamine ja varukoopiad.'
+  search: Otsi funktsioone
+  search_placeholder: Proovi „nitrox“, „foto“ või „Siri“
+  none: Sellist ei leidnud. Kirjuta meile toe lehel, mida lootsid leida.
+  all: Kõik
+  count: '{n} funktsiooni'
+  next: Järgmine peatükk
+  open: Ava see peatükk
+  star: Kõige tähtsamad
+  rest: Ja pisiasjad
+  try_it: Proovi siinsamas
+  sealife_demo: Uuri teejuhi 2 280 looma otse oma brauseris.
+  signals_demo: Kõik 57 käemärki videos ja viktoriin, mis näitab, mis meelde jäi.
+  sea-life:
+    name: Mereelu
+    title: Anna loomale *nimi*.
+    lede: Kolmteist tuhat liiki, joonistatud, kirjeldatud ja olemas ka ilma levita. Otsing ei pahanda, kui mäletad ainult triipe.
+    meta_title: Mereelu teejuht ja kalade määraja sukeldujale
+    meta_description: 'Tee kindlaks, keda sukeldudes nägid: 13 000 liiki. Otsi värvi, kirjelduse või nime järgi ja pea elunimekirja kuupäevade, kohtade ja arvudega.'
+  logbook:
+    name: Logiraamat
+    title: Sukeldumine, korralikult *kirja pandud*.
+    lede: Pool minutit paadis või tund aega diivanil. Kirjuta nii põhjalikult, kui ise tahad. Rohkem ei tule keegi nuruma.
+    meta_title: Sukeldumiste logiraamatu äpp
+    meta_description: 'Logi sukeldumine sekunditega: lohista sügavusmärgist, räägi või pildista oma paberlogiraamat. Fotod, gaas, ilm, reisid ja otsing on kõik sees.'
+  dive-computers:
+    name: Sukeldumisarvutid
+    title: Las arvuti *kirjutab ise*.
+    lede: Laadi andmed alla Bluetoothi kaudu, otse Apple Watch Ultrast või failidest, mis teistest äppidest maha jäävad.
+    meta_title: Sukeldumisarvuti andmed iPhone'i
+    meta_description: 'Laadi sukeldumised alla Bluetoothi kaudu: Shearwater, Suunto, Scubapro, Mares, Cressi jt. Import: Apple Watch Ultra, Garmin, Subsurface, UDDF.'
+  stats-and-map:
+    name: Statistika ja kaart
+    title: Vaata, mis sellest *kokku tuleb*.
+    lede: Kus oled käinud, kuidas oled muutunud ja mõni üllatus ka. Äpp ütleb ainult seda, mida arvud tõesti kinnitavad.
+    meta_title: Sukeldumiste statistika, kaart ja verstapostid
+    meta_description: Vaata kõiki oma sukeldumiskohti kaardil, mängi sukeldumised uuesti läbi, jälgi õhukulu ja rekordeid ning kogu 246 verstaposti üheteistkümnes sarjas.
+  planning:
+    name: Planeerimine
+    title: Kõik *enne* sulpsu.
+    lede: Reis, varustus, käemärgid, gaas ja prognoos selles järjekorras, nagu neid vaja läheb.
+    meta_title: Sukeldumise planeerija, käemärgid, paarilise kontroll
+    meta_description: 'Planeeri sukeldumisreis: peatusteta ajad, mereolud, 57 käemärki videos, ette loetud paarilise kontroll, pakkimine, varustuse hooldus ja hädaabinumbrid.'
+  sharing:
+    name: Jagamine ja inimesed
+    title: Sukeldumine tahab *jutustamist*.
+    lede: Kaardid ja filmid, mida tasub postitada, ning kiirem viis saada üks sukeldumine kõigi logiraamatusse.
+    meta_title: Jaga sukeldumisi ja vaheta paarilisega kaarte
+    meta_description: Tee sukeldumisest või liigist jagamiskaart, story või lühivideo, saada sukeldumised paarilistele ja hoia oma lehte igaühe kohta, kellega oled sukeldunud.
+  devices:
+    name: Sinu seadmetes
+    title: Omas elemendis *igal Apple'i ekraanil*.
+    lede: Iga seadme jaoks eraldi kujundatud ja siis vidinate, Siri ning muu sisustusega kokku ühendatud.
+    meta_title: Sukeldumiste logiraamat iPadis, Macis ja Watchis
+    meta_description: '{app} on loodud iPhone''i, iPadi, Maci ja Apple Watchi jaoks. Sees on vidinad, Siri, Spotlight, reaalajas tegevused, Handoff ja Health.'
+  your-data:
+    name: Sinu andmed
+    title: See on *sinu* logiraamat.
+    lede: Töötab ilma levita, sünkroonib, kui saab, ja tuleb sinuga kaasa, kui otsustad lahkuda.
+    meta_title: 'Logiraamat ilma levita: sünkroonimine ja varukoopiad'
+    meta_description: 'Logi ilma levita ja sünkrooni hiljem. Fotod jäävad sinu Apple Photosisse või iCloudi. Eksport: UDDF, CSV või PDF, varukoopia iga kuu e-postiga.'
+features:
+  guide:
+    t: 13 000 liigiga teejuht
+    d: Kalad, haid, raid, nälkjad, korallid, krabid ja kõik nende vahepeal, valitud selle järgi, keda sukeldujad päriselt näevad. 3 000 enim logitud liigi pildid on kohe äpis olemas, nii et näed neid ka levita paadis.
+  describe:
+    t: Kirjelda kas või kehvasti
+    d: „Lame hall asi liiva sees, saba nagu piits.“ Nutiotsing loeb su kirjeldust ja toob parimad pakkumised koos piltidega. Sina valid, keda nägid.
+  species-page:
+    t: Igal loomal oma leht
+    d: Tegelik suurus sukelduja kõrval, kui sügaval ta elab, kust maailmas teda leiab, mida ta sööb ja kas ta hammustab. Sinu enda vaatlused on kõige üleval.
+  looks:
+    t: Isane, emane ja noorloom
+    d: Mõni kala näeb elu jooksul välja nagu kolm eri liiki. Iga välimuse pilt on teiste kõrval ja logida saad just selle, mida nägid.
+  any-name:
+    t: Sobib iga nimi
+    d: Otsi tavanime, kohaliku nime, ladinakeelse nime, vana ladinakeelse nime või akvaariumipoe nime järgi. Kõik viivad sama loomani.
+  colour-search:
+    t: Otsi värvi järgi
+    d: Vali värvid, mida mäletad, ja teejuht toob kõige tõenäolisemad loomad ettepoole.
+  life-list:
+    t: Sinu elunimekiri
+    d: 'Kõik liigid, mille oled kunagi loginud: millal ja kus te esimest korda kohtusite ja kui tihti pärast seda.'
+  to-find:
+    t: Veel leidmata
+    d: 'Nimekirja teine pool: sinu sukeldumiskohtade tavalised loomad, keda sa veel loginud pole. Seni on nad vaiksed siluetid.'
+  nearby:
+    t: Lähikonnas nähtud
+    d: Mida teised sukeldujad sinu ümbruses kirja on pannud. Vaatlusi jagatakse anonüümselt, ümardatuna suure ala ja kuu täpsusega, ning need ilmuvad siis, kui kaks inimest on sama näinud.
+  seasons:
+    t: Õige kuu
+    d: Millal mõnda liiki igas kohas tavaliselt nähakse, et jõuaksid mantade ajal, mitte pärast neid.
+  wildlife:
+    t: Kes seal elavad
+    d: Vali ükskõik milline koht maailmas ja vaata viitkümmet looma, keda sukeldujad seal kõige rohkem kirja panevad. Juba nähtutel on linnuke juures.
+  count:
+    t: Üks kilpkonn või kakssada stauriidi
+    d: Pane ühe puudutusega kirja, mitut nägid, ja lisa oma sõnad, kui arvust ei piisa.
+  hazards:
+    t: Selle eest hoia
+    d: Mürgised ogad, kõrvetajad, hammustajad ja halva tujuga tegelased on lehel selgelt märgitud.
+  conservation:
+    t: Kuidas tal läheb
+    d: Iga liigi kaitsestaatus soodsast seisundist äärmiselt ohustatuni, skaalal, mis on ühe pilguga loetav.
+  just-described:
+    t: Tundmatud loomad
+    d: Kui sa ei saanudki teada, kes see oli, logi kirjeldus. {app} jätab su sõnad alles ja pakub hiljem sobivaid liike.
+  ask-for-species:
+    t: Ei leia?
+    d: Saada looma valikust soov ja me uurime, kas saame ta lisada.
+  visual:
+    t: Alusta fotost
+    d: Kasuta looma pildil iPhone'i Visual Intelligence'i ja otsi teda teejuhist.
+  folklore:
+    t: Rahvajutud
+    d: Proovi otsida merineitsit. Või üht teatud Loch Nessi elanikku.
+  quick-log:
+    t: Logi sekunditega
+    d: Lohista märgis mööda köit õigele sügavusele, puuduta aega, puuduta loomi, keda nägid. Sinu tavalised kohad, paarilised ja gaas juba ootavad.
+  voice:
+    t: Räägi parem
+    d: „Kakskümmend kaks meetrit, viiskümmend minutit, nitroxiga, koos Samiga, nägin konnkala.“ Väljad täituvad rääkimise ajal ise ja kuuldu lööb helendama, et saaksid üle kontrollida.
+  paper:
+    t: Pildista oma paberlogiraamat
+    d: 'Suuna kaamera leheküljele: äpp loeb käekirja, eraldab sukeldumised ja näitab igaüht sulle kinnitamiseks. Kõik, milles ta kindel pole, on märgitud kollasega.'
+  dive-page:
+    t: Igal sukeldumisel oma leht
+    d: 'Profiil, fotod, loomad, ilm ja sinu märkmed. Taustaks sukeldumisele vastav vaade: riff, vrakk, öö, jää, vetikamets ja muud.'
+  photos:
+    t: Fotod seal, kus need tehti
+    d: Pildid leiavad õige sukeldumise pildistamise aja järgi ja kinnituvad sügavusprofiilil õige minuti külge.
+  videos:
+    t: Videod ka
+    d: Klipid on fotode kõrval ja mängivad otse sukeldumise lehel.
+  colour:
+    t: Paranda värve
+    d: Toob tagasi punased toonid, mille vesi ära võttis, ja liuguriga valid, kui tugevalt. Paranda üks foto või terve sukeldumine. Originaali ei muudeta kunagi.
+  weather:
+    t: Ilm jääb meelde
+    d: Äpp lisab igale sukeldumisele taeva, õhutemperatuuri, päikeseloojangu ja kuu, isegi 1980. aastate omadele.
+  gas:
+    t: Gaas ja balloonid
+    d: Õhk, nitrox ja trimix, mitu ballooni, alg- ja lõpprõhk ning õhukulu, mis on sinu eest välja arvutatud.
+  kinds:
+    t: Akvalang, vabasukeldumine, snorgeldamine
+    d: Igal tüübil on oma numeratsioon ja arvestus ning vabasukeldumistel jääb alles iga hingepeetus.
+  trips:
+    t: Reisid ja kursused
+    d: Sukeldumised kogunevad ise reisideks, nii et kaks nädalat Punasel merel on nagu peatükk, mitte loetelu.
+  site-suggestions:
+    t: Äpp teab seda kohta
+    d: 'Hakka kirjutama või lihtsalt seisa rannas: tuhanded nimega sukeldumiskohad ja lisaks kõik, mille oled ise loginud.'
+  story:
+    t: Sinu märkmetest saab lugu
+    d: Apple Intelligence'iga seadmetes saab sukeldumise andmetest ja kritseldustest lühike ladus jutt. See kirjutatakse sinu seadmes.
+  ask:
+    t: Küsi oma logiraamatult
+    d: „Millal ma viimati merihobukest nägin?“ Küsi Apple Intelligence'iga seadmes tavaliste sõnadega. Vastus tuleb sinu enda sukeldumistest ja leitakse sinu seadmes.
+  search-all:
+    t: Üks otsing kõigele
+    d: Sukeldumised, kohad, inimesed, loomad, fotod, käemärgid ja seaded ühest otsinguväljast.
+  recents:
+    t: Mäletab, kellega ja kus
+    d: Viimased paarilised, giidid, sukeldumiskeskused ja kohad on igal sukeldumisel ühe puudutuse kaugusel.
+  merge:
+    t: Ühenda ja poolita
+    d: Kaks arvutit, üks sukeldumine? Ühenda need ja mõlemad profiilid jäävad alles. Käisid vahepeal pinnal? Poolita sukeldumine kaheks. Mõlemat saab tagasi võtta.
+  stickers:
+    t: Tee kleeps
+    d: Tee sukeldumisest Image Playgroundiga väike pilt, kui sinu seadmes on see olemas.
+  bluetooth:
+    t: Laadi alla Bluetoothi kaudu
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon ja teised. Seo üks kord, edaspidi piisab pärast sukeldumist ühest puudutusest.
+  watch-ultra:
+    t: Apple Watch Ultra, täiesti ise
+    d: Kellaga salvestatud sukeldumised jõuavad kohale koos sügavuse ja temperatuuriga, lisamiseks valmis. Ei kaableid ega eksportimist.
+  import:
+    t: Võta vana logiraamat kaasa
+    d: UDDF, Subsurface, FIT ja tabelid tulevad kõik üle, taustal, ja midagi ei impordita topelt.
+  garmin:
+    t: Garmini kellad
+    d: 'Ekspordi sukeldumine Garmin Connectist FIT-failina ja ava see äpis {app}: profiil, gaasid ja hingepeetused tulevad kaasa.'
+  background:
+    t: Jätkab ka ilma sinuta
+    d: Pikad allalaadimised ja suured impordid käivad edasi, kui teed vahepeal midagi muud. Edenemist näed lukustuskuval.
+  matching:
+    t: Ei mingeid topeltkirjeid
+    d: Allalaaditud andmed viiakse kokku sukeldumisega, mille juba käsitsi logisid, ja lisatakse ainult see, mis puudu.
+  several:
+    t: Kaks arvutit, üks sukeldumine
+    d: Hoia alles mõlema näidud ja vaheta graafikul nende vahel.
+  open-in:
+    t: 'Ava otse: {app}'
+    d: Puuduta sukeldumisfaili äpis Mail, Files või Messages ja see läheb otse sisse.
+  journey:
+    t: Mängi oma sukeldujaelu
+    d: Vajuta esitusnuppu ja kaart rändab su esimesest sukeldumisest viimaseni, lugeja muudkui kasvamas.
+  findings:
+    t: Mida arvud märkasid
+    d: „Tugev hoovus kulutab sul 9% rohkem õhku.“ „Kõige rohkem loomi näed Alexiga.“ Iga tähelepaneku juures on kirjas, mitmel sukeldumisel see põhineb, ja enne kui neid on piisavalt, ei ilmu ühtegi.
+  milestones:
+    t: 246 verstaposti
+    d: Külma vee, varajaste hommikute, uute riikide, koos sukeldumise ja pisikeste loomade märkamise eest. Mitte kunagi selle eest, et läksid sügavamale kui peaks.
+  air-use:
+    t: Õhukulu
+    d: 'Kuidas see aastatega muutub ja mis seda muudab: hoovus, külm, sügavus, seltskond.'
+  world:
+    t: Sinu maailm
+    d: Kõik riigid ja mered, kus oled sukeldunud, võrreldud nähtavuse, vee soojuse, hinnangute ja uute liikide järgi.
+  year:
+    t: Sinu aasta
+    d: Iga vee all käidud päev ruudukesena, sinu parimad kuud ja see, mis oli uus.
+  buddies-stats:
+    t: Sina ja nemad
+    d: Mitu korda olete kellegagi koos sukeldunud, kus ja mida üheskoos nägite.
+  site-pages:
+    t: Igal kohal oma leht
+    d: Kõik sinu sealsed sukeldumised, mida oled näinud, millised olud seal tavaliselt on ja kellega käisid.
+  your-sites:
+    t: Kohad üle maailma
+    d: Kaardil on tuhanded tuntud sukeldumiskohad ja uued ilmuvad siis, kui neid on loginud rohkem kui üks sukelduja.
+  hidden-medals:
+    t: Peidetud medalid
+    d: Üllatust me ära ei riku.
+  teaser:
+    t: Kuivadeks päevadeks midagi uut
+    d: Kui sa pole tükk aega sukeldunud, tervitab logiraamat sind väikese faktiga sinu enda sukeldumiste kohta.
+  signals:
+    t: 57 käemärki videos
+    d: Vee all ette näidatud, sukeldujal päris varustus seljas. Vaata aeglaselt või pööra pilt ümber ja näe seda paarilise pilguga.
+  planner:
+    t: Sukeldumise planeerija
+    d: 'Peatusteta aeg, hapniku osarõhk ja parim segu, kui sügavust lohistad: õhu ja nitroxiga, kõrgel mägedes või magevees. See on planeerimiseks ega asenda kunagi sinu sukeldumisarvutit.'
+  trip-plan:
+    t: Järgmine reis ühes kohas
+    d: Kuupäevad, päevade lugemine, milline meri sel ajal tavaliselt on, prognoos, kui reis on lähedal, ja keda võid näha.
+  practise:
+    t: Harjuta käemärke
+    d: Telefon mängib paarilist. Sina ütled, mida märk tähendab.
+  buddy-check:
+    t: Paarilise kontroll, mis räägib
+    d: Loeb iga sammu ette ja ootab, kuni ütled, et tehtud. Märjad käed telefoni ei puutu.
+  conditions:
+    t: Meri ja taevas
+    d: Veetemperatuur, lained, hoovused ja tuul seal, kuhu lähed, nii praegu kui ka tavalisel aastal.
+  packing:
+    t: Pakkimisnimekiri
+    d: Mõistlik nimekiri alustuseks, sinu enda varustus lisatud. Mis kotis, see linnukesega.
+  emergency:
+    t: Hädaolukorras
+    d: Õiged numbrid seal, kus oled, ka sukeldumisõnnetuste abiliinid, ja mida abi oodates teha. Töötab ilma levita ja avaneb äpis igalt poolt.
+  emergency-details:
+    t: Sinu andmed käepärast
+    d: Kindlustus, terviseandmed ja kellele helistada, kõik ühel lehel, mida saad teisele näidata. See jääb sinu seadmesse, kui sa just ise sünkroonimist sisse ei lülita.
+  gear:
+    t: Varustus ja hooldus
+    d: Iga regulaatori, sukeldumisarvuti ja ülikonna sukeldumised on loetud ning hoolduse või patarei tähtajast antakse märku.
+  renewals:
+    t: Midagi ei aegu märkamatult
+    d: Meeldetuletus enne, kui kindlustus, tervisevorm või sertifikaat kehtivuse kaotab.
+  cert-cards:
+    t: Sertifikaadikaardid
+    d: Kõigi sinu kaartide esi- ja tagakülg, taustaks kursusega sobiv vaade, nii suurelt, et loeb ka üle leti.
+  wallet:
+    t: Kaardid Apple Walletis
+    d: Lisa sertifikaat Walletisse ja sinu sukeldumiste arv püsib seal ajakohane.
+  arrival:
+    t: Saabumise meeldetuletus
+    d: Kui selle sisse lülitad, pakub {app} logimist alustada, kui jõuad kohta, kus oled varem sukeldunud. Sinu asukoht ei lahku kunagi seadmest.
+  share-studio:
+    t: Jagamisstuudio
+    d: Tee sukeldumisest, reisist või loomast pilt postituse, story või sõnumi jaoks. Vali ise, mis peale jääb ja mis mitte.
+  send-dive:
+    t: Saada paarilistele
+    d: Jaga sukeldumise põhiandmeid ja enda valitud fotosid kõigiga, kes kaasas olid, kas lähedal olles või lingiga. Nemad vaatavad üle ja sukeldumine läheb nende logiraamatusse. Ka neil peab olema {app}.
+  buddy-swap:
+    t: Vaheta paarilisega kaarte
+    d: Hoidke kaht telefoni koos ja oletegi teineteise logiraamatus, foto kaasa arvatud.
+  share-video:
+    t: Lühifilm sukeldumisest
+    d: Profiil joonistub välja, loomad ujuvad kaadrisse, kaardile kukub nööpnõel. Kümme kuni kolmkümmend sekundit, tehtud sinu seadmes.
+  species-cards:
+    t: Uhkusta vaatlusega
+    d: 'Jagamiskaart loomast endast: nimed, suurus ja kus te kohtusite.'
+  people:
+    t: Igal inimesel oma leht
+    d: Kõik teie ühised sukeldumised esimesest viimaseni. Lisa foto või paranda nimi korraga igal sukeldumisel.
+  contacts:
+    t: Vali oma kontaktidest
+    d: Lisa paariline aadressiraamatust, ilma et {app} ülejäänud kontaktidele ligi pääseks.
+  share-from-photos:
+    t: Fotodest otse sukeldumisse
+    d: Jaga pilte rakendusest Photos, vali {app} ja need leiavad õige sukeldumise kellaaja järgi.
+  community:
+    t: Teistele sukeldujatele kasuks
+    d: Sinu vaatlused aitavad kõigile näidata, keda kandis leidub. Sinu nimi, täpne koht ja kuupäev jäetakse välja. Kui ei soovi, lülita see välja.
+  iphone:
+    t: iPhone
+    d: 'Mõeldud ühele pöidlale õõtsuvas paadis: suured nupud ja kollane nupp, mis tähendab alati „logi sukeldumine“.'
+  ipad:
+    t: iPad
+    d: Rõhtasendis nimekiri ühel ja sukeldumine teisel pool, püstasendis kitsas külgriba ning allkirjastamine Apple Pencili abil.
+  mac:
+    t: Mac
+    d: 'Päris Maci äpp: üks aken, külgriba, kiirklahvid, lohistamine ja nupp menüüribal.'
+  watch-app:
+    t: Apple Watch
+    d: Logiraamat ühe pilguga, komplikatsioonid järgmise reisi jaoks ja nitroxi sügavuse kontroll, mida keerad Digital Crowniga.
+  watch-site:
+    t: Sukeldumiskoht randmel
+    d: Kui jõuad kohta, kus oled varem sukeldunud, võib kell näidata, mida seal eelmisel korral nägid.
+  widgets:
+    t: Vidinad
+    d: Järgmine reis, viimane sukeldumine, tänane päev varasematel aastatel, järgmine verstapost, päeva liik ja käemärk. Igas suuruses, avakuval, lukustuskuval, StandBys ja Maci töölaual.
+  live-activity:
+    t: Reaalajas sukeldumispäeval
+    d: Pinnaintervall jookseb sukeldumiste vahel lukustuskuval.
+  siri:
+    t: Siri ja Shortcuts
+    d: Küsi, millal ja kellega viimati sukeldusid, või palu sukeldumine logida.
+  spotlight:
+    t: Spotlightis
+    d: Sinu sukeldumised, kohad ja loomad tulevad välja, kui iPhone'is või Macis midagi otsid.
+  controls:
+    t: Juhtimiskeskus
+    d: Logi sukeldumine või ava hädaolukorra leht juhtimiskeskusest, lukustuskuvalt või toimingunupuga.
+  focus:
+    t: Fookus sukeldumisreisiks
+    d: Kui reisi fookus on sees, avab {app} kohe reisi ja jätab muud märguanded hilisemaks.
+  handoff:
+    t: Handoff
+    d: Alusta telefonis, lõpeta Macis, täpselt sealt, kus pooleli jäi.
+  health:
+    t: Apple Health
+    d: Salvesta sukeldumised veealuste treeningutena, kui tahad, et need arvesse läheksid. Kuni sa ise ei küsi, on see väljas.
+  translation:
+    t: Märkmed igas keeles
+    d: Võõrkeelse märkme või kirjelduse saab tõlkida sinu seadmes.
+  units:
+    t: Sinu ühikud
+    d: Meetrid või jalad, bar või psi, Celsius või Fahrenheit, kilogrammid või naelad. Sega neid, nagu tahad.
+  languages:
+    t: Loomad sinu keeles
+    d: Liiginimed kümnetes keeltes, ka see, kuidas neid hüütakse riigis, kus sa neid nägid.
+  offline:
+    t: Töötab ilma levita
+    d: Logimine, logiraamat, fotod ja liikide teejuht on kõik sinu seadmes. Värsked prognoosid ja nutiotsing ootavad viisakalt, kuni oled tagasi.
+  sync:
+    t: Alati samas seisus
+    d: Muuda iPadis, näe telefonis. Kui sama sukeldumist muudetakse kahes seadmes, jäävad alles mõlemad muudatused.
+  own-cloud:
+    t: Sinu fotod jäävad sinu omaks
+    d: Need elavad sinu enda Apple Photosis või iCloudis, kumma valid. Meie neid ei hoia ja salvestusruumi pole vaja osta.
+  backups:
+    t: Varukoopiad sinu käes
+    d: Täielik koopia sinu valitud kausta, hetk pärast iga muudatust.
+  email-backup:
+    t: Varukoopia e-postiga
+    d: Soovi korral kord kuus link, millega kõik alla laadida.
+  export:
+    t: Lahku, millal tahad
+    d: Ekspordi kõik sukeldumised UDDF-ina, mida loevad ka teised logiraamatud, või tabelina.
+  printed:
+    t: Prinditud logiraamat
+    d: Sea kõik sukeldumised, üks reis või kursus korralikuks logiraamatuks A4- või Letter-formaadis, koos fotode ja allkirjade ruumiga.
+  bin:
+    t: Mõtlesid ümber?
+    d: Kustutatud sukeldumised ootavad kolmkümmend päeva, juhuks kui meelt muudad.
+  read-only:
+    t: Pantvange me ei võta
+    d: Kui tellimus lõpeb, saad ikka iga sukeldumise avada ja kõik korraga eksportida.
+  privacy-first:
+    t: Ei reklaame ega jälitajaid
+    d: Midagi ei müüda ja keegi ei käi sul kannul. Kasutusstatistika on anonüümne ja selle saad välja lülitada.
+  big-logbooks:
+    t: Peab vastu ka paksu logiraamatu
+    d: Katsetatud 5 000 sukeldumisega, vanemates seadmetes.
+animals:
+  '137206': Roheline merikilpkonn
+  '220083': Moorish Idol
+  '159559': Harilik lõvikala
+  '214557': Valgetipp-riffihai
+  '217502': Hiidmureen
+  '210788': Day Octopus
+  '764917': Sinine draakon
+  '278243': Valgetäpiline kotkasrai
+  '278400': Harilik klounkala
+  '220001': Keiser-ingelkala
+  '219683': Kollane kirurgkala
+  '220317': Suuruim-riffikalmaar
+  '212237': Harilik merihobuke
+  '1667027': Mourning Cuttlefish
+  '217529': Paelmureen
+  '217851': Kirju konnkala
+  '1026118': Ookeanimanta
+  '273264': Mandariinkala
+  '135301': Lõvilakk-meduus
+  '282248': Lehtjas meridraakon
+  '220297': Peacock Mantis Shrimp
+search_words:
+  fish: kala, kalad, kalu, kalasid, kalake, kalakesed
+  shark: hai, haid, haisid, haikala, haikalad, haikalu
+  ray: rai, raid, raisid, raikala, raikalad, raikalu, kotkasrai, kotkasraid
+  slug: nälkjas, nälkja, nälkjad, nälkjat, nälkjaid, merinälkjas, merinälkja, merinälkjad, merinälkjat, tigu ilma kojata
+  nudibranch: paljaslõpuseline, paljaslõpuselised, paljaslõpuselise, paljaslõpuselist, nudi, nudid, nudibranch
+  crab: krabi, krabid, krabisid, krabikene, erakvähk, erakkrabi
+  shrimp: krevett, kreveti, krevetid, krevetti, krevette, garneel, garneelid
+  lobster: homaar, homaari, homaarid, homaare, langust, langusti, langustid, vähk, vähid
+  octopus: kaheksajalg, kaheksajala, kaheksajalad, kaheksajalga, kaheksajalgu
+  squid: kalmaar, kalmaari, kalmaarid, kalmaare
+  cuttlefish: seepia, seepiad, seepiat, seepiaid, tindikala, tindikalad
+  jellyfish: meduus, meduusi, meduusid, meduuse, millimallikas, millimallikad, millimallika, millimallikat
+  coral: korall, koralli, korallid, koralle
+  anemone: meriroos, meriroosi, meriroosid, meriroose, anemoon, anemooni, anemoonid
+  starfish: meritäht, meritähe, meritähed, meritähte, meritähti
+  urchin: merisiil, merisiili, merisiilid, merisiile, merisiilik, merisiiliku, merisiilikud, merisiilikut
+  snail: tigu, teo, teod, tigusid, meritigu, meriteod, meriteo
+  shell: merekarp, merekarbi, merekarbid, teokarp, teokarbid, koda, kojad
+  clam: karp, karbi, karbid, karpi, karpe, hiidkarp, hiidkarbid, kahepoolmeline
+  worm: uss, ussi, ussid, usse, meriuss, meriussid, lameuss, lameussid, hulkharjasuss
+  sponge: käsn, käsna, käsnad, käsnu, merekäsn, merekäsnad
+  turtle: kilpkonn, kilpkonna, kilpkonnad, kilpkonni, merikilpkonn, merikilpkonna, merikilpkonnad
+  snake: madu, mao, maod, madusid, merimadu, merimao, merimaod
+  whale: vaal, vaala, vaalad, vaalu, küürvaal, mõõkvaal
+  dolphin: delfiin, delfiini, delfiinid, delfiine
+  seal: hüljes, hülge, hülged, hüljest, hülgeid, merilõvi, merilõvid
+  eel: angerjas, angerja, angerjad, angerjat, angerjaid
+  seahorse: merihobu, merihobused, merihobuke, merihobukese, merihobukesed, merihobukest
+  manta: manta, mantad, mantat, mantasid, mantarai, mantaraid
+  stingray: astelrai, astelraid, astelraisid
+  moray: mureen, mureeni, mureenid, mureene
+  barracuda: barrakuuda, barrakuudad, barrakuudat, barrakuudasid, barracuda
+  lionfish: lõvikala, lõvikalad, lõvikalu, tuukala, tuukalad
+  clownfish: klounkala, klounkalad, klounkalu, nemo, anemoonkala, anemoonkalad
+  butterflyfish: liblikkala, liblikkalad, liblikkalu, liblikakala
+  parrotfish: papagoikala, papagoikalad, papagoikalu
+  pufferfish: kerakala, kerakalad, kerakalu, siilkala, siilkalad, fugu
+  hammerhead: vasarhai, vasarhaid, vasarhaisid, vasarpea
+  black: must, musta, mustad, musti, mustade, tume, tumeda, tumedad
+  white: valge, valged, valget, valgeid, valgete
+  grey: hall, halli, hallid, halle, hallide, hõbedane, hõbedase, hõbedased, hõbe
+  yellow: kollane, kollase, kollased, kollast, kollaste, kuldne, kuldse, kuldsed
+  orange: oranž, oranži, oranžid, oranže, oranžide, oranzh, orants
+  red: punane, punase, punased, punast, punaste
+  pink: roosa, roosad, roosat, roosasid, roosade
+  purple: lilla, lillad, lillat, lillade, violetne, violetse, violetsed
+  blue: sinine, sinise, sinised, sinist, siniste, helesinine, tumesinine
+  green: roheline, rohelise, rohelised, rohelist, roheliste
+  brown: pruun, pruuni, pruunid, pruune, pruunide, beež, beeži
+  tiny: tilluke, tillukese, tillukesed, tillukest, pisike, pisikese, pisikesed, pisikest, imepisike, pisitilluke
+  small: väike, väikese, väikesed, väikest, väiksed, väikeste
+  big: suur, suure, suured, suurt, suuri, suurte
+  huge: hiiglaslik, hiiglasliku, hiiglaslikud, hiigelsuur, hiigelsuured, tohutu, tohutud, meeletult suur, hiid
+  long: pikk, pika, pikad, pikka, pikki, piklik, pikliku
+  thin: peenike, peenikese, peenikesed, peenikest, kõhn, kõhna, sale, saleda, õhuke, õhukese
+  round: ümmargune, ümmarguse, ümmargused, ümmargust, ümar, ümara, ümarad, paks, paksu, paksud
+  flat: lame, lameda, lamedad, lamedat, lapik, lapiku, lapikud
+  striped: triibuline, triibulise, triibulised, triibulist, triip, triibud, triipe, triipudega, vöödiline, vöödilised
+  spotted: täpiline, täpilise, täpilised, täpilist, täpp, täpid, täppe, täppidega, laiguline, laigulised, laikudega, tähniline
+  spiky: okkaline, okkalise, okkalised, okkad, okastega, ogaline, ogalised, ogad, ogadega, turris
+  transparent: läbipaistev, läbipaistva, läbipaistvad, läbipaistvat, klaasjas
+  legs: jalad, jalg, jalgu, jalgadega, jalga
+  claws: sõrad, sõrg, sõrgu, sõrgadega, küünised, küünistega
+  tentacles: kombitsad, kombits, kombitsaid, kombitsatega, tentaaklid, tundlad, tundlatega
+  arms: käed, käsi, kätega, haarmed, haarmeid, haarmetega
+  wings: tiivad, tiib, tiibu, tiibadega
+  skip: ja, ning, või, koos, see, seal, mingi, mingisugune, üks, ma, mina, nägin, oli, on, olid, väga, palju, hästi, nagu, sarnane, näeb välja, millel, kellel, loom, looma, loomad, liivas, vees
+computers:
+  title: Kas sinu oma on *nimekirjas*?
+  lede: '{app} loeb {n} sukeldumisarvutit, tootjaid on {m}. Kui sinu oma siin pole, sobib ka iga arvuti, mille äpp oskab eksportida UDDF-, FIT- või CSV-faile.'
+  search: Leia oma sukeldumisarvuti
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} sukeldumisarvutit'
+  none: Seda nimekirjas veel pole. Ekspordi arvuti enda äpist UDDF-, FIT- või CSV-fail või kirjuta toele ja palu see lisada.
+  bluetooth: Bluetoothi kaudu
+  garmin: Garmin Connectist eksporditud failidest
+  apple: Apple Healthist, täiesti ise
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Mereelu avastaja: 2 280 mereelukat'
+  meta_description: Otsi 2 280 joonistatud mereelukat nime, värvi või kirjelduse järgi. Vaata suurust, sügavust, levilat, toitu ja nimesid teistes keeltes.
+  title: Saa tuttavaks *kohalikega*.
+  lede: Puuduta looma ja vaata, kuidas ta ujub. See on maitseproov teejuhist, mille leiad äpist {app} ja mis tunneb üle 13 000 liigi.
+  search: Otsi nime või kirjelduse järgi
+  placeholder: Tilluke oranž kala, kotkasrai, pikk peenike kala…
+  colours: Värvid
+  groups_label: Rühm
+  all: Kõik
+  sort: Järjesta
+  sorts:
+  - Enim nähtud
+  - Tähestiku järgi
+  - Suuremad ees
+  - Väiksemad ees
+  count: '{n} looma'
+  none: Siin sellist pole. Äpis saad teda ühe lausega kirjeldada ja tehisintellekt pakub, kes see oli.
+  reset: Alusta uuesti
+  surprise: Üllata mind
+  close: Sule
+  previous: Eelmine loom
+  next: Järgmine loom
+  also: Teised nimed
+  size: Kasvab kuni
+  size_diver: Sukelduja kõrval
+  size_hand: Käe kõrval
+  depth: Tavaline sügavus
+  water: Vesi
+  range: Kus maailmas nähtud
+  habitat: Elupaik
+  life: Eluiga
+  life_years: Kuni {n} aastat
+  seen: Enim nähtud
+  seen_rank: '{n}. koht 2 280 seas'
+  care: Ole ettevaatlik
+  assessed: Hinnatud {y}. aastal.
+  wiki: Loe lähemalt Wikipediast
+  ai_title: Äpis lihtsalt kirjelda.
+  ai: „Lame pruun asi siniste täppidega, kaevus liiva sisse.“ {app} kasutab tehisintellekti, et sellise lause põhjal välja selgitada, keda sa nägid. Sellel lehel saab otsida nime, värvi, suuruse ja rühma järgi.
+  diet: Toit
+  looks: Teised välimused
+  names: Teistes keeltes
+  names_more: Näita kõiki ({n})
+  status: Kuidas tal läheb
+  photo: Joonistus foto põhjal, foto autor {x}
+  drawing: 'Joonistus: {app}'
+  in_app: Nägid teda? Logi äpis {app}.
+  link: Copy a link
+  copied: Kopeeritud
+  data: 'Liikide andmed: Wikipedia, Wikidata, WoRMS ja iNaturalist. Vaata litsentside lehte.'
+  group:
+    fish: Kalad
+    shark_ray: Haid ja raid
+    nudibranch: Merinälkjad
+    octopus_squid: Kaheksajalad, kalmaarid ja seepiad
+    crustacean: Krabid, krevetid ja homaarid
+    mammal: Vaalad, delfiinid ja hülged
+    reptile: Kilpkonnad ja merimaod
+    cnidarian: Korallid, meriroosid ja meduusid
+    echinoderm: Meritähed ja merisiilikud
+    snail: Meriteod
+    bivalve: Karbid ja kammkarbid
+    worm: Ussid
+    sponge: Käsnad
+    tunicate: Merituped
+    flatworm: Lameussid
+    bryozoan: Sammalloomad
+    comb_jelly: Kammloomad
+    chiton: Kitonid
+  colour:
+    black: Must
+    white: Valge
+    grey: Hall
+    yellow: Kollane
+    orange: Oranž
+    red: Punane
+    pink: Roosa
+    purple: Lilla
+    blue: Sinine
+    green: Roheline
+    brown: Pruun
+  hab:
+    coral_reef: Korallriff
+    rocky_reef: Kaljuriff
+    sand: Liiv
+    intertidal: Rannaveer
+    open_water: Avavesi
+    estuary: Jõesuudmed
+    seagrass: Merihein
+    rubble: Korallirusu
+    mud: Muda
+    mangrove: Mangroovid
+    wall: Seinad
+    kelp: Vetikamets
+    cave: Koopad
+    wreck: Vrakid
+    deep_water: Süvavesi
+  diets:
+    invertebrates: Väikesed selgrootud
+    fish: Kalad
+    algae: Vetikad
+    plankton: Plankton
+    detritus: Teiste jäägid
+    filter_feeder: Mis mööda triivib
+    sponges: Käsnad
+    coral: Korallid
+    omnivore: Peaaegu kõik
+    seagrass: Merihein
+    carrion: Raiped
+    jellyfish: Meduusid
+    parasites: Parasiidid
+  danger:
+    territorial: Kaitseb oma ala
+    venomous_spines: Mürgised ogad
+    may_bite: Võib hammustada
+    stings: Kõrvetab
+    sharp_spines: Teravad ogad
+    venomous_barb: Mürgine sabaoga
+    venomous_bite: Mürgine hammustus
+    large_shark: Hoia vahemaad
+    venomous_dart: Mürgine nool
+    stinging_bristles: Kõrvetavad harjased
+  iucn:
+    LC: Soodsas seisundis
+    NT: Ohulähedane
+    VU: Ohualdis
+    EN: Eriti ohustatud
+    CR: Äärmiselt ohustatud
+    DD: Puuduliku andmestikuga
+    EW: Looduses välja surnud
+    EX: Välja surnud
+  iucn_note:
+    LC: Laialt levinud ja praegu muret ei ole.
+    NT: Lähedal sellele, et ohustatuks muutuda.
+    VU: Suur oht looduses välja surra.
+    EN: Väga suur oht looduses välja surra.
+    CR: Ülisuur oht looduses välja surra.
+    DD: Keegi pole neid piisavalt loendanud, et midagi öelda.
+    EW: Looduses ei ole enam ühtegi.
+    EX: Ühtegi ei ole enam alles.
+  look:
+    male: Isane
+    female: Emane
+    juvenile: Noorloom
+signalpage:
+  meta_title: 'Sukeldujate käemärgid: 57 märki videos'
+  meta_description: 'Õpi lühikestest veealustest videotest 57 sukeldujate käemärki: OK, probleem, õhku on vähe, ohutuspeatus, hai, rai, kilpkonn ja palju muud.'
+  title: Ütle seda *kätega*.
+  lede: 57 veealust käemärki videos. Vaata, aeglusta, pööra ümber ja mõtle siis, kas tunneksid selle ära ka 18 meetri sügavusel.
+  groups:
+    all: Kõik 57
+    basics: Põhimärgid
+    air: Õhk
+    problems: Probleemid
+    life: Mereelu
+  mirror: Paarilise vaade
+  mirror_off: Sinu vaade
+  slow: Poole kiirusega
+  normal: Täiskiirusel
+  practise: Harjuta
+  practise_lede: Kümme käemärki. Ütle, mida paariline sulle räägib.
+  start: Alusta
+  score: '{n} / {x}'
+  score_all: Kõik õiged. Sinuga läheksime vette küll.
+  score_most: Hea. Vaata valesti läinud märgid veel üle.
+  score_few: Enne vette minekut tasub veel korrata.
+  again: Veel kord
+  stop: Tagasi kõigi märkide juurde
+  question: Käemärk {n} / {x}
+  note: Käemärgid erinevad riigiti, agentuuriti ja sukeldumiskeskuseti. Lepi need paarilisega alati kokku enne vette minekut.
+  in_app: Need on ka äpis, võrguühenduseta, et saaksid bussis teel sinna korrata.
+support:
+  title: Tugi
+  meta_title: Tugi ja kontakt
+  meta_description: Abi sukeldumiste logiraamatu {app} kasutajale. Küsi, teata veast või paku välja idee. Sulle vastab päris inimene.
+  intro: Sõnum jõuab otse inimeseni, kes teeb äppi {app}. Tavaliselt saad vastuse paari päeva jooksul.
+  form_title: Kirjuta meile
+  kind_label: Millest jutt käib?
+  kind_question: Küsimus
+  kind_idea: Idee
+  kind_bug: Midagi on katki
+  message_label: Sinu sõnum
+  message_placeholder: Mis juhtus või mida tahaksid teada?
+  email_label: Sinu e-post
+  email_hint: Kasutame seda ainult sulle vastamiseks. Kui sa vastust ei vaja, jäta tühjaks.
+  send: Saada
+  sending: Saadan…
+  sent: Saadetud. Aitäh.
+  failed: Saatmine ei õnnestunud. Palun kirjuta hoopis aadressile {email}.
+  too_short: Palun kirjuta natuke pikemalt.
+  bad_email: See e-posti aadress ei tundu õige.
+  email_us: Eelistad e-posti? Kirjuta aadressile {email}.
+  topics_title: Kiired vastused
+  topics:
+  - q: Kuidas ühendada sukeldumisarvuti?
+    a: Pane sukeldumisarvuti Bluetoothi või PC-režiimi, vali äpis {app} Sina, Sukeldumisarvutid ja leia oma arvuti nimekirjast. Pärast esimest korda laadib üks puudutus uued sukeldumised alla. Kui arvutit nimekirjas ei ole, kontrolli, et Bluetooth oleks sees ja tootja enda äpp ei oleks juba arvutiga ühendatud.
+  - q: Kuidas saan oma Garmini sukeldumised äppi?
+    a: Ava Garmin Connectis veebis sukeldumine, vali hammasratta menüü ja sealt Export Original. Ava saadud fail äpis {app} või vali see jaotisest Import ja eksport.
+  - q: Kuidas tuua üle oma vana logiraamat?
+    a: Vali Sina, Import ja eksport. {app} loeb UDDF-, Subsurface'i, FIT- ja CSV-faile. Kui sul on logiraamat paberil, vali Paberlogiraamat, pildista leheküljed ja kontrolli iga sukeldumine enne salvestamist üle.
+  - q: Kuidas tellimust tühistada?
+    a: Ava iPhone'is või iPadis Seaded, puuduta oma nime, siis Tellimused ja vali {app}. Macis ava App Store, klõpsa oma nimel ja seejärel konto seadetel. Kõik jääb sulle alles kuni makstud perioodi lõpuni.
+  - q: Tegin tellimuse, aga seda pole näha
+    a: Kontrolli, et oleksid sisse logitud sama Apple'i kontoga, millega ostsid, ja sama {app}'i kontoga. Seejärel ava jaotises Sina tellimuse leht ja puuduta Taasta ostud. Kui see ei aita, kirjuta meile.
+  - q: Kuidas saada raha tagasi?
+    a: Kõiki App Store'i makseid haldab Apple. Esita taotlus aadressil reportaproblem.apple.com ja otsuse teeb Apple.
+  - q: Kuidas kõik eksportida või kustutada?
+    a: Import ja eksport salvestab kõik sinu sukeldumised failina. Konto ja kõigi meie käes olevate andmete kustutamiseks vali Sina, Konto ja sünkroonimine ning seal Kustuta konto.
+  - q: Mõni liik on puudu või andmed on valed
+    a: Anna meile teada ülaloleva vormiga või vali äpi loomavalikus „Ei leia?“. Fotost on abi.
+  more_title: Seda küsivad kõik
+legal:
+  updated: Viimati uuendatud {date}
+  on_page: Sellel lehel
+privacy:
+  title: Privaatsuspoliitika
+  meta_title: Privaatsuspoliitika
+  meta_description: Mida {app} säilitab ja kus, kes veel on kaasatud ning kuidas andmeid näha, eksportida või kustutada. Ei reklaame, jälitajaid ega andmete müüki.
+  lede: 'Rakendust {app} teeb {developer}, üks inimene Ühendkuningriigis, kes vastutab sinu andmete eest. Lühidalt: sinu logiraamat on sinu oma, reklaame ega jälitajaid ei ole ja midagi ei müüda kunagi.'
+  sections:
+  - h: Sinu konto
+    p:
+    - Kontot on vaja, et sinu logiraamatut saaks sünkroonida ja taastada. Sisse logid Apple'i, Google'i või oma e-posti aadressiga. Säilitame sinu e-posti aadressi, sinu nime, kui seda jagad, ja teabe selle kohta, millist sisselogimisviisi kasutasid. Kasutame neid sinu konto haldamiseks ja sulle vastamiseks, mitte kunagi turunduseks.
+  - h: Sinu logiraamat
+    p:
+    - Sinu sisestatud sukeldumisi, sukeldumiskohti, inimeste nimesid, vaatlusi, sertifikaate, varustust ja seadeid hoitakse sinu seadmetes ning meie serverites Cloudflare'is, et seadmed oleksid ühes seisus ja midagi ei läheks kaotsi. Andmed saadetakse krüptitud ühenduse kaudu ja neid kasutatakse ainult selleks, et need sulle tagasi anda.
+    - Hädaolukorra andmed ja terviseandmed jäävad sinu seadmesse, kui sa nende sünkroonimist sisse ei lülita. Fotod, mille lisad paarilistele, ja seosed, mille lood inimeste ja oma kontaktide vahel, jäävad sinu seadmesse.
+  - h: Fotod ja videod
+    p:
+    - 'Sinu fotod ja videod jäävad sinu kätte. Sina valid, kas {app} viitab neile Apple Photosis või hoiab koopiaid sinu enda iCloudis. Meie neid ei saa, ühe erandiga: kui märgid sukeldumist kellelegi saates fotod kaasa, hoitakse nende väikesi koopiaid meie serverites, et saaja saaks need kätte, ja need kustutatakse 30 päeva pärast.'
+    - Värvide parandamine, paberlogiraamatu lugemine, räägitud logi kuulamine, sukeldumisloo kirjutamine ja logiraamatu kohta käivatele küsimustele vastamine toimuvad kõik sinu seadmes.
+  - h: Sukeldumise saatmine
+    p:
+    - Kui saadad sukeldumise lingiga, näeb sukeldumise põhiandmeid (koht, aeg, sügavus, loomad ja sinu märgitud fotod) 30 päeva jooksul igaüks, kellel on link. Sinu märkmeid, hinnangut ja allkirju ei lisata. Lähedal olevatele telefonidele saatmine käib otse ühest telefonist teise.
+  - h: Vaatlused ja sukeldumiskohad
+    p:
+    - Et näidata sukeldujatele, keda ümbruses leidub, jagatakse vaatlusi ilma sinu nimeta, ümardatuna umbes 150 km läbimõõduga ala ja kuu täpsusega, ning need ilmuvad alles siis, kui samast liigist on seal teatanud vähemalt kaks sukeldujat. Uue sukeldumiskoha nimi ja asukoht ilmuvad teistele siis, kui selle on loginud kaks sukeldujat. Jagamise saad välja lülitada jaotises Sina, Privaatsus.
+  - h: Nutiotsing
+    p:
+    - Kui kirjeldad looma oma sõnadega, saadetakse kirjeldus meie serveri kaudu ettevõttele Anthropic, kelle mudel Claude pakub, mis liigiga võib tegu olla. Kirjeldusega koos ei saadeta sinu nime, kontot ega asukohta ja Anthropic ei kasuta seda oma mudelite treenimiseks. Tavaline nime järgi otsimine toimub sinu seadmes.
+  - h: Asukoht
+    p:
+    - '{app} küsib sinu asukohta ainult selleks, et soovitada sukeldumiskohti, näidata, mida leidub lähedal, ja hankida andmeid olude kohta. Kui lülitad sisse saabumise meeldetuletuse, jälgib iPhone kohti, kus oled varem sukeldunud, ja see teave ei lahku kunagi seadmest. Ilma, mereolude ja kaartide hankimiseks saadetakse asukoht teenusele Apple Weather, Apple Maps, NASA POWER või Copernicus Marine Service, ütlemata, kes sa oled.'
+  - h: Health, Wallet ja muud Apple'i funktsioonid
+    p:
+    - Sinu loal loeb {app} Apple Healthist sinu Apple Watchi salvestatud sukeldumisi, sügavust ja veetemperatuuri ning salvestab, ainult kui selle sisse lülitad, sinna sinu sukeldumised treeningutena. Terviseandmeid ei kasutata kunagi millekski muuks ega jagata kunagi. Kui lisad sertifikaadi Apple Walletisse, saadetakse selle andmed meie serverisse ainult kaardi allkirjastamise ajaks ja neid ei säilitata.
+  - h: Varukoopiad e-postiga
+    p:
+    - Kui lülitad sisse igakuised varukoopiad, laaditakse sinu logiraamatu koopia üles ja sulle saadetakse e-postiga privaatne allalaadimislink. Säilitame kümme viimast koopiat ja kustutame need kõik, kui kustutad oma konto. Igaüks, kellel on link, saab selle koopia alla laadida, seega käi e-kirjaga hoolikalt ümber.
+  - h: Maksed
+    p:
+    - Kõiki makseid haldab Apple. Meie saame kinnituse, et tellimus on aktiivne, uuendatud või tagasi makstud, kuid mitte kunagi sinu kaardiandmeid, nime ega aadressi.
+  - h: Krahhiaruanded ja statistika äpis
+    p:
+    - Kui äpp jookseb kokku, saadetakse Euroopa Liidus asuvasse Sentrysse aruanne, milles on seadme tüüp ja see, mida äpp parajasti tegi. Selles ei ole midagi sinu logiraamatust.
+    - '{app} loendab ka anonüümselt, milliseid funktsioone kasutatakse, meie enda teenusega Cloudflare''is. Selles ei ole kunagi midagi sinu kirjutatut, nimesid, kohti ega muud, mis sind tuvastaks. Selle saad välja lülitada jaotises Sina, Privaatsus.'
+  - h: See veebileht
+    p:
+    - 'Veebileht ei kasuta küpsiseid ning sellel ei ole reklaame ega jälitajaid. Loendame külastusi sama enda teenusega: leht, sait, kust tulid, riik ja seadme tüüp. Sinu seadmesse ei salvestata midagi ja miski ei tuvasta sind. Lehel tekkinud vigadest teatatakse Sentryle ilma isikuandmeteta. Kui valid keele, jätab brauser selle meelde. Foto, mida proovid värvide näidises, ei lahku kunagi sinu seadmest.'
+    opt_out: true
+  - h: Sõnumid, mille meile saadad
+    p:
+    - Kui kirjutad meile, kasutame sinu sõnumit ja e-posti aadressi sulle vastamiseks ning hoiame kirjavahetust oma postkastis juhuks, kui kirjutad uuesti. Kui palud, kustutame selle.
+  - h: Kes veel on kaasatud
+    p:
+    - Meie jaoks töötlevad andmeid Cloudflare (serverid, salvestusruum ja e-kirjade saatmine), Apple (sisselogimine, maksed, kaardid, ilm), Google (sisselogimine, kui selle valid), Sentry (veaaruanded) ja Anthropic (nutiotsing), ja ainult nende ülesannete täitmiseks. Mõned neist asuvad väljaspool Ühendkuningriiki ja Euroopa Liitu; siis kehtivad seadusega nõutud standardsed lepingulised kaitsemeetmed.
+  - h: Kui kaua andmeid säilitame
+    p:
+    - Sinu logiraamatut säilitatakse seni, kuni sul on konto, ka pärast tellimuse lõppu, et saaksid selle juurde tagasi tulla. Kustutatud sukeldumisi saab taastada 30 päeva jooksul. Kui kustutad oma konto, eemaldatakse kõik sellega seotu meie serveritest kohe ja andmebaasi varukoopiatest 30 päeva jooksul.
+  - h: Sinu õigused
+    p:
+    - Saad äpis kõike näha ja parandada, jaotises Import ja eksport kõik eksportida ning jaotises Konto ja sünkroonimine oma konto kustutada. Samuti võid paluda meilt koopiat, parandamist või kustutamist või esitada vastuväite selle kohta, kuidas midagi kasutatakse, kirjutades aadressile {email}. Kui sa ei ole vastusega rahul, võid esitada kaebuse oma andmekaitseasutusele, milleks Ühendkuningriigis on Information Commissioner's Office.
+  - h: Lapsed
+    p:
+    - '{app} ei ole suunatud alla 13-aastastele lastele ja me ei säilita teadlikult nende andmeid. Kui arvad, et meil neid siiski on, kirjuta meile ja me kustutame need.'
+  - h: Muudatused
+    p:
+    - Kui see poliitika muutub, muutub ka lehe ülaosas olev kuupäev. Kui muudatus on oluline, annab äpp sellest teada enne selle jõustumist.
+privacy_opt:
+  counted: Selle brauseri külastusi loendatakse anonüümselt.
+  not_counted: Selle brauseri külastusi ei loendata.
+  out: Ära loenda minu külastusi
+  in: Loenda minu külastusi jälle
+terms:
+  title: Kasutustingimused
+  meta_title: Kasutustingimused
+  meta_description: 'Tingimused, mille alusel {app} on sinu kasutada: konto, tellimus ja tasuta prooviaeg, sukeldumisohutus, sinu sisu ja see, mille eest kumbki vastutab.'
+  lede: Need on tingimused sinu ja rakenduse {app} tegija vahel, kelle nimi on {developer}. Need kehtivad äpi, selle taga oleva teenuse ja selle veebilehe kasutamisele. Neid kasutades nõustud nende tingimustega.
+  sections:
+  - h: Sukeldumise eest vastutad sina
+    p:
+    - '{app} on logiraamat ja planeerimise abivahend. See ei ole sukeldumisarvuti, dekompressiooni planeerija, meditsiiniseade ega hädaabiteenus. Sukeldumine võib põhjustada vigastusi või surma. Sukeldu oma väljaõppe piires, kasuta sukeldumisarvutit ja kehtivaid tabeleid, kontrolli oma gaasi ning ära kunagi tugine rakendusele {app} otsuses, mis mõjutab sinu ohutust.'
+    - Peatusteta ajad, gaasiarvutused, prognoosid, hoiatused liikide kohta, hädaabinumbrid ja kõik muu äpis võib olla vale või aegunud. Kontrolli kõike olulist mujalt. Hädaolukorras helista kõigepealt kohalikule hädaabile.
+  - h: Sinu konto
+    p:
+    - Sul peab olema konto ja sa pead olema vähemalt 13-aastane. Kui oled oma elukohas alaealine, peab vanem või eestkostja nende tingimustega sinu eest nõustuma. Hoia oma sisselogimisandmeid turvaliselt ja anna meile teada, kui arvad, et keegi teine on neid kasutanud.
+  - h: Prooviaeg ja tellimus
+    p:
+    - Uue kontoga saab {days} päeva kasutada kõike ilma makseandmeid andmata. Pärast seda maksab tellimus {yearly} aastas või {monthly} kuus või nii palju, kui App Store sinu riigi puhul näitab.
+    - Maksad oma Apple'i konto kaudu, kui ostu kinnitad. Tellimus uueneb iga perioodi lõpus automaatselt, kui sa uuendamist oma Apple'i konto seadetes vähemalt 24 tundi enne seda välja ei lülita. Kehtivad Apple'i tagasimaksereeglid ja kõik taganemisõigused, mille seadus sulle annab.
+    - Ilma tellimuseta saab sinu logiraamatut ainult lugeda, mitte muuta. Saad seda endiselt tervikuna vaadata ja eksportida. Kui hind tõuseb, teatab Apple sulle sellest ette ja küsib sinu nõusolekut, kui seadus seda nõuab.
+  - h: Äpi kasutamise litsents
+    p:
+    - Võid rakendust {app} kasutada sulle kuuluvates või sinu kontrolli all olevates Apple'i seadmetes, nagu lubavad App Store'i reeglid ja Apple'i standardne litsentsileping. Sa ei tohi äppi kopeerida, müüa ega osadeks lahti võtta, teenusest andmeid automaatselt kokku koguda ega kasutada seda viisil, mis kahjustab teisi inimesi või takistab teenuse tööd. Äpi avatud lähtekoodiga osadel ja andmetel on oma litsentsid, mis on loetletud litsentside lehel.
+  - h: Mida sina sisestad
+    p:
+    - Sinu logiraamat, fotod ja märkmed kuuluvad sulle. Annad meile loa neid säilitada ja töödelda ainult niivõrd, kui see on vajalik sulle teenuse osutamiseks. Vaatlusi ja kohtade nimesid, mida jagatakse anonüümselt privaatsuspoliitikas kirjeldatud viisil, võib koondada ja teistele sukeldujatele näidata tähtajatult.
+    - Jaga ainult seda, mille jagamiseks on sul õigus, ja ole lahke inimeste vastu, kes seal näha on.
+  - h: Muudatused ja kättesaadavus
+    p:
+    - Teeme kõvasti tööd, et {app} toimiks, kuid ei saa lubada, et see on alati kättesaadav või vigadeta. Funktsioonid võivad muutuda. Kui me kunagi teenuse sulgeme, teatame sellest mõistliku aja ette ja anname aega logiraamatu eksportimiseks.
+  - h: Lõpetamine
+    p:
+    - Võid oma konto igal ajal kustutada. Võime peatada konto, mis rikub neid tingimusi või seab teenuse ohtu, ja laseme sul oma logiraamatu eksportida, kui seadus seda ei takista.
+  - h: Mille eest meie vastutame
+    p:
+    - Miski neis tingimustes ei piira meie vastutust meie hooletusest põhjustatud surma või vigastuse eest, pettuse eest ega millegi muu eest, mille puhul seadus ei luba vastutust piirata, ja sinu õigused tarbijana jäävad samaks. Muus osas vastutame ainult kahju eest, mis oli nende tingimuste meiepoolse rikkumise ettenähtav tagajärg, ja mitte ärikahju eest. Seadusega lubatud ulatuses on meie koguvastutus sinu ees piiratud summaga, mille oled viimase kaheteistkümne kuu jooksul rakenduse {app} eest maksnud.
+  - h: Kohaldatav õigus
+    p:
+    - Kohaldatakse Inglismaa ja Walesi õigust. Kui oled mujal elav tarbija, säilib sulle sinu elukoha seaduste kaitse ja võid esitada nõude oma riigi kohtus.
+  - h: Nende tingimuste muutmine
+    p:
+    - Võime neid tingimusi uuendada. Kui muudatus on oluline, teatame sulle sellest äpis enne selle jõustumist. Kui sa ei nõustu, võid rakenduse {app} kasutamise lõpetada ja oma logiraamatu eksportida.
+  - h: Võta ühendust
+    p:
+    - Kirjuta aadressile {email}.
+licence:
+  title: Litsentsid
+  meta_title: Litsentsid
+  meta_description: Rakenduse {app} kasutamise litsents ning avatud lähtekoodiga tarkvara, fondid, fotod ja avaandmed, mille abil see on tehtud.
+  lede: Äpi kasutamise leping ja tänu inimestele, kelle töö selle sees on.
+  app_title: '{app}: kasutamine'
+  app_body: 'Kui laadid App Store''ist alla rakenduse {app}, nõustud Apple''i standardse lõppkasutaja litsentsilepinguga ja ka meie dokumendiga „{terms}“. Lühidalt: võid äppi kasutada sulle kuuluvates või sinu kontrolli all olevates Apple''i seadmetes ning see on sulle litsentsitud, mitte müüdud.'
+  app_link: Loe Apple'i standardset lepingut
+  software_title: Avatud lähtekoodiga tarkvara
+  software_body: '{app} kasutab neid projekte. Nende litsentsid nõuavad, et me seda mainiksime, ja teeme seda hea meelega.'
+  source_offer: Projekte libdivecomputer ja LibDCSwift kasutatakse LGPL-litsentsi alusel. Kui soovid nende lähtekoodi äpis kasutatud kujul või seda, mida on vaja nende uuesti linkimiseks, kirjuta aadressile {email}.
+  data_title: Avaandmed
+  photos_title: Fotod ja joonistused
+  photos_body: Loomade joonistused on rakenduse {app} enda omad, paljud neist põhinevad avatud litsentsiga jagatud fotodel. Kõik autorid on nimetatud lehel „{credits}“. Selle saidi sukeldumisfotod on pärit Pexelsist ja nende autorid on loetletud allpool.
+  items:
+    libdivecomputer: Suhtleb sukeldumisarvutitega
+    libdcswift: Ühendab libdivecomputeri Apple'i seadmetega
+    sentry: Teatab krahhidest
+    font: Äpis ja sellel saidil kasutatav kirjatüüp
+    osm: Sukeldumiskohad. © OpenStreetMapi kaastöölised
+    worms: Teaduslikud nimed ja klassifikatsioon
+    inaturalist: Kus ja millal liike nähakse ning tavanimed
+    rls: Milliseid liike riffisukeldujad kirja panevad
+    wikidata: Nimed paljudes keeltes ja kaitsestaatus
+    wikipedia: Liikide andmed, ümber sõnastatud ja lühendatud
+    naturalearth: Mandrite piirjooned
+    copernicus: Mere temperatuur, lained ja hoovused. Loodud E.U. Copernicus Marine Service Information andmete põhjal
+    nasa: Vanemate sukeldumiste ilm, NASA Langley Research Centeri projektist POWER
+    appleweather: Hiljutiste sukeldumiste ilm ja prognoosid
+credits:
+  title: Piltide autorid
+  meta_title: Piltide autorid
+  meta_description: Fotograafid, kelle avatud litsentsiga pildid on aidanud rakenduse {app} mereelu teejuhti illustreerida.
+  lede: Rakenduse {app} loomapildid on joonistatud fotode järgi, millest paljud on lahked inimesed avatud litsentsiga jaganud. Siin on need fotograafid ja loomad, keda nad pildistasid.
+  search: Otsi fotograafe või loomi
+  count: '{n} pilti'
+  loading: Laadin nimekirja…
+signals:
+  ok:
+    t: OK
+    d: Pöial ja nimetissõrm rõngas, teised sõrmed sirged. Nii küsitakse ja samamoodi vastatakse.
+  okSurface:
+    t: OK veepinnal
+    d: Mõlemad käed pea kohal rõngas või üks käsi lapiti pealael.
+  up:
+    t: Üles
+    d: Pöial näitab üles. Lõpetab sukeldumise, ei tähenda „hästi“.
+  down:
+    t: Alla
+    d: Pöial näitab alla.
+  stop:
+    t: Stopp
+    d: Sirge käsi püsti, peopesa ettepoole.
+  slowDown:
+    t: Aeglasemalt
+    d: Sirge käsi, peopesa all, patsutab aeglaselt allapoole.
+  level:
+    t: Püsi sellel sügavusel
+    d: Sirge käsi, peopesa all, liigub küljelt küljele.
+  lookAtMe:
+    t: Vaata
+    d: Kaks sõrme näitavad enda silmadele ja siis sinna, kuhu vaadata.
+  stayTogether:
+    t: Püsime koos
+    d: Mõlema käe nimetissõrmed kõrvuti.
+  direction:
+    t: Sinnapoole
+    d: Sirge käsi, sõrmed koos, näitab suunda.
+  safetyStop:
+    t: Ohutuspeatus
+    d: 'Sirge käsi, peopesa all, ja teise käe kolm sõrme selle all püsti: kolm minutit siin.'
+  followMe:
+    t: Järgne mulle
+    d: Näita endale ja vii siis käsi ettepoole, liikumise suunas.
+  turnAround:
+    t: Pöörame ümber
+    d: Nimetissõrm püsti, joonistab vette ringi.
+  comeHere:
+    t: Tule siia
+    d: Peopesa üles, sõrmed viipavad enda poole.
+  watchMe:
+    t: Vaata mind
+    d: Kaks sõrme näitavad paarilise silmadele ja siis enda omadele.
+  danger:
+    t: Oht
+    d: Rusikas käsi ette sirutatud, seejärel näita ohu suunas.
+  checkBuoyancy:
+    t: Kontrolli ujuvust
+    d: Näita paarilise inflaatorile ja kõiguta siis sirget kätt, peopesa all, õrnalt üles-alla. See märk on eri instruktoritel erinev.
+  armsStill:
+    t: Ära vehi kätega
+    d: Pane käed rinnal risti, hoia neid paigal ja näita siis paarilisele. See märk on eri instruktoritel erinev.
+  checkAir:
+    t: Kui palju õhku?
+    d: Kaks sõrme koputavad avatud peopesale või näita paarilise manomeetrile. Vasta oma rõhuga sõrmede abil.
+  barLeft:
+    t: Rõhku alles
+    d: Iga sõrm on 10 bar, seega seitse sõrme tähendab 70 bar. Üle 100 bar korral näita enne T-märki, mis tähendab 100, ja lisa siis kümned.
+  halfTank:
+    t: 100 bar
+    d: 'Üks sirge käsi teise peal T-tähena: umbes pool ballooni ehk 1 500 psi. Sageli on see hetk, mil tagasi pöörata.'
+  lowAir:
+    t: 50 bar
+    d: 'Rusikas vastu rinda: oled reservi peal, umbes 700 psi. Aeg koos paarilisega üles minna.'
+  outOfAir:
+    t: Õhk on otsas
+    d: Sirge käsi lõikab üle kõri. Võta paarilise varuregulaator.
+  shareAir:
+    t: Jagame õhku
+    d: 'Sõrmed koputavad suule: vajan sinu varuregulaatorit.'
+  problem:
+    t: Midagi on valesti
+    d: Sirge käsi kõigub küljelt küljele, seejärel näita probleemile.
+  ears:
+    t: Probleem kõrvaga
+    d: 'Näita kõrvale ja kõiguta siis sirget kätt: ei saa rõhku tasakaalustada.'
+  unwell:
+    t: Mul on halb olla
+    d: Sõrmed enda poole, joonista pea ja keha ette suur ovaal.
+  cold:
+    t: Mul on külm
+    d: Käed risti, kallistad iseennast.
+  cramp:
+    t: Kramp
+    d: Haara krampis lihasest ja näita sellele.
+  distressSurface:
+    t: Appi (veepinnal)
+    d: Vehi ühe käega pea kohal küljelt küljele.
+  shark:
+    t: Hai
+    d: Sirge käsi püsti otsaesisel nagu uim.
+  hammerhead:
+    t: Vasarhai
+    d: Rusikad kahel pool pead.
+  ray:
+    t: Manta
+    d: Mõlemad käed külgedele laiali, lehvivad aeglaselt nagu tiivad.
+  stingray:
+    t: Astelrai
+    d: Üks sirge käsi libiseb üle teise või sõrm teeb käeseljale täppe, kui tegu on sinitäpilise raiga.
+  turtle:
+    t: Kilpkonn
+    d: Üks käsi lapiti teise peal, pöidlad sõuavad nagu loivad.
+  dolphin:
+    t: Delfiin
+    d: Nimetissõrm liigub lainetades edasi nagu ujuv delfiin.
+  seal:
+    t: Hüljes või merilõvi
+    d: Käed sirgelt ees, plaksutavad.
+  octopus:
+    t: Kaheksajalg
+    d: Sõrmed ripuvad rusikast alla ja siplevad.
+  squid:
+    t: Kalmaar
+    d: Nagu kaheksajalg, aga sõrmed näitavad ettepoole, nii nagu kalmaar ujub.
+  moray:
+    t: Mureen
+    d: Käsi avaneb ja sulgub nagu suu.
+  crab:
+    t: Krabi
+    d: Mõlemad käed külili, sõrmed ja pöidlad näpistavad nagu sõrad.
+  lobster:
+    t: Homaar
+    d: Mõlema käe nimetis- ja keskmine sõrm avanevad ja sulguvad nagu käärid.
+  shrimp:
+    t: Krevett
+    d: Nimetissõrmed püsti kahel pool otsaesist nagu pikad tundlad.
+  nudibranch:
+    t: Merinälkjas
+    d: Kaks sõrme püsti teise käe seljal nagu tema sarved.
+  seahorse:
+    t: Merihobuke
+    d: Mõlemad käed liiguvad üles-alla, nagu ratsutaksid kepphobusel.
+  jellyfish:
+    t: Meduus
+    d: Üks käsi pulseerib, sõrmed avanevad ja sulguvad nagu kombitsad.
+  lionfish:
+    t: Lõvikala
+    d: Mõlema käe sõrmed harali ja võbelevad nagu tema ogad.
+  scorpionfish:
+    t: Skorpionkala
+    d: Nagu lõvikala, aga käed toetuvad pealaele.
+  stonefish:
+    t: Kivikala
+    d: Rusikas teise käe peopesal.
+  barracuda:
+    t: Barrakuuda
+    d: Üks sirge käsi teeb piki teist kätt raiuvaid liigutusi.
+  pufferfish:
+    t: Kerakala
+    d: Kaussi pandud käed koos, liiguvad lahku ja tagasi, nagu kala läheks puhevile.
+  trumpetfish:
+    t: Trompetkala
+    d: Sõrmed liiguvad suu juures, nagu mängiksid trompetit.
+  napoleonWrasse:
+    t: Napoleonkala
+    d: Rusikas vastu otsaesist nagu tema kühm.
+  triggerfish:
+    t: Päästikkala
+    d: Nimetissõrm kõverdub, nagu vajutaksid päästikule.
+  angelfish:
+    t: Ingelkala
+    d: Joonista ühe sõrmega pea kohale nimbus.
+  tuna:
+    t: Tuunikala
+    d: Üks käsi pöörleb vastu teist, nagu avaksid konservi ja tõstaksid kaane pealt.
+  crocodilefish:
+    t: Krokodillkala
+    d: Peopesad koos, avanevad ja sulguvad sõrmeotstest nagu pikad lõuad.

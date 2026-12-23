@@ -1,0 +1,1342 @@
+meta:
+  locale: vi
+  title: '{app}: nhật ký lặn và cẩm nang sinh vật biển trên iPhone'
+  description: Nhật ký lặn biển kèm cẩm nang 13.000 loài. Ghi lần lặn trong vài giây, gọi tên con vừa bơi qua, xem lại trên iPhone, iPad, Mac và Apple Watch.
+  og_title: '{app}. Mọi lần lặn. Mọi thứ bạn đã thấy.'
+  og_description: Nhật ký lặn có sẵn cẩm nang 13.000 loài bên trong. Dành cho iPhone, iPad, Mac và Apple Watch.
+  og_image_alt: Một con rùa xanh bơi dưới mặt nước, bên cạnh dòng chữ Mọi lần lặn. Mọi thứ bạn đã thấy.
+nav:
+  skip: Đến nội dung trang
+  home: '{app}, trang chủ'
+  main: Chính
+  features: Tính năng
+  sealife: Sinh vật biển
+  signals: Tín hiệu tay
+  price: Giá
+  support: Hỗ trợ
+  menu: Menu
+  close: Đóng
+  depth_unit: m
+  depth_label: Bạn đang ở độ sâu
+store:
+  get: Tải {app}
+  long: Tải trên App Store
+  soon: Sắp có trên App Store
+  trial: Miễn phí {days} ngày, không cần thông tin thanh toán
+  badge_alt: Tải {app} trên App Store
+  language: Ngôn ngữ
+hero:
+  line1: Mọi lần lặn.
+  line2: Mọi thứ bạn đã thấy.
+  lede: Nhật ký lặn có sẵn cẩm nang sinh vật biển bên trong. Ghi lần lặn trong vài giây, gọi đúng tên con vừa bơi qua, và giữ trọn câu chuyện trên iPhone, iPad, Mac và Apple Watch.
+  down: Bắt đầu lặn xuống
+  phone_alt: '{app} trên iPhone, đang mở trang về cá mao tiên với kích thước, các tên gọi và những lần lặn đã gặp nó'
+find:
+  title: Bạn đã thấy *con gì*?
+  lede: Vàng sọc đen? Nhỏ, đỏ, lắm chân? Cứ gõ y như lúc bạn kể lại trên thuyền.
+  label: Tìm trong cẩm nang sinh vật biển
+  placeholder: Thử “cá xanh dương và vàng”
+  tries:
+  - cá màu cam
+  - cá xanh dương và vàng
+  - cá đuối đốm
+  - rùa
+  - sên biển hồng
+  - cá mập đầu búa
+  count: '{n} loài khớp'
+  count_one: 1 loài khớp
+  none: Ở đây không có con nào tên như vậy. Cẩm nang trong ứng dụng biết nhiều hơn hẳn.
+  note: 'Đây là tranh minh họa của chính ứng dụng: {n} hình trên trang này, và hơn 13.000 loài trong ứng dụng.'
+  more: Mở trang khám phá sinh vật biển
+log:
+  title: Ghi xong trước khi *ấm nước kịp sôi*.
+  lede: Kéo điểm đánh dấu dọc sợi dây. Chạm vào những con đã thấy. Thế là xong một lần lặn, còn bao nhiêu chi tiết khác thì lúc nào thích hãy thêm.
+  card: Lần lặn mới
+  depth: Độ sâu tối đa
+  depth_hint: Kéo dọc sợi dây
+  time: Thời gian đáy
+  time_unit: phút
+  less: Bớt năm phút
+  more_time: Thêm năm phút
+  saw: Bạn đã thấy gì?
+  save: Ghi lại
+  again: Ghi lần nữa
+  site: Barracuda Point
+  place: Sipadan, Malaysia
+  number: Lần lặn {n}
+  species: '{n} loài'
+  species_one: 1 loài
+  saved: Đã vào sổ.
+  book: Nhật ký lặn của bạn
+  more: Mọi điều nhật ký làm được
+  extras:
+  - icon: mic
+    t: Hoặc chỉ cần nói
+    d: Kể cho điện thoại nghe về lần lặn và xem các ô tự điền.
+  - icon: camera
+    t: Hoặc chụp ảnh
+    d: Hướng camera vào cuốn nhật ký giấy cũ và lấy lại các lần lặn, từng trang một.
+  - icon: bt
+    t: Hoặc để máy tính lặn lo
+    d: Tải về từ hầu hết máy tính lặn có Bluetooth, hoặc thẳng từ Apple Watch Ultra.
+replay:
+  title: Rồi *xem lại* lần lặn ấy.
+  lede: Biểu đồ độ sâu từ máy tính lặn, với từng tấm ảnh và từng con vật ghim đúng phút bạn gặp. Lướt ngón tay dọc theo đó mà xem.
+  label: Di chuyển qua lần lặn
+  depth: Độ sâu
+  time: Phút
+  temp: Nước
+  moments:
+  - t: Xuống theo dây
+    d: Đủ khí cho bốn mươi phút và chẳng phải vội đi đâu.
+  - t: Xác tàu hiện ra từ khoảng xanh
+    d: Mũi tàu nằm ở 27 mét.
+  - t: Con đồi mồi bình chân như vại
+    d: Nó nhai bọt biển suốt sáu phút, chẳng thèm để ý ai.
+  - t: Sên Spanish shawl trên đỉnh rạn
+    d: Dài ba xăng-ti-mét. Cả thuyền xếp hàng chờ xem.
+  - t: Dừng an toàn
+    d: Ba phút ở năm mét, ngước nhìn lên.
+  photo_alts:
+  - Cá đuối manta ngược ánh mặt trời
+  - Mũi một con tàu đắm trên nền cát trắng
+  - Một thợ lặn đang chụp ảnh con đồi mồi
+  - Một con nudibranch màu tím và cam
+  - Những tia nắng phía trên một con cá mập
+  more: Xem mọi cách đưa lần lặn vào nhật ký
+colour:
+  title: Trả lại *sắc đỏ*.
+  lede: Nước nuốt các màu ấm trước tiên. Tính năng Sửa màu tính xem biển đã lấy gì từ mỗi tấm ảnh rồi trả lại. Ảnh gốc vẫn y nguyên như lúc bạn chụp.
+  before: Lúc chụp
+  after: Đã sửa
+  strength: Mức độ
+  compare: Kéo để so sánh
+  pick: Thử ảnh khác
+  own: Thử ảnh của bạn
+  own_note: Ảnh của bạn ở lại trên thiết bị này. Không có gì được tải lên.
+  alts:
+  - San hô trên một rạn ám màu xanh lá
+  - Một con rùa nằm nghỉ ở trạm vệ sinh
+  - Một xác tàu dưới đáy biển
+globe:
+  title: Thế giới của bạn, phần lớn *dưới nước*.
+  lede: Mỗi đốm sáng trên quả địa cầu này là một điểm lặn có thật. Ghi một lần lặn là nó lên bản đồ của riêng bạn. Rồi bấm phát và xem bao năm rong ruổi trôi qua theo thứ tự.
+  play: Phát một đời lặn
+  stop: Tạm dừng
+  drag: Kéo để xoay quả địa cầu
+  stops:
+  - Stoney Cove, Anh
+  - Dahab, Ai Cập
+  - Marsa Alam, Ai Cập
+  - Kona, Hawaii
+  - Sipadan, Malaysia
+  - Palau
+  counter: '{n} lần lặn'
+  credit: Điểm lặn © những người đóng góp cho OpenStreetMap
+  more: Bản đồ, thống kê và cột mốc
+torch:
+  title: Lúc nào cũng còn thứ *để tìm*.
+  lede: 'Xuống ba mươi mét là ánh sáng gần như tắt hẳn. Rọi đèn quanh đây xem: ứng dụng giữ danh sách những loài bạn đã gặp, và lặng lẽ cho bạn thấy những loài chưa gặp.'
+  hint_mouse: Dùng chuột để rọi đèn
+  hint_touch: Dùng ngón tay để rọi đèn
+  found: Đã tìm thấy {n}/{x}
+  all: Đủ cả rồi. Một cột mốc đấy.
+  medal_note: Một trong 246 cột mốc, có cái còn được giấu kín
+  reveal: Bật đèn lên
+plan:
+  title: Sẵn sàng trước khi *bước xuống nước*.
+  lede: Ôn lại tín hiệu tay trên xe, xem thời gian không giảm áp trên thuyền, và kiểm tra bạn lặn thành tiếng ngay trên boong.
+  quiz_title: Bạn lặn đang nói gì với bạn?
+  quiz_right: Đúng rồi. {x}
+  quiz_wrong: Chưa đúng. Đó là “{x}”.
+  quiz_next: Tín hiệu tiếp
+  quiz_more: Xem video cả 57 tín hiệu
+  planner_title: Bạn ở lại được bao lâu?
+  planner_depth: Độ sâu
+  planner_gas: Khí
+  planner_gases:
+  - Không khí
+  - EAN32
+  - EAN36
+  planner_unit: phút
+  planner_label: thời gian không giảm áp
+  planner_deep: Quá sâu với hỗn hợp khí này
+  planner_note: Tính cho lần lặn đầu tiên trong ngày, để giúp bạn lên kế hoạch. Luôn lặn theo máy tính lặn và đúng những gì bạn được đào tạo.
+  check_title: Kiểm tra bạn lặn, đọc thành tiếng
+  check:
+  - Độ nổi
+  - Chì
+  - Khóa cài
+  - Khí
+  - OK lần cuối
+  check_note: 'Tay ướt khỏi phải chạm điện thoại: ứng dụng đọc từng bước và chờ bạn.'
+  more: Mọi thứ để lên kế hoạch chuyến đi
+devices:
+  title: Một nhật ký. *Mọi thiết bị Apple*.
+  lede: Không phải ứng dụng điện thoại bị kéo giãn cho vừa. iPad đủ rộng để trải cả lần lặn ra, Mac là một bàn làm việc đúng nghĩa, còn Apple Watch Ultra tự mang các lần lặn về nhà.
+  pick: Cho tôi xem
+  views:
+  - Một lần lặn
+  - Một loài
+  - Thống kê
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Ba cột, phím tắt, kéo và thả.
+    ipad: Hai trang cạnh nhau, hoặc một trang cao. Xoay máy là bố cục tự sắp lại.
+    iphone: Mọi thứ trong tầm một ngón cái, kể cả khi tay ướt.
+    duo: Mở ra thành cuốn nhật ký hai trang.
+    watch: Nhật ký chỉ cần liếc qua, và kiểm tra nitrox bằng Digital Crown.
+  alts:
+  - mac: '{app} trên Mac: nhật ký, biểu đồ độ sâu và thời tiết trong ngày nằm cạnh nhau'
+    ipad: Vẫn lần lặn đó trên iPad
+    iphone: Vẫn lần lặn đó trên iPhone
+  - mac: Cá mao tiên Ấn Độ Dương trên Mac, với kích thước, độ sâu, vùng phân bố và tình trạng bảo tồn
+    ipad: Vẫn loài đó trên iPad
+    iphone: Vẫn loài đó trên iPhone
+  - mac: 'Thống kê trên Mac: thời gian dưới nước, kỷ lục và những điểm nổi bật'
+    ipad: Thế giới của bạn qua các con số trên iPad
+    iphone: Nhìn lại một năm trên iPhone
+  more: Ứng dụng trên từng thiết bị
+watch:
+  title: Nhật ký lặn
+  when: 214 · 9 thg 12
+  tiles:
+  - v: '214'
+    l: Lần lặn
+  - v: '173'
+    l: Loài
+  - v: 181 giờ
+    l: Dưới nước
+  - v: 38 m
+    l: Sâu nhất
+more:
+  title: Và còn *nhiều nữa*.
+  lede: 'Tò mò cái nào thì xem cái đó. Còn lại cứ bỏ qua: lúc cần sẽ có.'
+  all: Xem cả {n} tính năng
+  ask:
+    t: Hỏi nhật ký của bạn
+    d: Hỏi bằng lời bình thường, trả lời ngay trên thiết bị.
+    q:
+    - Lần gần nhất tôi thấy cá ngựa là khi nào?
+    - Tôi lặn với Sam dưới 30 mét bao nhiêu lần?
+    - Nước lạnh nhất tôi từng lặn là bao nhiêu độ?
+    a:
+    - Ở Blenny Bay, lần lặn 212. Đó là một con cá ngựa gai, trên nền cát ở 9 mét.
+    - Mười bốn lần. Sâu nhất là ở xác tàu Zenobia, 38 mét.
+    - '4 °C, ở Stoney Cove hồi tháng Hai. Bạn đã ghi: “cạch đến già”.'
+  cards:
+    t: Những tấm thẻ đáng mang theo
+    d: Các chứng chỉ của bạn, mỗi khóa học một diện mạo, sẵn sàng chìa ra ở quầy trung tâm lặn. Thêm được cả vào Apple Wallet.
+    names:
+    - Open Water
+    - Rạn san hô
+    - Cứu hộ
+    - Xác tàu
+    - Lặn đêm
+    - Lặn sâu
+    - Nhiếp ảnh
+    - Hang nông
+    - Lặn băng
+    - Trôi dòng
+    - Lặn tự do
+    - Divemaster
+  offline:
+    t: Mất sóng? Không sao.
+    d: Cẩm nang, nhật ký và cả việc ghi lần lặn đều chạy tốt trên tàu liveaboard giữa biển khơi. Khi bạn có mạng lại, ứng dụng tự cập nhật nốt.
+  buddies:
+    t: Gửi cho bạn lặn
+    d: Một lần lặn, vào nhật ký của cả nhóm. Gửi thông tin chính và ảnh cho bất kỳ ai có {app}.
+  share:
+    t: Làm ra để khoe
+    d: Biến một lần lặn hay một con vật thành thẻ, tin hoặc phim ngắn, tạo ngay trên thiết bị.
+  emergency:
+    t: Trợ giúp, sau hai lần chạm
+    d: Số khẩn cấp tại nơi bạn đang ở, bảo hiểm và thông tin của bạn, có đủ cả khi mất sóng.
+  gear:
+    t: Thiết bị được bảo dưỡng
+    d: Ứng dụng đếm số lần lặn của từng bộ điều áp và nhắc khi đến hạn bảo dưỡng.
+  widgets:
+    t: Trên Màn hình chính
+    d: Chuyến đi sắp tới, lần lặn gần nhất, tín hiệu tay của ngày.
+  yours:
+    t: Của bạn, cứ mang đi
+    d: Xuất toàn bộ, in thành cuốn nhật ký thật, hoặc nhận bản sao lưu qua email mỗi tháng.
+price:
+  title: Một gói đăng ký. Có *tất cả*.
+  lede: Không phân hạng, không khóa góc nào, không quảng cáo. Dùng thử trọn vẹn {days} ngày rồi hãy quyết định.
+  yearly: Hằng năm
+  monthly: Hằng tháng
+  per_year: mỗi năm
+  per_month: mỗi tháng
+  yearly_note: Rẻ hơn trả từng tháng trong cả năm.
+  items:
+  - Mọi tính năng, trên iPhone, iPad, Mac và Apple Watch
+  - Không giới hạn lần lặn, sinh vật, ảnh và video
+  - Đồng bộ hóa giữa mọi thiết bị của bạn
+  - Trọn bộ cẩm nang sinh vật biển, cả khi ngoại tuyến
+  - Không quảng cáo, không bán gì cho ai
+  trial: Dùng thử cần có tài khoản nhưng không cần thông tin thanh toán, nên bạn chẳng phải nhớ hủy gì cả.
+  lapse: 'Nếu bạn ngừng, nhật ký vẫn là của bạn: vẫn đọc được và xuất được mọi lần lặn.'
+faq:
+  title: Trước khi xuống nước
+  items:
+  - q: '{app} có phải là máy tính lặn không?'
+    a: Không. Đây là nhật ký lặn. Nó ghi lại các lần lặn sau khi bạn đã lặn và giúp bạn lên kế hoạch cho lần tới, nhưng không bao giờ thay thế máy tính lặn, những gì bạn được đào tạo hay óc phán đoán của bạn.
+  - q: Máy tính lặn của tôi có dùng được không?
+    a: Rất có thể là được. {app} tải dữ liệu qua Bluetooth từ nhiều mẫu máy của Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi và các hãng khác. Đồng hồ Garmin thì nhập bằng tệp, còn các lần lặn từ Apple Watch Ultra tự vào.
+    link: features/dive-computers/#models
+  - q: Tôi có mang nhật ký cũ sang được không?
+    a: Được. Nhập tệp UDDF, Subsurface, FIT và bảng tính (CSV), hoặc chụp các trang nhật ký giấy rồi kiểm tra những gì ứng dụng đọc được trước khi lưu.
+  - q: Không có sóng thì có dùng được không?
+    a: Có. Ghi lần lặn, toàn bộ nhật ký và cẩm nang các loài đều dùng được khi ngoại tuyến, rồi mọi thứ đồng bộ hóa khi có mạng lại. Chỉ những thứ trực tiếp như dự báo và tìm kiếm thông minh mới cần kết nối.
+  - q: Hết {days} ngày dùng thử thì sao?
+    a: Bạn có thể đăng ký với giá {yearly} một năm hoặc {monthly} một tháng. Nếu không, nhật ký chuyển sang chế độ chỉ đọc và bạn vẫn xuất được toàn bộ, bất cứ lúc nào.
+  - q: Ảnh của tôi được lưu ở đâu?
+    a: Trong ứng dụng Ảnh hoặc iCloud của chính bạn, tùy bạn chọn. Chúng tôi không giữ bản sao. Nếu bạn gửi ảnh kèm lần lặn cho bạn lặn, các bản sao đó bị xóa sau 30 ngày.
+  - q: Có bản Android không?
+    a: Hiện chưa có. {app} được làm cho iPhone, iPad, Mac và Apple Watch.
+  more: Xem thêm trợ giúp
+end:
+  title: Lần tới bạn sẽ *lặn* ở đâu?
+  lede: Nhớ mang theo cuốn nhật ký biết nhớ cho tử tế.
+footer:
+  features: Tính năng
+  explore: Khám phá
+  help: Trợ giúp
+  legal: Pháp lý
+  support: Hỗ trợ
+  privacy: Quyền riêng tư
+  terms: Điều khoản dịch vụ
+  licence: Giấy phép
+  credits: Nguồn ảnh
+  about: Sản phẩm khác của {developer}
+  tagline: Làm bởi một thợ lặn cứ hay quên con cá ấy tên gì.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch và App Store là nhãn hiệu của Apple Inc. Các tên khác thuộc về chủ sở hữu tương ứng, những bên không có liên hệ gì với {app}.
+notfound:
+  title: Bạn trôi khỏi điểm lặn rồi
+  body: Ở đây không có trang nào, chỉ có một con cá ếch giả làm hòn đá rất khéo. Hãy ngoi lên từ từ rồi bắt đầu lại.
+  back: Trở lại mặt nước
+chapters:
+  title: Tất cả những gì ứng dụng *làm được*.
+  lede: Đủ {n} tính năng, trong tám chương ngắn. Tìm đúng thứ bạn cần, hoặc cứ dạo một vòng.
+  meta_title: Tất cả tính năng
+  meta_description: 'Mọi tính năng của {app}, nhật ký lặn cho iPhone, iPad, Mac và Apple Watch: cẩm nang sinh vật biển, máy tính lặn, thống kê, kế hoạch, chia sẻ, sao lưu.'
+  search: Tìm tính năng
+  search_placeholder: Thử “nitrox”, “ảnh” hoặc “Siri”
+  none: Không có gì khớp. Hãy cho biết bạn đang mong tính năng nào ở trang hỗ trợ.
+  all: Tất cả
+  count: '{n} tính năng'
+  next: Chương tiếp
+  open: Mở chương này
+  star: Những thứ nổi bật
+  rest: Và các chi tiết
+  try_it: Thử ngay tại đây
+  sealife_demo: Khám phá 2.280 loài trong cẩm nang, ngay trên trình duyệt.
+  signals_demo: Video cả 57 tín hiệu, kèm câu đố để xem bạn nhớ được bao nhiêu.
+  sea-life:
+    name: Sinh vật biển
+    title: Gọi đúng *tên* nó.
+    lede: Mười ba nghìn loài, có tranh, có mô tả, sẵn sàng khi ngoại tuyến, cùng ô tìm kiếm rộng lượng dù bạn chỉ nhớ mỗi mấy cái sọc.
+    meta_title: Cẩm nang sinh vật biển, nhận diện cá cho thợ lặn
+    meta_description: Nhận diện sinh vật biển bạn gặp khi lặn trong 13.000 loài. Tìm theo màu, mô tả hay tên thường gọi, rồi lưu danh sách đã gặp kèm ngày, nơi và số lượng.
+  logbook:
+    name: Nhật ký lặn
+    title: Một lần lặn, *ghi lại* đàng hoàng.
+    lede: Ba mươi giây trên thuyền hay một tiếng trên sofa đều được. Bạn muốn ghi kỹ đến đâu cũng xong, và chẳng bao giờ bị giục ghi thêm.
+    meta_title: Ứng dụng nhật ký lặn biển
+    meta_description: 'Ghi lần lặn trong vài giây: kéo điểm độ sâu, nói thành lời hoặc chụp nhật ký giấy. Có ảnh, khí thở, thời tiết, chuyến đi và tìm kiếm.'
+  dive-computers:
+    name: Máy tính lặn
+    title: Để máy tính lặn *ghi hộ*.
+    lede: Tải về qua Bluetooth, thẳng từ Apple Watch Ultra, hoặc từ các tệp mà ứng dụng khác để lại.
+    meta_title: Tải dữ liệu máy tính lặn về iPhone
+    meta_description: Tải lần lặn qua Bluetooth từ Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi…, nhập từ Apple Watch Ultra, Garmin, Subsurface và UDDF.
+  stats-and-map:
+    name: Thống kê và bản đồ
+    title: Xem tất cả *cộng lại được gì*.
+    lede: Bạn đã đi đâu, đã thay đổi ra sao, và thỉnh thoảng một điều bất ngờ. Ứng dụng chỉ nói những gì con số đủ sức chứng minh.
+    meta_title: Thống kê lặn, bản đồ và cột mốc
+    meta_description: Xem mọi điểm lặn đã đến trên bản đồ, phát lại đời lặn của bạn, theo dõi mức tiêu thụ khí và kỷ lục, đạt 246 cột mốc trong mười một bộ sưu tập.
+  planning:
+    name: Lên kế hoạch
+    title: Mọi thứ *trước khi* xuống nước.
+    lede: Chuyến đi, thiết bị, tín hiệu tay, khí và dự báo, theo đúng thứ tự bạn sẽ cần.
+    meta_title: Kế hoạch lặn, tín hiệu tay, kiểm tra bạn lặn
+    meta_description: 'Kế hoạch lặn: thời gian không giảm áp, điều kiện biển, video 57 tín hiệu tay, kiểm tra bạn lặn, hành lý, bảo dưỡng thiết bị và số khẩn cấp.'
+  sharing:
+    name: Chia sẻ và mọi người
+    title: Chuyện lặn phải *kể ra* mới hay.
+    lede: Những tấm thẻ và thước phim đáng đăng, cùng cách nhanh hơn để đưa một lần lặn vào nhật ký của cả nhóm.
+    meta_title: Chia sẻ lần lặn, trao thẻ với bạn lặn
+    meta_description: Biến lần lặn hay một loài thành thẻ chia sẻ, tin hoặc video ngắn, gửi lần lặn vào nhật ký của bạn lặn, và giữ một trang cho mỗi người từng lặn cùng.
+  devices:
+    name: Trên thiết bị của bạn
+    title: Hợp với *mọi màn hình Apple*.
+    lede: Thiết kế riêng cho từng thiết bị, rồi nối với nhau bằng tiện ích, Siri và mọi thứ sẵn có trong nhà.
+    meta_title: Nhật ký lặn cho iPad, Mac và Apple Watch
+    meta_description: '{app} được thiết kế cho iPhone, iPad, Mac và Apple Watch, tích hợp tiện ích, Siri, Spotlight, Hoạt động trực tiếp, Handoff và Sức khỏe.'
+  your-data:
+    name: Dữ liệu của bạn
+    title: Nhật ký này là *của bạn*.
+    lede: Dùng được khi mất sóng, đồng bộ hóa khi có mạng, và rời đi bất cứ lúc nào bạn muốn.
+    meta_title: Nhật ký lặn ngoại tuyến, đồng bộ và sao lưu
+    meta_description: Ghi lần lặn khi mất sóng, đồng bộ hóa sau. Ảnh nằm trong ứng dụng Ảnh hoặc iCloud của bạn. Xuất UDDF, CSV, PDF và nhận bản sao lưu qua email mỗi tháng.
+features:
+  guide:
+    t: Cẩm nang 13.000 loài
+    d: Cá, cá mập, cá đuối, sên biển, san hô, cua và mọi thứ ở giữa, được chọn vì thợ lặn thực sự gặp chúng. 3.000 loài được ghi nhiều nhất có sẵn hình, nên trên thuyền mất sóng vẫn xem được.
+  describe:
+    t: Tả đi, dở cũng được
+    d: “Con gì xám dẹt vùi trong cát, đuôi như cái roi.” Tìm kiếm thông minh đọc lời tả và đưa ra những phỏng đoán sát nhất kèm hình. Bạn chọn đúng con mình đã thấy.
+  species-page:
+    t: Mỗi loài một trang
+    d: Kích thước thật khi đặt cạnh thợ lặn, sống sâu bao nhiêu, có ở đâu trên thế giới, ăn gì và có cắn không. Những lần bạn bắt gặp nằm ngay trên đầu.
+  looks:
+    t: Con đực, con cái và con non
+    d: Có loài cá cả đời trông như ba loài khác nhau. Hình của từng dạng đặt cạnh nhau, và bạn ghi đúng dạng mình đã thấy.
+  any-name:
+    t: Tên nào cũng được
+    d: Tìm theo tên thường gọi, tên địa phương, tên khoa học, tên khoa học cũ, hay cái tên mà tiệm cá cảnh vẫn gọi. Tất cả đều dẫn về một loài.
+  colour-search:
+    t: Tìm theo màu
+    d: Chọn những màu bạn nhớ, cẩm nang sẽ đưa các loài dễ khớp nhất lên đầu.
+  life-list:
+    t: Danh sách đã gặp
+    d: Mọi loài bạn từng ghi, kèm lần đầu gặp khi nào, ở đâu và từ đó gặp lại bao nhiêu lần.
+  to-find:
+    t: Còn phải tìm
+    d: 'Mặt kia của danh sách: những loài phổ biến ở nơi bạn hay lặn mà bạn chưa ghi, hiện thành những bóng mờ lặng lẽ.'
+  nearby:
+    t: Bắt gặp gần đây
+    d: Những gì thợ lặn khác đã ghi nhận quanh chỗ bạn. Các lần bắt gặp được chia sẻ ẩn danh, làm tròn theo một vùng rộng và theo tháng, chỉ hiện khi có hai người cùng ghi nhận.
+  seasons:
+    t: Đúng tháng
+    d: Mỗi loài thường xuất hiện ở từng nơi vào lúc nào, để bạn đặt chuyến kịp gặp manta chứ không phải sau khi chúng đi.
+  wildlife:
+    t: Ở đó có gì
+    d: Chọn bất kỳ nơi nào trên thế giới để xem năm mươi loài thợ lặn ghi nhận nhiều nhất ở đó, loài nào gặp rồi đã được đánh dấu.
+  count:
+    t: Một con rùa hay hai trăm con cá khế
+    d: Chạm để ghi bạn thấy bao nhiêu con, và thêm vài lời khi con số chưa nói hết.
+  hazards:
+    t: Coi chừng con này
+    d: Gai độc, vết chích, vết cắn và tính khí khó ở đều được đánh dấu rõ trên trang.
+  conservation:
+    t: Loài này còn ổn không
+    d: Tình trạng bảo tồn của từng loài, từ ít quan tâm đến cực kỳ nguy cấp, trên thang nhìn qua là hiểu.
+  just-described:
+    t: Sinh vật bí ẩn
+    d: Không biết đó là con gì thì cứ ghi lời tả. {app} giữ nguyên lời bạn và gợi ý loài phù hợp sau.
+  ask-for-species:
+    t: Không tìm thấy?
+    d: Gửi yêu cầu ngay từ bộ chọn loài, chúng tôi sẽ xem xét bổ sung.
+  visual:
+    t: Bắt đầu từ một tấm ảnh
+    d: Dùng Visual Intelligence của iPhone trên ảnh con vật để tìm nó trong cẩm nang.
+  folklore:
+    t: Chuyện dân gian
+    d: Thử tìm nàng tiên cá xem. Hoặc một cư dân nào đó của hồ Loch Ness.
+  quick-log:
+    t: Ghi trong vài giây
+    d: Kéo điểm đánh dấu dọc dây để chọn độ sâu, chạm chọn thời gian, chạm con đã thấy. Điểm lặn, bạn lặn và loại khí quen thuộc đã chờ sẵn.
+  voice:
+    t: Nói thay vì gõ
+    d: “Hai mươi hai mét, năm mươi phút, nitrox, lặn với Sam, thấy một con cá ếch.” Các ô tự điền khi bạn nói, và những gì nghe được sáng lên để bạn kiểm tra.
+  paper:
+    t: Chụp nhật ký giấy
+    d: 'Hướng camera vào trang giấy: ứng dụng đọc chữ viết tay, tách trang thành từng lần lặn rồi đưa từng lần cho bạn duyệt. Chỗ nào chưa chắc được tô vàng.'
+  dive-page:
+    t: Mỗi lần lặn một trang
+    d: 'Biểu đồ độ sâu, ảnh, sinh vật, thời tiết và ghi chú của bạn, dưới một khung cảnh hợp với lần lặn: rạn san hô, xác tàu, đêm, băng, rừng tảo bẹ và nhiều cảnh khác.'
+  photos:
+    t: Ảnh nằm đúng chỗ đã chụp
+    d: Ảnh được ghép với lần lặn theo giờ chụp, rồi ghim lên biểu đồ độ sâu đúng phút đó.
+  videos:
+    t: Cả video nữa
+    d: Các đoạn phim nằm cạnh ảnh và phát ngay trong lần lặn.
+  colour:
+    t: Sửa màu
+    d: Trả lại sắc đỏ mà nước đã lấy, có thanh trượt để chỉnh nhiều ít. Sửa một ảnh hay cả lần lặn. Ảnh gốc không bao giờ bị đụng đến.
+  weather:
+    t: Nhớ cả thời tiết
+    d: Ứng dụng tự điền bầu trời, nhiệt độ không khí, giờ mặt trời lặn và pha mặt trăng cho mọi lần lặn, kể cả từ những năm 1980.
+  gas:
+    t: Khí và bình khí
+    d: Không khí, nitrox và trimix, nhiều bình, áp suất đầu và cuối, còn mức tiêu thụ khí thì đã có ứng dụng tính.
+  kinds:
+    t: Lặn bình khí, tự do và ống thở
+    d: Mỗi loại đánh số và đếm riêng, và lặn tự do giữ lại từng lượt nín thở.
+  trips:
+    t: Chuyến đi và khóa học
+    d: Các lần lặn tự gom thành chuyến, để hai tuần ở Biển Đỏ đọc như một chương sách chứ không phải một danh sách.
+  site-suggestions:
+    t: Biết sẵn điểm lặn
+    d: 'Gõ vài chữ hoặc cứ đứng trên bờ: hàng nghìn điểm lặn có tên, cộng với mọi điểm bạn từng ghi.'
+  story:
+    t: Câu chuyện từ ghi chú
+    d: Trên thiết bị có Apple Intelligence, biến số liệu và mấy dòng nguệch ngoạc thành một bài kể ngắn, dễ đọc. Viết ngay trên thiết bị của bạn.
+  ask:
+    t: Hỏi nhật ký của bạn
+    d: “Lần gần nhất tôi thấy cá ngựa là khi nào?” Cứ hỏi bằng lời bình thường trên thiết bị có Apple Intelligence. Câu trả lời lấy từ chính các lần lặn của bạn, xử lý ngay trên thiết bị.
+  search-all:
+    t: Một ô tìm được tất cả
+    d: Lần lặn, điểm lặn, người, sinh vật, ảnh, tín hiệu tay và cài đặt, chỉ trong một ô.
+  recents:
+    t: Nhớ ai và nhớ ở đâu
+    d: Bạn lặn, hướng dẫn viên, trung tâm và điểm lặn gần đây chỉ cách một lần chạm.
+  merge:
+    t: Gộp và tách
+    d: Hai máy tính, một lần lặn? Gộp lại và giữ cả hai biểu đồ. Trồi lên giữa chừng? Tách làm hai. Cả hai đều hoàn tác được.
+  stickers:
+    t: Tạo nhãn dán
+    d: Biến lần lặn thành một bức hình nho nhỏ bằng Image Playground, trên thiết bị có hỗ trợ.
+  bluetooth:
+    t: Tải về qua Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon và nhiều hãng nữa. Ghép đôi một lần, sau đó mỗi lần lặn chỉ cần một chạm.
+  watch-ultra:
+    t: Apple Watch Ultra, tự động
+    d: Các lần lặn ghi trên Watch tự về cùng độ sâu và nhiệt độ, sẵn sàng để thêm. Không cáp, không xuất tệp.
+  import:
+    t: Mang nhật ký cũ sang
+    d: UDDF, Subsurface, FIT và bảng tính đều nhập được, chạy ngầm, không lần lặn nào bị nhập hai lần.
+  garmin:
+    t: Đồng hồ Garmin
+    d: 'Xuất lần lặn từ Garmin Connect thành tệp FIT rồi mở trong {app}: có đủ biểu đồ, loại khí và các lượt nín thở.'
+  background:
+    t: Bạn cứ đi, việc vẫn chạy
+    d: Tải lâu hay nhập nhiều vẫn tiếp tục khi bạn dùng ứng dụng khác, tiến độ hiện trên Màn hình khóa.
+  matching:
+    t: Không trùng lặp
+    d: Dữ liệu tải về được ghép với lần lặn bạn đã ghi tay, và chỉ điền vào chỗ còn thiếu.
+  several:
+    t: Hai máy tính cho một lần lặn
+    d: Giữ cả hai bộ số liệu và chuyển biểu đồ qua lại.
+  open-in:
+    t: Mở bằng {app}
+    d: Chạm vào tệp lần lặn trong Mail, Tệp hoặc Tin nhắn là nó vào thẳng nhật ký.
+  journey:
+    t: Phát lại đời lặn của bạn
+    d: Bấm phát, bản đồ sẽ đi từ lần lặn đầu tiên đến lần gần nhất, con số tăng dần theo từng chặng.
+  findings:
+    t: Điều các con số nhận ra
+    d: “Dòng chảy mạnh khiến bạn tốn thêm 9% khí.” “Bạn thấy nhiều nhất khi lặn với Alex.” Mỗi nhận định đều nói rõ dựa trên bao nhiêu lần lặn, và chỉ hiện khi đã đủ dữ liệu.
+  milestones:
+    t: 246 cột mốc
+    d: Cho nước lạnh, những sáng dậy sớm, quốc gia mới, những lần lặn chung và tài nhìn ra con bé xíu. Không bao giờ cho việc lặn sâu hơn mức bạn nên lặn.
+  air-use:
+    t: Mức tiêu thụ khí
+    d: 'Thay đổi ra sao qua từng năm, và vì đâu: dòng chảy, cái lạnh, độ sâu, người lặn cùng.'
+  world:
+    t: Thế giới của bạn
+    d: Mọi quốc gia và vùng biển bạn đã lặn, so theo tầm nhìn, độ ấm, xếp hạng và số loài mới.
+  year:
+    t: Năm của bạn
+    d: Mỗi ngày dưới nước là một ô vuông, cùng những tháng đẹp nhất và những điều mới.
+  buddies-stats:
+    t: Bạn và họ
+    d: Bạn đã lặn với từng người bao nhiêu lần, ở đâu, và cùng thấy những gì.
+  site-pages:
+    t: Mỗi điểm lặn một trang
+    d: Mọi lần lặn của bạn ở đó, đã thấy gì, điều kiện thường ra sao, và đi với ai.
+  your-sites:
+    t: Điểm lặn khắp nơi
+    d: Hàng nghìn điểm lặn đã biết trên bản đồ, và điểm mới sẽ hiện khi có hơn một thợ lặn ghi lại.
+  hidden-medals:
+    t: Huy chương ẩn
+    d: Không tiết lộ trước đâu.
+  teaser:
+    t: Chút gì đó mới cho ngày khô ráo
+    d: Khi bạn lâu chưa xuống nước, nhật ký mở đầu bằng một điều nho nhỏ về chính việc lặn của bạn.
+  signals:
+    t: Video 57 tín hiệu tay
+    d: Do một thợ lặn mang đủ thiết bị thực hiện dưới nước. Tua chậm lại, hoặc lật hình để xem theo góc nhìn của bạn lặn.
+  planner:
+    t: Công cụ lên kế hoạch lặn
+    d: Thời gian không giảm áp, áp suất oxy và hỗn hợp khí tốt nhất hiện ra khi bạn kéo độ sâu, với không khí, nitrox, cả ở vùng cao hay nước ngọt. Chỉ để lên kế hoạch, không bao giờ thay thế máy tính lặn.
+  trip-plan:
+    t: Chuyến tới, gom về một chỗ
+    d: Ngày đi, đếm ngược, biển mùa đó thường ra sao, dự báo khi sắp đến ngày, và những gì bạn có thể gặp.
+  practise:
+    t: Luyện tín hiệu tay
+    d: Điện thoại đóng vai bạn lặn. Bạn nói xem tín hiệu nghĩa là gì.
+  buddy-check:
+    t: Kiểm tra bạn lặn biết nói
+    d: Đọc to từng bước và chờ bạn nói đã xong, nên tay ướt chẳng phải chạm vào điện thoại.
+  conditions:
+    t: Biển và trời
+    d: Nhiệt độ nước, sóng, dòng chảy và gió ở nơi bạn sắp đến, ngay lúc này và trong một năm bình thường.
+  packing:
+    t: Danh sách hành lý
+    d: Một danh sách hợp lý để bắt đầu, thêm thiết bị của bạn, bỏ vào túi món nào đánh dấu món đó.
+  emergency:
+    t: Khi khẩn cấp
+    d: Đúng số điện thoại cho nơi bạn đang ở, gồm cả đường dây khẩn cấp về lặn, và những việc cần làm trong lúc chờ. Dùng được khi mất sóng, mở từ bất cứ đâu trong ứng dụng.
+  emergency-details:
+    t: Thông tin của bạn, có ngay
+    d: Bảo hiểm, ghi chú y tế và người cần gọi, gọn trên một trang để đưa người khác xem. Thông tin ở lại trên thiết bị trừ khi bạn chọn đồng bộ hóa.
+  gear:
+    t: Thiết bị và bảo dưỡng
+    d: Từng bộ điều áp, máy tính lặn và đồ lặn được đếm số lần lặn, kèm lời nhắc khi đến hạn bảo dưỡng hay thay pin.
+  renewals:
+    t: Không để gì hết hạn
+    d: Nhắc bạn trước khi bảo hiểm, phiếu khai sức khỏe hay chứng chỉ hết hạn.
+  cert-cards:
+    t: Thẻ chứng chỉ
+    d: Mặt trước và mặt sau của mọi tấm thẻ bạn có, trên khung cảnh hợp với khóa học, đủ lớn để đọc từ bên kia quầy.
+  wallet:
+    t: Thẻ trong Apple Wallet
+    d: Thêm chứng chỉ vào Wallet, số lần lặn trên thẻ sẽ luôn được cập nhật.
+  arrival:
+    t: Nhắc khi đến nơi
+    d: Nếu bạn bật lên, {app} sẽ gợi ý bắt đầu ghi khi bạn đến một điểm từng lặn. Vị trí của bạn không bao giờ rời khỏi thiết bị.
+  share-studio:
+    t: Xưởng chia sẻ
+    d: Biến lần lặn, chuyến đi hay một con vật thành hình cho bài đăng, tin hoặc tin nhắn. Bạn chọn hiện gì và không hiện gì.
+  send-dive:
+    t: Gửi cho bạn lặn
+    d: Chia sẻ thông tin chính của lần lặn và những ảnh bạn chọn với mọi người cùng lặn, khi ở gần nhau hoặc qua liên kết. Họ xem lại rồi thêm vào nhật ký của mình. Họ cũng cần có {app}.
+  buddy-swap:
+    t: Trao thẻ với bạn lặn
+    d: Đưa hai điện thoại lại gần nhau là hai bạn có mặt trong nhật ký của nhau, kèm cả ảnh.
+  share-video:
+    t: Phim ngắn về lần lặn
+    d: Biểu đồ tự vẽ ra, các con vật bơi vào, bản đồ cắm ghim. Mười đến ba mươi giây, tạo ngay trên thiết bị.
+  species-cards:
+    t: Khoe con vừa gặp
+    d: Một tấm thẻ dành riêng cho con vật, với các tên gọi, kích thước và nơi bạn gặp nó.
+  people:
+    t: Mỗi người một trang
+    d: Mọi lần lặn chung, từ đầu đến giờ. Thêm ảnh, hoặc sửa tên trên tất cả các lần lặn cùng lúc.
+  contacts:
+    t: Chọn từ danh bạ
+    d: Thêm bạn lặn từ danh bạ mà không cho {app} xem những người còn lại.
+  share-from-photos:
+    t: Từ Ảnh vào lần lặn
+    d: Chia sẻ hình từ ứng dụng Ảnh sang {app}, chúng sẽ tự tìm đúng lần lặn theo giờ chụp.
+  community:
+    t: Có ích cho thợ lặn khác
+    d: Những lần bạn bắt gặp giúp mọi người biết quanh đó có gì, không kèm tên bạn, vị trí chính xác hay ngày. Nếu không thích, bạn có thể tắt đi.
+  iphone:
+    t: iPhone
+    d: Làm cho một ngón cái trên con thuyền chòng chành, với nút bấm to và một nút vàng luôn có nghĩa là ghi lần lặn.
+  ipad:
+    t: iPad
+    d: Màn hình ngang thì danh sách một bên, lần lặn một bên; màn hình dọc thì có thanh bên mảnh gọn; ký tên bằng Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Một ứng dụng Mac đúng nghĩa: một cửa sổ, thanh bên, phím tắt, kéo và thả, và điều khiển trên thanh menu.'
+  watch-app:
+    t: Apple Watch
+    d: Nhật ký chỉ cần liếc qua, tổ hợp trên mặt đồng hồ cho chuyến đi sắp tới, và kiểm tra độ sâu nitrox bằng cách xoay Digital Crown.
+  watch-site:
+    t: Điểm lặn trên cổ tay
+    d: Đến một điểm từng lặn, Watch có thể cho bạn xem lần trước đã thấy gì ở đó.
+  widgets:
+    t: Tiện ích
+    d: Chuyến đi sắp tới, lần lặn gần nhất, ngày này năm xưa, cột mốc kế tiếp, loài và tín hiệu của ngày, đủ mọi cỡ, trên Màn hình chính, Màn hình khóa, StandBy và màn hình nền Mac.
+  live-activity:
+    t: Trực tiếp trong ngày lặn
+    d: Thời gian nghỉ trên mặt nước đếm dần trên Màn hình khóa giữa các lần lặn.
+  siri:
+    t: Siri và Phím tắt
+    d: Hỏi lần lặn gần nhất là khi nào, với ai, hoặc bảo Siri ghi lần lặn.
+  spotlight:
+    t: Trong Spotlight
+    d: Lần lặn, điểm lặn và sinh vật của bạn hiện ra khi bạn tìm kiếm trên iPhone hoặc Mac.
+  controls:
+    t: Trung tâm điều khiển
+    d: Ghi lần lặn hoặc mở trang khẩn cấp từ Trung tâm điều khiển, Màn hình khóa hoặc nút Tác vụ.
+  focus:
+    t: Tập trung cho chuyến lặn
+    d: Khi bật chế độ Tập trung cho chuyến đi, {app} mở thẳng vào chuyến đó và để dành các thông báo khác cho sau.
+  handoff:
+    t: Handoff
+    d: Bắt đầu trên điện thoại, làm nốt trên Mac, đúng chỗ bạn đang dở.
+  health:
+    t: Ứng dụng Sức khỏe
+    d: Lưu các lần lặn thành bài tập dưới nước nếu bạn muốn tính cả chúng. Tính năng này tắt cho đến khi bạn bật.
+  translation:
+    t: Ghi chú bằng mọi thứ tiếng
+    d: Ghi chú hay mô tả viết bằng tiếng khác có thể được dịch ngay trên thiết bị.
+  units:
+    t: Đơn vị của bạn
+    d: Mét hay feet, bar hay psi, độ C hay độ F, kilôgam hay pound. Kết hợp thế nào tùy bạn.
+  languages:
+    t: Tên loài bằng tiếng của bạn
+    d: Tên các loài bằng hàng chục ngôn ngữ, kể cả tên gọi ở chính đất nước nơi bạn gặp chúng.
+  offline:
+    t: Dùng được khi mất sóng
+    d: Việc ghi lần lặn, nhật ký, ảnh và cẩm nang các loài đều nằm trên thiết bị. Dự báo trực tiếp và tìm kiếm thông minh lịch sự chờ bạn có mạng lại.
+  sync:
+    t: Luôn khớp nhau
+    d: Sửa trên iPad, thấy ngay trên điện thoại. Nếu hai thiết bị cùng sửa một lần lặn, cả hai thay đổi đều được giữ.
+  own-cloud:
+    t: Ảnh của bạn vẫn là của bạn
+    d: Ảnh nằm trong ứng dụng Ảnh hoặc iCloud của chính bạn, tùy bạn chọn. Chúng tôi không lưu giữ, và bạn không phải mua thêm dung lượng nào.
+  backups:
+    t: Bản sao lưu trong tay bạn
+    d: Một bản sao đầy đủ lưu vào thư mục bạn chọn, chỉ lát sau mỗi thay đổi.
+  email-backup:
+    t: Sao lưu qua email
+    d: Mỗi tháng một lần, nếu bạn muốn, một liên kết để tải về tất cả.
+  export:
+    t: Rời đi lúc nào cũng được
+    d: Xuất mọi lần lặn thành UDDF, định dạng mà các nhật ký lặn khác đọc được, hoặc thành bảng tính.
+  printed:
+    t: Nhật ký in ra giấy
+    d: Dàn trang tất cả lần lặn, một chuyến đi hay một khóa học thành cuốn nhật ký đàng hoàng, khổ A4 hoặc Letter, có ảnh và chỗ ký tên.
+  bin:
+    t: Lỡ đổi ý
+    d: Lần lặn đã xóa chờ ba mươi ngày, phòng khi bạn nghĩ lại.
+  read-only:
+    t: Không giữ gì làm con tin
+    d: Gói đăng ký kết thúc, bạn vẫn mở được mọi lần lặn và xuất toàn bộ.
+  privacy-first:
+    t: Không quảng cáo, không theo dõi
+    d: Không bán gì và không ai bám theo bạn. Số liệu sử dụng là ẩn danh, và bạn có thể tắt.
+  big-logbooks:
+    t: Chịu được nhật ký đồ sộ
+    d: Đã thử với 5.000 lần lặn, trên cả thiết bị đời cũ.
+animals:
+  '137206': Rùa xanh
+  '220083': Cá thù lù
+  '159559': Cá mao tiên
+  '214557': Cá mập san hô vây trắng
+  '217502': Cá chình moray khổng lồ
+  '210788': Bạch tuộc ngày
+  '764917': Sên rồng xanh
+  '278243': Cá đuối đại bàng đốm trắng
+  '278400': Cá hề ocellaris
+  '220001': Cá chim hoàng đế
+  '219683': Cá đuôi gai vàng
+  '220317': Mực lá
+  '212237': Cá ngựa đen
+  '1667027': Mourning Cuttlefish
+  '217529': Cá chình ruy băng
+  '217851': Painted Frogfish
+  '1026118': Cá đuối manta đại dương
+  '273264': Cá trạng nguyên
+  '135301': Sứa bờm sư tử
+  '282248': Hải long lá
+  '220297': Tôm tít công
+search_words:
+  fish: cá, con cá
+  shark: cá mập, cá nhám, mập
+  ray: cá đuối, đuối, cá ó
+  slug: sên biển, sên, sên trần, hải sên, ốc sên biển
+  nudibranch: nudibranch, nudi, sên nudi
+  crab: cua, ghẹ, cua biển, con cua
+  shrimp: tôm, tép, con tôm, tôm tít, bề bề
+  lobster: tôm hùm
+  octopus: bạch tuộc, mực tuộc, con bạch tuộc
+  squid: mực, mực ống, mực lá, con mực
+  cuttlefish: mực nang, mực mai
+  jellyfish: sứa, con sứa, sứa biển
+  coral: san hô
+  anemone: hải quỳ
+  starfish: sao biển, con sao biển
+  urchin: nhím biển, cầu gai, nhum, nhum biển
+  snail: ốc, ốc biển, con ốc
+  shell: vỏ ốc, vỏ sò, vỏ
+  clam: nghêu, ngao, sò, trai, sò tai tượng, trai tai tượng, hàu, điệp
+  worm: giun, giun biển, sâu biển, rươi
+  sponge: bọt biển, hải miên
+  turtle: rùa, rùa biển, con rùa, vích, đồi mồi
+  snake: rắn, rắn biển, đẻn biển
+  whale: cá voi, cá ông
+  dolphin: cá heo
+  seal: hải cẩu, sư tử biển, chó biển
+  eel: lươn, cá chình, chình, lươn biển
+  seahorse: cá ngựa, hải mã
+  manta: manta, cá đuối manta, đuối manta, cá nạng, cá nạng hải
+  stingray: cá đuối gai độc, cá đuối gai, đuối gai
+  moray: moray, cá chình moray, chình moray, lươn moray, cá lịch, cá lịch biển
+  barracuda: cá nhồng, nhồng, barracuda
+  lionfish: cá mao tiên, mao tiên, cá sư tử
+  clownfish: cá hề, cá khoang cổ, cá nemo, nemo
+  butterflyfish: cá bướm, cá nàng đào
+  parrotfish: cá mó, cá vẹt
+  pufferfish: cá nóc, nóc
+  hammerhead: cá mập đầu búa, cá mập búa, cá nhám búa, đầu búa
+  black: đen, màu đen, đen thui, sẫm
+  white: trắng, màu trắng, trắng tinh
+  grey: xám, màu xám, bạc, màu bạc, ánh bạc
+  yellow: vàng, màu vàng, vàng kim
+  orange: cam, màu cam, da cam, màu da cam
+  red: đỏ, màu đỏ, do, đỏ tươi
+  pink: hồng, màu hồng
+  purple: tím, màu tím, tía
+  blue: xanh dương, xanh, xanh lam, xanh biển, xanh nước biển, xanh da trời, màu xanh, màu xanh dương
+  green: xanh lá, xanh lá cây, xanh lục, màu xanh lá, lục
+  brown: nâu, màu nâu, màu be
+  tiny: tí hon, bé xíu, nhỏ xíu, tí xíu, li ti, bé tí
+  small: nhỏ, bé, nhỏ nhỏ, nho nhỏ
+  big: to, lớn, bự
+  huge: khổng lồ, rất to, rất lớn, to đùng, siêu to
+  long: dài, dài ngoằng
+  thin: mảnh, gầy, ốm, thon, mỏng, thuôn
+  round: tròn, mập mạp, béo, tròn vo
+  flat: dẹt, dẹp, bẹt, phẳng
+  striped: sọc, có sọc, kẻ sọc, vằn, khoang, sọc vằn
+  spotted: đốm, có đốm, chấm, chấm bi, lốm đốm, đốm tròn
+  spiky: gai, có gai, nhiều gai, đầy gai, gai nhọn
+  transparent: trong suốt, trong veo, nhìn xuyên qua
+  legs: chân, nhiều chân, lắm chân
+  claws: càng, có càng, kìm
+  tentacles: xúc tu, tua, râu
+  arms: tay, cánh tay, nhiều tay
+  wings: cánh, có cánh, đôi cánh
+  skip: con, cái, một, những, các, có, với, và, màu, ở, trong, trên, dưới, tôi, mình, thấy, đã thấy, là, rất, nhiều, lắm, trông như, trông giống, giống như, giống, như, sinh vật, động vật, loài, con gì, con vật
+computers:
+  title: Máy của bạn *có trong danh sách* không?
+  lede: '{app} đọc được {n} máy tính lặn của {m} hãng. Nếu chưa có máy của bạn, bất kỳ máy nào có ứng dụng xuất được tệp UDDF, FIT hoặc CSV vẫn dùng được.'
+  search: Tìm máy tính lặn của bạn
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} máy tính lặn'
+  none: Chưa có trong danh sách. Hãy xuất tệp UDDF, FIT hoặc CSV từ ứng dụng của máy, hoặc viết cho bộ phận hỗ trợ để đề nghị thêm.
+  bluetooth: Qua Bluetooth
+  garmin: Từ tệp do Garmin Connect xuất ra
+  apple: Từ ứng dụng Sức khỏe, tự động
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Khám phá sinh vật biển: 2.280 loài'
+  meta_description: Tìm trong 2.280 loài sinh vật biển có tranh minh họa theo tên, màu hoặc mô tả. Xem kích thước, độ sâu, phân bố, thức ăn và tên ở các ngôn ngữ khác.
+  title: Gặp *cư dân bản địa*.
+  lede: Chạm vào một con và xem nó bơi. Đây mới chỉ là phần nếm thử của cẩm nang trong {app}, nơi có hơn 13.000 loài.
+  search: Tìm theo tên hoặc mô tả
+  placeholder: Cá cam bé xíu, cá đuối đốm, cá dài mảnh…
+  colours: Màu sắc
+  groups_label: Nhóm
+  all: Tất cả
+  sort: Sắp xếp
+  sorts:
+  - Hay gặp nhất
+  - A đến Z
+  - Lớn nhất trước
+  - Nhỏ nhất trước
+  count: '{n} loài'
+  none: Ở đây không có con nào khớp. Trong ứng dụng, bạn chỉ cần tả bằng một câu và AI sẽ tìm ra đó là con gì.
+  reset: Làm lại từ đầu
+  surprise: Chọn ngẫu nhiên
+  close: Đóng
+  previous: Loài trước
+  next: Loài tiếp theo
+  also: Còn gọi là
+  size: Dài tới
+  size_diver: Cạnh thợ lặn
+  size_hand: Cạnh bàn tay
+  depth: Độ sâu thường gặp
+  water: Nước
+  range: Nơi ghi nhận trên thế giới
+  habitat: Sống ở
+  life: Tuổi thọ
+  life_years: Tới {n} năm
+  seen: Hay gặp nhất
+  seen_rank: Thứ {n} trong 2.280
+  care: Cẩn thận
+  assessed: Đánh giá năm {y}.
+  wiki: Đọc thêm trên Wikipedia
+  ai_title: Trong ứng dụng, chỉ cần tả.
+  ai: “Con gì nâu, dẹt, có đốm xanh, vùi mình trong cát.” {app} dùng AI để tìm ra bạn đã thấy con gì từ một câu như thế. Trang này tìm theo tên, màu, kích thước và nhóm.
+  diet: Thức ăn
+  looks: Các dạng khác
+  names: Trong các ngôn ngữ khác
+  names_more: Hiện tất cả {n}
+  status: Tình trạng bảo tồn
+  photo: Minh họa dựa trên ảnh của {x}
+  drawing: Minh họa của {app}
+  in_app: Bạn gặp rồi? Ghi lại trong {app}.
+  link: Copy a link
+  copied: Đã sao chép
+  data: Thông tin về loài lấy từ Wikipedia, Wikidata, WoRMS và iNaturalist. Xem trang giấy phép.
+  group:
+    fish: Cá
+    shark_ray: Cá mập và cá đuối
+    nudibranch: Nudibranch và sên biển
+    octopus_squid: Bạch tuộc, mực ống và mực nang
+    crustacean: Cua, tôm và tôm hùm
+    mammal: Cá voi, cá heo và hải cẩu
+    reptile: Rùa và rắn biển
+    cnidarian: San hô, hải quỳ và sứa
+    echinoderm: Sao biển và nhím biển
+    snail: Ốc biển
+    bivalve: Trai, sò và điệp
+    worm: Giun biển
+    sponge: Bọt biển
+    tunicate: Hải tiêu
+    flatworm: Giun dẹp
+    bryozoan: Động vật hình rêu
+    comb_jelly: Sứa lược
+    chiton: Ốc song kinh
+  colour:
+    black: Đen
+    white: Trắng
+    grey: Xám
+    yellow: Vàng
+    orange: Cam
+    red: Đỏ
+    pink: Hồng
+    purple: Tím
+    blue: Xanh dương
+    green: Xanh lá
+    brown: Nâu
+  hab:
+    coral_reef: Rạn san hô
+    rocky_reef: Rạn đá
+    sand: Nền cát
+    intertidal: Ven bờ
+    open_water: Biển khơi
+    estuary: Cửa sông
+    seagrass: Thảm cỏ biển
+    rubble: Đá vụn, san hô vụn
+    mud: Nền bùn
+    mangrove: Rừng ngập mặn
+    wall: Vách đá ngầm
+    kelp: Rừng tảo bẹ
+    cave: Hang
+    wreck: Xác tàu
+    deep_water: Vùng nước sâu
+  diets:
+    invertebrates: Động vật không xương sống nhỏ
+    fish: Cá
+    algae: Tảo
+    plankton: Sinh vật phù du
+    detritus: Đồ thừa
+    filter_feeder: Thứ gì trôi qua cũng ăn
+    sponges: Bọt biển
+    coral: San hô
+    omnivore: Gần như mọi thứ
+    seagrass: Cỏ biển
+    carrion: Xác động vật
+    jellyfish: Sứa
+    parasites: Ký sinh trùng
+  danger:
+    territorial: Giữ lãnh thổ
+    venomous_spines: Gai độc
+    may_bite: Có thể cắn
+    stings: Gây bỏng rát
+    sharp_spines: Gai sắc nhọn
+    venomous_barb: Ngạnh đuôi có độc
+    venomous_bite: Vết cắn có độc
+    large_shark: Giữ khoảng cách
+    venomous_dart: Phóng kim độc
+    stinging_bristles: Lông tơ gây rát
+  iucn:
+    LC: Ít quan tâm
+    NT: Sắp bị đe dọa
+    VU: Sắp nguy cấp
+    EN: Nguy cấp
+    CR: Cực kỳ nguy cấp
+    DD: Thiếu dữ liệu
+    EW: Tuyệt chủng trong tự nhiên
+    EX: Tuyệt chủng
+  iucn_note:
+    LC: Phân bố rộng, và hiện chưa gặp nguy.
+    NT: Gần đến mức bị đe dọa.
+    VU: Có nguy cơ cao biến mất khỏi tự nhiên.
+    EN: Có nguy cơ rất cao biến mất khỏi tự nhiên.
+    CR: Có nguy cơ cực kỳ cao biến mất khỏi tự nhiên.
+    DD: Chưa ai đếm đủ để kết luận.
+    EW: Không còn cá thể nào trong tự nhiên.
+    EX: Không còn cá thể nào.
+  look:
+    male: Con đực
+    female: Con cái
+    juvenile: Con non
+signalpage:
+  meta_title: 'Tín hiệu tay khi lặn biển: 57 video'
+  meta_description: 'Học 57 tín hiệu tay khi lặn biển qua video ngắn quay dưới nước: OK, có vấn đề, sắp hết khí, dừng an toàn, cá mập, cá đuối, rùa và nhiều hơn nữa.'
+  title: Nói bằng *đôi tay*.
+  lede: 57 tín hiệu dưới nước, trên video. Xem một cái, tua chậm, lật ngược lại, rồi thử xem ở 18 mét bạn có nhận ra không.
+  groups:
+    all: Cả 57
+    basics: Cơ bản
+    air: Khí
+    problems: Sự cố
+    life: Sinh vật biển
+  mirror: Bạn lặn nhìn
+  mirror_off: Bạn nhìn
+  slow: Nửa tốc độ
+  normal: Tốc độ thường
+  practise: Luyện tập
+  practise_lede: Mười tín hiệu. Hãy nói xem bạn lặn đang báo gì.
+  start: Bắt đầu
+  score: Đúng {n}/{x}
+  score_all: Đúng hết. Ai cũng muốn lặn cùng bạn.
+  score_most: Tốt. Xem lại những cái bị sai.
+  score_few: Nên xem lại lượt nữa trước khi xuống nước.
+  again: Làm lại
+  stop: Về tất cả tín hiệu
+  question: Tín hiệu {n}/{x}
+  note: Tín hiệu khác nhau tùy quốc gia, tổ chức đào tạo và trung tâm lặn. Luôn thống nhất với bạn lặn trước khi xuống nước.
+  in_app: Trong ứng dụng cũng có đủ, xem được khi ngoại tuyến, để ôn trên xe lúc đi lặn.
+support:
+  title: Hỗ trợ
+  meta_title: Hỗ trợ và liên hệ
+  meta_description: Trợ giúp về {app}, nhật ký lặn cho iPhone, iPad, Mac và Apple Watch. Đặt câu hỏi, báo lỗi hoặc góp ý, sẽ có người thật trả lời.
+  intro: Tin nhắn của bạn đến thẳng người làm ra {app}. Thường bạn sẽ nhận được trả lời trong vài ngày.
+  form_title: Viết cho chúng tôi
+  kind_label: Về chuyện gì?
+  kind_question: Một câu hỏi
+  kind_idea: Một ý tưởng
+  kind_bug: Có gì đó bị lỗi
+  message_label: Tin nhắn của bạn
+  message_placeholder: Chuyện gì đã xảy ra, hoặc bạn muốn biết điều gì?
+  email_label: Email của bạn
+  email_hint: Chỉ dùng để trả lời bạn. Để trống nếu bạn không cần hồi âm.
+  send: Gửi
+  sending: Đang gửi…
+  sent: Đã gửi. Cảm ơn bạn.
+  failed: Chưa gửi được. Vui lòng gửi email đến {email}.
+  too_short: Vui lòng viết thêm một chút.
+  bad_email: Địa chỉ email này có vẻ chưa đúng.
+  email_us: Thích dùng email hơn? Viết đến {email}.
+  topics_title: Trả lời nhanh
+  topics:
+  - q: Kết nối máy tính lặn như thế nào?
+    a: Đưa máy tính lặn vào chế độ Bluetooth hoặc PC, rồi trong {app} vào Cá nhân, Máy tính lặn và chọn máy từ danh sách. Sau lần đầu, chỉ một chạm là tải về các lần lặn mới. Nếu máy không hiện ra, hãy kiểm tra Bluetooth đã bật và ứng dụng của hãng chưa kết nối sẵn với máy.
+  - q: Đưa các lần lặn từ Garmin vào như thế nào?
+    a: Trong Garmin Connect trên web, mở lần lặn, chọn menu bánh răng rồi chọn Export Original (xuất bản gốc). Mở tệp nhận được trong {app}, hoặc chọn tệp từ Nhập và xuất.
+  - q: Đưa nhật ký cũ vào như thế nào?
+    a: Vào Cá nhân, Nhập và xuất. {app} đọc được tệp UDDF, Subsurface, FIT và CSV. Với nhật ký giấy, chọn Nhật ký giấy, chụp các trang rồi kiểm tra từng lần lặn trước khi lưu.
+  - q: Hủy gói đăng ký như thế nào?
+    a: Trên iPhone hoặc iPad, mở Cài đặt, chạm vào tên bạn, rồi Đăng ký, và chọn {app}. Trên Mac, mở App Store, bấm vào tên bạn, rồi Cài đặt tài khoản. Bạn vẫn dùng được mọi thứ đến hết thời gian đã trả tiền.
+  - q: Tôi đã đăng ký nhưng không thấy hiện
+    a: Hãy chắc chắn bạn đang đăng nhập đúng Tài khoản Apple đã dùng để mua và đúng tài khoản {app}, rồi mở trang gói đăng ký từ Cá nhân và chạm Khôi phục mục mua. Nếu vẫn không được, hãy viết cho chúng tôi.
+  - q: Xin hoàn tiền như thế nào?
+    a: Apple xử lý mọi khoản thanh toán qua App Store. Hãy gửi yêu cầu tại reportaproblem.apple.com và Apple sẽ quyết định.
+  - q: Xuất hoặc xóa mọi thứ như thế nào?
+    a: Mục Nhập và xuất lưu tất cả lần lặn của bạn thành một tệp. Để xóa tài khoản và mọi thứ chúng tôi lưu giữ, vào Cá nhân, Tài khoản và đồng bộ hóa, rồi chọn Xóa tài khoản.
+  - q: Thiếu một loài, hoặc có thông tin sai
+    a: Báo qua biểu mẫu ở trên, hoặc dùng mục Không tìm thấy? trong bộ chọn loài của ứng dụng. Có ảnh thì càng tốt.
+  more_title: Ai cũng hỏi
+legal:
+  updated: 'Cập nhật lần cuối: {date}'
+  on_page: Trên trang này
+privacy:
+  title: Chính sách quyền riêng tư
+  meta_title: Chính sách quyền riêng tư
+  meta_description: '{app} lưu gì, lưu ở đâu, có bên nào khác tham gia, và cách xem, xuất hoặc xóa dữ liệu. Không quảng cáo, không trình theo dõi, không bán gì.'
+  lede: '{app} do {developer}, một cá nhân tại Vương quốc Anh, tạo ra và chịu trách nhiệm về thông tin của bạn. Nói ngắn gọn: nhật ký là của bạn, không có quảng cáo hay trình theo dõi, và không có gì bị đem bán.'
+  sections:
+  - h: Tài khoản của bạn
+    p:
+    - Bạn cần có tài khoản để nhật ký được đồng bộ hóa và có thể khôi phục. Bạn đăng nhập bằng Apple, Google hoặc địa chỉ email. Chúng tôi lưu địa chỉ email, tên của bạn nếu bạn chia sẻ, và cách đăng nhập bạn đã dùng. Chúng tôi dùng các thông tin này để vận hành tài khoản và trả lời bạn, không bao giờ để tiếp thị.
+  - h: Nhật ký lặn của bạn
+    p:
+    - Các lần lặn, điểm lặn, tên người, lần bắt gặp, chứng chỉ, thiết bị và cài đặt bạn nhập được lưu trên thiết bị của bạn và, để các thiết bị khớp nhau và không mất gì, trên máy chủ của chúng tôi tại Cloudflare. Dữ liệu được gửi qua kết nối mã hóa và chỉ dùng để cung cấp lại cho bạn.
+    - Thông tin khẩn cấp và y tế ở lại trên thiết bị của bạn trừ khi bạn bật đồng bộ hóa cho chúng. Ảnh bạn thêm cho bạn lặn, và những người bạn liên kết với danh bạ, ở lại trên thiết bị của bạn.
+  - h: Ảnh và video
+    p:
+    - 'Ảnh và video của bạn ở lại với bạn. Bạn chọn để {app} liên kết đến chúng trong ứng dụng Ảnh của Apple hoặc giữ bản sao trong iCloud của chính bạn. Chúng tôi không bao giờ nhận được chúng, với một ngoại lệ: nếu bạn đánh dấu chọn ảnh khi gửi lần lặn cho ai đó, các bản sao nhỏ được giữ trên máy chủ của chúng tôi để người nhận tải về, và bị xóa sau 30 ngày.'
+    - Việc sửa màu, đọc nhật ký giấy, nghe nhật ký giọng nói, viết câu chuyện về lần lặn và trả lời câu hỏi về nhật ký đều diễn ra trên thiết bị của bạn.
+  - h: Gửi lần lặn
+    p:
+    - Nếu bạn gửi lần lặn bằng liên kết, bất kỳ ai có liên kết đều có thể xem thông tin chính của lần lặn (điểm lặn, thời gian, độ sâu, các sinh vật và những ảnh bạn đã chọn) trong 30 ngày. Ghi chú, xếp hạng và chữ ký của bạn không được gửi kèm. Khi gửi đến điện thoại ở gần, dữ liệu đi thẳng từ máy này sang máy kia.
+  - h: Lần bắt gặp và điểm lặn
+    p:
+    - Để cho thợ lặn biết quanh đó có gì, các lần bắt gặp được chia sẻ không kèm tên bạn, làm tròn theo một vùng rộng khoảng 150 km và theo tháng, và chỉ hiện khi có ít nhất hai thợ lặn đã báo cáo cùng loài ở đó. Tên và vị trí của một điểm lặn mới hiện cho người khác khi đã có hai thợ lặn ghi lại điểm đó. Bạn có thể tắt chia sẻ trong Cá nhân, Quyền riêng tư.
+  - h: Tìm kiếm thông minh
+    p:
+    - Khi bạn mô tả một con vật bằng lời của mình, mô tả đó được gửi qua máy chủ của chúng tôi đến Anthropic, nơi mô hình Claude gợi ý đó có thể là loài nào. Mô tả không được gửi kèm tên, tài khoản hay vị trí của bạn, và Anthropic không dùng nó để huấn luyện các mô hình của họ. Tìm kiếm theo tên thông thường diễn ra trên thiết bị của bạn.
+  - h: Vị trí
+    p:
+    - '{app} chỉ hỏi vị trí của bạn để gợi ý điểm lặn, hiển thị những gì ở gần và lấy thông tin điều kiện biển. Nếu bạn bật lời nhắc khi đến nơi, iPhone sẽ theo dõi các điểm bạn từng lặn, và thông tin đó không bao giờ rời khỏi thiết bị. Để lấy thời tiết, điều kiện biển và bản đồ, một vị trí được gửi đến Apple Weather, Apple Maps, NASA POWER hoặc Copernicus Marine Service, không cho biết bạn là ai.'
+  - h: Sức khỏe, Wallet và các tính năng khác của Apple
+    p:
+    - Khi được bạn cho phép, {app} đọc từ ứng dụng Sức khỏe của Apple các lần lặn, độ sâu và nhiệt độ nước do Apple Watch ghi lại, và chỉ khi bạn bật lên, lưu các lần lặn của bạn vào đó dưới dạng bài tập. Thông tin sức khỏe không bao giờ được dùng cho việc gì khác và không bao giờ được chia sẻ. Khi bạn thêm chứng chỉ vào Apple Wallet, thông tin chứng chỉ được gửi đến máy chủ của chúng tôi chỉ đủ lâu để ký thẻ, và không được lưu giữ.
+  - h: Sao lưu qua email
+    p:
+    - Nếu bạn bật sao lưu hằng tháng, một bản sao nhật ký được tải lên và một liên kết tải về riêng tư được gửi qua email cho bạn. Chúng tôi giữ mười bản sao gần nhất, và xóa tất cả nếu bạn xóa tài khoản. Bất kỳ ai có liên kết đều có thể tải bản sao đó về, vì vậy hãy giữ email này cẩn thận.
+  - h: Thanh toán
+    p:
+    - Apple xử lý mọi khoản thanh toán. Chúng tôi nhận được xác nhận rằng gói đăng ký đang hoạt động, đã gia hạn hoặc đã hoàn tiền, nhưng không bao giờ nhận được thông tin thẻ thanh toán, tên hay địa chỉ của bạn.
+  - h: Báo cáo sự cố và số liệu thống kê trong ứng dụng
+    p:
+    - Nếu ứng dụng gặp sự cố và thoát, một báo cáo được gửi đến Sentry, tại Liên minh Châu Âu, gồm loại thiết bị và việc ứng dụng đang làm. Báo cáo không chứa bất kỳ nội dung nào trong nhật ký của bạn.
+    - '{app} cũng đếm xem những tính năng nào được dùng, một cách ẩn danh, bằng dịch vụ của chính chúng tôi trên Cloudflare. Số liệu không bao giờ gồm nội dung bạn đã gõ, tên, địa điểm hay bất cứ thứ gì nhận dạng bạn. Bạn có thể tắt trong Cá nhân, Quyền riêng tư.'
+  - h: Trang web này
+    p:
+    - 'Trang web không đặt cookie, không có quảng cáo hay trình theo dõi. Chúng tôi đếm lượt truy cập bằng chính dịch vụ nói trên: trang được xem, trang web bạn đến từ đó, quốc gia và loại thiết bị, không lưu gì trên thiết bị của bạn và không có gì nhận dạng bạn. Lỗi trên trang được báo cho Sentry mà không kèm thông tin cá nhân. Nếu bạn chọn ngôn ngữ, trình duyệt sẽ ghi nhớ lựa chọn đó. Ảnh bạn thử trong phần minh họa sửa màu không bao giờ rời khỏi thiết bị.'
+    opt_out: true
+  - h: Tin nhắn bạn gửi cho chúng tôi
+    p:
+    - Nếu bạn viết cho chúng tôi, chúng tôi dùng tin nhắn và địa chỉ email để trả lời bạn, và giữ cuộc trao đổi trong hộp thư phòng khi bạn viết lại. Nếu bạn yêu cầu, chúng tôi sẽ xóa.
+  - h: Các bên khác tham gia
+    p:
+    - Cloudflare (máy chủ, lưu trữ và gửi email), Apple (đăng nhập, thanh toán, bản đồ, thời tiết), Google (đăng nhập, nếu bạn chọn), Sentry (báo cáo lỗi) và Anthropic (tìm kiếm thông minh) xử lý thông tin thay mặt chúng tôi, chỉ để làm những việc đó. Một số bên nằm ngoài Vương quốc Anh và Liên minh Châu Âu, theo các biện pháp bảo vệ tiêu chuẩn bằng hợp đồng mà pháp luật yêu cầu.
+  - h: Thời gian lưu giữ
+    p:
+    - Nhật ký của bạn được lưu chừng nào bạn còn tài khoản, kể cả sau khi gói đăng ký kết thúc, để bạn có thể quay lại. Lần lặn đã xóa có thể khôi phục trong 30 ngày. Khi bạn xóa tài khoản, mọi thứ gắn với tài khoản được gỡ khỏi máy chủ của chúng tôi ngay lập tức, và khỏi các bản sao lưu cơ sở dữ liệu trong vòng 30 ngày.
+  - h: Quyền của bạn
+    p:
+    - Bạn có thể xem và sửa mọi thứ trong ứng dụng, xuất tất cả từ Nhập và xuất, và xóa tài khoản từ Tài khoản và đồng bộ hóa. Bạn cũng có thể yêu cầu chúng tôi cung cấp bản sao, chỉnh sửa hoặc xóa, hoặc phản đối cách sử dụng một thông tin nào đó, bằng cách viết đến {email}. Nếu không hài lòng với câu trả lời, bạn có thể khiếu nại với cơ quan bảo vệ dữ liệu của mình; tại Vương quốc Anh, đó là Information Commissioner's Office.
+  - h: Trẻ em
+    p:
+    - '{app} không hướng đến trẻ em dưới 13 tuổi và chúng tôi không cố ý lưu giữ thông tin về các em. Nếu bạn cho rằng chúng tôi đang lưu giữ, hãy viết cho chúng tôi và chúng tôi sẽ xóa.'
+  - h: Thay đổi
+    p:
+    - Nếu chính sách này thay đổi, ngày ở đầu trang cũng thay đổi. Nếu thay đổi đó quan trọng, ứng dụng sẽ báo cho bạn trước khi có hiệu lực.
+privacy_opt:
+  counted: Lượt truy cập từ trình duyệt này được đếm, ẩn danh.
+  not_counted: Lượt truy cập từ trình duyệt này không được đếm.
+  out: Đừng đếm lượt truy cập của tôi
+  in: Đếm lại lượt truy cập của tôi
+terms:
+  title: Điều khoản dịch vụ
+  meta_title: Điều khoản dịch vụ
+  meta_description: 'Điều khoản sử dụng {app}: tài khoản, gói đăng ký và dùng thử miễn phí, an toàn khi lặn, nội dung của bạn và trách nhiệm của mỗi bên.'
+  lede: Đây là các điều khoản giữa bạn và {developer}, người làm ra {app}, về việc sử dụng ứng dụng, dịch vụ đứng sau ứng dụng và trang web này. Khi sử dụng, bạn đồng ý với các điều khoản này.
+  sections:
+  - h: Bạn chịu trách nhiệm về việc lặn của mình
+    p:
+    - '{app} là nhật ký lặn và công cụ hỗ trợ lên kế hoạch. Đây không phải là máy tính lặn, phần mềm lập kế hoạch giảm áp, thiết bị y tế hay dịch vụ khẩn cấp. Lặn có thể khiến bạn bị thương hoặc tử vong. Hãy lặn trong phạm vi được đào tạo, dùng máy tính lặn và bảng lặn hiện hành, kiểm tra khí của bạn, và không bao giờ dựa vào {app} cho một quyết định ảnh hưởng đến sự an toàn của bạn.'
+    - Thời gian không giảm áp, số liệu về khí, dự báo, cảnh báo về loài, số khẩn cấp và mọi thứ khác trong ứng dụng có thể sai hoặc lỗi thời. Hãy kiểm tra ở nguồn khác bất cứ điều gì quan trọng. Trong trường hợp khẩn cấp, hãy gọi dịch vụ khẩn cấp địa phương trước tiên.
+  - h: Tài khoản của bạn
+    p:
+    - Bạn cần có tài khoản và phải từ 13 tuổi trở lên. Nếu bạn chưa đến tuổi thành niên tại nơi bạn sống, cha mẹ hoặc người giám hộ phải thay bạn đồng ý với các điều khoản này. Hãy giữ an toàn thông tin đăng nhập và báo cho chúng tôi nếu bạn nghĩ người khác đã dùng.
+  - h: Dùng thử và gói đăng ký
+    p:
+    - Tài khoản mới được dùng mọi thứ trong {days} ngày mà không cần cung cấp thông tin thanh toán. Sau đó, gói đăng ký có giá {yearly} một năm hoặc {monthly} một tháng, hoặc mức giá App Store hiển thị cho quốc gia của bạn.
+    - Bạn thanh toán qua Tài khoản Apple khi xác nhận mua. Gói đăng ký tự gia hạn vào cuối mỗi kỳ trừ khi bạn tắt gia hạn ít nhất 24 giờ trước thời điểm đó, trong phần cài đặt Tài khoản Apple. Quy định của Apple về hoàn tiền được áp dụng, cùng với mọi quyền hủy mà pháp luật dành cho bạn.
+    - Khi không có gói đăng ký, nhật ký của bạn ở chế độ chỉ đọc. Bạn vẫn xem và xuất được toàn bộ. Nếu giá tăng, Apple sẽ báo trước cho bạn và hỏi ý kiến đồng ý của bạn ở nơi pháp luật yêu cầu.
+  - h: Giấy phép sử dụng ứng dụng
+    p:
+    - Bạn được dùng {app} trên các thiết bị Apple mà bạn sở hữu hoặc kiểm soát, theo quy định của App Store và thỏa thuận cấp phép tiêu chuẩn của Apple. Bạn không được sao chép, bán hay tháo gỡ ứng dụng, thu thập dữ liệu tự động từ dịch vụ, hoặc dùng ứng dụng theo cách gây hại cho người khác hay khiến dịch vụ ngừng hoạt động. Các phần mã nguồn mở và dữ liệu trong ứng dụng có giấy phép riêng, được liệt kê trên trang giấy phép.
+  - h: Nội dung bạn đưa vào
+    p:
+    - Nhật ký, ảnh và ghi chú là của bạn. Bạn cho phép chúng tôi lưu trữ và xử lý chúng chỉ trong phạm vi cần thiết để vận hành dịch vụ cho bạn. Các lần bắt gặp và tên điểm lặn được chia sẻ ẩn danh, như chính sách quyền riêng tư mô tả, có thể được tổng hợp và hiển thị vĩnh viễn cho thợ lặn khác.
+    - Chỉ chia sẻ những gì bạn có quyền chia sẻ, và hãy tử tế với những người có mặt trong đó.
+  - h: Thay đổi và tính sẵn sàng
+    p:
+    - Chúng tôi cố gắng hết sức để {app} luôn hoạt động, nhưng không thể hứa rằng ứng dụng lúc nào cũng dùng được hay không có lỗi. Các tính năng có thể thay đổi. Nếu có lúc phải đóng dịch vụ, chúng tôi sẽ báo trước cho bạn trong thời hạn hợp lý và dành thời gian để bạn xuất nhật ký.
+  - h: Chấm dứt
+    p:
+    - Bạn có thể xóa tài khoản bất cứ lúc nào. Chúng tôi có thể tạm ngưng tài khoản vi phạm các điều khoản này hoặc gây rủi ro cho dịch vụ, và sẽ để bạn xuất nhật ký trừ khi pháp luật không cho phép.
+  - h: Trách nhiệm của chúng tôi
+    p:
+    - Không điều gì trong các điều khoản này giới hạn trách nhiệm của chúng tôi đối với tử vong hoặc thương tích do sơ suất của chúng tôi gây ra, đối với hành vi gian lận, hoặc bất cứ điều gì khác mà pháp luật không cho phép chúng tôi giới hạn, và các quyền của bạn với tư cách người tiêu dùng không bị ảnh hưởng. Ngoài ra, chúng tôi chỉ chịu trách nhiệm về những tổn thất là hậu quả có thể lường trước của việc chúng tôi vi phạm các điều khoản này, và không chịu trách nhiệm về tổn thất kinh doanh. Trong phạm vi pháp luật cho phép, tổng trách nhiệm của chúng tôi đối với bạn được giới hạn ở số tiền bạn đã trả cho {app} trong mười hai tháng gần nhất.
+  - h: Luật áp dụng
+    p:
+    - Luật của Anh và xứ Wales được áp dụng. Nếu bạn là người tiêu dùng ở nơi khác, bạn vẫn được pháp luật nơi mình sống bảo vệ và có thể khởi kiện tại tòa án ở nơi đó.
+  - h: Thay đổi các điều khoản này
+    p:
+    - Chúng tôi có thể cập nhật các điều khoản này. Nếu thay đổi đó quan trọng, chúng tôi sẽ báo cho bạn trong ứng dụng trước khi có hiệu lực, và nếu không đồng ý, bạn có thể ngừng dùng {app} và xuất nhật ký.
+  - h: Liên hệ
+    p:
+    - Viết đến {email}.
+licence:
+  title: Giấy phép
+  meta_title: Giấy phép
+  meta_description: Giấy phép sử dụng {app}, cùng phần mềm mã nguồn mở, phông chữ, ảnh và dữ liệu mở góp phần làm nên ứng dụng.
+  lede: Thỏa thuận sử dụng ứng dụng, và lời cảm ơn đến những người có công sức nằm trong đó.
+  app_title: Sử dụng {app}
+  app_body: Khi tải {app} từ App Store, bạn đồng ý với Thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple, cùng với {terms} của chúng tôi. Tóm lại, bạn được dùng ứng dụng trên các thiết bị Apple mà bạn sở hữu hoặc kiểm soát, và ứng dụng được cấp phép cho bạn chứ không phải bán.
+  app_link: Đọc thỏa thuận tiêu chuẩn của Apple
+  software_title: Phần mềm mã nguồn mở
+  software_body: '{app} sử dụng các dự án này. Giấy phép của họ yêu cầu chúng tôi nêu rõ, và chúng tôi rất vui được làm vậy.'
+  source_offer: libdivecomputer và LibDCSwift được sử dụng theo giấy phép LGPL. Để yêu cầu mã nguồn của chúng như được dùng trong ứng dụng, hoặc những gì bạn cần để liên kết lại, hãy viết đến {email}.
+  data_title: Dữ liệu mở
+  photos_title: Ảnh và tranh minh họa
+  photos_body: Tranh minh họa sinh vật là của {app}, nhiều bức dựa trên ảnh được chia sẻ theo giấy phép mở. Tên của tất cả mọi người có trên trang {credits}. Ảnh lặn trên trang web này lấy từ Pexels, do các nhiếp ảnh gia dưới đây chụp.
+  items:
+    libdivecomputer: Giao tiếp với máy tính lặn
+    libdcswift: Kết nối libdivecomputer với thiết bị Apple
+    sentry: Báo cáo sự cố
+    font: Kiểu chữ dùng trong ứng dụng và trên trang web này
+    osm: Điểm lặn. © những người đóng góp cho OpenStreetMap
+    worms: Tên khoa học và phân loại
+    inaturalist: Các loài được thấy ở đâu, khi nào, và tên thường gọi
+    rls: Những loài thợ lặn rạn san hô ghi nhận
+    wikidata: Tên bằng nhiều ngôn ngữ, và tình trạng bảo tồn
+    wikipedia: Thông tin về loài, đã viết lại và rút gọn
+    naturalearth: Đường viền các lục địa
+    copernicus: Nhiệt độ biển, sóng và dòng chảy. Tạo ra bằng thông tin của E.U. Copernicus Marine Service
+    nasa: Thời tiết cho các lần lặn cũ, từ dự án POWER của NASA Langley Research Center
+    appleweather: Thời tiết cho các lần lặn gần đây và dự báo
+credits:
+  title: Nguồn ảnh
+  meta_title: Nguồn ảnh
+  meta_description: Những nhiếp ảnh gia có ảnh theo giấy phép mở đã giúp {app} vẽ minh họa cho cẩm nang sinh vật biển.
+  lede: Tranh minh họa sinh vật của {app} được vẽ từ ảnh tham khảo, trong đó nhiều ảnh do những người hào phóng chia sẻ theo giấy phép mở. Đây là các nhiếp ảnh gia, và những sinh vật họ đã chụp.
+  search: Tìm nhiếp ảnh gia hoặc sinh vật
+  count: '{n} ảnh'
+  loading: Đang tải danh sách…
+signals:
+  ok:
+    t: OK
+    d: Ngón cái và ngón trỏ khép thành vòng tròn, các ngón còn lại duỗi thẳng. Vừa là câu hỏi, vừa là câu trả lời.
+  okSurface:
+    t: OK trên mặt nước
+    d: Hai tay vòng thành hình tròn trên đầu, hoặc đặt một bàn tay phẳng lên đỉnh đầu.
+  up:
+    t: Đi lên
+    d: Ngón cái chỉ lên. Nghĩa là kết thúc lần lặn, không phải là “tốt”.
+  down:
+    t: Đi xuống
+    d: Ngón cái chỉ xuống.
+  stop:
+    t: Dừng lại
+    d: Giơ bàn tay phẳng lên, lòng bàn tay hướng ra ngoài.
+  slowDown:
+    t: Chậm lại
+    d: Bàn tay phẳng, lòng bàn tay úp, vỗ nhẹ xuống từ từ.
+  level:
+    t: Giữ độ sâu này
+    d: Bàn tay phẳng, lòng bàn tay úp, đưa qua đưa lại sang hai bên.
+  lookAtMe:
+    t: Nhìn kìa
+    d: Hai ngón tay chỉ vào mắt mình, rồi chỉ vào thứ cần nhìn.
+  stayTogether:
+    t: Đi sát nhau
+    d: Hai ngón trỏ đặt sát cạnh nhau.
+  direction:
+    t: Đi hướng này
+    d: Bàn tay phẳng chỉ về hướng cần đi, các ngón khép lại.
+  safetyStop:
+    t: Dừng an toàn
+    d: 'Bàn tay phẳng, lòng bàn tay úp, bên dưới là ba ngón của tay kia giơ lên: dừng ở đây ba phút.'
+  followMe:
+    t: Theo tôi
+    d: Chỉ vào mình, rồi đưa tay về phía trước theo hướng bạn đang đi.
+  turnAround:
+    t: Quay lại
+    d: Ngón trỏ chỉ lên, vẽ một vòng tròn trong nước.
+  comeHere:
+    t: Lại đây
+    d: Lòng bàn tay ngửa, các ngón ngoắc về phía mình.
+  watchMe:
+    t: Nhìn tôi
+    d: Hai ngón tay chỉ vào mắt bạn lặn, rồi chỉ vào mắt mình.
+  danger:
+    t: Nguy hiểm
+    d: Đưa nắm tay siết chặt ra trước, rồi chỉ vào chỗ nguy hiểm.
+  checkBuoyancy:
+    t: Kiểm tra độ nổi
+    d: Chỉ vào ống bơm BCD của bạn lặn, rồi đưa bàn tay phẳng, lòng úp, nhẹ nhàng lên xuống. Tín hiệu này khác nhau tùy huấn luyện viên.
+  armsStill:
+    t: Đừng quơ tay
+    d: Khoanh tay trước ngực và giữ yên, rồi chỉ vào bạn lặn. Tín hiệu này khác nhau tùy huấn luyện viên.
+  checkAir:
+    t: Còn bao nhiêu khí?
+    d: Hai ngón tay gõ vào lòng bàn tay mở, hoặc chỉ vào đồng hồ áp suất của bạn lặn. Trả lời bằng số ngón tay ứng với áp suất.
+  barLeft:
+    t: Số bar còn lại
+    d: Mỗi ngón là 10 bar, nên bảy ngón nghĩa là 70 bar. Trên 100 bar thì làm chữ T cho 100 trước, rồi thêm hàng chục.
+  halfTank:
+    t: 100 bar
+    d: 'Đặt ngang một bàn tay phẳng lên tay kia thành chữ T: còn khoảng nửa bình, tức 1.500 psi. Thường là lúc quay đầu.'
+  lowAir:
+    t: 50 bar
+    d: 'Nắm tay áp vào ngực: đã xuống đến mức khí dự trữ, khoảng 700 psi. Đến lúc cùng bạn lặn đi lên.'
+  outOfAir:
+    t: Hết khí
+    d: Bàn tay phẳng cứa ngang cổ. Đến chỗ bạn lặn và lấy bộ điều áp dự phòng của họ.
+  shareAir:
+    t: Chia sẻ khí
+    d: 'Các ngón tay gõ vào miệng: tôi cần bộ điều áp dự phòng của bạn.'
+  problem:
+    t: Có vấn đề
+    d: Bàn tay phẳng lắc nghiêng qua lại, rồi chỉ vào chỗ có vấn đề.
+  ears:
+    t: Tai có vấn đề
+    d: 'Chỉ vào tai, rồi lắc nghiêng bàn tay phẳng: không cân bằng áp suất tai được.'
+  unwell:
+    t: Tôi thấy không khỏe
+    d: Các ngón tay chỉ vào mình, vẽ một hình bầu dục lớn trước đầu và thân.
+  cold:
+    t: Tôi lạnh
+    d: Hai tay bắt chéo, tự ôm lấy mình.
+  cramp:
+    t: Chuột rút
+    d: Nắm lấy bắp cơ bị chuột rút và chỉ vào đó.
+  distressSurface:
+    t: Cứu (trên mặt nước)
+    d: Vẫy một cánh tay qua lại trên đầu.
+  shark:
+    t: Cá mập
+    d: Bàn tay phẳng dựng đứng trên trán, như vây lưng.
+  hammerhead:
+    t: Cá mập đầu búa
+    d: Hai nắm tay đặt hai bên đầu.
+  ray:
+    t: Cá đuối manta
+    d: Dang hai tay sang hai bên, vỗ chậm như đôi cánh.
+  stingray:
+    t: Cá đuối gai độc
+    d: Một bàn tay phẳng lướt trên tay kia, hoặc một ngón chấm các đốm lên mu bàn tay để chỉ cá đuối đốm xanh.
+  turtle:
+    t: Rùa
+    d: Bàn tay này úp lên bàn tay kia, hai ngón cái quạt như vây rùa.
+  dolphin:
+    t: Cá heo
+    d: Ngón trỏ uốn lượn về phía trước, như cá heo đang bơi.
+  seal:
+    t: Hải cẩu hoặc sư tử biển
+    d: Hai tay duỗi thẳng ra trước, vỗ vào nhau.
+  octopus:
+    t: Bạch tuộc
+    d: Các ngón tay buông xuống từ nắm tay và ngọ nguậy.
+  squid:
+    t: Mực ống
+    d: Như bạch tuộc, nhưng các ngón chỉ về phía trước, đúng kiểu mực bơi.
+  moray:
+    t: Cá chình moray
+    d: Bàn tay mở ra khép lại như cái miệng.
+  crab:
+    t: Cua
+    d: Hai bàn tay xoay ngang, các ngón và ngón cái kẹp lại như càng cua.
+  lobster:
+    t: Tôm hùm
+    d: Ngón trỏ và ngón giữa của hai tay mở ra khép lại như cái kéo.
+  shrimp:
+    t: Tôm
+    d: Hai ngón trỏ dựng hai bên trán, như cặp râu dài.
+  nudibranch:
+    t: Nudibranch
+    d: Hai ngón tay dựng trên mu bàn tay kia, như cặp sừng của nó.
+  seahorse:
+    t: Cá ngựa
+    d: Hai tay nhấp nhô lên xuống, như đang cưỡi ngựa gỗ.
+  jellyfish:
+    t: Sứa
+    d: Một bàn tay phập phồng, các ngón mở ra khép lại như xúc tu.
+  lionfish:
+    t: Cá mao tiên
+    d: Các ngón của hai bàn tay xòe ra và ngọ nguậy, như những chiếc gai của nó.
+  scorpionfish:
+    t: Cá bò cạp
+    d: Như cá mao tiên, nhưng hai bàn tay đặt trên đỉnh đầu.
+  stonefish:
+    t: Cá mặt quỷ
+    d: Đặt nắm tay lên lòng bàn tay kia.
+  barracuda:
+    t: Cá nhồng
+    d: Một bàn tay phẳng chặt dọc theo cánh tay kia.
+  pufferfish:
+    t: Cá nóc
+    d: Hai tay khum lại với nhau, tách ra rồi chụm vào, như đang phồng lên.
+  trumpetfish:
+    t: Cá kèn trumpet
+    d: Các ngón tay cử động trước miệng như đang thổi kèn trumpet.
+  napoleonWrasse:
+    t: Cá Napoleon
+    d: Nắm tay áp lên trán, như cái bướu của nó.
+  triggerfish:
+    t: Cá bò (triggerfish)
+    d: Ngón trỏ co lại, như đang bóp cò súng.
+  angelfish:
+    t: Cá thiên thần
+    d: Dùng một ngón tay vẽ vầng hào quang trên đầu.
+  tuna:
+    t: Cá ngừ
+    d: Một bàn tay xoay trên tay kia, như đang mở hộp cá rồi nhấc nắp ra.
+  crocodilefish:
+    t: Cá đầu cá sấu
+    d: Hai lòng bàn tay áp vào nhau, mở ra khép lại ở đầu ngón như bộ hàm dài.

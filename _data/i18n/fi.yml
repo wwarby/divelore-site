@@ -1,0 +1,1342 @@
+meta:
+  locale: fi
+  title: '{app}: sukelluslokikirja ja merieläinopas iPhonelle'
+  description: Sukelluslokikirja, jossa on lajiopas mukana. Kirjaa sukellus sekunneissa ja tunnista näkemäsi 13 000 lajin joukosta. iPhone, iPad, Mac ja Apple Watch.
+  og_title: '{app}. Joka sukellus. Kaikki, mitä näit.'
+  og_description: Sukelluslokikirja, jossa on mukana 13 000 lajin opas. iPhonelle, iPadille, Macille ja Apple Watchille.
+  og_image_alt: Liemikilpikonna ui pinnan alla, vieressä teksti Joka sukellus. Kaikki, mitä näit.
+nav:
+  skip: Siirry sisältöön
+  home: '{app}, etusivu'
+  main: Päävalikko
+  features: Ominaisuudet
+  sealife: Merieläimet
+  signals: Käsimerkit
+  price: Hinta
+  support: Tuki
+  menu: Valikko
+  close: Sulje
+  depth_unit: m
+  depth_label: Syvyytesi nyt
+store:
+  get: Hanki {app}
+  long: Lataa App Storesta
+  soon: Tulossa pian App Storeen
+  trial: '{days} päivää ilmaiseksi, ilman maksutietoja'
+  badge_alt: Lataa {app} App Storesta
+  language: Kieli
+hero:
+  line1: Joka sukellus.
+  line2: Kaikki, mitä näit.
+  lede: Sukelluslokikirja, jossa on lajiopas mukana. Kirjaa sukellus sekunneissa, selvitä mikä siitä ui ohi, ja pidä koko tarina tallessa iPhonessa, iPadissa, Macissa ja Apple Watchissa.
+  down: Aloita laskeutuminen
+  phone_alt: '{app} iPhonessa: siipisimpun sivu, jolla näkyvät koko, nimet ja sukellukset, joilla se on nähty'
+find:
+  title: Mitä *sinä* näit?
+  lede: Keltainen, jossa mustia raitoja? Pieni, punainen ja jalkoja vaikka muille jakaa? Kirjoita se niin kuin kertoisit sen veneessä.
+  label: Hae merieläinoppaasta
+  placeholder: Kokeile ”sininen ja keltainen kala”
+  tries:
+  - oranssi kala
+  - sininen ja keltainen kala
+  - täplikäs rausku
+  - kilpikonna
+  - vaaleanpunainen etana
+  - vasarahai
+  count: '{n} eläintä löytyi'
+  count_one: 1 eläin löytyi
+  none: Sillä nimellä ei löydy täältä mitään. Sovelluksen opas tuntee monta lajia lisää.
+  note: Kuvat ovat sovelluksen omia piirroksia. Tällä sivustolla niitä on {n}, ja sovelluksessa on yli 13 000 lajia.
+  more: Avaa merieläinhaku
+log:
+  title: Kirjattu ennen kuin kahvi on *tippunut*.
+  lede: Vedä merkki köyttä pitkin alas. Napauta, mitä näit. Siinä se, sukellus on kirjattu, ja kaikelle muulle on tilaa sitten kun huvittaa.
+  card: Uusi sukellus
+  depth: Suurin syvyys
+  depth_hint: Vedä köyttä pitkin
+  time: Pohja-aika
+  time_unit: min
+  less: Viisi minuuttia vähemmän
+  more_time: Viisi minuuttia lisää
+  saw: Mitä näit?
+  save: Kirjaa
+  again: Kirjaa toinen
+  site: Barracuda Point
+  place: Sipadan, Malesia
+  number: Sukellus {n}
+  species: '{n} lajia'
+  species_one: 1 laji
+  saved: Kirjoissa ja kansissa.
+  book: Lokikirjasi
+  more: Kaikki, mihin lokikirja pystyy
+  extras:
+  - icon: mic
+    t: Tai vain sanele
+    d: Kerro sukelluksesta puhelimelle ja katso, kun lomake täyttyy itsestään.
+  - icon: camera
+    t: Tai ota kuva
+    d: Osoita kameralla vanhaa paperista lokikirjaa, niin saat sukelluksesi talteen sivu kerrallaan.
+  - icon: bt
+    t: Tai anna tietokoneen hoitaa
+    d: Lataa sukellukset useimmista Bluetooth-sukellustietokoneista tai suoraan Apple Watch Ultrasta.
+replay:
+  title: Ja sitten *sukellus* uusintana.
+  lede: Sukellustietokoneesi syvyysprofiili, jossa jokainen kuva ja eläin on juuri oikean minuutin kohdalla. Liu’uta sormea profiilia pitkin.
+  label: Liiku sukelluksessa
+  depth: Syvyys
+  time: Minuutti
+  temp: Vesi
+  moments:
+  - t: Köyttä pitkin alas
+    d: Kaasua neljäksikymmeneksi minuutiksi eikä kiire mihinkään.
+  - t: Hylky ilmestyy sinestä
+    d: Keula on 27 metrissä.
+  - t: Karettikilpikonna, ei moksiskaan
+    d: Söi sienieläintä kuusi minuuttia eikä piitannut kenestäkään.
+  - t: Violetti merietana riutan laella
+    d: Kolme senttiä pitkä. Koko vene jonotti.
+  - t: Turvapysähdys
+    d: Kolme minuuttia viidessä metrissä, katse ylöspäin.
+  photo_alts:
+  - Mantarausku vastavalossa
+  - Hylyn keula valkoisella hiekalla
+  - Sukeltaja kuvaa karettikilpikonnaa
+  - Violetti-oranssi merietana
+  - Auringonsäteitä hain yllä
+  more: Katso kaikki tavat tuoda sukelluksia
+colour:
+  title: Tuo *punainen* takaisin.
+  lede: Vesi nielee lämpimät värit ensin. Korjaa värit laskee, mitä meri vei kustakin kuvasta, ja palauttaa sen. Alkuperäinen kuva säilyy täsmälleen sellaisena kuin sen otit.
+  before: Alkuperäinen
+  after: Korjattu
+  strength: Voimakkuus
+  compare: Vertaa vetämällä
+  pick: Kokeile toista kuvaa
+  own: Kokeile omaa kuvaa
+  own_note: Kuvasi pysyy tällä laitteella. Mitään ei lähetetä minnekään.
+  alts:
+  - Koralleja vihertävällä riutalla
+  - Kilpikonna lepää puhdistusasemalla
+  - Hylky merenpohjassa
+globe:
+  title: Sinun maailmasi, enimmäkseen *veden alla*.
+  lede: Jokainen valopiste tällä pallolla on oikea sukelluskohde. Kun kirjaat sukelluksen, se ilmestyy omalle kartallesi. Paina sitten toistoa ja katso, kun vuosien matkat kulkevat ohi järjestyksessä.
+  play: Toista sukeltajan elämä
+  stop: Keskeytä
+  drag: Pyöritä palloa vetämällä
+  stops:
+  - Stoney Cove, Englanti
+  - Dahab, Egypti
+  - Marsa Alam, Egypti
+  - Kona, Havaiji
+  - Sipadan, Malesia
+  - Palau
+  counter: '{n} sukellusta'
+  credit: Sukelluskohteet © OpenStreetMapin tekijät
+  more: Kartat, tilastot ja virstanpylväät
+torch:
+  title: Aina on jotain *löytämättä*.
+  lede: 'Kolmessakymmenessä metrissä valo on kadonnut. Katsele lampun kanssa ympärillesi: sovellus pitää listaa siitä, mitä olet nähnyt, ja näyttää kaikessa hiljaisuudessa, mitä et ole.'
+  hint_mouse: Liikuta lamppua hiirellä
+  hint_touch: Liikuta lamppua sormella
+  found: Löydetty {n}/{x}
+  all: Kaikki löytyivät. Siitä saa virstanpylvään.
+  medal_note: Yksi 246 virstanpylväästä, joista osa on piilossa
+  reveal: Sytytä valot
+plan:
+  title: Valmiina ennen *hyppyä*.
+  lede: Kertaa käsimerkit pakettiautossa, tarkista suoranousuaika veneessä ja tee paritarkastus ääneen kannella.
+  quiz_title: Mitä parisi yrittää sanoa?
+  quiz_right: Oikein. {x}
+  quiz_wrong: Ei ihan. Tämä on ”{x}”.
+  quiz_next: Seuraava merkki
+  quiz_more: Kaikki 57 merkkiä videoina
+  planner_title: Kauanko voit olla pohjassa?
+  planner_depth: Syvyys
+  planner_gas: Kaasu
+  planner_gases:
+  - Ilma
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: suoranousuaika
+  planner_deep: Liian syvä tälle seokselle
+  planner_note: Päivän ensimmäiselle sukellukselle, suunnittelun avuksi. Sukella aina tietokoneesi ja koulutuksesi mukaan.
+  check_title: Paritarkastus ääneen luettuna
+  check:
+  - Liivi
+  - Painot
+  - Soljet
+  - Ilma
+  - Lopputarkastus
+  check_note: 'Märät kädet pysyvät irti puhelimesta: se lukee jokaisen vaiheen ja odottaa sinua.'
+  more: Kaikki matkan suunnitteluun
+devices:
+  title: Yksi lokikirja. *Kaikki Applen laitteet*.
+  lede: Ei mikään isommaksi venytetty puhelinsovellus. iPadilla sukellus mahtuu levälleen, Mac on kunnon työpöytä, ja Apple Watch Ultra tuo sukelluksensa kotiin omin päin.
+  pick: Näytä
+  views:
+  - Sukellus
+  - Laji
+  - Tilastosi
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Kolme palstaa, pikanäppäimet sekä vedä ja pudota.
+    ipad: Kaksi sivua vierekkäin tai yksi korkea. Käännä, niin se järjestyy uudelleen.
+    iphone: Kaikki yhden peukalon ulottuvilla, märilläkin käsillä.
+    duo: Avautuu kahden sivun lokikirjaksi.
+    watch: Lokikirja yhdellä silmäyksellä ja nitroksin tarkistus Digital Crownilla.
+  alts:
+  - mac: '{app} Macissa: lokikirja, syvyysprofiili ja päivän sää vierekkäin'
+    ipad: Sama sukellus iPadissa
+    iphone: Sama sukellus iPhonessa
+  - mac: 'Siipisimppu Macissa: koko, syvyys, levinneisyys ja uhanalaisuusluokka'
+    ipad: Sama laji iPadissa
+    iphone: Sama laji iPhonessa
+  - mac: 'Tilastot Macissa: aika veden alla, ennätykset ja kiinnostavimmat huomiot'
+    ipad: Sinun maailmasi tilastoina iPadissa
+    iphone: Vuosikatsaus iPhonessa
+  more: Näin se sopii joka laitteeseen
+watch:
+  title: Lokikirja
+  when: 214 · 9.12.
+  tiles:
+  - v: '214'
+    l: Sukellukset
+  - v: '173'
+    l: Lajit
+  - v: 181 h
+    l: Veden alla
+  - v: 38 m
+    l: Syvin
+more:
+  title: Ja paljon *muuta*.
+  lede: 'Poimi se, mikä kiinnostaa. Loput voit ohittaa: ne odottavat kyllä, kunnes tarvitset niitä.'
+  all: Selaa kaikkia {n} ominaisuutta
+  ask:
+    t: Kysy lokikirjalta
+    d: Tavallisia kysymyksiä, vastaukset omalla laitteellasi.
+    q:
+    - Milloin näin viimeksi merihevosen?
+    - Montako sukellusta Samin kanssa yli 30 metrissä?
+    - Mikä on kylmin vesi, jossa olen sukeltanut?
+    a:
+    - Blenny Bayssa, sukelluksella 212. Merihevonen oli piikikästä lajia, hiekalla 9 metrissä.
+    - Neljätoista. Syvin oli Zenobia, 38 metriä.
+    - '4 °C, Stoney Covessa helmikuussa. Kirjoitit: ”ei enää ikinä”.'
+  cards:
+    t: Kortit, joita kehtaa näyttää
+    d: Sukelluskorttisi kurssin mukaisessa asussa, valmiina sukelluskeskuksen tiskillä. Ne saa myös Apple Walletiin.
+    names:
+    - Open Water
+    - Riutta
+    - Pelastus
+    - Hylky
+    - Yö
+    - Syvä
+    - Kuvaaja
+    - Cavern
+    - Jää
+    - Virta
+    - Vapaasukeltaja
+    - Divemaster
+  offline:
+    t: Ei kenttää? Ei hätää.
+    d: Opas, lokikirja ja kirjaaminen toimivat myös sukellussafarilla keskellä ei mitään. Tiedot synkronoituvat, kun yhteys palaa.
+  buddies:
+    t: Lähetä parillesi
+    d: Yksi sukellus, kaikkien lokikirjaan. Lähetä perustiedot ja kuvat kenelle tahansa, jolla on {app}.
+  share:
+    t: Tehty näytettäväksi
+    d: Tee sukelluksesta tai eläimestä kortti, tarina tai lyhyt video suoraan laitteellasi.
+  emergency:
+    t: Apua kahdella napautuksella
+    d: Paikalliset hätänumerot, vakuutuksesi ja omat tietosi, kaikki esillä myös ilman kenttää.
+  gear:
+    t: Varusteet huolletaan ajallaan
+    d: Sovellus laskee jokaisen regulaattorin sukellukset ja kertoo, milloin on huollon aika.
+  widgets:
+    t: Koti-valikossa
+    d: Seuraava matkasi, viimeisin sukelluksesi ja päivän käsimerkki.
+  yours:
+    t: Vie mukanasi
+    d: Vie kaikki tiedot tiedostoon, tulosta oikea lokikirja tai tilaa varmuuskopio sähköpostiin joka kuukausi.
+price:
+  title: Yksi tilaus. *Kaikki* mukana.
+  lede: Ei tasoja, ei lukittuja nurkkia, ei mainoksia. Kokeile kaikkea {days} päivää ennen kuin päätät.
+  yearly: Vuosi
+  monthly: Kuukausi
+  per_year: vuodessa
+  per_month: kuukaudessa
+  yearly_note: Tulee halvemmaksi kuin vuosi kuukausimaksuilla.
+  items:
+  - Kaikki ominaisuudet iPhonessa, iPadissa, Macissa ja Apple Watchissa
+  - Rajattomasti sukelluksia, eläimiä, kuvia ja videoita
+  - Synkronointi kaikkien laitteidesi välillä
+  - Koko merieläinopas, myös ilman yhteyttä
+  - Ei mainoksia, eikä mitään myydä kenellekään
+  trial: Kokeiluun tarvitaan tili mutta ei maksutietoja, joten sinun ei tarvitse muistaa perua mitään.
+  lapse: 'Jos lopetat, lokikirja pysyy sinun: voit yhä lukea sitä ja viedä jokaisen sukelluksen tiedostoon.'
+faq:
+  title: Ennen kuin hyppäät veteen
+  items:
+  - q: Onko {app} sukellustietokone?
+    a: Ei. Se on lokikirja. Se tallentaa sukellukset jälkikäteen ja auttaa suunnittelemaan seuraavaa, mutta se ei koskaan korvaa sukellustietokonettasi, koulutustasi eikä omaa harkintaasi.
+  - q: Toimiiko sukellustietokoneeni sen kanssa?
+    a: Hyvin todennäköisesti. {app} lataa sukellukset Bluetoothilla monista malleista, joita valmistavat muun muassa Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung ja Cressi. Garminin kelloista sukellukset tuodaan tiedostoina, ja Apple Watch Ultran sukellukset tulevat itsestään.
+    link: features/dive-computers/#models
+  - q: Voinko ottaa vanhan lokikirjani mukaan?
+    a: Voit. Tuo UDDF-, Subsurface-, FIT- ja taulukkotiedostoja (CSV) tai kuvaa paperisen lokikirjan sivut ja tarkista luetut tiedot ennen tallentamista.
+  - q: Toimiiko se ilman kenttää?
+    a: Toimii. Kirjaaminen, koko lokikirja ja lajiopas ovat käytössä ilman yhteyttä, ja kaikki synkronoituu, kun yhteys palaa. Vain reaaliaikaiset asiat, kuten ennusteet ja älyhaku, tarvitsevat yhteyden.
+  - q: Mitä {days} päivän kokeilujakson jälkeen tapahtuu?
+    a: Voit ottaa tilauksen, joka maksaa {yearly} vuodessa tai {monthly} kuukaudessa. Jos et tilaa, lokikirjaa voi enää vain lukea, mutta voit yhä viedä sen kokonaan tiedostoon milloin haluat.
+  - q: Minne kuvani menevät?
+    a: Omaan Kuvat-appiisi tai iCloudiisi, kumman vain valitset. Me emme säilytä kopioita. Jos lähetät parillesi sukelluksen mukana kuvia, ne kopiot poistetaan 30 päivän kuluttua.
+  - q: Onko siitä Android-versiota?
+    a: Ei tällä hetkellä. {app} on tehty iPhonelle, iPadille, Macille ja Apple Watchille.
+  more: Lisää apua
+end:
+  title: Missä *sukellat* seuraavaksi?
+  lede: Ota mukaan lokikirja, joka muistaa sen kunnolla.
+footer:
+  features: Ominaisuudet
+  explore: Tutustu
+  help: Apua
+  legal: Ehdot ja tiedot
+  support: Tuki
+  privacy: Tietosuoja
+  terms: Käyttöehdot
+  licence: Lisenssit
+  credits: Kuvien tekijät
+  about: Lisää tekijältä {developer}
+  tagline: Tekijänä sukeltaja, joka ei ikinä muistanut, mikä se kala oli nimeltään.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch ja App Store ovat Apple Inc:n tavaramerkkejä. Muut nimet kuuluvat omistajilleen, joilla ei ole yhteyttä {app}en.
+notfound:
+  title: Ajelehdit ohi kohteesta
+  body: Täällä ei ole sivua, vain erittäin taitava krottikala, joka esittää kiveä. Nouse rauhassa pintaan ja aloita alusta.
+  back: Takaisin pintaan
+chapters:
+  title: Kaikki, mitä se *osaa*.
+  lede: Kaikki {n} ominaisuutta kahdeksassa lyhyessä luvussa. Hae sitä, mikä kiinnostaa, tai kuljeskele vapaasti.
+  meta_title: Kaikki ominaisuudet
+  meta_description: 'Kaikki, mitä {app} osaa: merieläinopas, lataus sukellustietokoneesta, tilastot, suunnittelu, jakaminen ja varmuuskopiot. iPhone, iPad, Mac, Apple Watch.'
+  search: Hae ominaisuuksia
+  search_placeholder: Kokeile ”nitroksi”, ”kuva” tai ”Siri”
+  none: Mikään ei vastaa hakua. Kerro tukisivulla, mitä toivoit löytäväsi.
+  all: Kaikki
+  count: '{n} ominaisuutta'
+  next: Seuraava luku
+  open: Avaa tämä luku
+  star: Isot asiat
+  rest: Ja yksityiskohdat
+  try_it: Kokeile tässä
+  sealife_demo: Tutustu 2 280 oppaan eläimeen suoraan selaimessa.
+  signals_demo: Kaikki 57 merkkiä videoina, ja visa kertoo, mitkä jäivät mieleen.
+  sea-life:
+    name: Merieläimet
+    title: Anna sille *nimi*.
+    lede: Kolmetoistatuhatta lajia piirrettynä, kuvailtuna ja käytössä ilman yhteyttä. Haku antaa anteeksi, vaikka muistaisit pelkät raidat.
+    meta_title: Merieläinopas ja kalojen tunnistus sukeltajille
+    meta_description: Tunnista sukelluksella näkemäsi 13 000 lajin joukosta. Hae värillä, kuvauksella tai millä tahansa nimellä ja pidä lajilistaa, jossa on päivät ja paikat.
+  logbook:
+    name: Lokikirja
+    title: Sukellus kunnolla *kirjattuna*.
+    lede: Puoli minuuttia veneessä tai tunti sohvalla. Kerrot juuri niin paljon kuin haluat, eikä kukaan nalkuta lisää.
+    meta_title: Sukelluslokikirja puhelimeen
+    meta_description: Kirjaa sukellus sekunneissa vetämällä syvyysmerkkiä, sanelemalla tai kuvaamalla paperinen lokikirja. Mukana kuvat, kaasut, sää, matkat ja haku.
+  dive-computers:
+    name: Sukellustietokoneet
+    title: Anna tietokoneen *kirjoittaa*.
+    lede: Lataa sukellukset Bluetoothilla, suoraan Apple Watch Ultrasta tai muiden sovellusten jälkeensä jättämistä tiedostoista.
+    meta_title: Lataa sukellustietokone iPhoneen
+    meta_description: 'Lataa sukellukset Bluetoothilla: Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi ja muut. Tuo myös Apple Watch Ultrasta, Garminista ja UDDF:stä.'
+  stats-and-map:
+    name: Tilastot ja kartta
+    title: Katso, mitä siitä *kertyy*.
+    lede: Missä olet käynyt, miten olet muuttunut ja joku yllätyskin. Se kertoo vain sen, mihin luvut riittävät.
+    meta_title: Sukellustilastot, kartta ja virstanpylväät
+    meta_description: Näe kaikki sukelluskohteesi kartalla, toista sukellushistoriasi, seuraa ilmankulutusta ja ennätyksiä ja ansaitse 246 virstanpylvästä 11 kokoelmassa.
+  planning:
+    name: Suunnittelu
+    title: Kaikki *ennen* molskahdusta.
+    lede: Matka, varusteet, käsimerkit, kaasu ja ennuste siinä järjestyksessä, jossa niitä tarvitset.
+    meta_title: Sukellussuunnittelu, käsimerkit ja paritarkastus
+    meta_description: 'Suunnittele sukellusmatka: suoranousuajat, meriolosuhteet, 57 käsimerkkiä videoina, ääneen luettu paritarkastus, pakkauslista, huollot ja hätänumerot.'
+  sharing:
+    name: Jakaminen ja ihmiset
+    title: Sukellus on parempi *kerrottuna*.
+    lede: Kortteja ja videoita, joita kehtaa julkaista, ja nopeampi tapa saada sama sukellus kaikkien lokikirjaan.
+    meta_title: Jaa sukelluksia ja vaihda kortteja parin kanssa
+    meta_description: Tee sukelluksesta tai lajista jakokortti, tarina tai lyhyt video, lähetä sukellus parisi lokikirjaan ja pidä sivua jokaisesta, jonka kanssa olet sukeltanut.
+  devices:
+    name: Laitteillasi
+    title: Kotonaan *joka Apple-näytöllä*.
+    lede: Suunniteltu jokaiselle laitteelle erikseen ja yhdistetty widgeteillä, Sirillä ja muulla kalustuksella.
+    meta_title: Sukelluslokikirja iPadille, Macille ja Apple Watchille
+    meta_description: '{app} on suunniteltu iPhonelle, iPadille, Macille ja Apple Watchille. Mukana widgetit, Siri, Spotlight, Liveseuranta, Handoff ja Terveys.'
+  your-data:
+    name: Tietosi
+    title: Lokikirja on *sinun*.
+    lede: Se toimii ilman kenttää, synkronoituu kun voi ja lähtee mukaasi heti, kun niin sanot.
+    meta_title: Offline-lokikirja, synkronointi ja varmuuskopiot
+    meta_description: Kirjaa sukellukset ilman kenttää, synkronoi myöhemmin. Kuvat pysyvät omassa iCloudissasi. Vienti UDDF-, CSV- ja PDF-muotoon, varmuuskopio sähköpostiin.
+features:
+  guide:
+    t: 13 000 lajin opas
+    d: Kalat, hait, rauskut, merietanat, korallit, ravut ja kaikki siltä väliltä, valittuina siksi, että sukeltajat todella näkevät niitä. 3 000 kirjatuimman lajin kuvat ovat valmiina mukana, joten ne näkyvät veneessäkin ilman kenttää.
+  describe:
+    t: Kuvaile vaikka huonosti
+    d: ”Litteä harmaa juttu hiekan alla, häntä kuin piiska.” Älyhaku lukee kuvauksesi ja tuo parhaat arvauksensa kuvien kanssa. Sinä valitset sen, jonka näit.
+  species-page:
+    t: Oma sivu joka eläimelle
+    d: Todellinen koko sukeltajan rinnalla, elinsyvyys, levinneisyys, ravinto ja se, pureeko se. Ylimpänä ovat omat havaintosi.
+  looks:
+    t: Koiras, naaras ja nuori
+    d: Jotkut kalat näyttävät elämänsä aikana kolmelta eri lajilta. Eri asujen kuvat ovat vierekkäin, ja voit kirjata juuri sen, jonka näit.
+  any-name:
+    t: Mikä tahansa nimi käy
+    d: Hae yleisnimellä, paikallisella nimellä, tieteellisellä nimellä, vanhalla tieteellisellä nimellä tai sillä, miksi akvaarioliike sitä kutsuu. Kaikki vievät saman eläimen luo.
+  colour-search:
+    t: Hae värillä
+    d: Valitse muistamasi värit, niin opas näyttää todennäköisimmät eläimet ensin.
+  life-list:
+    t: Lajilistasi
+    d: 'Jokainen koskaan kirjaamasi laji: missä ja milloin näit sen ensimmäisen kerran ja montako kertaa sen jälkeen.'
+  to-find:
+    t: Vielä löytämättä
+    d: 'Listan kääntöpuoli: sukelluspaikkojesi tavallisia eläimiä, joita et ole vielä kirjannut, hiljaisina varjokuvina.'
+  nearby:
+    t: Nähty lähistöllä
+    d: Mitä muut sukeltajat ovat kirjanneet lähelläsi. Havainnot jaetaan nimettöminä, laajan alueen ja kuukauden tarkkuudella, ja ne näkyvät vasta, kun kaksi sukeltajaa on yhtä mieltä.
+  seasons:
+    t: Oikea kuukausi
+    d: Milloin laji yleensä nähdään missäkin, jotta varaat matkan mantojen aikaan etkä niiden jälkeen.
+  wildlife:
+    t: Mitä siellä elää
+    d: Valitse mikä tahansa paikka maailmassa ja katso viisikymmentä eläintä, joita sukeltajat kirjaavat siellä eniten. Jo näkemäsi on merkitty.
+  count:
+    t: Yksi kilpikonna tai kalaparvi
+    d: Merkitse näkemäsi määrä napautuksella ja lisää omat sanasi, kun luku ei riitä.
+  hazards:
+    t: Tuota kannattaa varoa
+    d: Myrkkypiikit, pistot, puremat ja huono luonne on merkitty sivulle selvästi.
+  conservation:
+    t: Miten sillä menee
+    d: Jokaisen lajin uhanalaisuusluokka elinvoimaisesta äärimmäisen uhanalaiseen, asteikolla, jonka lukee yhdellä silmäyksellä.
+  just-described:
+    t: Mysteerieläimet
+    d: Kirjaa kuvaus, jos et koskaan saanut selville, mikä se oli. {app} pitää sanasi tallessa ja ehdottaa lajeja myöhemmin.
+  ask-for-species:
+    t: Etkö löydä sitä?
+    d: Lähetä pyyntö suoraan lajivalitsimesta, niin selvitämme, voiko lajin lisätä.
+  visual:
+    t: Aloita kuvasta
+    d: Etsi eläintä oppaasta käyttämällä iPhonen visuaalista älyä sen kuvaan.
+  folklore:
+    t: Taruolennot
+    d: Kokeile hakea merenneitoa. Tai erästä Loch Nessin asukasta.
+  quick-log:
+    t: Kirjaa sekunneissa
+    d: Vedä merkki köyttä pitkin syvyyteen, napauta aika, napauta näkemäsi eläimet. Tutut kohteet, parit ja kaasut odottavat jo valmiina.
+  voice:
+    t: Sanele se
+    d: ”Kaksikymmentäkaksi metriä, viisikymmentä minuuttia, nitroksilla Samin kanssa, näin krottikalan.” Lomake täyttyy puhuessasi ja korostaa kuulemansa, jotta voit tarkistaa sen.
+  paper:
+    t: Kuvaa paperinen lokikirja
+    d: Osoita kameralla sivua, niin sovellus lukee käsialan, erottelee sivun sukellukset ja näyttää ne yksitellen hyväksyttäviksi. Epävarmat kohdat on merkitty keltaisella.
+  dive-page:
+    t: Oma sivu joka sukellukselle
+    d: 'Profiili, kuvat, eläimet, sää ja muistiinpanosi, taustalla sukellukseen sopiva maisema: riutta, hylky, yö, jää, merilevämetsä ja muita.'
+  photos:
+    t: Kuvat siellä, missä ne otettiin
+    d: Kuvat yhdistetään sukelluksiin ottoajan mukaan ja kiinnitetään syvyysprofiiliin oikean minuutin kohdalle.
+  videos:
+    t: Videot myös
+    d: Videot ovat kuviesi rinnalla, ja niitä voi katsoa suoraan sukelluksen sivulla.
+  colour:
+    t: Korjaa värit
+    d: Palauttaa veden viemät punaiset, ja voimakkuuden säädät liukusäätimellä. Korjaa yksi kuva tai koko sukellus. Alkuperäiseen ei kosketa koskaan.
+  weather:
+    t: Sää muistissa
+    d: Sovellus täyttää minkä tahansa sukelluksen taivaan, ilman lämpötilan, auringonlaskun ja kuun, vaikka sukellus olisi 1980-luvulta.
+  gas:
+    t: Kaasut ja säiliöt
+    d: Ilma, nitroksi ja trimix, useita säiliöitä, alku- ja loppupaineet sekä ilmankulutus valmiiksi laskettuna.
+  kinds:
+    t: Laite, vapaa ja snorkkeli
+    d: Laitesukellukset, vapaasukellukset ja snorklaukset numeroidaan ja lasketaan erikseen, ja vapaasukelluksista tallentuu jokainen hengenpidätys.
+  trips:
+    t: Matkat ja kurssit
+    d: Sukellukset kertyvät matkoiksi itsestään, joten kaksi viikkoa Punaisellamerellä on kuin luku kirjassa eikä pelkkä luettelo.
+  site-suggestions:
+    t: Se tuntee kohteen
+    d: 'Ala kirjoittaa tai seiso rannalla: tarjolla on tuhansia nimettyjä sukelluskohteita ja kaikki, jotka olet itse kirjannut.'
+  story:
+    t: Tarina muistiinpanoista
+    d: Apple Intelligencea tukevilla laitteilla sukelluksen tiedoista ja raapustuksista syntyy lyhyt, luettava kertomus. Se kirjoitetaan laitteellasi.
+  ask:
+    t: Kysy lokikirjalta
+    d: ”Milloin näin viimeksi merihevosen?” Kysy omin sanoin laitteilla, jotka tukevat Apple Intelligencea. Vastaus tulee omista sukelluksistasi ja muodostetaan laitteellasi.
+  search-all:
+    t: Yksi haku kaikelle
+    d: Sukellukset, kohteet, ihmiset, eläimet, kuvat, käsimerkit ja asetukset samasta hakukentästä.
+  recents:
+    t: Se muistaa kuka ja missä
+    d: Viimeisimmät parisi, oppaasi, sukelluskeskuksesi ja kohteesi ovat napautuksen päässä joka sukelluksella.
+  merge:
+    t: Yhdistä ja katkaise
+    d: Kaksi tietokonetta, yksi sukellus? Yhdistä ne ja säilytä molemmat profiilit. Kävitkö välillä pinnalla? Katkaise kahdeksi sukellukseksi. Kummankin voi perua.
+  stickers:
+    t: Tee tarra
+    d: Tee sukelluksesta pieni kuva Image Playgroundilla laitteilla, joissa se on.
+  bluetooth:
+    t: Lataa Bluetoothilla
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon ja muita. Muodosta laitepari kerran, ja sen jälkeen riittää yksi napautus sukelluksen jälkeen.
+  watch-ultra:
+    t: Apple Watch Ultra, itsestään
+    d: Kellon tallentamat sukellukset saapuvat syvyyksineen ja lämpötiloineen valmiina lisättäviksi. Ei johtoja, ei tiedostojen siirtelyä.
+  import:
+    t: Tuo vanha lokikirjasi
+    d: UDDF, Subsurface, FIT ja taulukot siirtyvät kaikki taustalla, eikä mitään tuoda kahteen kertaan.
+  garmin:
+    t: Garminin kellot
+    d: 'Vie sukellus Garmin Connectista FIT-tiedostona ja avaa se {app}ssa: profiili, kaasut ja hengenpidätykset tulevat mukana.'
+  background:
+    t: Jatkaa ilman sinuakin
+    d: Pitkät lataukset ja isot tuonnit jatkuvat, vaikka tekisit muuta, ja edistyminen näkyy lukitulla näytöllä.
+  matching:
+    t: Ei kaksoiskappaleita
+    d: Ladattu sukellus yhdistetään siihen, jonka jo kirjasit käsin, ja vain puuttuvat tiedot täytetään.
+  several:
+    t: Kaksi tietokonetta mukana
+    d: Säilytä saman sukelluksen molemmat lukemat ja vaihda käyrää niiden välillä.
+  open-in:
+    t: Avaa {app}ssa
+    d: Napauta sukellustiedostoa Mailissa, Tiedostoissa tai Viesteissä, niin se menee suoraan lokikirjaan.
+  journey:
+    t: Toista sukellushistoriasi
+    d: Paina toistoa, niin kartta matkaa ensimmäisestä sukelluksestasi viimeisimpään ja laskuri kasvaa matkan varrella.
+  findings:
+    t: Mitä luvut huomasivat
+    d: ”Kova virtaus lisää ilmankulutustasi 9 %.” ”Näet eniten Alexin kanssa.” Jokainen huomio kertoo, moneenko sukellukseen se perustuu, ja niitä näkyy vasta, kun sukelluksia on tarpeeksi.
+  milestones:
+    t: 246 virstanpylvästä
+    d: Kylmästä vedestä, aikaisista aamuista, uusista maista, yhteisistä sukelluksista ja pienten otusten huomaamisesta. Ei koskaan siitä, että menit syvemmälle kuin pitäisi.
+  air-use:
+    t: Ilmankulutus
+    d: 'Miten se muuttuu vuosien varrella ja mikä sitä muuttaa: virtaus, kylmyys, syvyys, seura.'
+  world:
+    t: Sinun maailmasi
+    d: Kaikki maat ja meret, joissa olet sukeltanut, vertailussa näkyvyys, lämpö, arviot ja uudet lajit.
+  year:
+    t: Sinun vuotesi
+    d: Jokainen sukelluspäivä omana ruutunaan, parhaat kuukautesi ja vuoden uutuudet.
+  buddies-stats:
+    t: Sinä ja muut
+    d: Montako sukellusta teillä on yhdessä, missä, ja mitä näitte samalla kertaa.
+  site-pages:
+    t: Oma sivu joka kohteelle
+    d: Kaikki sukelluksesi siellä, mitä olet nähnyt, millaista siellä yleensä on ja kenen kanssa olit.
+  your-sites:
+    t: Kohteita kaikkialta
+    d: Kartalla on tuhansia tunnettuja sukelluskohteita, ja uusia ilmestyy, kun useampi kuin yksi sukeltaja kirjaa ne.
+  hidden-medals:
+    t: Piilomitalit
+    d: Emme pilaa yllätystä.
+  teaser:
+    t: Uutta kuiviinkin päiviin
+    d: Kun edellisestä sukelluksesta on aikaa, lokikirja avautuu pienellä tiedonmurulla omista sukelluksistasi.
+  signals:
+    t: 57 käsimerkkiä videoina
+    d: Oikeissa varusteissa sukeltava sukeltaja näyttää ne veden alla. Hidasta videota tai peilaa se, niin näet merkin parisi silmin.
+  planner:
+    t: Sukellussuunnittelija
+    d: 'Suoranousuaika, hapen osapaine ja paras seos, kun vedät syvyyttä: ilmalla, nitroksilla, vuoristossa tai makeassa vedessä. Se on suunnittelua varten eikä koskaan korvaa sukellustietokonettasi.'
+  trip-plan:
+    t: Seuraava matka yhdessä paikassa
+    d: Päivämäärät, lähtölaskenta, millainen meri siihen aikaan yleensä on, ennuste matkan lähestyessä ja mitä saatat nähdä.
+  practise:
+    t: Harjoittele merkkejä
+    d: Puhelin esittää pariasi. Sinä kerrot, mitä merkit tarkoittavat.
+  buddy-check:
+    t: Paritarkastus, joka puhuu
+    d: Lukee jokaisen vaiheen ääneen ja odottaa, että sanot sen olevan valmis. Märkien käsien ei tarvitse koskea puhelimeen.
+  conditions:
+    t: Meri ja taivas
+    d: Matkakohteesi veden lämpötila, aallot, virtaukset ja tuuli, nyt ja tavallisena vuonna.
+  packing:
+    t: Pakkauslista
+    d: Järkevä lista pohjaksi, omat varusteesi lisättyinä. Rasti ruutuun, kun tavara on laukussa.
+  emergency:
+    t: Hätätilanteessa
+    d: Oikeat numerot sijaintisi mukaan, myös sukellusonnettomuuksien päivystysnumerot, ja ohjeet odotusajalle. Toimii ilman kenttää mistä tahansa kohdasta sovellusta.
+  emergency-details:
+    t: Tietosi käden ulottuvilla
+    d: Vakuutus, terveystiedot ja kenelle soittaa, yhdellä sivulla, jonka voi näyttää toiselle. Se pysyy laitteellasi, ellet itse päätä synkronoida sitä.
+  gear:
+    t: Varusteet ja huollot
+    d: Jokaisen regulaattorin, tietokoneen ja puvun sukellukset laskettuina, ja muistutus, kun huolto tai pariston vaihto lähestyy.
+  renewals:
+    t: Mikään ei pääse vanhenemaan
+    d: Muistutus ennen kuin vakuutuksesi, terveysselvityksesi tai pätevyytesi umpeutuu.
+  cert-cards:
+    t: Sukelluskortit
+    d: Jokaisen korttisi etu- ja takapuoli kurssiin sopivalla taustalla, niin isona, että sen lukee tiskin toiselta puolelta.
+  wallet:
+    t: Kortit Apple Walletissa
+    d: Lisää sukelluskortti Walletiin, niin sukellustesi määrä pysyy siinä ajan tasalla.
+  arrival:
+    t: Saapumismuistutus
+    d: Jos otat sen käyttöön, {app} tarjoutuu aloittamaan kirjauksen, kun saavut kohteeseen, jossa olet sukeltanut ennenkin. Sijaintisi ei koskaan poistu laitteeltasi.
+  share-studio:
+    t: Jakostudio
+    d: Tee sukelluksesta, matkasta tai eläimestä kuva julkaisuun, tarinaan tai viestiin. Valitset itse, mitä siinä näkyy ja mitä ei.
+  send-dive:
+    t: Lähetä parillesi
+    d: Jaa sukelluksen perustiedot ja valitsemasi kuvat kaikille mukana olleille, lähellä suoraan tai linkillä. He tarkistavat sukelluksen, ja se siirtyy heidän lokikirjaansa. Myös heillä pitää olla {app}.
+  buddy-swap:
+    t: Vaihda kortteja parin kanssa
+    d: Pitäkää puhelimia vierekkäin, niin olette toistenne lokikirjoissa, kuvat mukaan lukien.
+  share-video:
+    t: Lyhyt video sukelluksesta
+    d: Profiili piirtyy, eläimet uivat kuvaan ja kartalle putoaa neula. 10–30 sekuntia, tehty laitteellasi.
+  species-cards:
+    t: Esittele havaintosi
+    d: 'Kortti itse eläimestä: nimet, koko ja paikka, jossa tapasitte.'
+  people:
+    t: Oma sivu joka ihmiselle
+    d: Kaikki yhteiset sukelluksenne ensimmäisestä viimeisimpään. Lisää kuva tai korjaa nimi kaikkiin sukelluksiin kerralla.
+  contacts:
+    t: Valitse yhteystiedoista
+    d: Lisää pari yhteystiedoistasi. {app} ei saa pääsyä muihin yhteystietoihin.
+  share-from-photos:
+    t: Kuvista sukellukseen
+    d: Jaa kuvat {app}en Kuvat-apista, niin ne löytävät oikean sukelluksen ottoajan perusteella.
+  community:
+    t: Hyödyksi muillekin
+    d: Havaintosi auttavat näyttämään kaikille sukeltajille, mitä missäkin liikkuu. Nimesi, tarkka paikka ja päivämäärä jätetään pois. Voit kytkeä jakamisen pois, jos et halua osallistua.
+  iphone:
+    t: iPhone
+    d: 'Tehty yhdelle peukalolle keinuvassa veneessä: isot painikkeet ja keltainen nappi, joka tarkoittaa aina ”kirjaa sukellus”.'
+  ipad:
+    t: iPad
+    d: Vaakasuunnassa lista toisella puolella ja sukellus toisella, pystysuunnassa kapea sivupalkki, ja allekirjoitukset Apple Pencilillä.
+  mac:
+    t: Mac
+    d: 'Oikea Mac-sovellus: yksi ikkuna, sivupalkki, pikanäppäimet, vedä ja pudota sekä säädin valikkorivillä.'
+  watch-app:
+    t: Apple Watch
+    d: Lokikirja yhdellä silmäyksellä, komplikaatioita seuraavaa matkaa varten ja nitroksin syvyysraja, jota säädät Digital Crownilla.
+  watch-site:
+    t: Kohde ranteessasi
+    d: Kun saavut tuttuun kohteeseen, kello voi näyttää, mitä näit siellä viimeksi.
+  widgets:
+    t: Widgetit
+    d: Seuraava matka, viimeisin sukellus, tänä päivänä ennen, seuraava virstanpylväs sekä päivän laji ja käsimerkki. Kaikissa kokoissa Koti-valikossa, lukitulla näytöllä, StandBy-tilassa ja Macin työpöydällä.
+  live-activity:
+    t: Livenä sukelluspäivinä
+    d: Pinta-aika juoksee lukitulla näytöllä sukellusten välissä.
+  siri:
+    t: Siri ja Pikakomennot
+    d: Kysy, milloin sukelsit viimeksi ja kenen kanssa, tai pyydä kirjaamaan sukellus.
+  spotlight:
+    t: Spotlightissa
+    d: Sukelluksesi, kohteesi ja eläimesi löytyvät, kun haet iPhonessa tai Macissa.
+  controls:
+    t: Ohjauskeskus
+    d: Kirjaa sukellus tai avaa hätätilannesivu Ohjauskeskuksesta, lukitulta näytöltä tai toimintopainikkeella.
+  focus:
+    t: Keskity-tila sukellusmatkoille
+    d: Kun matkasi Keskity-tila on päällä, {app} avautuu matkan sivulle ja säästää muut ilmoitukset myöhemmäksi.
+  handoff:
+    t: Handoff
+    d: Aloita puhelimella ja jatka Macilla täsmälleen siitä, mihin jäit.
+  health:
+    t: Applen Terveys-appi
+    d: Tallenna sukellukset vedenalaisina treeneinä, jos haluat niiden laskettavan mukaan. Pois päältä, kunnes itse otat sen käyttöön.
+  translation:
+    t: Muistiinpanot millä kielellä vain
+    d: Vieraskielisen muistiinpanon tai kuvauksen voi kääntää laitteellasi.
+  units:
+    t: Omat yksikkösi
+    d: Metrit tai jalat, bar tai psi, celsius tai fahrenheit, kilot tai paunat. Sekoita miten haluat.
+  languages:
+    t: Eläimet omalla kielelläsi
+    d: Lajien nimiä kymmenillä kielillä, myös se, miksi eläintä kutsutaan maassa, jossa näit sen.
+  offline:
+    t: Toimii ilman kenttää
+    d: Kirjaaminen, lokikirja, kuvat ja lajiopas ovat laitteellasi. Ajantasaiset ennusteet ja älyhaku odottavat kohteliaasti, kunnes yhteys palaa.
+  sync:
+    t: Aina samassa tahdissa
+    d: Muokkaa iPadilla, näe muutos puhelimessa. Jos samaa sukellusta muutetaan kahdella laitteella, molemmat muutokset säilyvät.
+  own-cloud:
+    t: Kuvasi pysyvät sinulla
+    d: Ne ovat omassa Kuvat-apissasi tai iCloudissasi, kumman vain valitset. Me emme säilytä niitä, eikä tallennustilaa tarvitse ostaa.
+  backups:
+    t: Varmuuskopiot omissa käsissä
+    d: Täysi kopio valitsemaasi kansioon hetki jokaisen muutoksen jälkeen.
+  email-backup:
+    t: Varmuuskopio sähköpostiin
+    d: Halutessasi kerran kuussa linkki, josta voit ladata kaiken.
+  export:
+    t: Lähde milloin vain
+    d: Vie jokainen sukellus UDDF-tiedostona, jota muutkin sukelluslokit osaavat lukea, tai taulukkona.
+  printed:
+    t: Painettu lokikirja
+    d: Taita kaikki sukelluksesi, yksi matka tai kurssi oikeaksi lokikirjaksi A4- tai Letter-koossa, kuvineen ja allekirjoitustiloineen.
+  bin:
+    t: Jos tulee katumapäälle
+    d: Poistetut sukellukset odottavat kolmekymmentä päivää siltä varalta, että muutat mielesi.
+  read-only:
+    t: Ei panttivankeja
+    d: Vaikka tilauksesi päättyisi, voit yhä avata jokaisen sukelluksen ja viedä ne kaikki tiedostoon.
+  privacy-first:
+    t: Ei mainoksia, ei seurantaa
+    d: Mitään ei myydä, eikä kukaan kulje perässäsi. Käyttötilastot ovat nimettömiä, ja voit kytkeä ne pois.
+  big-logbooks:
+    t: Isojakin lokikirjoja varten
+    d: Testattu 5 000 sukelluksella ja vanhemmilla laitteilla.
+animals:
+  '137206': Liemikilpikonna
+  '220083': Sarvikala
+  '159559': Siipisimppu
+  '214557': Valkoevähai
+  '217502': Jättimureena
+  '210788': Mustekala
+  '764917': Blue Dragon
+  '278243': Kotkarausku
+  '278400': Vuokkokala
+  '220001': Keisarikala
+  '219683': Keltavälskäri
+  '220317': Riuttakalmari
+  '212237': Merihevonen
+  '1667027': Seepia
+  '217529': Mustanauhamureena
+  '217851': Krottikala
+  '1026118': Mantarausku
+  '273264': Mandariinikala
+  '135301': Hiusmeduusa
+  '282248': Raitalehvähevonen
+  '220297': Sirkkaäyriäinen
+search_words:
+  fish: kala, kalat, kalan, kalaa, kaloja, kalojen, fisu, fisuja
+  shark: hai, hait, hain, haita, haikala, haikalat, haikaloja
+  ray: rausku, rauskut, rauskun, rauskua, rauskuja
+  slug: etana, etanat, etanan, etanaa, etanoita, merietana, merietanat, merietanan, merietanaa, merietanoita
+  nudibranch: nudi, nudit, nudeja, nudibranch, alastonkiduksinen, alastonkiduksiset, alastonkiduksisia
+  crab: taskurapu, taskuravut, taskurapuja, rapu, ravut, ravun, rapua, rapuja, erakkorapu, erakkoravut
+  shrimp: katkarapu, katkaravut, katkaravun, katkarapua, katkarapuja, sirkkaäyriäinen, sirkkaäyriäiset, sirkkaäyriäisiä
+  lobster: hummeri, hummerit, hummerin, hummeria, hummereita, langusti, langustit, langusteja
+  octopus: mustekala, mustekalat, mustekalan, mustekalaa, mustekaloja, meritursas, meritursaat, tursas, octopus
+  squid: kalmari, kalmarit, kalmarin, kalmaria, kalmareita
+  cuttlefish: seepia, seepiat, seepian, seepiaa, seepioita
+  jellyfish: meduusa, meduusat, meduusan, meduusaa, meduusoja
+  coral: koralli, korallit, korallin, korallia, koralleja
+  anemone: merivuokko, merivuokot, merivuokon, merivuokkoa, merivuokkoja, vuokko, vuokot, anemone
+  starfish: meritähti, meritähdet, meritähden, meritähteä, meritähtiä
+  urchin: merisiili, merisiilit, merisiilin, merisiiliä, merisiilejä, siili
+  snail: kotilo, kotilot, kotilon, kotiloa, kotiloita, merikotilo
+  shell: kuori, kuoret, kuoren, kuorta, näkinkenkä, näkinkengät, simpukankuori, simpukankuoret
+  clam: simpukka, simpukat, simpukan, simpukkaa, simpukoita, jättisimpukka, jättiläissimpukka
+  worm: mato, madot, madon, matoa, matoja, merimato, monisukasmato, monisukasmadot
+  sponge: sienieläin, sienieläimet, sienieläimen, sienieläintä, sienieläimiä, sieni, sienet, pesusieni, pesusienet
+  turtle: kilpikonna, kilpikonnat, kilpikonnan, kilpikonnaa, kilpikonnia, merikilpikonna, merikilpikonnat, merikilpikonnia
+  snake: käärme, käärmeet, käärmeen, käärmettä, käärmeitä, merikäärme, merikäärmeet, merikäärmeitä
+  whale: valas, valaat, valaan, valasta, valaita
+  dolphin: delfiini, delfiinit, delfiinin, delfiiniä, delfiinejä
+  seal: hylje, hylkeet, hylkeen, hyljettä, hylkeitä, merileijona, merileijonat, merileijonia
+  eel: ankerias, ankeriaat, ankeriaan, ankeriasta, ankeriaita
+  seahorse: merihevonen, merihevoset, merihevosen, merihevosta, merihevosia, merihepo
+  manta: manta, mantat, mantan, mantaa, mantoja, mantarausku, mantarauskut, mantarauskuja, paholaisrausku, paholaisrauskut
+  stingray: keihäsrausku, keihäsrauskut, keihäsrauskua, keihäsrauskuja, piikkirausku, piikkirauskut, piikkirauskuja
+  moray: mureena, mureenat, mureenan, mureenaa, mureenoita
+  barracuda: barrakuda, barrakudat, barrakudan, barrakudaa, barrakudia, barracuda
+  lionfish: siipisimppu, siipisimput, siipisimpun, siipisimppua, siipisimppuja, leijonakala, leijonakalat, leijonakaloja
+  clownfish: vuokkokala, vuokkokalat, vuokkokalan, vuokkokalaa, vuokkokaloja, klovnikala, klovnikalat, pellekala, nemo
+  butterflyfish: perhokala, perhokalat, perhokalan, perhokalaa, perhokaloja, perhoskala, perhoskalat
+  parrotfish: papukaijakala, papukaijakalat, papukaijakalan, papukaijakalaa, papukaijakaloja
+  pufferfish: pallokala, pallokalat, pallokalan, pallokalaa, pallokaloja
+  hammerhead: vasarahai, vasarahait, vasarahain, vasarahaita
+  black: musta, mustat, mustan, mustaa, mustia, tumma, tummat, tumman, tummaa, tummia
+  white: valkoinen, valkoiset, valkoisen, valkoista, valkoisia, valkea, valkeat
+  grey: harmaa, harmaat, harmaan, harmaata, harmaita, hopea, hopeinen, hopeiset, hopeisia, hopeanhohtoinen
+  yellow: keltainen, keltaiset, keltaisen, keltaista, keltaisia, kulta, kultainen, kultaiset, kullankeltainen
+  orange: oranssi, oranssit, oranssin, oranssia, oransseja, oranssinen
+  red: punainen, punaiset, punaisen, punaista, punaisia
+  pink: vaaleanpunainen, vaaleanpunaiset, vaaleanpunaisen, vaaleanpunaista, vaaleanpunaisia, pinkki, pinkit, pinkin, pinkkiä, pinkkejä, roosa
+  purple: violetti, violetit, violetin, violettia, violetteja, purppura, purppurainen, lila, liila, liilat
+  blue: sininen, siniset, sinisen, sinistä, sinisiä, turkoosi, turkoosit
+  green: vihreä, vihreät, vihreän, vihreää, vihreitä
+  brown: ruskea, ruskeat, ruskean, ruskeaa, ruskeita, beige
+  tiny: pikkuruinen, pikkuruiset, pikkuruisen, pikkuruista, pikkuruisia, pikkiriikkinen, pikkiriikkiset, minikokoinen
+  small: pieni, pienet, pienen, pientä, pieniä, pikku, pikkuinen
+  big: iso, isot, ison, isoa, isoja, suuri, suuret, suuren, suurta, suuria
+  huge: valtava, valtavat, valtavan, valtavaa, valtavia, jättiläinen, jättimäinen, jättimäiset, jätti, jättikokoinen
+  long: pitkä, pitkät, pitkän, pitkää, pitkiä
+  thin: ohut, ohuet, ohuen, ohutta, ohuita, hoikka, hoikat, kapea, kapeat, laiha, solakka
+  round: pyöreä, pyöreät, pyöreän, pyöreää, pyöreitä, pullea, pulleat, lihava
+  flat: litteä, litteät, litteän, litteää, litteitä, latuskainen
+  striped: raidallinen, raidalliset, raidallisen, raidallista, raidallisia, raita, raidat, raitoja, raitainen, raitaiset, juovikas, juovikkaat, juovat, juovia
+  spotted: täplikäs, täplikkäät, täplikkään, täplikästä, täplikkäitä, täplä, täplät, täpliä, pilkullinen, pilkulliset, pilkku, pilkut, pilkkuja, pisteitä, laikukas, laikkuja
+  spiky: piikikäs, piikikkäät, piikikkään, piikikästä, piikikkäitä, piikki, piikit, piikkejä, piikkinen
+  transparent: läpinäkyvä, läpinäkyvät, läpinäkyvän, läpinäkyvää, läpinäkyviä, läpikuultava, läpikuultavat, lasimainen
+  legs: jalat, jalkoja, jalka, jalkaa, jalkojen
+  claws: sakset, saksia, saksien, saksi
+  tentacles: lonkerot, lonkeroita, lonkero, lonkeroiden, tuntosarvet
+  arms: käsivarret, käsivarsia, käsivarsi, kädet, käsiä
+  wings: siivet, siipiä, siipi, siipien
+  skip: ja, tai, jossa, jolla, joka, jonka, se, sen, sitä, siinä, sillä, minä, mä, näin, oli, on, ollut, kuin, kanssa, hyvin, tosi, todella, paljon, monta, vähän, jokin, joku, näytti, näyttää, eläin, eläimet, eläintä
+computers:
+  title: Onko omasi *listalla*?
+  lede: '{app} lukee {n} sukellustietokonetta. Valmistajia on {m}. Jos omaasi ei löydy, mikä tahansa tietokone käy, kunhan sen sovellus osaa viedä UDDF-, FIT- tai CSV-tiedostoja.'
+  search: Etsi sukellustietokoneesi
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} sukellustietokonetta'
+  none: Ei vielä listalla. Vie UDDF-, FIT- tai CSV-tiedosto tietokoneen omasta sovelluksesta tai kirjoita tukeen ja toivo sitä.
+  bluetooth: Bluetoothilla
+  garmin: Garmin Connectista viedyistä tiedostoista
+  apple: Applen Terveys-apista, itsestään
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Merieläinhaku: 2 280 meren eläintä kuvina'
+  meta_description: Hae 2 280 kuvitettua merieläintä nimellä, värillä tai kuvauksella. Katso koko, syvyys, levinneisyys, ravinto ja nimet muilla kielillä.
+  title: Tapaa *paikalliset*.
+  lede: Napauta eläintä ja katso, kun se ui. Tämä on maistiainen {app}n oppaasta, joka tuntee yli 13 000 lajia.
+  search: Hae nimellä tai kuvauksella
+  placeholder: Pieni oranssi kala, kotkarausku, pitkä ohut kala…
+  colours: Värit
+  groups_label: Ryhmä
+  all: Kaikki
+  sort: Järjestä
+  sorts:
+  - Useimmin nähdyt
+  - A–Ö
+  - Suurimmat ensin
+  - Pienimmät ensin
+  count: '{n} eläintä'
+  none: Mikään ei vastaa hakua. Sovelluksessa voit kuvailla eläintä yhdellä lauseella, ja tekoäly selvittää, mikä se oli.
+  reset: Aloita alusta
+  surprise: Yllätä minut
+  close: Sulje
+  previous: Edellinen eläin
+  next: Seuraava eläin
+  also: Muita nimiä
+  size: Koko enintään
+  size_diver: Sukeltajan rinnalla
+  size_hand: Käden rinnalla
+  depth: Tavallinen syvyys
+  water: Vesi
+  range: Havaittu maailmalla
+  habitat: Elinympäristö
+  life: Elinikä
+  life_years: Enintään {n} vuotta
+  seen: Useimmin nähty
+  seen_rank: Sijalla {n} / 2 280
+  care: Ole varovainen
+  assessed: Arvioitu vuonna {y}.
+  wiki: Lue lisää Wikipediasta
+  ai_title: Sovelluksessa riittää, että kuvailet.
+  ai: ”Litteä ruskea juttu, sinisiä täpliä, kaivautui hiekkaan.” {app} päättelee tekoälyn avulla tällaisesta lauseesta, mitä näit. Tällä sivulla haetaan nimellä, värillä, koolla ja ryhmällä.
+  diet: Ravinto
+  looks: Muut asut
+  names: Muilla kielillä
+  names_more: Näytä kaikki {n}
+  status: Miten sillä menee
+  photo: Piirros perustuu valokuvaan, kuvaaja {x}
+  drawing: 'Piirros: {app}'
+  in_app: Näitkö tämän? Kirjaa se {app}en.
+  link: Copy a link
+  copied: Kopioitu
+  data: 'Lajitietojen lähteet: Wikipedia, Wikidata, WoRMS ja iNaturalist. Katso lisenssisivu.'
+  group:
+    fish: Kalat
+    shark_ray: Hait ja rauskut
+    nudibranch: Merietanat
+    octopus_squid: Mustekalat, kalmarit ja seepiat
+    crustacean: Ravut, katkaravut ja hummerit
+    mammal: Valaat, delfiinit ja hylkeet
+    reptile: Kilpikonnat ja merikäärmeet
+    cnidarian: Korallit, merivuokot ja meduusat
+    echinoderm: Meritähdet ja merisiilit
+    snail: Merikotilot
+    bivalve: Simpukat
+    worm: Madot
+    sponge: Sienieläimet
+    tunicate: Meritupet
+    flatworm: Laakamadot
+    bryozoan: Sammaleläimet
+    comb_jelly: Kampamaneetit
+    chiton: Nivelkotilot
+  colour:
+    black: Musta
+    white: Valkoinen
+    grey: Harmaa
+    yellow: Keltainen
+    orange: Oranssi
+    red: Punainen
+    pink: Vaaleanpunainen
+    purple: Violetti
+    blue: Sininen
+    green: Vihreä
+    brown: Ruskea
+  hab:
+    coral_reef: Koralliriutta
+    rocky_reef: Kallioriutta
+    sand: Hiekka
+    intertidal: Rantavyöhyke
+    open_water: Avovesi
+    estuary: Jokisuut
+    seagrass: Meriruoho
+    rubble: Sorapohja
+    mud: Muta
+    mangrove: Mangrovet
+    wall: Seinämät
+    kelp: Merilevämetsä
+    cave: Luolat
+    wreck: Hylyt
+    deep_water: Syvä vesi
+  diets:
+    invertebrates: Pienet selkärangattomat
+    fish: Kalat
+    algae: Levät
+    plankton: Plankton
+    detritus: Muiden tähteet
+    filter_feeder: Mitä ohi ajelehtii
+    sponges: Sienieläimet
+    coral: Korallit
+    omnivore: Melkein mikä vain
+    seagrass: Meriruoho
+    carrion: Haaskat
+    jellyfish: Meduusat
+    parasites: Loiset
+  danger:
+    territorial: Puolustaa reviiriään
+    venomous_spines: Myrkkypiikkejä
+    may_bite: Voi purra
+    stings: Polttaa
+    sharp_spines: Teräviä piikkejä
+    venomous_barb: Myrkkypiikki pyrstössä
+    venomous_bite: Myrkyllinen purema
+    large_shark: Anna sille tilaa
+    venomous_dart: Myrkkynuoli
+    stinging_bristles: Polttavia sukasia
+  iucn:
+    LC: Elinvoimainen
+    NT: Silmälläpidettävä
+    VU: Vaarantunut
+    EN: Erittäin uhanalainen
+    CR: Äärimmäisen uhanalainen
+    DD: Puutteellisesti tunnettu
+    EW: Luonnosta hävinnyt
+    EX: Sukupuuttoon kuollut
+  iucn_note:
+    LC: Laajalle levinnyt, eikä toistaiseksi hätää.
+    NT: Lähellä uhanalaisuutta.
+    VU: Suuri riski hävitä luonnosta.
+    EN: Erittäin suuri riski hävitä luonnosta.
+    CR: Äärimmäisen suuri riski hävitä luonnosta.
+    DD: Kukaan ei ole laskenut niitä tarpeeksi, jotta asian voisi sanoa.
+    EW: Luonnossa ei ole jäljellä yhtäkään.
+    EX: Yhtäkään ei ole jäljellä.
+  look:
+    male: Koiras
+    female: Naaras
+    juvenile: Nuori
+signalpage:
+  meta_title: 'Sukelluksen käsimerkit: 57 merkkiä videoina'
+  meta_description: 'Opi 57 sukelluksen käsimerkkiä lyhyistä vedenalaisista videoista: OK, ongelma, ilma vähissä, turvapysähdys sekä hait, rauskut, kilpikonnat ja muut.'
+  title: Sano se *käsilläsi*.
+  lede: 57 vedenalaista merkkiä videoina. Katso, hidasta ja peilaa, ja testaa sitten, tunnistaisitko merkin 18 metrissä.
+  groups:
+    all: Kaikki 57
+    basics: Perusmerkit
+    air: Ilma
+    problems: Ongelmat
+    life: Merieläimet
+  mirror: Parin silmin
+  mirror_off: Omin silmin
+  slow: Puolet nopeudesta
+  normal: Täysi nopeus
+  practise: Harjoittele
+  practise_lede: Kymmenen merkkiä. Kerro, mitä parisi sanoo.
+  start: Aloita
+  score: '{n}/{x} oikein'
+  score_all: Kaikki oikein. Sinun kanssasi kelpaa sukeltaa.
+  score_most: Hyvä. Kertaa ne, jotka menivät ohi.
+  score_few: Kannattaa kerrata ennen veteen menoa.
+  again: Uudestaan
+  stop: Takaisin kaikkiin merkkeihin
+  question: Merkki {n}/{x}
+  note: Merkit vaihtelevat maittain, järjestöittäin ja sukelluskeskuksittain. Sovi ne aina parisi kanssa ennen veteen menoa.
+  in_app: Ne ovat myös sovelluksessa ilman yhteyttä, automatkaa varten.
+support:
+  title: Tuki
+  meta_title: Tuki ja yhteydenotto
+  meta_description: 'Apua {app}n käyttöön iPhonessa, iPadissa, Macissa ja Apple Watchissa. Kysy, ilmoita sukelluslokikirjan viasta tai ehdota ideaa: ihminen vastaa.'
+  intro: Viestisi menee suoraan {app}n tekijälle. Vastaus tulee yleensä parissa päivässä.
+  form_title: Kirjoita meille
+  kind_label: Mistä on kyse?
+  kind_question: Kysymys
+  kind_idea: Idea
+  kind_bug: Jokin ei toimi
+  message_label: Viestisi
+  message_placeholder: Mitä tapahtui, tai mitä haluaisit tietää?
+  email_label: Sähköpostiosoitteesi
+  email_hint: Käytetään vain sinulle vastaamiseen. Jätä tyhjäksi, jos et tarvitse vastausta.
+  send: Lähetä
+  sending: Lähetetään…
+  sent: Lähetetty. Kiitos.
+  failed: Lähetys ei onnistunut. Lähetä sähköpostia osoitteeseen {email}.
+  too_short: Kirjoita vielä vähän enemmän.
+  bad_email: Sähköpostiosoite ei näytä oikealta.
+  email_us: Mieluummin sähköpostilla? Kirjoita osoitteeseen {email}.
+  topics_title: Pikavastauksia
+  topics:
+  - q: Miten yhdistän sukellustietokoneeni?
+    a: Laita sukellustietokone Bluetooth- tai PC-tilaan. Avaa {app}, valitse Sinä ja Sukellustietokoneet ja poimi laite listasta. Ensimmäisen kerran jälkeen uudet sukellukset latautuvat yhdellä napautuksella. Jos laite ei näy, tarkista, että Bluetooth on päällä ja ettei valmistajan oma sovellus ole jo yhteydessä siihen.
+  - q: Miten saan Garminin sukellukset mukaan?
+    a: Avaa sukellus Garmin Connectin verkkoversiossa ja valitse hammasratasvalikosta Vie alkuperäinen (Export Original). Avaa saamasi tiedosto {app}ssa tai valitse se kohdassa Tuonti ja vienti.
+  - q: Miten tuon vanhan lokikirjani?
+    a: Valitse Sinä ja Tuonti ja vienti. {app} lukee UDDF-, Subsurface-, FIT- ja CSV-tiedostoja. Jos lokikirjasi on paperinen, valitse Paperinen lokikirja, kuvaa sivut ja tarkista jokainen sukellus ennen tallentamista.
+  - q: Miten perun tilaukseni?
+    a: Avaa iPhonessa tai iPadissa Asetukset, napauta nimeäsi, sitten Tilaukset, ja valitse {app}. Macissa avaa App Store, klikkaa nimeäsi ja sitten Tilin asetukset. Kaikki säilyy käytössäsi maksamasi jakson loppuun asti.
+  - q: Tein tilauksen, mutta se ei näy
+    a: Varmista, että olet kirjautunut samalla Apple-tilillä, jolla teit oston, ja samalla {app}-tilillä. Avaa sitten tilaussivu Sinä-osiosta ja napauta Palauta ostot. Jos se ei auta, kirjoita meille.
+  - q: Miten saan rahani takaisin?
+    a: Apple hoitaa kaikki App Storen maksut. Pyydä hyvitystä osoitteessa reportaproblem.apple.com, niin Apple tekee päätöksen.
+  - q: Miten vien tai poistan kaiken?
+    a: Tuonti ja vienti tallentaa kaikki sukelluksesi tiedostoon. Kun haluat poistaa tilisi ja kaiken, mitä meillä on, valitse Sinä, sitten Tili ja synkronointi ja lopuksi Poista tili.
+  - q: Laji puuttuu tai tieto on väärin
+    a: Kerro siitä yllä olevalla lomakkeella tai valitse sovelluksen lajivalitsimessa Etkö löydä sitä? Kuvasta on apua.
+  more_title: Tätä kysyvät kaikki
+legal:
+  updated: Päivitetty viimeksi {date}
+  on_page: Tällä sivulla
+privacy:
+  title: Tietosuojakäytäntö
+  meta_title: Tietosuojakäytäntö
+  meta_description: Mitä tietoja {app} säilyttää, missä, ketkä muut ovat mukana ja miten näet, viet tai poistat tietosi. Ei mainoksia, ei seurantaa, mitään ei myydä.
+  lede: '{app}n tekijä on {developer}, yksi ihminen Yhdistyneessä kuningaskunnassa, ja hän vastaa tiedoistasi. Lyhyesti: lokikirjasi on sinun, mainoksia tai seurantaa ei ole, eikä mitään koskaan myydä.'
+  sections:
+  - h: Tilisi
+    p:
+    - Tarvitset tilin, jotta lokikirjasi voidaan synkronoida ja palauttaa. Kirjaudut sisään Applella, Googlella tai sähköpostiosoitteellasi. Säilytämme sähköpostiosoitteesi, nimesi, jos annat sen, sekä tiedon käyttämästäsi kirjautumistavasta. Käytämme niitä tilisi ylläpitoon ja sinulle vastaamiseen, emme koskaan markkinointiin.
+  - h: Lokikirjasi
+    p:
+    - Antamasi sukellukset, kohteet, ihmisten nimet, havainnot, pätevyydet, varusteet ja asetukset säilytetään laitteillasi. Jotta laitteesi pysyvät samassa tilassa eikä mitään katoa, ne säilytetään myös palvelimillamme Cloudflaressa. Ne lähetetään salatulla yhteydellä, ja niitä käytetään vain niiden palauttamiseen sinulle.
+    - Hätätilanteen tiedot ja terveystiedot pysyvät laitteellasi, ellet ota niiden synkronointia käyttöön. Pareillesi lisäämäsi kuvat ja yhteystietoihisi linkittämäsi ihmiset pysyvät laitteellasi.
+  - h: Kuvat ja videot
+    p:
+    - 'Kuvasi ja videosi pysyvät sinulla. Valitset itse, linkittääkö {app} ne Applen Kuvat-appiin vai säilyttääkö se kopiot omassa iCloudissasi. Me emme koskaan saa niitä, yhtä poikkeusta lukuun ottamatta: jos valitset kuvia mukaan, kun lähetät sukelluksen jollekulle, pienet kopiot säilytetään palvelimillamme noutamista varten ja poistetaan 30 päivän kuluttua.'
+    - Värien korjaus, paperisen lokikirjan lukeminen, sanelun kuunteleminen, sukellustarinan kirjoittaminen ja lokikirjaasi koskeviin kysymyksiin vastaaminen tapahtuvat kaikki laitteellasi.
+  - h: Sukelluksen lähettäminen
+    p:
+    - Jos lähetät sukelluksen linkkinä, kuka tahansa linkin saanut voi nähdä sukelluksen perustiedot (kohteen, ajan, syvyyden, eläimet ja valitsemasi kuvat) 30 päivän ajan. Muistiinpanosi, arviosi ja allekirjoituksesi eivät ole mukana. Lähellä oleviin puhelimiin lähetettäessä tiedot siirtyvät suoraan puhelimesta toiseen.
+  - h: Havainnot ja sukelluskohteet
+    p:
+    - Jotta sukeltajat näkisivät, mitä missäkin liikkuu, havainnot jaetaan ilman nimeäsi, pyöristettyinä noin 150 km:n levyiseen alueeseen ja kuukauteen. Ne näkyvät vasta, kun vähintään kaksi sukeltajaa on ilmoittanut saman lajin alueelta. Uuden sukelluskohteen nimi ja sijainti näkyvät muille, kun kaksi sukeltajaa on kirjannut sen. Voit poistaa jakamisen käytöstä kohdassa Sinä, Tietosuoja.
+  - h: Älyhaku
+    p:
+    - Kun kuvailet eläintä omin sanoin, kuvaus lähetetään palvelimemme kautta Anthropicille, jonka Claude-malli ehdottaa, mikä laji voisi olla kyseessä. Mukana ei lähetetä nimeäsi, tiliäsi eikä sijaintiasi, eikä Anthropic käytä kuvausta malliensa kouluttamiseen. Tavalliset nimihaut tehdään laitteellasi.
+  - h: Sijainti
+    p:
+    - '{app} pyytää sijaintiasi vain ehdottaakseen sukelluskohteita, näyttääkseen, mitä lähistöllä on, ja hakeakseen olosuhteet. Jos otat saapumismuistutuksen käyttöön, iPhonesi tarkkailee kohteita, joissa olet sukeltanut ennen, eikä tämä tieto koskaan poistu laitteelta. Sään, meriolosuhteiden ja karttojen hakemista varten sijainti lähetetään jollekin näistä palveluista kertomatta, kuka olet: Apple Weather, Apple Maps, NASA POWER tai Copernicus Marine Service.'
+  - h: Terveys, Wallet ja muut Applen ominaisuudet
+    p:
+    - Luvallasi {app} lukee Applen Terveys-apista Apple Watchisi tallentamat sukellukset, syvyydet ja veden lämpötilat ja tallentaa sukelluksesi sinne treeneinä vain, jos otat sen käyttöön. Terveystietoja ei koskaan käytetä mihinkään muuhun eikä koskaan jaeta. Kun lisäät sukelluskortin Apple Walletiin, sen tiedot käyvät palvelimellamme vain niin kauan kuin kortin allekirjoittaminen kestää, eikä niitä säilytetä.
+  - h: Varmuuskopiot sähköpostitse
+    p:
+    - Jos otat kuukausittaiset varmuuskopiot käyttöön, lokikirjasi kopio lähetetään palvelimelle ja saat sähköpostiisi yksityisen latauslinkin. Säilytämme kymmenen uusinta kopiota ja poistamme ne kaikki, jos poistat tilisi. Kuka tahansa linkin saanut voi ladata kyseisen kopion, joten käsittele viestiä huolellisesti.
+  - h: Maksut
+    p:
+    - Apple hoitaa kaikki maksut. Saamme vahvistuksen siitä, että tilaus on voimassa, uusittu tai hyvitetty, mutta emme koskaan korttitietojasi, nimeäsi tai osoitettasi.
+  - h: Sovelluksen kaatumisraportit ja tilastot
+    p:
+    - Jos sovellus kaatuu, Sentrylle Euroopan unioniin lähetetään raportti, joka kertoo laitteen tyypin ja sen, mitä sovellus oli tekemässä. Raportti ei sisällä mitään lokikirjastasi.
+    - '{app} laskee myös nimettömästi, mitä ominaisuuksia käytetään, omalla palvelullamme Cloudflaressa. Tiedoissa ei ole koskaan mitään kirjoittamaasi, nimiä, paikkoja eikä mitään, mistä sinut voisi tunnistaa. Voit poistaa tämän käytöstä kohdassa Sinä, Tietosuoja.'
+  - h: Tämä verkkosivusto
+    p:
+    - 'Sivusto ei aseta evästeitä, eikä siinä ole mainoksia tai seurantaa. Laskemme käynnit samalla omalla palvelullamme: sivun, sivuston, jolta tulit, maan ja laitteen tyypin. Laitteellesi ei tallenneta mitään, eikä sinua voi tunnistaa tiedoista. Sivun virheistä lähetetään raportti Sentrylle ilman henkilötietoja. Jos valitset kielen, selaimesi muistaa sen. Kuva, jota kokeilet värienkorjauksen esittelyssä, ei koskaan poistu laitteeltasi.'
+    opt_out: true
+  - h: Meille lähettämäsi viestit
+    p:
+    - Jos kirjoitat meille, käytämme viestiäsi ja sähköpostiosoitettasi vastaamiseen ja säilytämme keskustelun sähköpostissamme siltä varalta, että kirjoitat uudelleen. Poistamme sen pyynnöstäsi.
+  - h: Ketkä muut ovat mukana
+    p:
+    - Cloudflare (palvelimet, tallennus ja sähköpostien lähetys), Apple (kirjautuminen, maksut, kartat, sää), Google (kirjautuminen, jos valitset sen), Sentry (virheraportit) ja Anthropic (älyhaku) käsittelevät tietoja puolestamme vain näiden tehtävien hoitamiseksi. Osa niistä toimii Yhdistyneen kuningaskunnan ja Euroopan unionin ulkopuolella, jolloin käytössä ovat lain edellyttämät vakiomuotoiset sopimussuojat.
+  - h: Kuinka kauan säilytämme tietoja
+    p:
+    - Lokikirjasi säilytetään niin kauan kuin sinulla on tili, myös tilauksen päätyttyä, jotta voit palata sen pariin. Poistetut sukellukset voi palauttaa 30 päivän ajan. Kun poistat tilisi, kaikki siihen liittyvä poistetaan palvelimiltamme heti ja tietokannan varmuuskopioista 30 päivän kuluessa.
+  - h: Oikeutesi
+    p:
+    - Voit nähdä ja korjata kaiken sovelluksessa, viedä kaiken kohdassa Tuonti ja vienti ja poistaa tilisi kohdassa Tili ja synkronointi. Voit myös pyytää meiltä kopion tiedoistasi, niiden korjaamista tai poistamista tai vastustaa niiden käyttötapaa kirjoittamalla osoitteeseen {email}. Jos et ole tyytyväinen vastaukseen, voit tehdä valituksen tietosuojaviranomaisellesi, joka Yhdistyneessä kuningaskunnassa on Information Commissioner’s Office.
+  - h: Lapset
+    p:
+    - '{app} ei ole tarkoitettu alle 13-vuotiaille lapsille, emmekä tietoisesti säilytä heidän tietojaan. Jos epäilet, että meillä on niitä, kirjoita meille, niin poistamme ne.'
+  - h: Muutokset
+    p:
+    - Jos tämä käytäntö muuttuu, myös sivun yläosassa oleva päivämäärä muuttuu. Jos muutos on merkittävä, sovellus kertoo siitä ennen sen voimaantuloa.
+privacy_opt:
+  counted: Tämän selaimen käynnit lasketaan nimettömästi.
+  not_counted: Tämän selaimen käyntejä ei lasketa.
+  out: Älä laske käyntejäni
+  in: Laske käyntini taas
+terms:
+  title: Käyttöehdot
+  meta_title: Käyttöehdot
+  meta_description: '{app}n käyttöehdot: tilisi, tilaus ja ilmainen kokeilujakso, sukellusturvallisuus, lisäämäsi sisältö ja se, mistä kumpikin osapuoli vastaa.'
+  lede: Nämä ovat sinun ja {app}n tekijän väliset ehdot. Tekijä on {developer}. Ehdot koskevat sovelluksen, sen taustalla olevan palvelun ja tämän verkkosivuston käyttöä. Käyttämällä niitä hyväksyt nämä ehdot.
+  sections:
+  - h: Sukeltaminen on omalla vastuullasi
+    p:
+    - '{app} on lokikirja ja suunnittelun apuväline. Se ei ole sukellustietokone, dekompressiosuunnitteluohjelma, lääkinnällinen laite eikä hätäpalvelu. Sukeltaminen voi vahingoittaa sinua tai johtaa kuolemaan. Sukella koulutuksesi rajoissa, käytä sukellustietokonetta ja ajantasaisia taulukoita, tarkista kaasusi, äläkä koskaan tee turvallisuuteesi vaikuttavaa päätöstä {app}n varassa.'
+    - Suoranousuajat, kaasulaskelmat, ennusteet, lajivaroitukset, hätänumerot ja kaikki muu sovelluksen sisältö voi olla virheellistä tai vanhentunutta. Tarkista kaikki tärkeä muualta. Soita hätätilanteessa ensin paikallisiin hätäpalveluihin.
+  - h: Tilisi
+    p:
+    - Tarvitset tilin, ja sinun on oltava vähintään 13-vuotias. Jos olet asuinpaikkasi lain mukaan alaikäinen, vanhempasi tai huoltajasi on hyväksyttävä nämä ehdot puolestasi. Pidä kirjautumistietosi turvassa ja kerro meille, jos epäilet jonkun muun käyttäneen niitä.
+  - h: Kokeilujakso ja tilaus
+    p:
+    - Uudella tilillä voi käyttää kaikkea {days} päivän ajan antamatta maksutietoja. Sen jälkeen tilaus maksaa {yearly} vuodessa tai {monthly} kuukaudessa, tai sen hinnan, jonka App Store näyttää maallesi.
+    - Maksat Apple-tililläsi, kun vahvistat oston. Tilaus uusiutuu itsestään jokaisen jakson lopussa, ellet poista uusimista käytöstä Apple-tilisi asetuksissa vähintään 24 tuntia ennen jakson päättymistä. Hyvityksiin sovelletaan Applen sääntöjä sekä lain sinulle mahdollisesti antamaa peruuttamisoikeutta.
+    - Ilman tilausta lokikirjaasi voi vain lukea. Näet sen silti kokonaan ja voit viedä sen kokonaan. Jos hinta nousee, Apple kertoo siitä sinulle etukäteen ja pyytää suostumuksesi silloin, kun laki sitä edellyttää.
+  - h: Sovelluksen käyttölisenssi
+    p:
+    - Saat käyttää {app}a omistamissasi tai hallitsemissasi Applen laitteissa App Storen sääntöjen ja Applen vakiomuotoisen lisenssisopimuksen sallimalla tavalla. Et saa kopioida, myydä tai purkaa sovellusta, kerätä palvelun tietoja automaattisesti etkä käyttää palvelua tavalla, joka vahingoittaa muita ihmisiä tai estää palvelun toiminnan. Sovelluksen avoimen lähdekoodin osilla ja tietoaineistoilla on omat lisenssinsä, jotka on lueteltu lisenssisivulla.
+  - h: Mitä itse lisäät
+    p:
+    - Lokikirjasi, kuvasi ja muistiinpanosi kuuluvat sinulle. Annat meille luvan säilyttää ja käsitellä niitä vain siinä määrin kuin palvelun tarjoaminen sinulle edellyttää. Nimettömästi jaettuja havaintoja ja kohteiden nimiä, joista kerrotaan tietosuojakäytännössä, voidaan yhdistellä ja näyttää muille sukeltajille pysyvästi.
+    - Jaa vain sellaista, mihin sinulla on oikeus, ja ole ystävällinen niille ihmisille, joita siinä on.
+  - h: Muutokset ja saatavuus
+    p:
+    - Teemme parhaamme, jotta {app} pysyy toiminnassa, mutta emme voi luvata, että se on aina käytettävissä tai virheetön. Ominaisuudet voivat muuttua. Jos joskus lopetamme palvelun, ilmoitamme siitä kohtuullisessa ajassa etukäteen ja annamme sinulle aikaa viedä lokikirjasi.
+  - h: Käytön päättäminen
+    p:
+    - Voit poistaa tilisi milloin tahansa. Voimme sulkea väliaikaisesti tilin, joka rikkoo näitä ehtoja tai vaarantaa palvelun, ja annamme sinun viedä lokikirjasi, ellei laki estä sitä.
+  - h: Mistä me vastaamme
+    p:
+    - Mikään näissä ehdoissa ei rajoita vastuutamme huolimattomuudestamme johtuvasta kuolemasta tai henkilövahingosta, petoksesta tai mistään muusta, minkä rajoittamista laki ei salli, eivätkä ehdot vaikuta oikeuksiisi kuluttajana. Muilta osin vastaamme vain vahingoista, jotka ovat ennakoitavissa oleva seuraus siitä, että rikoimme näitä ehtoja, emmekä vastaa liiketoiminnan tappioista. Lain sallimissa rajoissa kokonaisvastuumme sinulle rajoittuu summaan, jonka olet maksanut {app}sta viimeisten kahdentoista kuukauden aikana.
+  - h: Sovellettava laki
+    p:
+    - Ehtoihin sovelletaan Englannin ja Walesin lakia. Jos olet kuluttaja muualla, säilytät asuinpaikkasi lain antaman suojan ja voit nostaa kanteen oman maasi tuomioistuimissa.
+  - h: Näiden ehtojen muutokset
+    p:
+    - Voimme päivittää näitä ehtoja. Jos muutos on merkittävä, kerromme siitä sovelluksessa ennen sen voimaantuloa. Jos et hyväksy muutosta, voit lopettaa {app}n käytön ja viedä lokikirjasi.
+  - h: Yhteydenotto
+    p:
+    - Kirjoita osoitteeseen {email}.
+licence:
+  title: Lisenssit
+  meta_title: Lisenssit
+  meta_description: '{app}n käyttölisenssi sekä avoimen lähdekoodin ohjelmistot, fontit, valokuvat ja avoin data, joita sen tekemisessä on käytetty.'
+  lede: Sopimus sovelluksen käytöstä ja kiitos ihmisille, joiden työtä siinä on.
+  app_title: '{app}n käyttö'
+  app_body: 'Kun lataat {app}n App Storesta, hyväksyt Applen vakiomuotoisen loppukäyttäjän lisenssisopimuksen (EULA) ja lisäksi nämä omat ehtomme: {terms}. Lyhyesti: saat käyttää sovellusta omistamissasi tai hallitsemissasi Applen laitteissa, ja se lisensoidaan sinulle, ei myydä.'
+  app_link: Lue Applen vakiosopimus
+  software_title: Avoimen lähdekoodin ohjelmistot
+  software_body: '{app} käyttää näitä projekteja. Niiden lisenssit edellyttävät, että kerromme sen, ja kerromme mielellämme.'
+  source_offer: libdivecomputer ja LibDCSwift ovat käytössä LGPL-lisenssillä. Jos haluat niiden lähdekoodin sellaisena kuin sovellus sitä käyttää tai sen, mitä tarvitset niiden uudelleenlinkittämiseen, kirjoita osoitteeseen {email}.
+  data_title: Avoin data
+  photos_title: Valokuvat ja piirrokset
+  photos_body: 'Eläinpiirrokset ovat {app}n omia, ja monet niistä perustuvat avoimilla lisensseillä jaettuihin valokuviin. Kaikkien nimet löytyvät täältä: {credits}. Sivuston sukelluskuvat ovat Pexelsistä, ja niiden kuvaajat on lueteltu alla.'
+  items:
+    libdivecomputer: Keskustelee sukellustietokoneiden kanssa
+    libdcswift: Yhdistää libdivecomputerin Applen laitteisiin
+    sentry: Raportoi kaatumiset
+    font: Sovelluksen ja tämän sivuston kirjasintyyppi
+    osm: Sukelluskohteet. © OpenStreetMapin tekijät
+    worms: Tieteelliset nimet ja luokittelu
+    inaturalist: Missä ja milloin lajeja nähdään, sekä yleisnimet
+    rls: Mitä lajeja riuttasukeltajat kirjaavat
+    wikidata: Nimet monilla kielillä ja uhanalaisuusluokat
+    wikipedia: Lajitiedot uudelleen kirjoitettuina ja lyhennettyinä
+    naturalearth: Mantereiden ääriviivat
+    copernicus: Meriveden lämpötila, aallot ja virtaukset. Tuotettu käyttäen EU:n Copernicus Marine Servicen tietoja (E.U. Copernicus Marine Service Information)
+    nasa: Vanhempien sukellusten sää, lähteenä NASA Langley Research Centerin POWER-projekti
+    appleweather: Viimeaikaisten sukellusten sää ja ennusteet
+credits:
+  title: Kuvien tekijät
+  meta_title: Kuvien tekijät
+  meta_description: Valokuvaajat, joiden avoimesti lisensoidut kuvat auttoivat kuvittamaan {app}n merieläinoppaan.
+  lede: '{app}n eläinpiirrokset on tehty valokuvien pohjalta, ja monet kuvista ovat anteliaiden ihmisten avoimilla lisensseillä jakamia. Tässä ovat kuvaajat ja heidän kuvaamansa eläimet.'
+  search: Hae kuvaajia tai eläimiä
+  count: '{n} kuvaa'
+  loading: Haetaan luetteloa…
+signals:
+  ok:
+    t: OK
+    d: Peukalo ja etusormi renkaana, muut sormet suorina. Merkki on kysymys, ja siihen vastataan samalla merkillä.
+  okSurface:
+    t: OK pinnalla
+    d: Molemmat kädet renkaana pään yläpuolella tai yksi kämmen päälaella.
+  up:
+    t: Ylös
+    d: Peukalo osoittaa ylös. Lopettaa sukelluksen, ei tarkoita ”hyvä”.
+  down:
+    t: Alas
+    d: Peukalo osoittaa alas.
+  stop:
+    t: Seis
+    d: Avoin käsi pystyssä, kämmen poispäin sinusta.
+  slowDown:
+    t: Hidasta
+    d: Avoin käsi kämmen alaspäin, hitaita painavia liikkeitä alas.
+  level:
+    t: Pysy tässä syvyydessä
+    d: Avoin käsi kämmen alaspäin, liike sivulta sivulle.
+  lookAtMe:
+    t: Katso
+    d: Kaksi sormea osoittaa omiin silmiisi ja sitten siihen, mitä pitää katsoa.
+  stayTogether:
+    t: Pysytään yhdessä
+    d: Molemmat etusormet rinnakkain.
+  direction:
+    t: Tuohon suuntaan
+    d: Avoin käsi osoittaa suunnan, sormet yhdessä.
+  safetyStop:
+    t: Turvapysähdys
+    d: 'Avoin käsi kämmen alaspäin ja sen alla toisen käden kolme sormea pystyssä: kolme minuuttia tässä.'
+  followMe:
+    t: Seuraa minua
+    d: Osoita itseäsi ja pyyhkäise sitten kädellä eteenpäin menosuuntaasi.
+  turnAround:
+    t: Käänny ympäri
+    d: Etusormi osoittaa ylös ja piirtää ympyrää veteen.
+  comeHere:
+    t: Tule tänne
+    d: Kämmen ylöspäin, sormet viittovat luoksesi.
+  watchMe:
+    t: Katso minua
+    d: Kaksi sormea osoittaa parisi silmiin ja sitten omiisi.
+  danger:
+    t: Vaara
+    d: Nyrkki ojennettuna eteen, sitten osoita vaaraa.
+  checkBuoyancy:
+    t: Tarkista nosteesi
+    d: Osoita parisi täyttöventtiiliä ja keinuta sitten avointa kättä kämmen alaspäin kevyesti ylös ja alas. Merkki vaihtelee kouluttajittain.
+  armsStill:
+    t: Pidä kädet paikallaan
+    d: Laita kädet ristiin rinnalle ja pidä ne paikallaan, sitten osoita pariasi. Merkki vaihtelee kouluttajittain.
+  checkAir:
+    t: Paljonko ilmaa?
+    d: Kaksi sormea napauttaa avointa kämmentä, tai osoita parisi painemittaria. Vastaa näyttämällä paineesi sormilla.
+  barLeft:
+    t: Painetta jäljellä
+    d: Yksi sormi on 10 bar, joten seitsemän sormea tarkoittaa 70 bar. Kun painetta on yli 100 bar, näytä ensin sadan T-merkki ja lisää sitten kympit.
+  halfTank:
+    t: 100 bar
+    d: 'Avoin käsi toisen päällä T-kirjaimena: noin puoli säiliötä eli 1 500 psi. Usein tämä on hetki kääntyä takaisin.'
+  lowAir:
+    t: 50 bar
+    d: 'Nyrkki rintaa vasten: jäljellä on reservi, noin 700 psi. Aika lähteä parin kanssa ylöspäin.'
+  outOfAir:
+    t: Ilma loppu
+    d: Avoin käsi viiltää kurkun yli. Ota parisi vararegulaattori.
+  shareAir:
+    t: Jaetaan ilmaa
+    d: 'Sormet napauttavat suuta: tarvitsen vararegulaattoriasi.'
+  problem:
+    t: Jokin on vialla
+    d: Avoin käsi keinuu puolelta toiselle, sitten osoita ongelmaa.
+  ears:
+    t: Korvaongelma
+    d: 'Osoita korvaasi ja keinuta sitten avointa kättä: paine ei tasaannu.'
+  unwell:
+    t: Voin huonosti
+    d: 'Sormet osoittavat itseesi: piirrä iso soikio pään ja vartalon eteen.'
+  cold:
+    t: Minulla on kylmä
+    d: Kädet ristissä, halaat itseäsi.
+  cramp:
+    t: Kramppi
+    d: Tartu kramppaavaan lihakseen ja osoita sitä.
+  distressSurface:
+    t: Apua (pinnalla)
+    d: Heiluta yhtä kättä puolelta toiselle pään yläpuolella.
+  shark:
+    t: Hai
+    d: Avoin käsi pystyssä otsalla kuin selkäevä.
+  hammerhead:
+    t: Vasarahai
+    d: Nyrkit pään molemmin puolin.
+  ray:
+    t: Mantarausku
+    d: Molemmat kädet levällään sivuilla, hitaita siiveniskuja.
+  stingray:
+    t: Keihäsrausku
+    d: Avoin käsi liukuu toisen yli. Sinitäpläisestä rauskusta sormi napauttaa täpliä toisen käden selkään.
+  turtle:
+    t: Kilpikonna
+    d: Kädet päällekkäin, peukalot melovat kuin räpylät.
+  dolphin:
+    t: Delfiini
+    d: Etusormi aaltoilee eteenpäin kuin uiva delfiini.
+  seal:
+    t: Hylje tai merileijona
+    d: Kädet suorina edessä, taputusta.
+  octopus:
+    t: Mustekala
+    d: Sormet roikkuvat nyrkistä alaspäin ja kiemurtelevat.
+  squid:
+    t: Kalmari
+    d: Kuin mustekala, mutta sormet osoittavat eteenpäin, kuten kalmari ui.
+  moray:
+    t: Mureena
+    d: Käsi aukeaa ja sulkeutuu kuin suu.
+  crab:
+    t: Taskurapu
+    d: Molemmat kädet sivuttain, sormet ja peukalot nipistelevät kuin sakset.
+  lobster:
+    t: Hummeri
+    d: Molempien käsien etu- ja keskisormi aukeavat ja sulkeutuvat kuin sakset.
+  shrimp:
+    t: Katkarapu
+    d: Etusormet pystyssä otsan molemmin puolin kuin pitkät tuntosarvet.
+  nudibranch:
+    t: Merietana
+    d: Kaksi sormea pystyssä toisen käden selällä kuin etanan sarvet.
+  seahorse:
+    t: Merihevonen
+    d: Molemmat kädet liikkuvat ylös ja alas kuin keppihevosella ratsastaessa.
+  jellyfish:
+    t: Meduusa
+    d: Yksi käsi sykkii, sormet aukeavat ja sulkeutuvat kuin lonkerot.
+  lionfish:
+    t: Siipisimppu
+    d: Molempien käsien sormet harallaan ja liikkeessä kuin sen piikit.
+  scorpionfish:
+    t: Skorpionikala
+    d: Kuin siipisimppu, mutta kädet lepäävät päälaella.
+  stonefish:
+    t: Kivikala
+    d: Nyrkki toisen käden kämmenellä.
+  barracuda:
+    t: Barrakuda
+    d: Avoin käsi hakkaa toista käsivartta pitkin.
+  pufferfish:
+    t: Pallokala
+    d: Kädet kuppina yhdessä, etääntyvät ja palaavat kuin kala pullistuisi.
+  trumpetfish:
+    t: Trumpettikala
+    d: Sormet liikkuvat suun edessä kuin soittaisit trumpettia.
+  napoleonWrasse:
+    t: Napoleonkala
+    d: Nyrkki otsaa vasten kuin sen kyhmy.
+  triggerfish:
+    t: Säppikala
+    d: Etusormi koukistuu kuin painaisit liipaisinta.
+  angelfish:
+    t: Keisarikala
+    d: Piirrä yhdellä sormella sädekehä pään yläpuolelle.
+  tuna:
+    t: Tonnikala
+    d: Käsi kiertyy toista vasten kuin avaisit säilykepurkin ja nostaisit kannen.
+  crocodilefish:
+    t: Krokotiilikala
+    d: Kämmenet yhdessä, sormenpäät aukeavat ja sulkeutuvat kuin pitkät leuat.

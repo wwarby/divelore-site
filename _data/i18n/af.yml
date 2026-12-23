@@ -1,0 +1,1342 @@
+meta:
+  locale: af
+  title: '{app}: duiklogboek en seelewegids vir iPhone'
+  description: ’n Duiklogboek met ’n seelewegids binne-in. Log duike in sekondes, kies uit 13 000 spesies en herleef alles op iPhone, iPad, Mac en Apple Watch.
+  og_title: '{app}. Elke duik. Alles wat jy gesien het.'
+  og_description: Die duiklogboek met ’n gids tot 13 000 spesies binne-in. Vir iPhone, iPad, Mac en Apple Watch.
+  og_image_alt: ’n Groen seeskilpad swem net onder die oppervlak, langs die woorde Elke duik. Alles wat jy gesien het.
+nav:
+  skip: Gaan na die bladsy
+  home: '{app}, tuisblad'
+  main: Hoofkieslys
+  features: Funksies
+  sealife: Seelewe
+  signals: Handseine
+  price: Prys
+  support: Hulp
+  menu: Kieslys
+  close: Maak toe
+  depth_unit: m
+  depth_label: Hoe diep jy is
+store:
+  get: Kry {app}
+  long: Kry dit in die App Store
+  soon: Binnekort in die App Store
+  trial: '{days} dae gratis, sonder betaalbesonderhede'
+  badge_alt: Laai {app} af in die App Store
+  language: Taal
+hero:
+  line1: Elke duik.
+  line2: Alles wat jy gesien het.
+  lede: Die duiklogboek met ’n seelewegids binne-in. Log ’n duik in sekondes, vind uit wat daar verbygeswem het, en hou die hele storie op jou iPhone, iPad, Mac en Apple Watch.
+  down: Begin afsak
+  phone_alt: '{app} op ’n iPhone, met die bladsy oor die vuurvis: hoe groot dit word, wat dit genoem word en op watter duike dit gesien is'
+find:
+  title: Wat het *jy* gesien?
+  lede: Geel met swart strepe? Klein, rooi, ’n klomp pote? Tik dit soos jy dit terug op die boot sou vertel.
+  label: Soek in die seelewegids
+  placeholder: Probeer “blou en geel vis”
+  tries:
+  - oranje vis
+  - blou en geel vis
+  - gespikkelde rog
+  - skilpad
+  - pienk naakslak
+  - hamerkop
+  count: '{n} diere pas'
+  count_one: 1 dier pas
+  none: Niks met daardie naam hier nie. Die app se gids ken baie meer.
+  note: 'Dit is die app se eie illustrasies: {n} op hierdie webwerf, en meer as 13 000 spesies in die app.'
+  more: Verken die seelewe
+log:
+  title: Gelog voor die ketel *kook*.
+  lede: Sleep die merker teen die tou af. Tik op wat jy gesien het. Siedaar, die duik is in die boek, en daar’s plek vir al die res wanneer jy lus is.
+  card: Nuwe duik
+  depth: Maks. diepte
+  depth_hint: Sleep teen die tou
+  time: Bodemtyd
+  time_unit: min
+  less: Vyf minute minder
+  more_time: Vyf minute meer
+  saw: Wat het jy gesien?
+  save: Log dit
+  again: Log nog een
+  site: Barracuda Point
+  place: Sipadan, Maleisië
+  number: Duik {n}
+  species: '{n} spesies'
+  species_one: 1 spesie
+  saved: In die boek.
+  book: Jou logboek
+  more: Alles wat die logboek doen
+  extras:
+  - icon: mic
+    t: Of sê dit net
+    d: Vertel jou foon van die duik en kyk hoe die vorm homself invul.
+  - icon: camera
+    t: Of neem ’n foto
+    d: Rig die kamera op ’n ou papierlogboek en kry jou duike terug, bladsy vir bladsy.
+  - icon: bt
+    t: Of los dit vir jou duikrekenaar
+    d: Laai af van die meeste Bluetooth-duikrekenaars, of reguit van Apple Watch Ultra af.
+replay:
+  title: Speel dan die *duik* terug.
+  lede: Jou duikrekenaar se diepteprofiel, met elke foto en dier vasgesteek op die minuut toe dit gebeur het. Trek jou vinger daaroor.
+  label: Beweeg deur die duik
+  depth: Diepte
+  time: Minuut
+  temp: Water
+  moments:
+  - t: Teen die lyn af
+    d: Gas vir veertig minute en geen haas nie.
+  - t: Die wrak doem uit die blou op
+    d: Die boeg lê op 27 meter.
+  - t: Valkbekskilpad, ewe ongeërg
+    d: Het ses minute lank spons gevreet en almal geïgnoreer.
+  - t: Spanish shawl bo-op die rif
+    d: Drie sentimeter lank. Die hele boot het tougestaan.
+  - t: Veiligheidstop
+    d: Drie minute op vyf meter, met die oë boontoe.
+  photo_alts:
+  - ’n Mantarog teen die son
+  - Die boeg van ’n wrak op wit sand
+  - ’n Duiker neem ’n foto van ’n valkbekskilpad
+  - ’n Pers en oranje naakslak
+  - Sonstrale bokant ’n haai
+  more: Sien al die maniere om duike in te kry
+colour:
+  title: Sit die *rooi* terug.
+  lede: Water sluk die warm kleure eerste in. Korrigeer kleur werk uit wat die see uit elke foto gevat het en gee dit terug. Die oorspronklike foto bly net soos jy dit geneem het.
+  before: Soos geneem
+  after: Gekorrigeer
+  strength: Sterkte
+  compare: Sleep om te vergelyk
+  pick: Probeer ’n ander foto
+  own: Probeer een van joune
+  own_note: Jou foto bly op hierdie toestel. Niks word opgelaai nie.
+  alts:
+  - Koraal op ’n rif met ’n groen waas
+  - ’n Skilpad wat by ’n skoonmaakstasie rus
+  - ’n Wrak op die seebodem
+globe:
+  title: Jou wêreld, meestal *onder water*.
+  lede: Elke liggie op hierdie aardbol is ’n regte duikplek. Log ’n duik en dit kom op jou eie kaart. Druk dan speel en kyk hoe jare se reise een na die ander verbygaan.
+  play: Speel ’n duiklewe
+  stop: Pouse
+  drag: Sleep om die aardbol te draai
+  stops:
+  - Stoney Cove, Engeland
+  - Dahab, Egipte
+  - Marsa Alam, Egipte
+  - Kona, Hawaii
+  - Sipadan, Maleisië
+  - Palau
+  counter: '{n} duike'
+  credit: Duikplekke © OpenStreetMap-bydraers
+  more: Kaarte, statistiek en mylpale
+torch:
+  title: Daar’s altyd nog iets *te vinde*.
+  lede: 'Dertig meter af en die lig is weg. Skyn met jou flits rond: die app hou ’n lys van wat jy al gesien het, en wys jou stilletjies wat jy nog nie gesien het nie.'
+  hint_mouse: Beweeg jou flits met die muis
+  hint_touch: Beweeg jou flits met ’n vinger
+  found: '{n} van {x} gekry'
+  all: Almal gekry. Dis ’n mylpaal.
+  medal_note: Een van 246 mylpale, party daarvan versteek
+  reveal: Skakel die ligte aan
+plan:
+  title: Gereed voor jy *spring*.
+  lede: Oefen die handseine in die kombi, kyk op die boot wat jou stopvrye tyd is, en doen die maatkontrole hardop op die dek.
+  quiz_title: Wat sê jou duikmaat vir jou?
+  quiz_right: Reg. {x}
+  quiz_wrong: Nie heeltemal nie. Dis “{x}”.
+  quiz_next: Volgende sein
+  quiz_more: Al 57 seine, op video
+  planner_title: Hoe lank kan jy bly?
+  planner_depth: Diepte
+  planner_gas: Gas
+  planner_gases:
+  - Lug
+  - EAN32
+  - EAN36
+  planner_unit: min
+  planner_label: stopvrye tyd (NDL)
+  planner_deep: Te diep vir hierdie mengsel
+  planner_note: Vir die eerste duik van die dag, om jou te help beplan. Duik altyd volgens jou duikrekenaar en jou opleiding.
+  check_title: Die maatkontrole, hardop gelees
+  check:
+  - BCD
+  - Gewigte
+  - Gespes
+  - Lug
+  - Finale kontrole
+  check_note: 'Nat hande bly van die foon af: dit lees elke stap en wag vir jou.'
+  more: Alles om ’n reis te beplan
+devices:
+  title: Een logboek. *Elke Apple-toestel*.
+  lede: Nie ’n foonapp wat groter gerek is nie. Die iPad het plek om ’n duik oop te sprei, die Mac het ’n behoorlike lessenaar, en Apple Watch Ultra bring sy duike vanself huis toe.
+  pick: Wys my
+  views:
+  - ’n Duik
+  - ’n Spesie
+  - Jou statistiek
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Drie kolomme, sleutelbordkortpaaie, sleep en los.
+    ipad: Twee bladsye langs mekaar, of een lang een. Draai dit en alles skuif reg.
+    iphone: Alles onder een duim, selfs met nat hande.
+    duo: Vou oop in ’n logboek met twee bladsye.
+    watch: Jou logboek met een kyk, en ’n nitroxkontrole op die kroon.
+  alts:
+  - mac: '{app} op ’n Mac: die logboek, die diepteprofiel en die dag se weer langs mekaar'
+    ipad: Dieselfde duik op ’n iPad
+    iphone: Dieselfde duik op ’n iPhone
+  - mac: Die Indiese vuurvis op ’n Mac, met sy grootte, diepte, verspreiding en bewaringstatus
+    ipad: Dieselfde spesie op ’n iPad
+    iphone: Dieselfde spesie op ’n iPhone
+  - mac: 'Statistiek op ’n Mac: tyd onder water, rekords en wat uitstaan'
+    ipad: Jou wêreld in syfers op ’n iPad
+    iphone: Die jaaroorsig op ’n iPhone
+  more: Hoe dit by elke toestel pas
+watch:
+  title: Logboek
+  when: 214 · 9 Des
+  tiles:
+  - v: '214'
+    l: Duike
+  - v: '173'
+    l: Spesies
+  - v: 181 u
+    l: Onder water
+  - v: 38 m
+    l: Diepste
+more:
+  title: En nog ’n hele klomp *meer*.
+  lede: 'Kies waaroor jy nuuskierig is. Slaan die res oor: dit wag vir jou tot jy dit nodig kry.'
+  all: Blaai deur al {n} funksies
+  ask:
+    t: Vra jou logboek
+    d: Gewone vrae, op jou toestel beantwoord.
+    q:
+    - Wanneer laas het ek ’n seeperdjie gesien?
+    - Hoeveel duike saam met Sam dieper as 30 meter?
+    - Wat is die koudste water waarin ek al geduik het?
+    a:
+    - By Blenny Bay, op duik 212. Dit was ’n doringseeperdjie, op die sand op 9 meter.
+    - Veertien. Die diepste was die Zenobia, op 38 meter.
+    - '4 °C, by Stoney Cove in Februarie. Jy het geskryf: “nooit weer nie”.'
+  cards:
+    t: Kaartjies met styl
+    d: Jou sertifiserings, elk met ’n toneel wat by die kursus pas, gereed by die duikwinkel se toonbank. Hulle gaan ook in Apple Wallet.
+    names:
+    - Open Water
+    - Rif
+    - Redding
+    - Wrak
+    - Nag
+    - Diep
+    - Fotograaf
+    - Grotbek
+    - Ys
+    - Dryfduik
+    - Vryduiker
+    - Divemaster
+  offline:
+    t: Geen sein nie? Geen probleem nie.
+    d: Die gids, jou logboek en die loggery self werk alles op ’n liveaboard in die middel van nêrens. Sodra jy weer sein het, haal dit in.
+  buddies:
+    t: Stuur dit vir jou duikmaats
+    d: Een duik, almal se logboek. Stuur die hooftrekke en foto’s vir enigiemand wat {app} het.
+  share:
+    t: Gemaak om mee te spog
+    d: Maak van ’n duik of ’n dier ’n kaartjie, ’n storie of ’n kort filmpie, reg op jou toestel.
+  emergency:
+    t: Hulp, twee tikke ver
+    d: Noodnommers vir waar jy is, jou versekering en jou besonderhede, alles byderhand sonder sein.
+  gear:
+    t: Toerusting wat gediens word
+    d: Dit tel die duike op elke reguleerder en sê vir jou wanneer een gediens moet word.
+  widgets:
+    t: Op jou Tuisskerm
+    d: Jou volgende reis, jou laaste duik, die handsein van die dag.
+  yours:
+    t: Joune om saam te vat
+    d: Voer alles uit, druk ’n regte logboek, of laat elke maand ’n rugsteun vir jou e-pos.
+price:
+  title: Een intekening. *Alles* ingesluit.
+  lede: Geen vlakke, geen geslote hoekies, geen advertensies nie. Probeer alles {days} dae lank voor jy besluit.
+  yearly: Jaarliks
+  monthly: Maandeliks
+  per_year: per jaar
+  per_month: per maand
+  yearly_note: Werk goedkoper uit as om ’n jaar lank maandeliks te betaal.
+  items:
+  - Elke funksie, op iPhone, iPad, Mac en Apple Watch
+  - Onbeperkte duike, diere, foto’s en video’s
+  - Sinchronisering tussen al jou toestelle
+  - Die hele seelewegids, ook vanlyn
+  - Geen advertensies nie, en niks word aan enigiemand verkoop nie
+  trial: Vir die proeftydperk het jy ’n rekening nodig, maar geen betaalbesonderhede nie, so daar’s niks om te onthou om te kanselleer nie.
+  lapse: 'As jy ophou, bly jou logboek joune: jy kan dit steeds lees en elke duik uitvoer.'
+faq:
+  title: Voor jy inspring
+  items:
+  - q: Is {app} ’n duikrekenaar?
+    a: Nee. Dis ’n logboek. Dit hou duike by nadat hulle gebeur het en help jou om die volgende een te beplan, maar dit vervang nooit jou duikrekenaar, jou opleiding of jou oordeel nie.
+  - q: Sal my duikrekenaar daarmee werk?
+    a: Heel waarskynlik. {app} laai oor Bluetooth af van baie modelle van Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi en ander. Garmin-horlosies se duike kom as lêers in, en Apple Watch Ultra se duike kom vanself in.
+    link: features/dive-computers/#models
+  - q: Kan ek my ou logboek saambring?
+    a: Ja. Voer UDDF-, Subsurface-, FIT- en sigbladlêers (CSV) in, of neem foto’s van ’n papierlogboek se bladsye en kyk na wat dit gelees het voor jy stoor.
+  - q: Werk dit sonder sein?
+    a: Ja. Die loggery, jou hele logboek en die spesiegids werk vanlyn, en alles sinchroniseer wanneer jy terug is. Net lewendige dinge soos voorspellings en slim soektog het ’n verbinding nodig.
+  - q: Wat gebeur ná die proeftydperk van {days} dae?
+    a: Jy kan inteken vir {yearly} per jaar of {monthly} per maand. As jy nie inteken nie, kan jy jou logboek net lees, en jy kan steeds alles uitvoer wanneer jy wil.
+  - q: Waarheen gaan my foto’s?
+    a: Na jou eie Apple Photos of iCloud, watter een jy ook al kies. Ons hou nie kopieë nie. As jy foto’s saam met ’n duik vir ’n duikmaat stuur, word daardie kopieë ná 30 dae geskrap.
+  - q: Is daar ’n Android-weergawe?
+    a: Nie op die oomblik nie. {app} is gemaak vir iPhone, iPad, Mac en Apple Watch.
+  more: Meer hulp
+end:
+  title: Waar gaan jy volgende *duik*?
+  lede: Bring ’n logboek saam wat dit behoorlik onthou.
+footer:
+  features: Funksies
+  explore: Verken
+  help: Hulp
+  legal: Regsinligting
+  support: Kontak
+  privacy: Privaatheid
+  terms: Diensvoorwaardes
+  licence: Lisensies
+  credits: Foto-erkennings
+  about: Meer deur {developer}
+  tagline: Gemaak deur ’n duiker wat aanhoudend vergeet het wat die vis se naam was.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch en die App Store is handelsmerke van Apple Inc. Ander name behoort aan hul eienaars, wat geen verbintenis met {app} het nie.
+notfound:
+  title: Jy het van die duikplek afgedryf
+  body: Hier’s geen bladsy nie, net ’n baie oortuigende hengelaarsvis wat maak of hy ’n rots is. Styg stadig op en begin weer.
+  back: Terug na die oppervlak
+chapters:
+  title: Alles wat dit *doen*.
+  lede: Al {n} funksies, in agt kort hoofstukke. Soek die een waaroor jy omgee, of dwaal maar rond.
+  meta_title: Alle funksies
+  meta_description: 'Elke funksie van {app}, die duiklogboek vir iPhone, iPad, Mac en Apple Watch: seelewegids, duikrekenaars, statistiek, beplanning en rugsteun.'
+  search: Soek funksies
+  search_placeholder: Probeer “nitrox”, “foto” of “Siri”
+  none: Niks pas daarby nie. Vertel ons op die hulpbladsy waarna jy gesoek het.
+  all: Alles
+  count: '{n} funksies'
+  next: Volgende hoofstuk
+  open: Maak hierdie hoofstuk oop
+  star: Die grotes
+  rest: En die fynere dinge
+  try_it: Probeer dit hier
+  sealife_demo: Verken 2 280 van die gids se diere, reg in jou blaaier.
+  signals_demo: Al 57 handseine op video, met ’n vasvra om te sien wat vasgesteek het.
+  sea-life:
+    name: Seelewe
+    title: Gee dit ’n *naam*.
+    lede: Dertienduisend spesies, geteken, beskryf en vanlyn beskikbaar, met ’n soektog wat jou vergewe as jy net die strepe onthou.
+    meta_title: Seelewegids en visuitkenning vir duikers
+    meta_description: Ken uit wat jy op ’n duik gesien het, uit 13 000 spesies. Soek volgens kleur, beskrywing of naam, en hou ’n lewenslys met datums, plekke en getalle.
+  logbook:
+    name: Logboek
+    title: ’n Duik, behoorlik *neergeskryf*.
+    lede: Dertig sekondes op die boot of ’n uur op die rusbank. Skryf soveel as wat jy wil; dit neul nooit vir meer nie.
+    meta_title: Logboek-app vir skubaduikers
+    meta_description: 'Log ’n duik in sekondes: sleep ’n dieptemerker, praat, of neem ’n foto van jou papierlogboek. Met foto’s, gas, weer, reise en soektog.'
+  dive-computers:
+    name: Duikrekenaars
+    title: Laat jou duikrekenaar *die skryfwerk doen*.
+    lede: Laai af oor Bluetooth, reguit van Apple Watch Ultra af, of uit die lêers wat ander apps agterlaat.
+    meta_title: Laai jou duikrekenaar af na iPhone
+    meta_description: Laai duike oor Bluetooth af van Shearwater, Suunto, Scubapro, Mares, Cressi en meer, of voer in van Apple Watch Ultra, Garmin, Subsurface en UDDF.
+  stats-and-map:
+    name: Statistiek en kaart
+    title: Kyk waarop dit alles *neerkom*.
+    lede: Waar jy al was, hoe jy verander het, en so nou en dan ’n verrassing. Dit sê net wat die syfers kan staaf.
+    meta_title: Duikstatistiek, kaart en mylpale
+    meta_description: Sien al jou duikplekke op ’n kaart, speel jou duiklewe terug, volg jou lugverbruik en rekords, en verdien 246 mylpale in elf versamelings.
+  planning:
+    name: Beplanning
+    title: Alles *voor* die plons.
+    lede: Die reis, die toerusting, die handseine, die gas en die voorspelling, in die volgorde waarin jy dit nodig kry.
+    meta_title: Duikbeplanner, handseine en maatkontrole
+    meta_description: 'Beplan ’n duikreis: stopvrye tye, seetoestande, 57 handseine op video, ’n maatkontrole wat hardop lees, paklyste, toerustingdiens en noodnommers.'
+  sharing:
+    name: Deel en mense
+    title: Duike is beter as jy hulle *vertel*.
+    lede: Kaartjies en filmpies wat die moeite werd is om te plaas, en ’n vinniger manier om een duik in almal se logboek te kry.
+    meta_title: Deel duike en ruil met jou duikmaats
+    meta_description: Maak van ’n duik of spesie ’n deelkaartjie, storie of kort video, stuur duike na jou duikmaats se logboeke, en hou ’n bladsy vir elke duikmaat.
+  devices:
+    name: Op jou toestelle
+    title: Tuis op *elke Apple-skerm*.
+    lede: Vir elke toestel apart ontwerp, en dan aanmekaargesit met legstukke, Siri en die res van die meubels.
+    meta_title: Duiklogboek vir iPad, Mac en Apple Watch
+    meta_description: '{app} is ontwerp vir iPhone, iPad, Mac en Apple Watch, met legstukke, Siri, Spotlight, Live Activities, Handoff en Health ingebou.'
+  your-data:
+    name: Jou data
+    title: Dis *jou* logboek.
+    lede: Dit werk sonder sein, sinchroniseer wanneer dit kan, en gaan saam met jou wanneer jy ook al wil.
+    meta_title: Vanlyn duiklogboek met sinchronisering en rugsteun
+    meta_description: Log duike sonder sein en sinchroniseer later. Foto’s bly in jou eie Apple Photos of iCloud. Voer uit na UDDF, CSV of PDF, met rugsteun per e-pos.
+features:
+  guide:
+    t: ’n Gids tot 13 000 spesies
+    d: Visse, haaie, rogge, naakslakke, korale, krappe en alles tussenin, gekies omdat duikers hulle regtig sien. Prente van die 3 000 wat die meeste gelog word, is ingebou, so jy het hulle byderhand op ’n boot sonder sein.
+  describe:
+    t: Beskryf dit, al is dit sleg
+    d: “Plat grys ding wat in die sand ingegrawe was, stert soos ’n sweep.” Slim soektog lees jou beskrywing en kom terug met sy beste raaiskote, met prente by. Jy kies die een wat jy gesien het.
+  species-page:
+    t: ’n Bladsy vir elke dier
+    d: Hoe groot dit regtig is langs ’n duiker, hoe diep dit leef, waar in die wêreld dit voorkom, wat dit eet en of dit byt. Jou eie waarnemings staan heel bo.
+  looks:
+    t: Mannetjie, wyfie en kleintjie
+    d: Party visse lyk in een leeftyd soos drie verskillende spesies. Prente van elke voorkoms staan langs mekaar, en jy kan die een log wat jy gesien het.
+  any-name:
+    t: Enige naam werk
+    d: Soek op die gewone naam, die plaaslike naam, die wetenskaplike naam, ’n ou wetenskaplike naam, of wat die akwariumwinkel dit noem. Almal lei na dieselfde dier.
+  colour-search:
+    t: Soek volgens kleur
+    d: Kies die kleure wat jy onthou en die gids sit die waarskynlikste diere voor.
+  life-list:
+    t: Jou lewenslys
+    d: Elke spesie wat jy nog ooit gelog het, met waar en wanneer julle mekaar ontmoet het en hoe dikwels sedertdien.
+  to-find:
+    t: Nog te vinde
+    d: 'Die ander kant van die lys: algemene diere van die plekke waar jy duik wat jy nog nie gelog het nie, as stil silhoeëtte.'
+  nearby:
+    t: Naby gesien
+    d: Wat ander duikers gelog het in die omgewing waar jy is. Waarnemings word anoniem gedeel, afgerond tot ’n groot gebied en ’n maand, en verskyn sodra twee mense dieselfde sê.
+  seasons:
+    t: Die regte maand
+    d: Wanneer ’n spesie gewoonlik op elke plek gesien word, sodat jy vir die mantas kan bespreek en nie ná hulle nie.
+  wildlife:
+    t: Wat daar bly
+    d: Kies enige plek op aarde en sien die vyftig diere wat duikers die meeste daar log, met dié wat jy al gesien het reeds afgemerk.
+  count:
+    t: Een skilpad of tweehonderd koningvisse
+    d: Log met ’n tik hoeveel jy gesien het, en voeg jou eie woorde by wanneer ’n getal nie genoeg is nie.
+  hazards:
+    t: Pasop vir daardie een
+    d: Giftige stekels, steke, byte en slegte humeure is duidelik op die bladsy gemerk.
+  conservation:
+    t: Hoe dit daarmee gaan
+    d: Elke spesie se bewaringstatus, van minste kommer tot kritiek bedreig, op ’n skaal wat jy met een kyk verstaan.
+  just-described:
+    t: Geheimsinnige diere
+    d: Log ’n beskrywing wanneer jy nooit kon uitwerk wat dit was nie. {app} hou jou woorde en stel later moontlikhede voor.
+  ask-for-species:
+    t: Kry jy dit nie?
+    d: Stuur ’n versoek waar jy diere kies, en ons kyk of ons dit kan byvoeg.
+  visual:
+    t: Begin by ’n foto
+    d: Gebruik die iPhone se Visual Intelligence op ’n prent van ’n dier om dit in die gids te soek.
+  folklore:
+    t: Volksverhale
+    d: Soek gerus na ’n meermin. Of na ’n sekere inwoner van Loch Ness.
+  quick-log:
+    t: Log dit in sekondes
+    d: Sleep die merker teen die tou af vir diepte, tik op die tyd, tik op wat jy gesien het. Jou gewone duikplekke, duikmaats en gas wag al klaar.
+  voice:
+    t: Sê dit eerder
+    d: “Twee-en-twintig meter, vyftig minute, op nitrox saam met Sam, ’n hengelaarsvis gesien.” Die vorm vul homself in terwyl jy praat, en verlig wat dit gehoor het sodat jy kan kyk of dit reg is.
+  paper:
+    t: Neem ’n foto van jou papierlogboek
+    d: Rig die kamera op ’n bladsy en dit lees die handskrif, skei die bladsy in duike, en wys jou elkeen om goed te keur. Enigiets waaroor dit nie seker is nie, word geel gemerk.
+  dive-page:
+    t: ’n Bladsy vir elke duik
+    d: 'Die profiel, die foto’s, die diere, die weer en jou notas, onder ’n toneel wat by die duik pas: rif, wrak, nag, ys, kelp en meer.'
+  photos:
+    t: Foto’s waar dit gebeur het
+    d: Foto’s word by duike gepas volgens wanneer hulle geneem is, en op daardie minuut op die diepteprofiel vasgesteek.
+  videos:
+    t: Video’s ook
+    d: Video’s sit langs jou foto’s en speel reg in die duik.
+  colour:
+    t: Korrigeer kleur
+    d: Sit die rooi terug wat die water gevat het, met ’n skuifknop om te kies hoeveel. Doen een foto of ’n hele duik. Jou oorspronklike foto word nooit verander nie.
+  weather:
+    t: Die weer, onthou
+    d: Dit vul die lug, die lugtemperatuur, die sonsondergang en die maan in vir enige duik, selfs dié uit die 1980’s.
+  gas:
+    t: Gas en silinders
+    d: Lug, nitrox en trimix, verskeie silinders, begin- en einddruk, en jou lugverbruik wat vir jou uitgewerk word.
+  kinds:
+    t: Skuba, vryduik en snorkel
+    d: Elke soort word apart genommer en getel, en vryduike hou elke asemophou.
+  trips:
+    t: Reise en kursusse
+    d: Duike groepeer vanself in reise, so twee weke in die Rooi See lees soos ’n hoofstuk en nie soos ’n lys nie.
+  site-suggestions:
+    t: Dit ken die duikplek
+    d: 'Begin tik of staan op die strand: duisende duikplekke met name, plus elke een wat jy al gelog het.'
+  story:
+    t: ’n Storie uit jou notas
+    d: Op toestelle met Apple Intelligence kan jy van ’n duik se feite en krabbels ’n kort storie maak wat lekker lees. Dit word op jou toestel geskryf.
+  ask:
+    t: Vra jou logboek
+    d: “Wanneer laas het ek ’n seeperdjie gesien?” Vra in gewone woorde op toestelle met Apple Intelligence. Die antwoord kom uit jou eie duike en word op jou toestel uitgewerk.
+  search-all:
+    t: Een soektog vir alles
+    d: Duike, duikplekke, mense, diere, foto’s, handseine en instellings, alles uit een soekblokkie.
+  recents:
+    t: Dit onthou wie en waar
+    d: Jou onlangse duikmaats, gidse, duikoperateurs en duikplekke is by elke duik net ’n tik ver.
+  merge:
+    t: Voeg saam en skei
+    d: Twee duikrekenaars, een duik? Voeg hulle saam en hou albei profiele. Halfpad opgekom? Skei dit in twee. Albei kan ongedaan gemaak word.
+  stickers:
+    t: Maak ’n plakker
+    d: Maak van ’n duik ’n klein prentjie met Image Playground, op toestelle wat dit het.
+  bluetooth:
+    t: Laai af oor Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon en meer. Bind een keer saam, dan is dit een tik ná elke duik.
+  watch-ultra:
+    t: Apple Watch Ultra, vanself
+    d: Duike wat jou Watch opgeneem het, kom aan met hul diepte en temperatuur, gereed om by te voeg. Geen kabels nie, geen uitvoerdery nie.
+  import:
+    t: Bring jou ou logboek
+    d: UDDF, Subsurface, FIT en sigblaaie kom alles oor, in die agtergrond, en niks word twee keer ingevoer nie.
+  garmin:
+    t: Garmin-horlosies
+    d: Voer die duik uit Garmin Connect uit as ’n FIT-lêer en maak dit in {app} oop, met profiel, gasse en asemophoue en al.
+  background:
+    t: Gaan sonder jou aan
+    d: Lang aflaaie en groot invoere hou aan terwyl jy iets anders gebruik, met die vordering op die Sluitskerm.
+  matching:
+    t: Geen duplikate nie
+    d: ’n Aflaai word gepas by die duik wat jy reeds self gelog het, en vul net in wat kortkom.
+  several:
+    t: Twee duikrekenaars op een duik
+    d: Hou albei se lesings en wissel die grafiek tussen hulle.
+  open-in:
+    t: Maak oop in {app}
+    d: Tik op ’n duiklêer in Mail, Files of Messages en dit gaan reguit in.
+  journey:
+    t: Speel jou duiklewe
+    d: Druk speel en die kaart reis van jou eerste duik na jou laaste, terwyl die telling klim.
+  findings:
+    t: Wat die syfers raakgesien het
+    d: “Sterk stroming kos jou 9% meer lug.” “Jy sien die meeste saam met Alex.” Elke bevinding sê op hoeveel duike dit berus, en daar’s geen voor daar genoeg is nie.
+  milestones:
+    t: 246 mylpale
+    d: Vir koue water, vroeë oggende, nuwe lande, duike saam met ander en die klein goedjies wat jy raaksien. Nooit om dieper te gaan as wat jy moet nie.
+  air-use:
+    t: Lugverbruik
+    d: 'Hoe dit deur die jare verander, en wat dit verander: stroming, koue, diepte, geselskap.'
+  world:
+    t: Jou wêreld
+    d: Elke land en see waar jy al geduik het, vergelyk volgens sigbaarheid, warmte, gradering en nuwe spesies.
+  year:
+    t: Jou jaar
+    d: Elke dag onder water as ’n blokkie, jou beste maande, en wat nuut was.
+  buddies-stats:
+    t: Jy en hulle
+    d: Hoeveel duike jy saam met elke persoon gedoen het, waar, en wat julle saam gesien het.
+  site-pages:
+    t: ’n Bladsy vir elke duikplek
+    d: Al jou duike daar, wat jy gesien het, hoe dit gewoonlik is, en saam met wie.
+  your-sites:
+    t: Duikplekke van oral
+    d: Duisende bekende duikplekke op die kaart, en nuwes verskyn wanneer meer as een duiker hulle log.
+  hidden-medals:
+    t: Versteekte medaljes
+    d: Ons gaan niks verklap nie.
+  teaser:
+    t: Iets nuuts op droë dae
+    d: As jy ’n ruk laas geduik het, begroet die logboek jou met ’n klein feit oor jou eie duike.
+  signals:
+    t: 57 handseine op video
+    d: Onder water gewys deur ’n duiker in regte toerusting. Speel dit stadiger, of draai dit om en sien wat jou duikmaat sien.
+  planner:
+    t: ’n Duikbeplanner
+    d: Stopvrye tyd, suurstofdruk en beste mengsel terwyl jy die diepte sleep, op lug, op nitrox, op hoogte of in vars water. Dis vir beplanning, en vervang nooit jou duikrekenaar nie.
+  trip-plan:
+    t: Jou volgende reis, op een plek
+    d: Datums, aftelling, hoe die see gewoonlik dan is, die voorspelling wanneer dit naby is, en wat jy dalk gaan sien.
+  practise:
+    t: Oefen die handseine
+    d: Jou foon speel duikmaat. Jy sê wat die seine beteken.
+  buddy-check:
+    t: ’n Maatkontrole wat praat
+    d: Lees elke stap hardop en wag tot jy sê dis gedoen, sodat nat hande nooit aan die foon raak nie.
+  conditions:
+    t: See en lug
+    d: Watertemperatuur, golwe, strominge en wind vir waar jy heen gaan, nou en in ’n gewone jaar.
+  packing:
+    t: Paklys
+    d: ’n Verstandige lys om mee te begin, met jou eie toerusting by, afgemerk soos dit in die sak gaan.
+  emergency:
+    t: In ’n noodgeval
+    d: Die regte nommers vir waar jy is, ook die duiknoodlyne, en wat om te doen terwyl jy wag. Werk sonder sein, van enige plek in die app af.
+  emergency-details:
+    t: Jou besonderhede, byderhand
+    d: Versekering, mediese notas en wie om te bel, op een bladsy wat jy vir iemand kan wys. Dit bly op jou toestel tensy jy kies om dit te sinchroniseer.
+  gear:
+    t: Toerusting en diens
+    d: Elke reguleerder, duikrekenaar en pak met sy duike getel, en ’n herinnering wanneer ’n diens of battery nodig is.
+  renewals:
+    t: Niks verval ongemerk nie
+    d: ’n Herinnering voor jou versekering, mediese vorm of sertifisering verval.
+  cert-cards:
+    t: Sertifiseringskaartjies
+    d: Voor- en agterkant van elke kaartjie wat jy het, op ’n toneel wat by die kursus pas, groot genoeg om oor ’n toonbank te lees.
+  wallet:
+    t: Kaartjies in Apple Wallet
+    d: Voeg ’n sertifisering by Wallet en dit hou jou aantal duike op datum.
+  arrival:
+    t: Herinnering by aankoms
+    d: As jy dit aanskakel, bied {app} aan om ’n duik te begin log wanneer jy aankom by ’n plek waar jy al geduik het. Waar jy is, verlaat nooit jou toestel nie.
+  share-studio:
+    t: Die deelateljee
+    d: Maak van ’n duik, ’n reis of ’n dier ’n prent vir ’n plasing, ’n storie of ’n boodskap. Kies wat daarop is, en wat nie.
+  send-dive:
+    t: Stuur dit vir jou duikmaats
+    d: Deel die duik se hooftrekke en die foto’s wat jy kies met almal wat daar was, naby of met ’n skakel. Hulle kyk daarna en dit kom in hul logboek. Hulle het ook {app} nodig.
+  buddy-swap:
+    t: Ruil kaartjies met ’n duikmaat
+    d: Hou twee fone teen mekaar en julle is in mekaar se logboeke, met foto en al.
+  share-video:
+    t: ’n Kort filmpie van die duik
+    d: Die profiel teken homself, die diere swem in, die kaart kry ’n speld. Tien tot dertig sekondes, op jou toestel gemaak.
+  species-cards:
+    t: Spog met ’n waarneming
+    d: ’n Kaartjie vir die dier self, met sy name, sy grootte en waar jy dit teëgekom het.
+  people:
+    t: ’n Bladsy vir elke persoon
+    d: Elke duik wat julle saam gedoen het, van eerste tot laaste. Voeg ’n foto by, of maak ’n naam op al die duike gelyk reg.
+  contacts:
+    t: Kies uit jou kontakte
+    d: Voeg ’n duikmaat uit jou adresboek by sonder om {app} toegang tot die res daarvan te gee.
+  share-from-photos:
+    t: Van Photos na die duik
+    d: Deel foto’s uit die Photos-app met {app} en hulle vind self die regte duik volgens hul tyd.
+  community:
+    t: Nuttig vir ander duikers
+    d: Jou waarnemings help wys wat almal daar kan sien, sonder jou naam, die presiese plek of die datum. Skakel dit af as jy liewer nie wil nie.
+  iphone:
+    t: iPhone
+    d: 'Gemaak vir een duim op ’n boot wat rol, met groot knoppies en ’n gele wat altyd beteken: log ’n duik.'
+  ipad:
+    t: iPad
+    d: Dwars het jy die lys aan die een kant en die duik aan die ander, regop ’n smal kantbalk, en jy teken met Apple Pencil.
+  mac:
+    t: Mac
+    d: '’n Regte Mac-app: een venster, ’n kantbalk, sleutelbordkortpaaie, sleep en los, en ’n knoppie in die kieslysbalk.'
+  watch-app:
+    t: Apple Watch
+    d: Jou logboek met een kyk, komplikasies vir jou volgende reis, en ’n kontrole van jou nitroxdiepte wat jy met die kroon draai.
+  watch-site:
+    t: Die duikplek, op jou pols
+    d: Kom aan by ’n plek waar jy al geduik het, en jou Watch kan wys wat jy laas daar gesien het.
+  widgets:
+    t: Legstukke
+    d: Volgende reis, laaste duik, op hierdie dag, volgende mylpaal, spesie en handsein van die dag, in elke grootte, op die Tuisskerm, Sluitskerm, StandBy en die Mac se lessenaar.
+  live-activity:
+    t: Lewendig op duikdae
+    d: Jou oppervlakinterval tel tussen duike op die Sluitskerm op.
+  siri:
+    t: Siri en Shortcuts
+    d: Vra wanneer jy laas geduik het, saam met wie, of sê dit moet ’n duik log.
+  spotlight:
+    t: In Spotlight
+    d: Jou duike, duikplekke en diere verskyn wanneer jy op jou iPhone of Mac soek.
+  controls:
+    t: Beheersentrum
+    d: Log ’n duik of maak die noodbladsy oop uit die Beheersentrum, die Sluitskerm of met die Action-knoppie.
+  focus:
+    t: ’n Focus vir duikreise
+    d: Terwyl jou reis-Focus aan is, maak {app} op die reis oop en hou dit ander kennisgewings vir later.
+  handoff:
+    t: Handoff
+    d: Begin op die foon, maak klaar op die Mac, presies waar jy opgehou het.
+  health:
+    t: Apple Health
+    d: Stoor duike as onderwater-oefensessies as jy wil hê hulle moet tel. Dis af tot jy daarvoor vra.
+  translation:
+    t: Notas in enige taal
+    d: ’n Nota of beskrywing in ’n ander taal kan op jou toestel vertaal word.
+  units:
+    t: Jou eenhede
+    d: Meter of voet, bar of psi, Celsius of Fahrenheit, kilogram of pond. Meng hulle soos jy wil.
+  languages:
+    t: Diere in jou taal
+    d: Spesiename in dosyne tale, ook wat hulle genoem word in die land waar jy hulle gesien het.
+  offline:
+    t: Werk sonder sein
+    d: Die loggery, jou logboek, foto’s en die spesiegids is alles op jou toestel. Lewendige voorspellings en slim soektog wag beleefd tot jy terug is.
+  sync:
+    t: Altyd in pas
+    d: Wysig op die iPad, sien dit op die foon. As twee toestelle dieselfde duik verander, word albei veranderinge behou.
+  own-cloud:
+    t: Jou foto’s bly joune
+    d: Hulle bly in jou eie Apple Photos of iCloud, watter een jy ook al kies. Ons stoor hulle nie, en daar’s geen bergruimte om te koop nie.
+  backups:
+    t: Rugsteune in jou eie hande
+    d: ’n Volledige kopie in enige vouer wat jy kies, ’n oomblik ná elke verandering.
+  email-backup:
+    t: ’n Rugsteun per e-pos
+    d: Een keer per maand, as jy wil, ’n skakel om alles af te laai.
+  export:
+    t: Loop wanneer jy wil
+    d: Voer elke duik uit as UDDF, wat ander duiklogboeke kan lees, of as ’n sigblad.
+  printed:
+    t: ’n Gedrukte logboek
+    d: Lê al jou duike, ’n reis of ’n kursus uit as ’n behoorlike logboek in A4 of Letter, met foto’s en plek vir handtekeninge.
+  bin:
+    t: Tweede gedagtes
+    d: Geskrapte duike wag dertig dae, ingeval jy van plan verander.
+  read-only:
+    t: Nooit gyselaar gehou nie
+    d: As jou intekening eindig, kan jy steeds elke duik oopmaak en die hele spul uitvoer.
+  privacy-first:
+    t: Geen advertensies, geen spoorsnyers nie
+    d: Niks word verkoop nie en niemand loop agter jou aan nie. Die gebruikstatistiek is anoniem, en jy kan dit afskakel.
+  big-logbooks:
+    t: Gemaak vir groot logboeke
+    d: Getoets met 5 000 duike, op ouer toestelle.
+animals:
+  '137206': Groen seeskilpad
+  '220083': Moorse afgod
+  '159559': Gewone vuurvis
+  '214557': Witpuntrifhaai
+  '217502': Reusebontpaling
+  '210788': Dagseekat
+  '764917': Blou draak
+  '278243': Spikkelarendrog
+  '278400': Ocellaris-anemoonvis
+  '220001': Keiserengelvis
+  '219683': Geel doktervis
+  '220317': Grootvin-riftjokka
+  '212237': Gewone seeperdjie
+  '1667027': Treurinkvis
+  '217529': Lintpaling
+  '217851': Skilder-hengelaarsvis
+  '1026118': Oseaniese mantarog
+  '273264': Mandarynvis
+  '135301': Leeumaanjellievis
+  '282248': Blaarseedraak
+  '220297': Poumantisgarnaal
+search_words:
+  fish: vis, visse, vissie, vissies
+  shark: haai, haaie, haaitjie
+  ray: rog, rogge, rôe
+  slug: naakslak, naakslakke, seeslak, seeslakke, slak, slakke, slakkie
+  nudibranch: naakslak, naakslakke, naaktslak, nudibranch, nudi, nudis
+  crab: krap, krappe, krappie, krappies
+  shrimp: garnaal, garnale, garnaaltjie, garnaaltjies, steurgarnaal, steurgarnale
+  lobster: kreef, krewe, kreefte, seekreef
+  octopus: seekat, seekatte, oktopus, oktopusse, agtarm
+  squid: tjokka, tjokkas, pylinkvis, pylinkvisse, kalmar, calamari
+  cuttlefish: inkvis, inkvisse, sepia
+  jellyfish: jellievis, jellievisse, kwal, kwalle, bloublasie, bloublasies
+  coral: koraal, korale, koraalrif
+  anemone: anemoon, anemone, seeanemoon, seeanemone, see-anemoon, see-anemone
+  starfish: seester, seesterre, seesterretjie
+  urchin: seekastaiing, seekastaiings, see-egel, see-egels
+  snail: slak, slakke, seeslak, seeslakke, skulpslak, skulpslakke, horingslak
+  shell: skulp, skulpe, skulpie, skulpies
+  clam: mossel, mossels, reusemossel, reusemossels, gapermossel
+  worm: wurm, wurms, wurmpie, wurmpies
+  sponge: spons, sponse
+  turtle: skilpad, skilpaaie, seeskilpad, seeskilpaaie
+  snake: slang, slange, seeslang, seeslange
+  whale: walvis, walvisse
+  dolphin: dolfyn, dolfyne
+  seal: rob, robbe, pelsrob, seehond, seehonde, seeleeu, seeleeus
+  eel: paling, palings
+  seahorse: seeperdjie, seeperdjies, seeperd
+  manta: manta, mantas, mantarog, mantarogge
+  stingray: pylstert, pylsterte, pylstertrog, pylstertrogge
+  moray: bontpaling, bontpalings, moray, morays, murene
+  barracuda: barrakuda, barrakudas, barracuda, barracudas
+  lionfish: vuurvis, vuurvisse, leeuvis, leeuvisse
+  clownfish: narvis, narvisse, hansworsvis, hansworsvisse, anemoonvis, anemoonvisse, nemo
+  butterflyfish: vlindervis, vlindervisse, vlindervissie, vlindervissies
+  parrotfish: papegaaivis, papegaaivisse
+  pufferfish: blaasop, blaasoppe, blaasoppie, blaasoppies, koeëlvis
+  hammerhead: hamerkop, hamerkoppe, hamerkophaai, hamerkophaaie
+  black: swart, donker
+  white: wit
+  grey: grys, silwer, vaal
+  yellow: geel, goud, goue
+  orange: oranje
+  red: rooi
+  pink: pienk, roos
+  purple: pers, violet
+  blue: blou
+  green: groen
+  brown: bruin, ligbruin, taan
+  tiny: piepklein, klitsklein, baie klein, minuskuul
+  small: klein, kleintjie, kleiner
+  big: groot, grote, groter
+  huge: reuse, reus, reusagtig, reusagtige, yslik, yslike, enorm, enorme
+  long: lang, lank, langer
+  thin: dun, maer, slank, smal
+  round: rond, ronde, vet, dik
+  flat: plat, platte
+  striped: gestreep, gestreepte, streep, strepe, strepie, strepies
+  spotted: gespikkel, gespikkelde, spikkel, spikkels, kol, kolle, kolletjie, kolletjies, gevlek, gevlekte, vlekke
+  spiky: stekelrig, stekelrige, stekel, stekels, doring, dorings, doringrig, penne
+  transparent: deursigtig, deursigtige, deurskynend, deurskynende
+  legs: pote, poot, bene, been, pootjies
+  claws: knypers, knyper, skêre, kloue, klou
+  tentacles: tentakels, tentakel, vangarms
+  arms: arms, arm
+  wings: vlerke, vlerk
+  skip: '''n, ’n, n, die, met, en, van, in, op, dit, ek, het, gesien, was, is, wat, baie, klomp, lyk soos, lyk, soos, ding, dier'
+computers:
+  title: Is joune *op die lys*?
+  lede: '{app} lees {n} duikrekenaars van {m} vervaardigers. Is joune nie hier nie, werk enige duikrekenaar waarvan die app UDDF-, FIT- of CSV-lêers kan uitvoer steeds.'
+  search: Soek jou duikrekenaar
+  placeholder: Perdix, Descent, OSTC…
+  count: '{n} duikrekenaars'
+  none: Nog nie op die lys nie. Voer ’n UDDF-, FIT- of CSV-lêer uit sy eie app uit, of skryf vir ons en vra daarvoor.
+  bluetooth: Oor Bluetooth
+  garmin: Uit die lêers wat Garmin Connect uitvoer
+  apple: Uit Apple Health, vanself
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Verken die seelewe: 2 280 seediere'
+  meta_description: Soek 2 280 geïllustreerde seediere volgens naam, kleur of beskrywing. Sien elkeen se grootte, diepte, verspreiding, dieet en name in ander tale.
+  title: Ontmoet die *plaaslike inwoners*.
+  lede: Tik op ’n dier en kyk hoe dit swem. Dis ’n voorsmakie van die gids in {app}, wat meer as 13 000 spesies ken.
+  search: Soek op naam of beskrywing
+  placeholder: Klein oranje vis, arendrog, lang dun vis…
+  colours: Kleure
+  groups_label: Soort
+  all: Alles
+  sort: Sorteer
+  sorts:
+  - Meeste gesien
+  - A tot Z
+  - Grootste eerste
+  - Kleinste eerste
+  count: '{n} diere'
+  none: Niks hier pas daarby nie. In die app kan jy dit in ’n sin beskryf, en KI werk uit wat dit was.
+  reset: Begin oor
+  surprise: Verras my
+  close: Maak toe
+  previous: Vorige dier
+  next: Volgende dier
+  also: Ook genoem
+  size: Word tot
+  size_diver: Langs ’n duiker
+  size_hand: Langs ’n hand
+  depth: Gewone diepte
+  water: Water
+  range: Waar in die wêreld dit al gesien is
+  habitat: Leef in
+  life: Leeftyd
+  life_years: Tot {n} jaar
+  seen: Meeste gesien
+  seen_rank: Nommer {n} van 2 280
+  care: Pasop
+  assessed: Beoordeel in {y}.
+  wiki: Lees meer op Wikipedia
+  ai_title: In die app beskryf jy dit net.
+  ai: “Plat bruin ding met blou kolle wat homself in die sand ingegrawe het.” {app} gebruik KI om uit so ’n sin uit te werk wat jy gesien het. Hierdie bladsy soek volgens naam, kleur, grootte en soort.
+  diet: Eet
+  looks: Ander voorkomste
+  names: In ander tale
+  names_more: Wys al {n}
+  status: Hoe dit daarmee gaan
+  photo: Illustrasie gebaseer op ’n foto deur {x}
+  drawing: Illustrasie deur {app}
+  in_app: Een gesien? Log dit in {app}.
+  link: Copy a link
+  copied: Gekopieer
+  data: Spesiefeite van Wikipedia, Wikidata, WoRMS en iNaturalist. Sien die lisensiebladsy.
+  group:
+    fish: Visse
+    shark_ray: Haaie en rogge
+    nudibranch: Naakslakke en ander seeslakke
+    octopus_squid: Seekatte, tjokkas en inkvisse
+    crustacean: Krappe, garnale en krewe
+    mammal: Walvisse, dolfyne en robbe
+    reptile: Skilpaaie en seeslange
+    cnidarian: Korale, anemone en jellievisse
+    echinoderm: Seesterre en seekastaiings
+    snail: Skulpslakke
+    bivalve: Mossels en kammossels
+    worm: Wurms
+    sponge: Sponse
+    tunicate: Manteldiere
+    flatworm: Platwurms
+    bryozoan: Mosdiertjies
+    comb_jelly: Kamjellies
+    chiton: Chitons
+  colour:
+    black: Swart
+    white: Wit
+    grey: Grys
+    yellow: Geel
+    orange: Oranje
+    red: Rooi
+    pink: Pienk
+    purple: Pers
+    blue: Blou
+    green: Groen
+    brown: Bruin
+  hab:
+    coral_reef: Koraalrif
+    rocky_reef: Rotsrif
+    sand: Sand
+    intertidal: Die kus
+    open_water: Oop water
+    estuary: Riviermondings
+    seagrass: Seegras
+    rubble: Koraalpuin
+    mud: Modder
+    mangrove: Mangroves
+    wall: Rifmure
+    kelp: Kelp
+    cave: Grotte
+    wreck: Wrakke
+    deep_water: Diep water
+  diets:
+    invertebrates: Klein ongewerweldes
+    fish: Vis
+    algae: Alge
+    plankton: Plankton
+    detritus: Oorskiet
+    filter_feeder: Wat ook al verbydryf
+    sponges: Sponse
+    coral: Koraal
+    omnivore: Amper enigiets
+    seagrass: Seegras
+    carrion: Aas
+    jellyfish: Jellievisse
+    parasites: Parasiete
+  danger:
+    territorial: Verdedig sy gebied
+    venomous_spines: Giftige stekels
+    may_bite: Kan byt
+    stings: Steek
+    sharp_spines: Skerp stekels
+    venomous_barb: Giftige angel
+    venomous_bite: Giftige byt
+    large_shark: Gee dit ruimte
+    venomous_dart: Giftige pyltjie
+    stinging_bristles: Borsels wat brand
+  iucn:
+    LC: Minste kommer
+    NT: Byna bedreig
+    VU: Kwesbaar
+    EN: Bedreig
+    CR: Kritiek bedreig
+    DD: Onvoldoende data
+    EW: Uitgesterf in die natuur
+    EX: Uitgesterf
+  iucn_note:
+    LC: Wydverspreid, en vir eers nie in die moeilikheid nie.
+    NT: Amper bedreig.
+    VU: Loop ’n hoë risiko om in die natuur uit te sterf.
+    EN: Loop ’n baie hoë risiko om in die natuur uit te sterf.
+    CR: Loop ’n uiters hoë risiko om in die natuur uit te sterf.
+    DD: Niemand het nog genoeg van hulle getel om te sê nie.
+    EW: Daar is geen meer in die natuur oor nie.
+    EX: Daar is geen meer oor nie.
+  look:
+    male: Mannetjie
+    female: Wyfie
+    juvenile: Kleintjie
+signalpage:
+  meta_title: 'Handseine vir skubaduikers: 57 op video'
+  meta_description: 'Leer 57 handseine vir skubaduik met kort onderwatervideo’s: OK, probleem, lug min, veiligheidstop, en seine vir haaie, rogge, skilpaaie en meer.'
+  title: Sê dit met jou *hande*.
+  lede: 57 onderwaterseine, op video. Kyk na een, speel dit stadiger, draai dit om, en kyk dan of jy dit op 18 meter sou herken.
+  groups:
+    all: Al 57
+    basics: Basies
+    air: Lug
+    problems: Probleme
+    life: Seelewe
+  mirror: Soos jou maat dit sien
+  mirror_off: Soos jy dit sien
+  slow: Halwe spoed
+  normal: Volle spoed
+  practise: Oefen
+  practise_lede: Tien seine. Sê wat jou duikmaat vir jou wys.
+  start: Begin
+  score: '{n} uit {x}'
+  score_all: Elke liewe een. Ons sal saam met jou duik.
+  score_most: Goed. Gaan weer deur dié wat jy gemis het.
+  score_few: Kyk liewer nog ’n keer voor jy inklim.
+  again: Probeer weer
+  stop: Terug na al die seine
+  question: Sein {n} van {x}
+  note: Seine verskil tussen lande, opleidingsagentskappe en duiksentrums. Spreek dit altyd met jou duikmaat af voor julle inklim.
+  in_app: Hulle is ook in die app, vanlyn, vir in die kombi op pad soontoe.
+support:
+  title: Hulp
+  meta_title: Hulp en kontak
+  meta_description: Hulp met {app}, die duiklogboek vir iPhone, iPad, Mac en Apple Watch. Vra ’n vraag, meld ’n probleem of stel iets voor, en ’n mens sal antwoord.
+  intro: Stuur ’n boodskap en dit gaan na die persoon wat {app} maak. Jy hoor gewoonlik binne ’n paar dae terug.
+  form_title: Skryf vir ons
+  kind_label: Waaroor gaan dit?
+  kind_question: ’n Vraag
+  kind_idea: ’n Idee
+  kind_bug: Iets is stukkend
+  message_label: Jou boodskap
+  message_placeholder: Wat het gebeur, of wat wil jy weet?
+  email_label: Jou e-posadres
+  email_hint: Word net gebruik om jou te antwoord. Los dit leeg as jy nie ’n antwoord nodig het nie.
+  send: Stuur
+  sending: Stuur tans…
+  sent: Gestuur. Dankie.
+  failed: Dit is nie gestuur nie. Stuur asseblief ’n e-pos na {email}.
+  too_short: Skryf asseblief ’n bietjie meer.
+  bad_email: Daardie e-posadres lyk nie reg nie.
+  email_us: Verkies jy e-pos? Skryf na {email}.
+  topics_title: Vinnige antwoorde
+  topics:
+  - q: Hoe koppel ek my duikrekenaar?
+    a: Sit die duikrekenaar in sy Bluetooth- of PC-modus, gaan dan in {app} na Jy, Duikrekenaars, en kies dit uit die lys. Ná die eerste keer laai een tik nuwe duike af. As dit nie verskyn nie, maak seker dat Bluetooth aan is en dat die vervaardiger se eie app nie reeds daaraan gekoppel is nie.
+  - q: Hoe kry ek my Garmin-duike in?
+    a: Maak die duik in Garmin Connect op die web oop, kies die ratkieslys en dan Export Original. Maak die lêer wat jy kry in {app} oop, of kies dit onder Invoer en uitvoer.
+  - q: Hoe bring ek my ou logboek in?
+    a: Gaan na Jy, Invoer en uitvoer. {app} lees UDDF-, Subsurface-, FIT- en CSV-lêers. Vir ’n papierlogboek kies jy Papierlogboek, neem foto’s van die bladsye, en gaan elke duik na voor dit gestoor word.
+  - q: Hoe kanselleer ek my intekening?
+    a: Maak op jou iPhone of iPad Instellings (Settings) oop, tik op jou naam, dan op Subscriptions, en kies {app}. Op ’n Mac maak jy die App Store oop, klik op jou naam en dan op Account Settings. Jy behou alles tot aan die einde van die tyd waarvoor jy betaal het.
+  - q: Ek het ingeteken, maar dit wys nie
+    a: Maak seker dat jy aangemeld is by dieselfde Apple-rekening waarmee jy dit gekoop het én by dieselfde {app}-rekening. Maak dan die intekeningbladsy onder Jy oop en tik op Herstel aankope. As dit nie werk nie, skryf vir ons.
+  - q: Hoe kry ek my geld terug?
+    a: Apple hanteer alle App Store-betalings. Vra by reportaproblem.apple.com en Apple sal besluit.
+  - q: Hoe voer ek alles uit, of skrap ek alles?
+    a: Invoer en uitvoer stoor al jou duike as ’n lêer. Om jou rekening te skrap, saam met alles wat ons het, gaan na Jy, Rekening en sinchronisering, en kies Skrap rekening.
+  - q: ’n Spesie ontbreek, of ’n feit is verkeerd
+    a: Sê vir ons met die vorm hier bo, of gebruik Kry jy dit nie? waar jy diere in die app kies. ’n Foto help.
+  more_title: Almal vra dit
+legal:
+  updated: Laas bygewerk op {date}
+  on_page: Op hierdie bladsy
+privacy:
+  title: Privaatheidsbeleid
+  meta_title: Privaatheidsbeleid
+  meta_description: Wat {app} hou, waar dit gehou word, wie nog betrokke is, en hoe jy dit kan sien, uitvoer of skrap. Geen advertensies of spoorsnyers; niks word verkoop nie.
+  lede: '{app} word gemaak deur {developer}, een persoon in die Verenigde Koninkryk, wat vir jou inligting verantwoordelik is. Kortliks: jou logboek is joune, daar is geen advertensies of spoorsnyers nie, en niks word ooit verkoop nie.'
+  sections:
+  - h: Jou rekening
+    p:
+    - Jy het ’n rekening nodig sodat jou logboek gesinchroniseer en herwin kan word. Jy meld aan met Apple, met Google of met jou e-posadres. Ons hou jou e-posadres, jou naam as jy dit deel, en watter aanmeldmetode jy gebruik het. Ons gebruik dit om jou rekening te bedryf en jou te antwoord, nooit vir bemarking nie.
+  - h: Jou logboek
+    p:
+    - Die duike, duikplekke, mense se name, waarnemings, sertifiserings, toerusting en instellings wat jy invoer, word op jou toestelle gehou en, sodat jou toestelle ooreenstem en niks verlore gaan nie, op ons bedieners by Cloudflare. Dit word oor ’n geënkripteerde verbinding gestuur en word net gebruik om dit vir jou terug te gee.
+    - Nood- en mediese besonderhede bly op jou toestel, tensy jy sinchronisering daarvoor aanskakel. Foto’s wat jy by duikmaats voeg, en mense wat jy aan jou kontakte koppel, bly op jou toestel.
+  - h: Foto’s en video’s
+    p:
+    - 'Jou foto’s en video’s bly by jou. Jy kies of {app} daarna skakel in Apple Photos of kopieë in jou eie iCloud hou. Ons ontvang dit nooit nie, met een uitsondering: as jy foto’s merk wanneer jy ’n duik vir iemand stuur, word klein kopieë op ons bedieners gehou sodat dit afgehaal kan word, en ná 30 dae geskrap.'
+    - Om kleure te korrigeer, ’n papierlogboek te lees, na ’n gesproke log te luister, ’n duikstorie te skryf en vrae oor jou logboek te beantwoord, gebeur alles op jou toestel.
+  - h: Wanneer jy ’n duik stuur
+    p:
+    - As jy ’n duik met ’n skakel stuur, kan enigiemand wat die skakel het 30 dae lank die hooftrekke van die duik sien (duikplek, tyd, diepte, die diere en die foto’s wat jy gemerk het). Jou notas, gradering en handtekeninge word nie ingesluit nie. Wanneer jy na fone naby jou stuur, gaan dit direk van die een foon na die ander.
+  - h: Waarnemings en duikplekke
+    p:
+    - Om vir duikers te wys wat in die omgewing is, word waarnemings sonder jou naam gedeel, afgerond tot ’n gebied van omtrent 150 km breed en tot die maand, en dit verskyn eers wanneer ten minste twee duikers dieselfde spesie daar aangemeld het. ’n Nuwe duikplek se naam en ligging verskyn vir ander sodra twee duikers dit gelog het. Jy kan onder Jy, Privaatheid afskakel dat jou waarnemings en duikplekke gedeel word.
+  - h: Slim soektog
+    p:
+    - Wanneer jy ’n dier in jou eie woorde beskryf, word die beskrywing deur ons bediener na Anthropic gestuur, wie se Claude-model voorstel watter spesie dit dalk is. Dit word nie saam met jou naam, rekening of ligging gestuur nie, en Anthropic gebruik dit nie om sy modelle op te lei nie. Gewone soektogte op naam gebeur op jou toestel.
+  - h: Ligging
+    p:
+    - '{app} vra net vir jou ligging om duikplekke voor te stel, te wys wat naby is en toestande op te haal. As jy die herinnering by aankoms aanskakel, hou jou iPhone dop vir plekke waar jy al geduik het, en dit verlaat nooit die toestel nie. Om weer, seetoestande en kaarte op te haal, word ’n posisie na Apple Weather, Apple Maps, NASA POWER of die Copernicus Marine Service gestuur, sonder om te sê wie jy is.'
+  - h: Health, Wallet en ander Apple-funksies
+    p:
+    - Met jou toestemming lees {app} duike, diepte en watertemperatuur wat deur jou Apple Watch opgeneem is uit Apple Health, en stoor dit jou duike daar as oefensessies, maar net as jy dit aanskakel. Gesondheidsinligting word nooit vir enigiets anders gebruik nie en nooit gedeel nie. Wanneer jy ’n sertifisering by Apple Wallet voeg, gaan die besonderhede na ons bediener net lank genoeg om die kaartjie digitaal te onderteken, en word dit nie gehou nie.
+  - h: Rugsteune per e-pos
+    p:
+    - As jy maandelikse rugsteune aanskakel, word ’n kopie van jou logboek opgelaai en ’n private aflaaiskakel per e-pos vir jou gestuur. Ons hou die tien mees onlangse kopieë, en skrap almal as jy jou rekening skrap. Enigiemand met die skakel kan daardie kopie aflaai, so wees versigtig met die e-pos.
+  - h: Betalings
+    p:
+    - Apple hanteer alle betalings. Ons ontvang bevestiging dat ’n intekening aktief is, hernu is of terugbetaal is, maar nooit jou bankkaartbesonderhede, naam of adres nie.
+  - h: Foutverslae en statistiek in die app
+    p:
+    - As die app omval, gaan ’n verslag na Sentry, in die Europese Unie, met die soort toestel en waarmee die app besig was. Dit bevat niks uit jou logboek nie.
+    - '{app} tel ook anoniem watter funksies gebruik word, met ons eie diens op Cloudflare. Dit sluit nooit iets in wat jy getik het, name, plekke of enigiets wat jou identifiseer nie. Jy kan dit afskakel onder Jy, Privaatheid.'
+  - h: Hierdie webwerf
+    p:
+    - 'Die webwerf plaas geen koekies nie en het geen advertensies of spoorsnyers nie. Ons tel besoeke met dieselfde eie diens: die bladsy, die webwerf waarvandaan jy gekom het, die land en die soort toestel, met niks wat op jou toestel gestoor word nie en niks wat jou identifiseer nie. Foute op ’n bladsy word sonder persoonlike besonderhede aan Sentry gerapporteer. As jy ’n taal kies, onthou jou blaaier dit. ’n Foto wat jy in die kleurdemonstrasie probeer, verlaat nooit jou toestel nie.'
+    opt_out: true
+  - h: Boodskappe wat jy vir ons stuur
+    p:
+    - As jy vir ons skryf, gebruik ons jou boodskap en e-posadres om jou te antwoord, en hou ons die gesprek in ons e-pos ingeval jy weer skryf. Vra ons, en ons skrap dit.
+  - h: Wie nog betrokke is
+    p:
+    - Cloudflare (bedieners, berging en die stuur van e-posse), Apple (aanmelding, betalings, kaarte, weer), Google (aanmelding, as jy dit kies), Sentry (foutverslae) en Anthropic (slim soektog) verwerk inligting vir ons, net om daardie take te doen. Party is buite die Verenigde Koninkryk en die Europese Unie, onder die standaard kontraktuele beskerming wat die wet vereis.
+  - h: Hoe lank ons dinge hou
+    p:
+    - Jou logboek word gehou solank jy ’n rekening het, ook nadat ’n intekening eindig, sodat jy daarna kan terugkom. Geskrapte duike kan 30 dae lank herwin word. Wanneer jy jou rekening skrap, word alles wat daaraan gekoppel is dadelik van ons bedieners verwyder, en binne 30 dae uit rugsteune van die databasis.
+  - h: Jou regte
+    p:
+    - Jy kan alles in die app sien en regstel, alles uitvoer onder Invoer en uitvoer, en jou rekening skrap onder Rekening en sinchronisering. Jy kan ons ook vir ’n kopie, ’n regstelling of skrapping vra, of beswaar maak teen hoe iets gebruik word, deur na {email} te skryf. As jy ongelukkig is met die antwoord, kan jy by jou databeskermingsowerheid kla; in die Verenigde Koninkryk is dit die Information Commissioner’s Office.
+  - h: Kinders
+    p:
+    - '{app} is nie op kinders onder 13 gemik nie en ons hou nie wetend inligting oor hulle nie. As jy dink ons doen dit wel, skryf vir ons en ons skrap dit.'
+  - h: Veranderinge
+    p:
+    - As hierdie beleid verander, verander die datum bo-aan ook. As ’n verandering saak maak, sal die app jou daarvan vertel voor dit in werking tree.
+privacy_opt:
+  counted: Hierdie blaaier se besoeke word getel, anoniem.
+  not_counted: Hierdie blaaier se besoeke word nie getel nie.
+  out: Moenie my besoeke tel nie
+  in: Tel weer my besoeke
+terms:
+  title: Diensvoorwaardes
+  meta_title: Diensvoorwaardes
+  meta_description: 'Die voorwaardes vir die gebruik van {app}: jou rekening, die intekening en gratis proeftydperk, duikveiligheid, jou inhoud en elkeen se verantwoordelikheid.'
+  lede: Dit is die voorwaardes tussen jou en {developer}, wat {app} maak, vir die gebruik van die app, die diens daaragter en hierdie webwerf. Deur dit te gebruik, stem jy tot hierdie voorwaardes in.
+  sections:
+  - h: Duik is jou verantwoordelikheid
+    p:
+    - '{app} is ’n logboek en ’n hulpmiddel vir beplanning. Dit is nie ’n duikrekenaar, ’n dekompressiebeplanner, ’n mediese toestel of ’n nooddiens nie. Duik kan jou beseer of doodmaak. Duik binne jou opleiding, gebruik ’n duikrekenaar en geldige duiktabelle, kontroleer jou gas, en moet nooit op {app} staatmaak vir ’n besluit wat jou veiligheid raak nie.'
+    - Stopvrye tye, gassyfers, voorspellings, waarskuwings oor spesies, noodnommers en alles anders in die app kan verkeerd of verouderd wees. Bevestig enigiets wat saak maak op ’n ander plek. Bel in ’n noodgeval eerste die plaaslike nooddienste.
+  - h: Jou rekening
+    p:
+    - Jy het ’n rekening nodig, en moet 13 of ouer wees. As jy nog nie mondig is waar jy woon nie, moet ’n ouer of voog namens jou tot hierdie voorwaardes instem. Hou jou aanmelding veilig en sê vir ons as jy dink iemand anders het dit gebruik.
+  - h: Proeftydperk en intekening
+    p:
+    - Nuwe rekeninge kan {days} dae lank alles gebruik sonder om betaalbesonderhede te gee. Daarna kos ’n intekening {yearly} per jaar of {monthly} per maand, of die prys wat die App Store vir jou land wys.
+    - Jy betaal deur jou Apple-rekening wanneer jy die aankoop bevestig. Die intekening hernu vanself aan die einde van elke tydperk, tensy jy hernuwing ten minste 24 uur voor dan afskakel in jou Apple-rekening se instellings. Apple se reëls oor terugbetalings geld, saam met enige reg om te kanselleer wat die wet jou gee.
+    - Sonder ’n intekening kan jy jou logboek net lees. Jy kan steeds alles daarin sien en uitvoer. As die prys styg, sal Apple jou eers daarvan vertel en jou vra om in te stem waar die wet dit vereis.
+  - h: Die lisensie om die app te gebruik
+    p:
+    - Jy mag {app} gebruik op die Apple-toestelle wat jy besit of beheer, soos die App Store se reëls en Apple se standaardlisensieooreenkoms toelaat. Jy mag nie die app kopieer, verkoop of uitmekaarhaal, data outomaties uit die diens onttrek, of dit gebruik op ’n manier wat ander mense skaad of keer dat dit werk nie. Die oopbrondele en die data in die app het hul eie lisensies, wat op die lisensiebladsy gelys word.
+  - h: Wat jy insit
+    p:
+    - Jou logboek, foto’s en notas behoort aan jou. Jy gee ons toestemming om dit te stoor en te verwerk net sover dit nodig is om die diens vir jou te bedryf. Waarnemings en name van duikplekke wat anoniem gedeel word, soos die privaatheidsbeleid beskryf, mag permanent saamgevoeg en aan ander duikers gewys word.
+    - Deel net dinge wat jy die reg het om te deel, en wees vriendelik teenoor die mense daarin.
+  - h: Veranderinge en beskikbaarheid
+    p:
+    - Ons werk hard om {app} aan die gang te hou, maar kan nie belowe dat dit altyd beskikbaar of foutvry sal wees nie. Funksies kan verander. As ons ooit die diens sluit, sal ons jou redelike kennis gee, en tyd om jou logboek uit te voer.
+  - h: Beëindiging
+    p:
+    - Jy kan jou rekening enige tyd skrap. Ons mag ’n rekening opskort wat hierdie voorwaardes oortree of die diens in gevaar stel, en sal jou jou logboek laat uitvoer tensy die wet dit verhoed.
+  - h: Waarvoor ons verantwoordelik is
+    p:
+    - Niks in hierdie voorwaardes beperk ons verantwoordelikheid vir dood of besering wat deur ons nalatigheid veroorsaak is, vir bedrog, of vir enigiets anders wat die wet ons nie toelaat om te beperk nie, en jou regte as verbruiker word nie geraak nie. Verder is ons net verantwoordelik vir verliese wat ’n voorsienbare gevolg was van ons verbreking van hierdie voorwaardes, en nie vir sakeverliese nie. Sover die wet dit toelaat, is ons totale verantwoordelikheid teenoor jou beperk tot wat jy in die afgelope twaalf maande vir {app} betaal het.
+  - h: Die wet wat geld
+    p:
+    - Die reg van Engeland en Wallis geld. As jy ’n verbruiker elders is, behou jy die beskerming van die wet waar jy woon en kan jy ’n eis in jou eie howe instel.
+  - h: Veranderinge aan hierdie voorwaardes
+    p:
+    - Ons mag hierdie voorwaardes bywerk. As ’n verandering saak maak, sal ons jou in die app daarvan vertel voor dit in werking tree, en as jy nie saamstem nie, kan jy ophou om {app} te gebruik en jou logboek uitvoer.
+  - h: Kontak ons
+    p:
+    - Skryf na {email}.
+licence:
+  title: Lisensies
+  meta_title: Lisensies
+  meta_description: Die lisensie vir die gebruik van {app}, en die oopbronsagteware, lettertipes, foto’s en oop data wat help om dit te maak.
+  lede: Die ooreenkoms vir die gebruik van die app, en dankie aan die mense wie se werk daarin is.
+  app_title: Die gebruik van {app}
+  app_body: Wanneer jy {app} in die App Store aflaai, stem jy in tot Apple se standaard-eindgebruikerslisensieooreenkoms (EULA), saam met ons {terms}. Kortom, jy mag die app gebruik op Apple-toestelle wat jy besit of beheer, en dit word aan jou gelisensieer eerder as verkoop.
+  app_link: Lees Apple se standaardooreenkoms
+  software_title: Oopbronsagteware
+  software_body: '{app} gebruik hierdie projekte. Hul lisensies vereis dat ons dit sê, en ons doen dit graag.'
+  source_offer: libdivecomputer en LibDCSwift word onder die LGPL gebruik. Om hul bronkode te vra soos dit in die app gebruik word, of wat jy nodig het om hulle weer te koppel (relink), skryf na {email}.
+  data_title: Oop data
+  photos_title: Foto’s en illustrasies
+  photos_body: Die diere-illustrasies is {app} se eie, baie daarvan gebaseer op foto’s wat onder oop lisensies gedeel word. Almal word genoem op die bladsy {credits}. Die duikfoto’s op hierdie webwerf kom van Pexels, deur die fotograwe hier onder.
+  items:
+    libdivecomputer: Praat met duikrekenaars
+    libdcswift: Koppel libdivecomputer aan Apple-toestelle
+    sentry: Rapporteer wanneer die app omval
+    font: Die lettertipe in die app en op hierdie webwerf
+    osm: Duikplekke. © OpenStreetMap-bydraers
+    worms: Wetenskaplike name en klassifikasie
+    inaturalist: Waar en wanneer spesies gesien word, en gewone name
+    rls: Watter spesies rifduikers log
+    wikidata: Name in baie tale, en bewaringstatus
+    wikipedia: Spesiefeite, herskryf en verkort
+    naturalearth: Die buitelyne van die kontinente
+    copernicus: Seetemperatuur, golwe en strominge. Gegenereer met inligting van die E.U. Copernicus Marine Service
+    nasa: Weer vir ouer duike, van die NASA Langley Research Center se POWER-projek
+    appleweather: Weer vir onlangse duike en voorspellings
+credits:
+  title: Foto-erkennings
+  meta_title: Foto-erkennings
+  meta_description: Die fotograwe wie se foto’s onder oop lisensies gehelp het om {app} se seelewegids te illustreer.
+  lede: '{app} se diere-illustrasies is geteken na aanleiding van verwysingsfoto’s, baie daarvan deur vrygewige mense onder oop lisensies gedeel. Dit is die fotograwe, en die diere wat hulle afgeneem het.'
+  search: Soek fotograwe of diere
+  count: '{n} foto’s'
+  loading: Haal tans die lys…
+signals:
+  ok:
+    t: OK
+    d: Duim en wysvinger in ’n sirkel, ander vingers reguit. Word as vraag gevra en op dieselfde manier beantwoord.
+  okSurface:
+    t: OK op die oppervlak
+    d: Albei arms in ’n sirkel bo jou kop, of een hand plat bo-op jou kop.
+  up:
+    t: Styg op
+    d: Duim wat boontoe wys. Beëindig die duik; dit beteken nie “goed” nie.
+  down:
+    t: Sak af
+    d: Duim wat ondertoe wys.
+  stop:
+    t: Stop
+    d: Plat hand omhoog, palm na buite.
+  slowDown:
+    t: Stadiger
+    d: Plat hand, palm ondertoe, wat stadig ondertoe klop.
+  level:
+    t: Bly op hierdie diepte
+    d: Plat hand, palm ondertoe, wat heen en weer beweeg.
+  lookAtMe:
+    t: Kyk
+    d: Twee vingers wat na jou oë wys, en dan na dit waarna gekyk moet word.
+  stayTogether:
+    t: Bly bymekaar
+    d: Albei wysvingers langs mekaar gehou.
+  direction:
+    t: Gaan hierdie kant toe
+    d: Plat hand wat die rigting wys, vingers teen mekaar.
+  safetyStop:
+    t: Veiligheidstop
+    d: 'Plat hand, palm ondertoe, met drie vingers van die ander hand regop daaronder: drie minute hier.'
+  followMe:
+    t: Volg my
+    d: Wys na jouself, en swaai dan jou hand vorentoe in die rigting waarheen jy gaan.
+  turnAround:
+    t: Draai om
+    d: Wysvinger wat boontoe wys en ’n sirkel in die water teken.
+  comeHere:
+    t: Kom hier
+    d: Palm boontoe, vingers wat na jou toe wink.
+  watchMe:
+    t: Kyk na my
+    d: Twee vingers wat na jou duikmaat se oë wys, en dan na jou eie.
+  danger:
+    t: Gevaar
+    d: ’n Gebalde vuis wat jy uitsteek; wys dan na die gevaar.
+  checkBuoyancy:
+    t: Kyk na jou dryfvermoë
+    d: Wys na jou duikmaat se opblaser, en wieg dan ’n plat hand, palm ondertoe, saggies op en af. Seine hiervoor verskil van instrukteur tot instrukteur.
+  armsStill:
+    t: Hou jou arms stil
+    d: Vou jou arms oor jou bors en hou hulle stil, en wys dan na jou duikmaat. Seine hiervoor verskil van instrukteur tot instrukteur.
+  checkAir:
+    t: Hoeveel lug?
+    d: Twee vingers wat op jou oop palm tik, of wys na jou duikmaat se drukmeter. Antwoord met jou druk op jou vingers.
+  barLeft:
+    t: Bar oor
+    d: Elke vinger is 10 bar, so sewe vingers beteken 70 bar. Bo 100 bar maak jy eers die T vir 100, en voeg dan die tiene by.
+  halfTank:
+    t: 100 bar
+    d: 'Een plat hand dwars oor die ander om ’n T te maak: omtrent ’n halwe silinder, of 1 500 psi. Dikwels die oomblik om om te draai.'
+  lowAir:
+    t: 50 bar
+    d: '’n Vuis teen jou bors: jy’s op jou reserwe, omtrent 700 psi. Tyd om saam met jou duikmaat op te styg.'
+  outOfAir:
+    t: Lug op
+    d: Plat hand wat oor jou keel sny. Gaan na jou duikmaat se ekstra reguleerder.
+  shareAir:
+    t: Deel lug
+    d: 'Vingers wat teen jou mond tik: ek het jou ekstra reguleerder nodig.'
+  problem:
+    t: Iets is fout
+    d: Plat hand wat van kant tot kant wieg; wys dan na die probleem.
+  ears:
+    t: Oorprobleem
+    d: 'Wys na jou oor en wieg dan jou plat hand: ek kan nie die druk gelykmaak nie.'
+  unwell:
+    t: Ek voel nie lekker nie
+    d: Vingers wat na jouself wys; teken ’n groot ovaal voor jou kop en lyf.
+  cold:
+    t: Ek kry koud
+    d: Arms gekruis, asof jy jouself ’n drukkie gee.
+  cramp:
+    t: Kramp
+    d: Gryp die spier wat kramp en wys daarna.
+  distressSurface:
+    t: Help (op die oppervlak)
+    d: Waai een arm van kant tot kant bo jou kop.
+  shark:
+    t: Haai
+    d: Plat hand regop teen jou voorkop, soos ’n vin.
+  hammerhead:
+    t: Hamerkophaai
+    d: Vuiste aan weerskante van jou kop.
+  ray:
+    t: Mantarog
+    d: Albei arms na die kante uit, wat stadig soos vlerke klap.
+  stingray:
+    t: Pylstertrog
+    d: Een plat hand wat oor die ander gly, of ’n vinger wat kolletjies op die agterkant van jou hand tik vir ’n bloukolrog.
+  turtle:
+    t: Skilpad
+    d: Een hand plat op die ander, duime wat soos vinne roei.
+  dolphin:
+    t: Dolfyn
+    d: Wysvinger wat golwend vorentoe beweeg, soos ’n dolfyn wat swem.
+  seal:
+    t: Rob of seeleeu
+    d: Arms reguit vorentoe, wat hande klap.
+  octopus:
+    t: Seekat
+    d: Vingers wat van jou vuis af hang en kriewel.
+  squid:
+    t: Tjokka
+    d: Soos die seekat, maar met die vingers vorentoe, soos ’n tjokka swem.
+  moray:
+    t: Bontpaling
+    d: Hand wat soos ’n bek oop- en toemaak.
+  crab:
+    t: Krap
+    d: Albei hande sywaarts gedraai, vingers en duime wat soos knypers knyp.
+  lobster:
+    t: Kreef
+    d: Die eerste twee vingers van albei hande wat soos ’n skêr oop- en toemaak.
+  shrimp:
+    t: Garnaal
+    d: Wysvingers regop aan weerskante van jou voorkop, soos lang voelers.
+  nudibranch:
+    t: Naakslak
+    d: Twee vingers regop op die agterkant van jou ander hand, soos sy horinkies.
+  seahorse:
+    t: Seeperdjie
+    d: Albei hande wat op en af beweeg, asof jy op ’n stokperdjie ry.
+  jellyfish:
+    t: Jellievis
+    d: Een hand wat pols, vingers wat soos tentakels oop- en toemaak.
+  lionfish:
+    t: Vuurvis
+    d: Vingers van albei hande oopgesprei en aan die wikkel, soos sy stekels.
+  scorpionfish:
+    t: Skerpioenvis
+    d: Soos die vuurvis, maar met jou hande wat bo-op jou kop rus.
+  stonefish:
+    t: Steenvis
+    d: ’n Vuis op die palm van jou ander hand.
+  barracuda:
+    t: Barrakuda
+    d: Een plat hand wat kapbewegings langs die ander arm af maak.
+  pufferfish:
+    t: Blaasop
+    d: Hande bak teen mekaar, wat uitmekaar en weer terug beweeg, asof iets opblaas.
+  trumpetfish:
+    t: Trompetvis
+    d: Vingers wat voor jou mond beweeg asof jy trompet speel.
+  napoleonWrasse:
+    t: Napoleon-lipvis
+    d: ’n Vuis teen jou voorkop, soos sy boggel.
+  triggerfish:
+    t: Snellervis
+    d: Wysvinger wat buig, asof jy ’n sneller trek.
+  angelfish:
+    t: Engelvis
+    d: Teken met een vinger ’n stralekrans bo jou kop.
+  tuna:
+    t: Tuna
+    d: Een hand wat teen die ander draai, asof jy ’n blik oopmaak en die deksel aflig.
+  crocodilefish:
+    t: Krokodilvis
+    d: Palms teen mekaar, wat by die vingerpunte soos lang kake oop- en toemaak.

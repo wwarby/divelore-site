@@ -1,0 +1,1342 @@
+meta:
+  locale: is
+  title: '{app}: köfunarloggbók og sjávarlíf fyrir iPhone'
+  description: Köfunarloggbók með dýrahandbók. Skráðu köfun á nokkrum sekúndum og finndu dýrin sem þú sást meðal 13.000 tegunda, á iPhone, iPad, Mac og Apple Watch.
+  og_title: '{app}. Hver köfun. Allt sem þú sást.'
+  og_description: Köfunarloggbókin með innbyggðri handbók um 13.000 tegundir. Fyrir iPhone, iPad, Mac og Apple Watch.
+  og_image_alt: Græn sæskjaldbaka á sundi undir yfirborðinu við hlið orðanna Hver köfun. Allt sem þú sást.
+nav:
+  skip: Beint í efnið
+  home: '{app}, forsíða'
+  main: Aðalvalmynd
+  features: Eiginleikar
+  sealife: Sjávarlíf
+  signals: Handmerki
+  price: Verð
+  support: Aðstoð
+  menu: Valmynd
+  close: Loka
+  depth_unit: m
+  depth_label: Dýpið þitt núna
+store:
+  get: Sækja {app}
+  long: Sækja í App Store
+  soon: Væntanlegt í App Store
+  trial: '{days} dagar ókeypis, engar greiðsluupplýsingar'
+  badge_alt: Sækja {app} í App Store
+  language: Tungumál
+hero:
+  line1: Hver köfun.
+  line2: Allt sem þú sást.
+  lede: Köfunarloggbókin með dýrahandbókina innbyggða. Skráðu köfun á nokkrum sekúndum, finndu út hvað synti hjá og geymdu alla söguna á iPhone, iPad, Mac og Apple Watch.
+  down: Byrja að sökkva
+  phone_alt: '{app} á iPhone sýnir síðuna um ljónfiskinn, með stærð, heitum og köfununum þar sem hann sást'
+find:
+  title: Hvað sást *þú*?
+  lede: Gult með svörtum röndum? Lítið, rautt og allt í löppum? Skrifaðu það eins og þú myndir segja það um borð í bátnum.
+  label: Leita í sjávarlífinu
+  placeholder: Prófaðu „blár og gulur fiskur“
+  tries:
+  - appelsínugulur fiskur
+  - blár og gulur fiskur
+  - doppótt skata
+  - skjaldbaka
+  - bleikur snigill
+  - sleggjuháfur
+  count: 'Dýr sem passa við: {n}'
+  count_one: 1 dýr passar við
+  none: Ekkert með því nafni hér. Handbókin í appinu þekkir miklu fleiri.
+  note: 'Þetta eru teikningar úr appinu sjálfu: {n} á þessum vef og yfir 13.000 tegundir í appinu.'
+  more: Skoða allt sjávarlífið
+log:
+  title: Komið í loggbókina áður en *suðan kemur upp*.
+  lede: Dragðu merkið niður línuna. Ýttu á það sem þú sást. Þar með er köfunin komin í bókina, og nóg pláss fyrir allt hitt þegar þú vilt.
+  card: Ný köfun
+  depth: Mesta dýpi
+  depth_hint: Dragðu eftir línunni
+  time: Botntími
+  time_unit: mín.
+  less: Fimm mínútum minna
+  more_time: Fimm mínútum meira
+  saw: Hvað sástu?
+  save: Skrá köfun
+  again: Skrá aðra
+  site: Barracuda Point
+  place: Sipadan, Malasíu
+  number: Köfun nr. {n}
+  species: 'Tegundir: {n}'
+  species_one: 1 tegund
+  saved: Komið í bókina.
+  book: Loggbókin þín
+  more: Allt sem loggbókin gerir
+  extras:
+  - icon: mic
+    t: Eða segðu bara frá
+    d: Segðu símanum frá köfuninni og horfðu á eyðublaðið fylla sig út sjálft.
+  - icon: camera
+    t: Eða taktu mynd
+    d: Beindu myndavélinni að gömlu pappírsloggbókinni og fáðu kafanirnar þínar aftur, síðu fyrir síðu.
+  - icon: bt
+    t: Eða láttu tölvuna um það
+    d: Sæktu kafanir úr flestum köfunartölvum með Bluetooth, eða beint úr Apple Watch Ultra.
+replay:
+  title: Spilaðu svo *köfunina* aftur.
+  lede: Dýptarferillinn úr köfunartölvunni, með hverri mynd og hverju dýri á réttri mínútu. Renndu fingrinum eftir honum.
+  label: Fara í gegnum köfunina
+  depth: Dýpi
+  time: Mínúta
+  temp: Vatnshiti
+  moments:
+  - t: Niður línuna
+    d: Gas í fjörutíu mínútur og ekkert sem liggur á.
+  - t: Flakið birtist úr blámanum
+    d: Stefnið er á 27 metrum.
+  - t: Hawksbill-skjaldbaka, sallaróleg
+    d: Át svamp í sex mínútur og lét sem hún sæi engan.
+  - t: Spanish shawl uppi á rifinu
+    d: Þriggja sentímetra bertálkni. Allur báturinn beið í röð.
+  - t: Öryggisstopp
+    d: Þrjár mínútur á fimm metrum, með augun upp á við.
+  photo_alts:
+  - Mantaskata ber við sólina
+  - Stefni á flaki á hvítum sandi
+  - Kafari tekur mynd af hawksbill-skjaldböku
+  - Fjólublár og appelsínugulur bertálkni
+  - Sólargeislar yfir hákarli
+  more: Allar leiðir til að koma köfunum inn
+colour:
+  title: Fáðu *rauða litinn* aftur.
+  lede: Vatnið gleypir hlýju litina fyrst. Laga liti reiknar út hvað sjórinn tók úr hverri mynd og skilar því. Frummyndin helst nákvæmlega eins og þú tókst hana.
+  before: Óbreytt
+  after: Löguð
+  strength: Styrkur
+  compare: Dragðu til að bera saman
+  pick: Prófa aðra mynd
+  own: Prófa þína mynd
+  own_note: Myndin þín fer ekki úr tækinu. Engu er hlaðið upp.
+  alts:
+  - Kórall á rifi með grænum blæ
+  - Skjaldbaka hvílir sig á hreinsistöð
+  - Flak á hafsbotni
+globe:
+  title: Heimurinn þinn, að mestu *neðansjávar*.
+  lede: Hvert ljós á hnettinum er raunverulegur köfunarstaður. Skráðu köfun og hún bætist á kortið þitt. Ýttu svo á spilun og horfðu á áralöng ferðalög líða hjá í réttri röð.
+  play: Spila kafaraævi
+  stop: Gera hlé
+  drag: Dragðu til að snúa hnettinum
+  stops:
+  - Stoney Cove, Englandi
+  - Dahab, Egyptalandi
+  - Marsa Alam, Egyptalandi
+  - Kona, Havaí
+  - Sipadan, Malasíu
+  - Palá
+  counter: 'Kafanir: {n}'
+  credit: Köfunarstaðir © OpenStreetMap contributors
+  more: Kort, tölfræði og áfangar
+torch:
+  title: Það er alltaf eitthvað *eftir að finna*.
+  lede: 'Þrjátíu metra dýpi og dagsbirtan farin. Lýstu í kringum þig: appið heldur lista yfir það sem þú hefur séð og sýnir þér í rólegheitum það sem þú átt eftir.'
+  hint_mouse: Færðu ljósið með músinni
+  hint_touch: Færðu ljósið með fingri
+  found: 'Fundin dýr: {n} af {x}'
+  all: Öll fundin. Það er áfangi.
+  medal_note: Einn af 246 áföngum, sumir þeirra eru faldir
+  reveal: Kveikja ljósin
+plan:
+  title: Allt klárt fyrir *stóra skrefið*.
+  lede: Rifjaðu upp handmerkin í bílnum, athugaðu tíma án afþrýstistopps í bátnum og farðu upphátt yfir félagaskoðunina á dekkinu.
+  quiz_title: Hvað er félaginn að segja þér?
+  quiz_right: Rétt. {x}
+  quiz_wrong: Ekki alveg. Þetta er „{x}“.
+  quiz_next: Næsta merki
+  quiz_more: Öll 57 merkin á myndskeiðum
+  planner_title: Hvað máttu vera lengi?
+  planner_depth: Dýpi
+  planner_gas: Gas
+  planner_gases:
+  - Loft
+  - EAN32
+  - EAN36
+  planner_unit: mín.
+  planner_label: tími án afþrýstistopps
+  planner_deep: Of djúpt fyrir þessa blöndu
+  planner_note: Á við fyrstu köfun dagsins og er til hjálpar við skipulag. Fylgdu alltaf köfunartölvunni þinni og þjálfun.
+  check_title: Félagaskoðunin, lesin upphátt
+  check:
+  - Flotvesti
+  - Lóð
+  - Sylgjur
+  - Loft
+  - Lokaskoðun
+  check_note: 'Blautar hendur þurfa ekki að snerta símann: hann les hvert skref og bíður eftir þér.'
+  more: Allt til að skipuleggja ferð
+devices:
+  title: Ein loggbók. *Öll Apple-tækin*.
+  lede: Ekki símaapp sem búið er að teygja á. Á iPad er pláss til að breiða úr köfuninni, Mac er alvöru skrifborð og Apple Watch Ultra kemur með kafanirnar heim af sjálfsdáðum.
+  pick: Sýndu mér
+  views:
+  - Köfun
+  - Tegund
+  - Tölfræði
+  names:
+    iphone: iPhone
+    ipad: iPad
+    duo: iPhone Duo
+    mac: Mac
+    watch: Apple Watch
+  notes:
+    mac: Þrír dálkar, flýtilyklar, draga og sleppa.
+    ipad: Tvær síður hlið við hlið eða ein há. Snúðu og allt raðast upp á nýtt.
+    iphone: Allt innan seilingar fyrir einn þumal, líka blautan.
+    duo: Opnast eins og loggbók, tvær síður í einu.
+    watch: Loggbókin í fljótu bragði og nitroxdýpi með krónunni.
+  alts:
+  - mac: '{app} á Mac: loggbókin, dýptarferillinn og veður dagsins hlið við hlið'
+    ipad: Sama köfun á iPad
+    iphone: Sama köfun á iPhone
+  - mac: Indverskur ljónfiskur á Mac, með stærð, dýpi, útbreiðslu og verndarstöðu
+    ipad: Sama tegund á iPad
+    iphone: Sama tegund á iPhone
+  - mac: 'Tölfræði á Mac: tími í kafi, met og það sem stendur upp úr'
+    ipad: Heimurinn þinn í tölum á iPad
+    iphone: Árið gert upp á iPhone
+  more: Svona passar það hverju tæki
+watch:
+  title: Loggbók
+  when: 214 · 9. des.
+  tiles:
+  - v: '214'
+    l: Kafanir
+  - v: '173'
+    l: Tegundir
+  - v: 181 klst.
+    l: Í kafi
+  - v: 38 m
+    l: Mesta dýpi
+more:
+  title: Og heilmargt *fleira*.
+  lede: 'Veldu það sem vekur forvitni. Slepptu hinu: það bíður þangað til þú þarft á því að halda.'
+  all: Skoða alla eiginleika ({n})
+  ask:
+    t: Spurðu loggbókina
+    d: Venjulegar spurningar, svarað í tækinu þínu.
+    q:
+    - Hvenær sá ég síðast sæhest?
+    - Hvað hef ég kafað oft með Sam niður fyrir 30 metra?
+    - Hvað er kaldasta vatn sem ég hef kafað í?
+    a:
+    - Í Blenny Bay, í köfun nr. 212. Það var þyrnóttur sæhestur, á sandi á 9 metrum.
+    - Fjórtán sinnum. Dýpst fóruð þið við Zenobia, á 38 metra.
+    - '4 °C, í Stoney Cove í febrúar. Þú skrifaðir: „aldrei aftur“.'
+  cards:
+    t: Skírteini sem gaman er að sýna
+    d: Köfunarskírteinin þín, hvert í sínum búningi eftir námskeiði, til taks við afgreiðsluborðið. Þau fara líka í Apple Wallet.
+    names:
+    - Open Water
+    - Rif
+    - Björgun
+    - Flak
+    - Nótt
+    - Djúpköfun
+    - Ljósmyndun
+    - Hellismunni
+    - Ís
+    - Rek
+    - Fríköfun
+    - Divemaster
+  offline:
+    t: Ekkert samband? Ekkert mál.
+    d: Handbókin, loggbókin og skráningin virka öll í köfunarsiglingu úti í ballarhafi. Allt samstillist þegar þú kemst aftur í samband.
+  buddies:
+    t: Sendu félögunum köfunina
+    d: Ein köfun, loggbækur allra. Sendu helstu upplýsingar og myndir til allra sem eru með {app}.
+  share:
+    t: Til þess gert að monta sig
+    d: Gerðu spjald, sögu (story) eða stutta mynd úr köfun eða dýri, beint í tækinu þínu.
+  emergency:
+    t: Hjálp eftir tvo smelli
+    d: Neyðarnúmer þar sem þú ert, tryggingin og upplýsingarnar þínar, allt til staðar án nettengingar.
+  gear:
+    t: Búnaður sem fær sína þjónustu
+    d: Appið telur kafanir á hverju lunga og lætur þig vita þegar komið er að þjónustu.
+  widgets:
+    t: Á heimaskjánum
+    d: Næsta ferð, síðasta köfun og handmerki dagsins.
+  yours:
+    t: Þitt til að taka með
+    d: Flyttu allt út, prentaðu alvöru loggbók eða fáðu öryggisafrit í tölvupósti í hverjum mánuði.
+price:
+  title: Ein áskrift. *Allt* innifalið.
+  lede: Engin þrep, engin læst horn, engar auglýsingar. Prófaðu allt saman í {days} daga áður en þú ákveður þig.
+  yearly: Árlega
+  monthly: Mánaðarlega
+  per_year: á ári
+  per_month: á mánuði
+  yearly_note: Ódýrara en að borga mánaðarlega í heilt ár.
+  items:
+  - Allir eiginleikar, á iPhone, iPad, Mac og Apple Watch
+  - Ótakmarkaðar kafanir, dýr, myndir og myndskeið
+  - Samstilling milli allra tækjanna þinna
+  - Öll handbókin um sjávarlíf, líka án nettengingar
+  - Engar auglýsingar og ekkert selt til neins
+  trial: Til að prófa þarf aðgang en engar greiðsluupplýsingar, svo þú þarft ekki að muna eftir að segja neinu upp.
+  lapse: 'Ef þú hættir er loggbókin áfram þín: þú getur enn lesið hana og flutt út hverja einustu köfun.'
+faq:
+  title: Áður en þú stekkur út í
+  items:
+  - q: Er {app} köfunartölva?
+    a: Nei. Þetta er loggbók. Hún skráir kafanir eftir á og hjálpar þér að skipuleggja þá næstu, en kemur aldrei í stað köfunartölvunnar, þjálfunar þinnar eða dómgreindar.
+  - q: Virkar köfunartölvan mín með appinu?
+    a: Mjög líklega. {app} sækir kafanir með Bluetooth úr mörgum gerðum frá Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi og fleirum. Kafanir úr Garmin-úrum koma inn sem skrár og kafanir úr Apple Watch Ultra koma inn af sjálfu sér.
+    link: features/dive-computers/#models
+  - q: Get ég tekið gömlu loggbókina með mér?
+    a: Já. Flyttu inn UDDF-, Subsurface- og FIT-skrár og töflureikniskrár (CSV), eða taktu myndir af síðunum í pappírsloggbók og farðu yfir það sem appið las áður en þú vistar.
+  - q: Virkar það án nettengingar?
+    a: Já. Skráning, öll loggbókin og tegundahandbókin virka án nettengingar og allt samstillist þegar þú kemst aftur í samband. Aðeins það sem gerist í rauntíma, eins og spár og snjallleit, þarf nettengingu.
+  - q: Hvað gerist eftir prufutímann ({days} daga)?
+    a: Þú getur gerst áskrifandi fyrir {yearly} á ári eða {monthly} á mánuði. Ef þú gerir það ekki verður loggbókin aðeins til lestrar og þú getur áfram flutt hana alla út, hvenær sem þú vilt.
+  - q: Hvert fara myndirnar mínar?
+    a: Í þitt eigið Apple Photos eða iCloud, eftir því hvort þú velur. Við geymum ekki afrit. Ef þú sendir félaga myndir með köfun er þeim afritum eytt eftir 30 daga.
+  - q: Er til Android-útgáfa?
+    a: Ekki eins og er. {app} er gert fyrir iPhone, iPad, Mac og Apple Watch.
+  more: Meiri hjálp
+end:
+  title: Hvar *kafarðu* næst?
+  lede: Taktu með þér loggbók sem man það almennilega.
+footer:
+  features: Eiginleikar
+  explore: Skoða
+  help: Hjálp
+  legal: Lagalegt
+  support: Aðstoð
+  privacy: Persónuvernd
+  terms: Þjónustuskilmálar
+  licence: Leyfi
+  credits: Myndaheimildir
+  about: Meira frá {developer}
+  tagline: Gert af kafara sem gleymdi alltaf hvað fiskurinn hét.
+  copyright: © {year} {developer}
+  trademark: Apple, iPhone, iPad, Mac, Apple Watch og App Store eru vörumerki Apple Inc. Önnur heiti tilheyra eigendum sínum, sem tengjast {app} ekki á neinn hátt.
+notfound:
+  title: Þig hefur rekið af staðnum
+  body: Hér er engin síða, bara óvenjugóður froskfiskur að þykjast vera steinn. Farðu rólega upp á yfirborðið og byrjaðu aftur.
+  back: Aftur upp á yfirborðið
+chapters:
+  title: Allt sem það *gerir*.
+  lede: Allir eiginleikarnir, {n} talsins, í átta stuttum köflum. Leitaðu að þeim sem skiptir þig máli eða flakkaðu um.
+  meta_title: Allir eiginleikar
+  meta_description: 'Allt sem {app} gerir: köfunarloggbók fyrir iPhone, iPad, Mac og Apple Watch með sjávarlífi, köfunartölvum, tölfræði, skipulagi og öryggisafritum.'
+  search: Leita að eiginleikum
+  search_placeholder: Prófaðu „nitrox“, „mynd“ eða „Siri“
+  none: Ekkert passar við þetta. Segðu okkur á aðstoðarsíðunni hvað þú varst að vonast eftir að finna.
+  all: Allt
+  count: 'Eiginleikar: {n}'
+  next: Næsti kafli
+  open: Opna þennan kafla
+  star: Það helsta
+  rest: Og smáatriðin
+  try_it: Prófaðu hér
+  sealife_demo: Skoðaðu 2.280 af dýrunum í handbókinni, beint í vafranum.
+  signals_demo: Öll 57 merkin á myndskeiðum, með spurningaleik til að sjá hvað sat eftir.
+  sea-life:
+    name: Sjávarlíf
+    title: Finndu *nafnið* á því.
+    lede: Þrettán þúsund tegundir, teiknaðar, með lýsingum og til taks án nettengingar, og leit sem fyrirgefur þér að muna bara eftir röndunum.
+    meta_title: Sjávarlíf og fiskagreining fyrir kafara
+    meta_description: Greindu fiska og sjávardýr úr köfuninni meðal 13.000 tegunda. Leitaðu eftir lit, lýsingu eða heiti og haltu lífslista með dagsetningum, stöðum og fjölda.
+  logbook:
+    name: Loggbók
+    title: Köfun, almennilega *skráð*.
+    lede: Þrjátíu sekúndur í bátnum eða klukkutími í sófanum. Hún tekur við eins miklu og þú vilt segja frá og nöldrar aldrei um meira.
+    meta_title: Köfunarloggbók í símanum
+    meta_description: 'Skráðu köfun á nokkrum sekúndum: dragðu dýptarmerkið, segðu frá eða taktu mynd af pappírsloggbókinni. Myndir, gas, veður, ferðir og leit fylgja með.'
+  dive-computers:
+    name: Köfunartölvur
+    title: Láttu tölvuna *um skriftirnar*.
+    lede: Sæktu kafanir með Bluetooth, beint úr Apple Watch Ultra eða úr skrám sem önnur öpp skilja eftir sig.
+    meta_title: Köfunartölvan beint í iPhone
+    meta_description: Sæktu kafanir með Bluetooth úr Shearwater, Suunto, Scubapro, Mares, Oceanic, Cressi o.fl. Flyttu inn úr Apple Watch Ultra, Garmin, Subsurface og UDDF.
+  stats-and-map:
+    name: Tölfræði og kort
+    title: Sjáðu hvað það *safnast saman*.
+    lede: Hvert þú hefur farið, hvað hefur breyst og eitt og annað óvænt. Það segir þér aldrei meira en tölurnar standa undir.
+    meta_title: Köfunartölfræði, kort og áfangar
+    meta_description: Sjáðu alla köfunarstaðina þína á korti, spilaðu kafaraævina, fylgstu með loftnotkun og metum og náðu 246 áföngum í ellefu söfnum.
+  planning:
+    name: Skipulag
+    title: Allt *áður en* þú ferð út í.
+    lede: Ferðin, búnaðurinn, merkin, gasið og spáin, í þeirri röð sem þú þarft á þeim að halda.
+    meta_title: Köfunarskipulag, handmerki og félagaskoðun
+    meta_description: 'Skipuleggðu köfunarferð: tími án afþrýstistopps, aðstæður í sjó, 57 handmerki, upplesin félagaskoðun, pökkunarlisti, þjónusta á búnaði og neyðarnúmer.'
+  sharing:
+    name: Deiling og fólk
+    title: Kafanir eru til þess að *segja frá þeim*.
+    lede: Spjöld og stuttmyndir sem eiga skilið að birtast, og fljótlegri leið til að koma einni köfun í loggbækur allra.
+    meta_title: Deildu köfunum með köfunarfélögunum
+    meta_description: Gerðu deilispjald, sögu eða stutt myndskeið úr köfun eða tegund, sendu kafanir í loggbækur félaganna og haltu síðu um alla sem þú hefur kafað með.
+  devices:
+    name: Í tækjunum þínum
+    title: Á heimavelli á *öllum Apple-skjám*.
+    lede: Hannað sérstaklega fyrir hvert tæki og svo tengt saman með græjum, Siri og öllu hinu sem fylgir heimilinu.
+    meta_title: Köfunarloggbók fyrir iPad, Mac og Apple Watch
+    meta_description: '{app} er hannað fyrir iPhone, iPad, Mac og Apple Watch, með græjum, Siri, Spotlight, Live Activities, Handoff og Health innbyggðu.'
+  your-data:
+    name: Gögnin þín
+    title: Þetta er *þín* loggbók.
+    lede: Hún virkar án nettengingar, samstillist þegar hún getur og fer með þér hvenær sem þú vilt.
+    meta_title: Köfunarloggbók án nettengingar, með afritum
+    meta_description: Skráðu kafanir án nettengingar og samstilltu síðar. Myndirnar eru í þínu Apple Photos eða iCloud. Útflutningur í UDDF, CSV eða PDF og mánaðarleg afrit.
+features:
+  guide:
+    t: Handbók um 13.000 tegundir
+    d: Fiskar, hákarlar, skötur, sniglar, kórallar, krabbar og allt þar á milli, valið af því að kafarar sjá það í raun og veru. Myndir af þeim 3.000 sem oftast eru skráðar eru innbyggðar, svo þær eru til staðar í bátnum án nettengingar.
+  describe:
+    t: Lýstu því, þótt illa sé
+    d: „Flatt grátt kvikindi grafið í sandinn, með hala eins og svipu.“ Snjallleitin les lýsinguna og kemur með bestu ágiskanirnar ásamt myndum. Þú velur það sem þú sást.
+  species-page:
+    t: Síða um hvert dýr
+    d: Raunstærðin við hlið kafara, hvað það lifir djúpt, hvar í heiminum það finnst, hvað það étur og hvort það bítur. Athuganirnar þínar eru efst.
+  looks:
+    t: Karldýr, kvendýr og ungviði
+    d: Sumir fiskar líta út eins og þrjár ólíkar tegundir á einni ævi. Myndir af hverju útliti eru hlið við hlið og þú getur skráð það sem þú sást.
+  any-name:
+    t: Öll nöfn ganga
+    d: Leitaðu eftir almennu heiti, staðbundnu heiti, fræðiheiti, gömlu fræðiheiti eða því sem gæludýrabúðin kallar það. Þau leiða öll að sama dýrinu.
+  colour-search:
+    t: Leit eftir lit
+    d: Veldu litina sem þú manst eftir og handbókin setur líklegustu dýrin fremst.
+  life-list:
+    t: Lífslistinn þinn
+    d: Allar tegundir sem þú hefur skráð, hvenær og hvar þú sást þær fyrst og hve oft síðan.
+  to-find:
+    t: Á eftir að finna
+    d: 'Hin hliðin á listanum: algeng dýr á þínum köfunarslóðum sem þú hefur ekki skráð enn, sýnd sem hljóðlátar skuggamyndir.'
+  nearby:
+    t: Sást í grenndinni
+    d: Það sem aðrir kafarar hafa skráð í kringum þig. Athugunum er deilt nafnlaust, námunduðum að stóru svæði og mánuði, og þær birtast þegar tveimur ber saman.
+  seasons:
+    t: Rétti mánuðurinn
+    d: Hvenær tegundin sést helst á hverjum stað, svo þú getir bókað þegar möntusköturnar eru þar en ekki þegar þær eru farnar.
+  wildlife:
+    t: Hvað lifir þar
+    d: Veldu hvaða stað í heiminum sem er og sjáðu dýrin fimmtíu sem kafarar skrá oftast þar, með merki við þau sem þú hefur þegar séð.
+  count:
+    t: Ein skjaldbaka eða tvö hundruð makrílar
+    d: Skráðu fjöldann með einum smelli og bættu við eigin orðum þegar tala dugar ekki.
+  hazards:
+    t: Passaðu þig á þessum
+    d: Eitraðir broddar, stungur, bit og vont skap eru skýrt merkt á síðunni.
+  conservation:
+    t: Hvernig tegundinni vegnar
+    d: Verndarstaða hverrar tegundar, frá „ekki í hættu“ til „í bráðri hættu“, á kvarða sem þú lest í einni sjónhendingu.
+  just-described:
+    t: Dularfull dýr
+    d: Skráðu lýsingu þegar þú komst aldrei að því hvað þetta var. {app} geymir orðin þín og stingur upp á tegundum síðar.
+  ask-for-species:
+    t: Finnurðu það ekki?
+    d: Sendu beiðni úr dýravalinu og við skoðum hvort hægt sé að bæta tegundinni við.
+  visual:
+    t: Byrjaðu á mynd
+    d: Notaðu Visual Intelligence í iPhone á mynd af dýri til að leita að því í handbókinni.
+  folklore:
+    t: Þjóðsögur
+    d: Prófaðu að leita að hafmeyju. Eða tilteknum íbúa í Loch Ness.
+  quick-log:
+    t: Skráð á nokkrum sekúndum
+    d: Dragðu merkið niður línuna fyrir dýpið, ýttu á tímann og ýttu á það sem þú sást. Staðirnir, félagarnir og gasið sem þú notar oftast bíða þegar tilbúin.
+  voice:
+    t: Segðu það upphátt
+    d: „Tuttugu og tveir metrar, fimmtíu mínútur, á nitrox með Sam, sá froskfisk.“ Eyðublaðið fyllist út um leið og þú talar og lýsir upp það sem það heyrði svo þú getir farið yfir.
+  paper:
+    t: Taktu mynd af pappírsloggbókinni
+    d: Beindu myndavélinni að síðu og appið les skriftina, skiptir síðunni í kafanir og sýnir þér hverja og eina til samþykktar. Það sem er óvíst er merkt með gulu.
+  dive-page:
+    t: Síða um hverja köfun
+    d: 'Ferillinn, myndirnar, dýrin, veðrið og minnispunktarnir þínir, undir mynd sem hæfir köfuninni: rif, flak, nótt, ís, þari og fleira.'
+  photos:
+    t: Myndir þar sem þær urðu til
+    d: Myndir parast við kafanir eftir því hvenær þær voru teknar og festast við dýptarferilinn á réttri mínútu.
+  videos:
+    t: Myndskeið líka
+    d: Myndskeiðin eru við hlið myndanna og spilast beint í köfuninni.
+  colour:
+    t: Laga liti
+    d: Skilar rauðu litunum sem vatnið tók, og sleði ræður hversu mikið. Lagaðu eina mynd eða heila köfun. Frummyndin breytist aldrei.
+  weather:
+    t: Veðrið, geymt en ekki gleymt
+    d: Appið fyllir út skýjafar, lofthita, sólsetur og tungl fyrir hvaða köfun sem er, jafnvel frá níunda áratugnum.
+  gas:
+    t: Gas og kútar
+    d: Loft, nitrox og trimix, fleiri en einn kútur, upphafs- og lokaþrýstingur, og loftnotkunin reiknuð fyrir þig.
+  kinds:
+    t: Köfun með kút, fríköfun og snorkl
+    d: Hver gerð er númeruð og talin sér, og fríkafanir geyma hvert einasta kaf.
+  trips:
+    t: Ferðir og námskeið
+    d: Kafanir raðast sjálfar í ferðir, svo tvær vikur í Rauðahafinu lesast eins og kafli en ekki listi.
+  site-suggestions:
+    t: Það þekkir staðinn
+    d: 'Byrjaðu að skrifa eða stattu í fjörunni: þúsundir köfunarstaða með nöfnum, auk allra sem þú hefur skráð.'
+  story:
+    t: Saga úr minnispunktunum
+    d: Í tækjum með Apple Intelligence geturðu breytt staðreyndum og párinu þínu í stutta og læsilega frásögn. Hún er skrifuð í tækinu þínu.
+  ask:
+    t: Spurðu loggbókina
+    d: „Hvenær sá ég síðast sæhest?“ Spurðu á venjulegu máli í tækjum með Apple Intelligence. Svarið kemur úr þínum eigin köfunum og verður til í tækinu þínu.
+  search-all:
+    t: Ein leit að öllu
+    d: Kafanir, staðir, fólk, dýr, myndir, merki og stillingar, allt úr einum leitarreit.
+  recents:
+    t: Það man hverjir og hvar
+    d: Síðustu félagar, leiðsögumenn, köfunarfyrirtæki og staðir eru einum smelli frá í hverri köfun.
+  merge:
+    t: Sameina og skipta
+    d: Tvær tölvur, ein köfun? Sameinaðu þær og haltu báðum ferlum. Komstu upp í miðju kafi? Skiptu köfuninni í tvennt. Hvort tveggja má afturkalla.
+  stickers:
+    t: Búa til límmiða
+    d: Breyttu köfun í litla mynd með Image Playground, í tækjum sem hafa það.
+  bluetooth:
+    t: Sækja með Bluetooth
+    d: Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Seac, Oceanic, Aqualung, Sherwood, Cressi, Halcyon og fleiri. Paraðu einu sinni og svo er það einn smellur eftir hverja köfun.
+  watch-ultra:
+    t: Apple Watch Ultra, sjálfkrafa
+    d: Kafanir sem úrið skráir koma með dýpi og hitastigi, tilbúnar til að bæta við. Engar snúrur, enginn útflutningur.
+  import:
+    t: Komdu með gömlu loggbókina
+    d: UDDF, Subsurface, FIT og töflureiknar flytjast öll yfir, í bakgrunni, og ekkert er flutt inn tvisvar.
+  garmin:
+    t: Garmin-úr
+    d: 'Flyttu köfunina út úr Garmin Connect sem FIT-skrá og opnaðu hana í {app}: ferill, gastegundir og köf fríkafara fylgja með.'
+  background:
+    t: Heldur áfram án þín
+    d: Langt niðurhal og stór innflutningur halda áfram á meðan þú gerir annað, og framvindan sést á lásskjánum.
+  matching:
+    t: Engar tvítekningar
+    d: Köfun úr tölvunni er pöruð við þá sem þú skráðir í höndunum og fyllir aðeins í eyðurnar.
+  several:
+    t: Tvær tölvur í einni köfun
+    d: Haltu báðum mælingum og skiptu á milli þeirra í línuritinu.
+  open-in:
+    t: Opna í {app}
+    d: Ýttu á köfunarskrá í Mail, Files eða Messages og hún fer beint inn.
+  journey:
+    t: Spilaðu kafaraævina
+    d: Ýttu á spilun og kortið ferðast frá fyrstu köfuninni til þeirrar síðustu á meðan talan hækkar jafnt og þétt.
+  findings:
+    t: Það sem tölurnar tóku eftir
+    d: „Sterkur straumur kostar þig 9 % meira loft.“ „Þú sérð mest með Alex.“ Við hverja niðurstöðu stendur á hve mörgum köfunum hún byggist, og engin birtist fyrr en þær eru orðnar nógu margar.
+  milestones:
+    t: 246 áfangar
+    d: Fyrir kalt vatn, snemmbúna morgna, ný lönd, sameiginlegar kafanir og það að sjá það smáa. Aldrei fyrir að fara dýpra en þú ættir.
+  air-use:
+    t: Loftnotkun
+    d: 'Hvernig hún breytist með árunum og hvað hefur áhrif á hana: straumur, kuldi, dýpi og félagsskapur.'
+  world:
+    t: Heimurinn þinn
+    d: Öll lönd og höf sem þú hefur kafað í, borin saman eftir skyggni, hlýju, einkunnum og nýjum tegundum.
+  year:
+    t: Árið þitt
+    d: Hver köfunardagur er einn reitur, bestu mánuðirnir þínir og það sem var nýtt.
+  buddies-stats:
+    t: Þú og félagarnir
+    d: Hve oft þú hefur kafað með hverjum og einum, hvar og hvað þið sáuð saman.
+  site-pages:
+    t: Síða um hvern stað
+    d: Allar kafanirnar þínar þar, hvað þú hefur séð, hvernig aðstæður eru yfirleitt og með hverjum þú kafaðir.
+  your-sites:
+    t: Staðir hvaðanæva að
+    d: Þúsundir þekktra köfunarstaða á kortinu, og nýir birtast þegar fleiri en einn kafari hefur skráð þá.
+  hidden-medals:
+    t: Faldar orður
+    d: Við kjöftum ekki frá.
+  teaser:
+    t: Eitthvað nýtt á þurru dögunum
+    d: Þegar þú hefur ekki kafað í nokkurn tíma opnast loggbókin með lítilli staðreynd um þínar eigin kafanir.
+  signals:
+    t: 57 handmerki á myndskeiðum
+    d: Sýnd neðansjávar af kafara í fullum búnaði. Hægðu á þeim eða speglaðu þau til að sjá þau frá sjónarhorni félagans.
+  planner:
+    t: Köfunarskipulag
+    d: Tími án afþrýstistopps, súrefnisþrýstingur og besta blandan um leið og þú dregur til dýpið, á lofti, nitrox og í hæð yfir sjávarmáli eða ferskvatni. Þetta er til skipulagningar og kemur aldrei í stað köfunartölvunnar.
+  trip-plan:
+    t: Næsta ferð, öll á einum stað
+    d: Dagsetningar, niðurtalning, hvernig sjórinn er yfirleitt á þeim tíma, spáin þegar nær dregur og hvað þú gætir séð.
+  practise:
+    t: Æfðu merkin
+    d: Síminn leikur félagann. Þú segir hvað merkin þýða.
+  buddy-check:
+    t: Félagaskoðun sem talar
+    d: Les hvert skref upphátt og bíður þar til þú segir að það sé búið, svo blautar hendur snerta aldrei símann.
+  conditions:
+    t: Sjór og himinn
+    d: Vatnshiti, öldur, straumar og vindur á áfangastaðnum, núna og í venjulegu ári.
+  packing:
+    t: Pökkunarlisti
+    d: Skynsamlegur listi til að byrja á, að viðbættum þínum eigin búnaði, og hakað við um leið og það fer í töskuna.
+  emergency:
+    t: Í neyðartilviki
+    d: Réttu númerin þar sem þú ert, þar á meðal neyðarlínur fyrir köfunarslys, og hvað á að gera á meðan beðið er. Virkar án nettengingar, hvaðan sem er í appinu.
+  emergency-details:
+    t: Upplýsingarnar þínar við höndina
+    d: Trygging, heilsufarsupplýsingar og í hvern á að hringja, á einni síðu sem þú getur sýnt. Hún fer ekki úr tækinu nema þú veljir að samstilla hana.
+  gear:
+    t: Búnaður og þjónusta
+    d: Hvert lunga, hver tölva og hver búningur með sinn fjölda kafana, og áminning þegar komið er að þjónustu eða rafhlöðuskiptum.
+  renewals:
+    t: Ekkert rennur út
+    d: Áminning áður en tryggingin, heilsufarsyfirlýsingin eða réttindin renna út.
+  cert-cards:
+    t: Köfunarskírteini
+    d: Fram- og bakhlið allra skírteinanna þinna, á mynd sem hæfir námskeiðinu, nógu stór til að lesa yfir afgreiðsluborð.
+  wallet:
+    t: Skírteini í Apple Wallet
+    d: Bættu skírteini við Wallet og fjöldi kafana þar er alltaf réttur.
+  arrival:
+    t: Áminning við komu
+    d: Ef þú kveikir á þessu býðst {app} til að hefja skráningu þegar þú kemur á stað sem þú hefur kafað á áður. Staðsetning þín fer aldrei úr tækinu.
+  share-studio:
+    t: Deilistúdíóið
+    d: Breyttu köfun, ferð eða dýri í mynd fyrir færslu, sögu (story) eða skilaboð. Þú velur hvað sést og hvað ekki.
+  send-dive:
+    t: Sendu félögunum köfunina
+    d: Deildu helstu upplýsingum um köfunina og myndunum sem þú velur með öllum sem voru með, í næsta nágrenni eða með hlekk. Þau fara yfir hana og hún bætist í loggbókina þeirra. Þau þurfa líka að vera með {app}.
+  buddy-swap:
+    t: Spjaldaskipti við félaga
+    d: Haltu tveimur símum saman og þið eruð komin í loggbækur hvort annars, með mynd og öllu.
+  share-video:
+    t: Stuttmynd um köfunina
+    d: Ferillinn teiknast, dýrin synda inn og pinni dettur á kortið. Tíu til þrjátíu sekúndur, búið til í tækinu þínu.
+  species-cards:
+    t: Montaðu þig af dýrinu
+    d: Spjald um dýrið sjálft, með heitum þess, stærð og staðnum þar sem þú sást það.
+  people:
+    t: Síða um hverja manneskju
+    d: Allar kafanirnar ykkar saman, frá þeirri fyrstu til þeirrar síðustu. Bættu við mynd eða lagaðu nafn í öllum köfunum í einu.
+  contacts:
+    t: Veldu úr tengiliðunum
+    d: Bættu félaga við úr tengiliðaskránni án þess að veita {app} aðgang að öðru í henni.
+  share-from-photos:
+    t: Úr Photos í köfunina
+    d: Deildu myndum með {app} úr Photos-appinu og þær finna réttu köfunina eftir tímanum.
+  community:
+    t: Öðrum köfurum til gagns
+    d: Athuganirnar þínar hjálpa öllum að sjá hvað er á svæðinu, án nafns þíns, nákvæms staðar og dagsetningar. Slökktu á þessu ef þú vilt það síður.
+  iphone:
+    t: iPhone
+    d: Hannað fyrir einn þumal í bát sem ruggar, með stórum hnöppum og gulum takka sem þýðir alltaf skrá köfun.
+  ipad:
+    t: iPad
+    d: Listinn öðrum megin og köfunin hinum megin þegar tækið liggur lárétt, mjó hliðarstika þegar það er lóðrétt og undirskrift með Apple Pencil.
+  mac:
+    t: Mac
+    d: 'Alvöru Mac-app: einn gluggi, hliðarstika, flýtilyklar, draga og sleppa, og hnappur í valmyndastikunni.'
+  watch-app:
+    t: Apple Watch
+    d: Loggbókin í fljótu bragði, úrskífugræjur (complications) fyrir næstu ferð og nitroxdýpi sem þú stillir með krónunni.
+  watch-site:
+    t: Staðurinn á úlnliðnum
+    d: Þegar þú kemur á stað þar sem þú hefur kafað áður getur úrið sýnt hvað þú sást þar síðast.
+  widgets:
+    t: Græjur
+    d: Næsta ferð, síðasta köfun, þennan dag, næsti áfangi, tegund og merki dagsins, í öllum stærðum, á heimaskjánum, lásskjánum, í StandBy og á skjáborði Mac.
+  live-activity:
+    t: Í beinni á köfunardögum
+    d: Yfirborðshléið telur upp á lásskjánum milli kafana.
+  siri:
+    t: Siri og Shortcuts
+    d: Spurðu hvenær þú kafaðir síðast og með hverjum, eða biddu um að skrá köfun.
+  spotlight:
+    t: Í Spotlight
+    d: Kafanirnar, staðirnir og dýrin þín birtast þegar þú leitar í iPhone eða Mac.
+  controls:
+    t: Stjórnstöð (Control Center)
+    d: Skráðu köfun eða opnaðu neyðarsíðuna úr stjórnstöðinni, af lásskjánum eða með Action-hnappinum.
+  focus:
+    t: Fókus fyrir köfunarferðir
+    d: Á meðan kveikt er á ferðafókus (Focus) opnast {app} á ferðinni og geymir aðrar tilkynningar þar til síðar.
+  handoff:
+    t: Handoff
+    d: Byrjaðu í símanum og kláraðu á Mac, nákvæmlega þar sem frá var horfið.
+  health:
+    t: Apple Health
+    d: Vistaðu kafanir sem neðansjávaræfingar ef þú vilt að þær teljist með. Slökkt er á þessu þar til þú biður um það.
+  translation:
+    t: Minnispunktar á hvaða máli sem er
+    d: Minnispunkta eða lýsingu á öðru tungumáli má þýða í tækinu þínu.
+  units:
+    t: Þínar einingar
+    d: Metrar eða fet, bar eða psi, Celsíus eða Fahrenheit, kíló eða pund. Blandaðu þeim eins og þú vilt.
+  languages:
+    t: Dýrin á þínu máli
+    d: Tegundaheiti á tugum tungumála, líka það sem dýrin eru kölluð í landinu þar sem þú sást þau.
+  offline:
+    t: Virkar án nettengingar
+    d: Skráning, loggbókin, myndirnar og tegundahandbókin eru öll í tækinu þínu. Nýjustu spár og snjallleit bíða kurteislega þar til þú kemst aftur í samband.
+  sync:
+    t: Alltaf í takt
+    d: Breyttu á iPad og sjáðu það í símanum. Ef tvö tæki breyta sömu köfun haldast báðar breytingarnar.
+  own-cloud:
+    t: Myndirnar eru áfram þínar
+    d: Þær eru í þínu eigin Apple Photos eða iCloud, eftir því hvort þú velur. Við geymum þær ekki og þú þarft ekki að kaupa neitt geymslupláss.
+  backups:
+    t: Öryggisafrit í þínum höndum
+    d: Heilt afrit vistast í hvaða möppu sem þú velur, augnabliki eftir hverja breytingu.
+  email-backup:
+    t: Öryggisafrit í tölvupósti
+    d: Einu sinni í mánuði, ef þú vilt, færðu hlekk til að sækja allt saman.
+  export:
+    t: Farðu hvenær sem er
+    d: Flyttu út allar kafanir sem UDDF, sem aðrar köfunarloggbækur geta lesið, eða sem töflureikni.
+  printed:
+    t: Prentuð loggbók
+    d: Settu allar kafanirnar, eina ferð eða námskeið upp sem alvöru loggbók í A4 eða Letter, með myndum og plássi fyrir undirskriftir.
+  bin:
+    t: Bakþankar
+    d: Köfunum sem þú eyðir er haldið í þrjátíu daga ef þér skyldi snúast hugur.
+  read-only:
+    t: Aldrei í gíslingu
+    d: Ef áskriftinni lýkur geturðu áfram opnað hverja köfun og flutt allt út.
+  privacy-first:
+    t: Engar auglýsingar, engin rakning
+    d: Ekkert er selt og enginn eltir þig um netið. Notkunartölurnar eru nafnlausar og þú getur slökkt á þeim.
+  big-logbooks:
+    t: Gert fyrir stórar loggbækur
+    d: Prófað með 5.000 köfunum, á eldri tækjum.
+animals:
+  '137206': Græn sæskjaldbaka
+  '220083': Moorish Idol
+  '159559': Ljónfiskur
+  '214557': Hvítuggarifhákarl
+  '217502': Risamúrena
+  '210788': Dagkolkrabbi
+  '764917': Blue Dragon
+  '278243': Doppótt arnarskata
+  '278400': Trúðfiskur
+  '220001': Keisaraengilfiskur
+  '219683': Yellow Tang
+  '220317': Rifsmokkfiskur
+  '212237': Sæhestur
+  '1667027': Mourning Cuttlefish
+  '217529': Borðaáll
+  '217851': Froskfiskur
+  '1026118': Mantaskata
+  '273264': Mandarínfiskur
+  '135301': Brennihvelja
+  '282248': Laufsædreki
+  '220297': Mantisrækja
+search_words:
+  fish: fiskur, fisk, fiski, fisks, fiskar, fiska, fiskum, fiskurinn, fiskinn, fiskarnir
+  shark: hákarl, hákarli, hákarls, hákarlar, hákarla, hákörlum, háfur, háf, háfar, háfa
+  ray: skata, skötu, skötur, skatan, skatna, skötum
+  slug: snigill, snigil, snigli, snigils, sniglar, snigla, sniglum, sæsnigill, sæsnigil, sæsniglar, sæsnigla
+  nudibranch: bertálkni, bertálkna, bertálknar, bertálknum, nektarsnigill, nektarsnigil, nektarsniglar
+  crab: krabbi, krabba, krabbar, kröbbum, krabbadýr, einbúakrabbi, einbúakrabba
+  shrimp: rækja, rækju, rækjur, rækjum, rækjan
+  lobster: humar, humars, humri, humrar, humra, humarinn
+  octopus: kolkrabbi, kolkrabba, kolkrabbar, kolkröbbum, kolkrabbinn
+  squid: smokkfiskur, smokkfisk, smokkfiski, smokkfiskar, smokkfiska, smokkur, smokk, kalmar
+  cuttlefish: blekfiskur, blekfisk, blekfiski, blekfiskar, blekfiska, sepia
+  jellyfish: marglytta, marglyttu, marglyttur, marglyttum, hvelja, hvelju, hveljur
+  coral: kórall, kóral, kóralar, kórala, kórallar, kóralla, kóröllum, kórallinn
+  anemone: sæfífill, sæfífil, sæfífli, sæfíflar, sæfífla, sæfíflum, sæanemóna
+  starfish: krossfiskur, krossfisk, krossfiski, krossfiskar, krossfiska, sæstjarna, sæstjörnu, sæstjörnur
+  urchin: ígulker, ígulkeri, ígulkers, ígulkerið, ígulkerum, sæígull
+  snail: kuðungur, kuðung, kuðungar, kuðunga, sjávarsnigill, sjávarsnigil, sjávarsniglar
+  shell: skel, skeljar, skelin, skeljum, skelja
+  clam: samloka, samloku, samlokur, risaskel, hörpudiskur, hörpudisk, hörpuskel, skelfiskur, skelfisk, kræklingur, krækling
+  worm: ormur, orm, ormi, ormar, orma, ormum, ormurinn
+  sponge: svampur, svamp, svampi, svampar, svampa, svömpum, svampurinn
+  turtle: skjaldbaka, skjaldböku, skjaldbökur, skjaldbökum, skjaldbakan, sæskjaldbaka, sæskjaldböku, sæskjaldbökur
+  snake: snákur, snák, snákar, snáka, slanga, slöngu, slöngur, sæsnákur, sæsnák, sæslanga, sæslöngu, sæslöngur
+  whale: hvalur, hval, hvalir, hvali, hvölum, hvala, hvalurinn
+  dolphin: höfrungur, höfrung, höfrungar, höfrunga, höfrungum, hnísa, hnísu, hnísur
+  seal: selur, sel, selir, seli, sela, selum, sæljón, landselur, útselur
+  eel: áll, ál, álar, ála, álum, állinn
+  seahorse: sæhestur, sæhest, sæhesti, sæhestar, sæhesta, sæhestum, sjóhestur, sjóhest
+  manta: manta, möntu, möntur, mantaskata, mantaskötu, mantaskötur, möntuskata, möntuskötu, möntuskötur, djöflaskata, djöflaskötu
+  stingray: stingskata, stingskötu, stingskötur, brennuskata, brennuskötu
+  moray: múrena, múrenu, múrenur, múrenuáll, múrenuál, múrenuálar, móræna
+  barracuda: barrakúda, barrakúdu, barrakúdur, barrakuda
+  lionfish: ljónfiskur, ljónfisk, ljónfiski, ljónfiskar, ljónfiska, ljónafiskur, ljónafisk, drekafiskur, drekafisk
+  clownfish: trúðfiskur, trúðfisk, trúðfiski, trúðfiskar, trúðfiska, trúðafiskur, trúðafisk, nemó
+  butterflyfish: fiðrildafiskur, fiðrildafisk, fiðrildafiskar, fiðrildafiska, fiðrildisfiskur, fiðrildisfisk
+  parrotfish: páfagaukafiskur, páfagaukafisk, páfagaukafiskar, páfagaukafiska, páfagauksfiskur, páfagauksfisk
+  pufferfish: kúlufiskur, kúlufisk, kúlufiskar, kúlufiska, blöðrufiskur, blöðrufisk, blöðrufiskar, ígulfiskur, ígulfisk
+  hammerhead: sleggjuháfur, sleggjuháf, sleggjuháfar, sleggjuháfa, hamarháfur, hamarháf, hamarháfar, hamarshákarl, hamarhákarl, hamarhákarlar, sleggjuhákarl
+  black: svartur, svört, svart, svartan, svarta, svartir, svartar, svarti, svörtum, dökkur, dökk, dökkt, dökkan, dökkir
+  white: hvítur, hvít, hvítt, hvítan, hvíta, hvítir, hvítar, hvíti, hvítum
+  grey: grár, grá, grátt, gráan, gráa, gráir, gráar, grái, gráum, silfraður, silfruð, silfrað, silfurlitur, silfurlitaður
+  yellow: gulur, gul, gult, gulan, gula, gulir, gular, guli, gulum, gylltur, gyllt, gylltan, gulllitaður
+  orange: appelsínugulur, appelsínugul, appelsínugult, appelsínugulan, appelsínugula, appelsínugulir, appelsínugular, appelsínugulum, rauðgulur, rauðgul, rauðgult
+  red: rauður, rauð, rautt, rauðan, rauða, rauðir, rauðar, rauði, rauðum
+  pink: bleikur, bleik, bleikt, bleikan, bleika, bleikir, bleikar, bleiki, bleikum
+  purple: fjólublár, fjólublá, fjólublátt, fjólubláan, fjólubláa, fjólubláir, fjólubláar, fjólubláum, lillablár, lillablá, lillablátt, lilla
+  blue: blár, blá, blátt, bláan, bláa, bláir, bláar, blái, bláum, ljósblár, ljósblátt, dökkblár, dökkblátt
+  green: grænn, græn, grænt, grænan, græna, grænir, grænar, græni, grænum
+  brown: brúnn, brún, brúnt, brúnan, brúna, brúnir, brúnar, brúni, brúnum, ljósbrúnn, ljósbrúnt
+  tiny: pínulítill, pínulítil, pínulítið, pínulítinn, pínulitlir, pínulitlar, pínulitla, pínkulítill, pínkulítið, örsmár, örsmá, örsmátt, agnarsmár, agnarsmátt
+  small: lítill, lítil, lítið, lítinn, litla, litlir, litlar, litli, litlum, smár, smá, smátt, smáan, smáir
+  big: stór, stórt, stóran, stóra, stórir, stórar, stóri, stórum
+  huge: risastór, risastórt, risastóran, risastóra, risastórir, risastórar, risa, risavaxinn, risavaxin, risavaxið, gríðarstór, gríðarstórt
+  long: langur, löng, langt, langan, langa, langir, langar, langi, löngum
+  thin: mjór, mjó, mjótt, mjóan, mjóa, mjóir, mjóar, þunnur, þunn, þunnt, þunnan, grannur, grönn, grannt, grannan
+  round: kringlóttur, kringlótt, kringlóttan, kringlóttir, hnöttóttur, hnöttótt, hnöttóttan, rúnnaður, feitur, feit, feitt, feitan, feitir
+  flat: flatur, flöt, flatt, flatan, flata, flatir, flatar, flötum
+  striped: röndóttur, röndótt, röndóttan, röndótta, röndóttir, röndóttar, rendur, röndum, rönd, randir, strípur, strípóttur
+  spotted: doppóttur, doppótt, doppóttan, doppótta, doppóttir, doppóttar, doppur, doppum, doppa, blettóttur, blettótt, blettóttan, blettóttir, blettir, bletti, blettum, dílóttur, dílótt, dílar
+  spiky: broddóttur, broddótt, broddóttan, broddar, brodda, broddum, gaddar, gadda, göddum, oddhvass, oddhvasst, stingandi
+  transparent: gegnsær, gegnsæ, gegnsætt, gegnsæjan, gegnsæir, gagnsær, gagnsæ, gagnsætt, glær, glært, glæran
+  legs: fætur, fótum, fótur, fæturnir, lappir, löppum, lappirnar, löpp
+  claws: klær, klóm, kló, gripklær, gripklóm, griptangir, töng, tangir
+  tentacles: þreifarar, þreifara, þreifurum, griparmar, griparma, gripörmum, angar, anga, öngum
+  arms: armar, arma, örmum, armur, handleggir, handleggi
+  wings: vængir, vængi, vængjum, vængur, vængina
+  skip: með, og, í, á, af, úr, um, við, er, var, það, þetta, þessi, sem, ég, sá, sást, mjög, frekar, svona, eins, mikið, margir, margar, mörg, fullt af, líkist, líktist, lítur út eins og, leit út eins og, dýr, dýrið, kvikindi, einhver, eitthvað, einn, ein, eitt
+computers:
+  title: Er þín *á listanum*?
+  lede: '{app} les köfunartölvur frá {m} framleiðendum, {n} gerðir í allt. Ef þín er ekki hér virkar samt hvaða tölva sem er ef appið hennar getur flutt út UDDF-, FIT- eða CSV-skrár.'
+  search: Finndu köfunartölvuna þína
+  placeholder: Perdix, Descent, OSTC…
+  count: 'Köfunartölvur: {n}'
+  none: Ekki á listanum enn. Flyttu út UDDF-, FIT- eða CSV-skrá úr appinu sem fylgir tölvunni, eða skrifaðu okkur og biddu um hana.
+  bluetooth: Með Bluetooth
+  garmin: Úr skrám sem Garmin Connect flytur út
+  apple: Úr Apple Health, af sjálfu sér
+  link: See every dive computer it works with
+sealife:
+  meta_title: 'Sjávarlíf: 2.280 sjávardýr með myndum'
+  meta_description: Leitaðu að 2.280 teiknuðum sjávardýrum eftir nafni, lit eða lýsingu. Sjáðu stærð, dýpi, útbreiðslu, fæðu og heiti hvers dýrs á öðrum tungumálum.
+  title: Heilsaðu upp á *heimafólkið*.
+  lede: Ýttu á dýr og sjáðu það synda. Þetta er smakk af handbókinni í {app}, sem þekkir yfir 13.000 tegundir.
+  search: Leita eftir nafni eða lýsingu
+  placeholder: Lítill appelsínugulur fiskur, arnarskata, langur mjór fiskur…
+  colours: Litir
+  groups_label: Gerð
+  all: Allt
+  sort: Raða
+  sorts:
+  - Sést oftast
+  - A til Ö
+  - Stærstu fyrst
+  - Minnstu fyrst
+  count: 'Dýr: {n}'
+  none: Ekkert hér passar við þetta. Í appinu geturðu lýst dýrinu í einni setningu og gervigreind finnur út hvað það var.
+  reset: Byrja aftur
+  surprise: Komdu mér á óvart
+  close: Loka
+  previous: Fyrra dýr
+  next: Næsta dýr
+  also: Líka kallað
+  size: Verður allt að
+  size_diver: Við hlið kafara
+  size_hand: Við hlið handar
+  depth: Venjulegt dýpi
+  water: Vatnshiti
+  range: Skráð um allan heim
+  habitat: Búsvæði
+  life: Ævilengd
+  life_years: Allt að {n} ár
+  seen: Hve oft það sést
+  seen_rank: Nr. {n} af 2.280
+  care: Farðu varlega
+  assessed: Metið árið {y}.
+  wiki: Lesa meira á Wikipediu
+  ai_title: Í appinu nægir að lýsa því.
+  ai: „Flatt brúnt kvikindi með bláum doppum sem gróf sig í sandinn.“ {app} notar gervigreind til að finna út hvað þú sást úr svona setningu. Þessi síða leitar eftir nafni, lit, stærð og gerð.
+  diet: Fæða
+  looks: Annað útlit þess
+  names: Á öðrum tungumálum
+  names_more: Sýna öll ({n})
+  status: Verndarstaða
+  photo: Teikning byggð á ljósmynd eftir {x}
+  drawing: 'Teikning: {app}'
+  in_app: Sástu svona? Skráðu það í {app}.
+  link: Copy a link
+  copied: Afritað
+  data: Staðreyndir um tegundir koma frá Wikipedia, Wikidata, WoRMS og iNaturalist. Sjá leyfissíðuna.
+  group:
+    fish: Fiskar
+    shark_ray: Hákarlar og skötur
+    nudibranch: Bertálknar og sæsniglar
+    octopus_squid: Kolkrabbar, smokkfiskar og blekfiskar
+    crustacean: Krabbar, rækjur og humrar
+    mammal: Hvalir, höfrungar og selir
+    reptile: Skjaldbökur og sæsnákar
+    cnidarian: Kórallar, sæfíflar og marglyttur
+    echinoderm: Krossfiskar og ígulker
+    snail: Kuðungar
+    bivalve: Samlokur og hörpudiskar
+    worm: Ormar
+    sponge: Svampar
+    tunicate: Möttuldýr
+    flatworm: Flatormar
+    bryozoan: Mosadýr
+    comb_jelly: Kambhveljur
+    chiton: Nökkvar
+  colour:
+    black: Svartur
+    white: Hvítur
+    grey: Grár
+    yellow: Gulur
+    orange: Appelsínugulur
+    red: Rauður
+    pink: Bleikur
+    purple: Fjólublár
+    blue: Blár
+    green: Grænn
+    brown: Brúnn
+  hab:
+    coral_reef: Kóralrif
+    rocky_reef: Klettarif
+    sand: Sandbotn
+    intertidal: Fjara
+    open_water: Opið haf
+    estuary: Árósar
+    seagrass: Sjávargras
+    rubble: Kóralmöl
+    mud: Leðja
+    mangrove: Fenjaviður
+    wall: Veggir
+    kelp: Þari
+    cave: Hellar
+    wreck: Flök
+    deep_water: Djúpsjór
+  diets:
+    invertebrates: Smáir hryggleysingjar
+    fish: Fiskar
+    algae: Þörungar
+    plankton: Svif
+    detritus: Leifar
+    filter_feeder: Það sem rekur hjá
+    sponges: Svampar
+    coral: Kórallar
+    omnivore: Næstum hvað sem er
+    seagrass: Sjávargras
+    carrion: Hræ
+    jellyfish: Marglyttur
+    parasites: Sníkjudýr
+  danger:
+    territorial: Ver svæðið sitt
+    venomous_spines: Eitraðir broddar
+    may_bite: Getur bitið
+    stings: Brennir eða stingur
+    sharp_spines: Hvassir broddar
+    venomous_barb: Eitraður halabroddur
+    venomous_bite: Eitrað bit
+    large_shark: Haltu fjarlægð
+    venomous_dart: Eitruð skutla
+    stinging_bristles: Stingandi burstar
+  iucn:
+    LC: Ekki í hættu
+    NT: Í yfirvofandi hættu
+    VU: Í nokkurri hættu
+    EN: Í hættu
+    CR: Í bráðri hættu
+    DD: Gögn vantar
+    EW: Útdauð í náttúrunni
+    EX: Útdauð
+  iucn_note:
+    LC: Útbreidd og ekki í vanda eins og er.
+    NT: Nálægt því að teljast í hættu.
+    VU: Mikil hætta á að hún deyi út í náttúrunni.
+    EN: Mjög mikil hætta á að hún deyi út í náttúrunni.
+    CR: Gríðarlega mikil hætta á að hún deyi út í náttúrunni.
+    DD: Enginn hefur talið nógu mörg dýr til að geta sagt til um það.
+    EW: Engin dýr eru eftir í náttúrunni.
+    EX: Engin dýr eru eftir.
+  look:
+    male: Karldýr
+    female: Kvendýr
+    juvenile: Ungviði
+signalpage:
+  meta_title: 'Handmerki í köfun: 57 merki á myndskeiðum'
+  meta_description: 'Lærðu 57 handmerki kafara af stuttum neðansjávarmyndskeiðum: OK, vandamál, lítið loft, öryggisstopp og merki fyrir hákarla, skötur, skjaldbökur og fleira.'
+  title: Segðu það með *höndunum*.
+  lede: 57 neðansjávarmerki á myndskeiðum. Horfðu á eitt, hægðu á því, speglaðu það og sjáðu svo hvort þú myndir þekkja það á 18 metrum.
+  groups:
+    all: Öll 57
+    basics: Grunnmerki
+    air: Loft
+    problems: Vandamál
+    life: Sjávarlíf
+  mirror: Séð frá félaga
+  mirror_off: Séð frá þér
+  slow: Hálfur hraði
+  normal: Fullur hraði
+  practise: Æfa
+  practise_lede: Tíu merki. Segðu hvað félaginn er að segja þér.
+  start: Byrja
+  score: '{n} af {x}'
+  score_all: Allt rétt. Við myndum kafa með þér.
+  score_most: Gott. Farðu yfir þau sem þú misstir af.
+  score_few: Best að líta aftur á þau áður en þú ferð út í.
+  again: Aftur
+  stop: Til baka í öll merki
+  question: Merki {n} af {x}
+  note: Merki eru mismunandi milli landa, köfunarsamtaka og köfunarmiðstöðva. Farðu alltaf yfir þau með félaganum áður en þið farið út í.
+  in_app: Þau eru líka í appinu, án nettengingar, fyrir bílferðina á staðinn.
+support:
+  title: Aðstoð
+  meta_title: Aðstoð og samband
+  meta_description: Hjálp með {app}, köfunarloggbókina fyrir iPhone, iPad, Mac og Apple Watch. Spurðu, tilkynntu vandamál eða sendu hugmynd, og manneskja svarar.
+  intro: Sendu skilaboð og þau fara til þess sem býr til {app}. Þú færð yfirleitt svar innan fárra daga.
+  form_title: Skrifaðu okkur
+  kind_label: Um hvað snýst það?
+  kind_question: Spurning
+  kind_idea: Hugmynd
+  kind_bug: Eitthvað er bilað
+  message_label: Skilaboðin þín
+  message_placeholder: Hvað gerðist, eða hvað viltu vita?
+  email_label: Netfangið þitt
+  email_hint: Aðeins notað til að svara þér. Skildu reitinn eftir auðan ef þú þarft ekki svar.
+  send: Senda
+  sending: Sendi…
+  sent: Sent. Takk fyrir.
+  failed: Þetta sendist ekki. Sendu frekar tölvupóst á {email}.
+  too_short: Skrifaðu aðeins meira.
+  bad_email: Þetta netfang virðist ekki vera rétt.
+  email_us: Viltu frekar tölvupóst? Skrifaðu á {email}.
+  topics_title: Stutt svör
+  topics:
+  - q: Hvernig tengi ég köfunartölvuna mína?
+    a: Settu tölvuna í Bluetooth- eða PC-stillingu, farðu svo í Þú, Köfunartölvur í {app} og veldu hana af listanum. Eftir fyrsta skiptið sækir einn smellur nýjar kafanir. Ef hún birtist ekki skaltu athuga hvort kveikt sé á Bluetooth og hvort app framleiðandans sé nokkuð þegar tengt við hana.
+  - q: Hvernig kem ég Garmin-köfununum mínum inn?
+    a: Opnaðu köfunina í Garmin Connect á vefnum, veldu tannhjólið og síðan Export Original. Opnaðu skrána sem þú færð í {app} eða veldu hana í Inn- og útflutningur.
+  - q: Hvernig flyt ég inn gömlu loggbókina?
+    a: Farðu í Þú, Inn- og útflutningur. {app} les UDDF-, Subsurface-, FIT- og CSV-skrár. Fyrir loggbók á pappír velurðu Pappírsloggbók, tekur myndir af síðunum og ferð yfir hverja köfun áður en hún er vistuð.
+  - q: Hvernig segi ég áskriftinni upp?
+    a: Opnaðu Stillingar (Settings) á iPhone eða iPad, ýttu á nafnið þitt, síðan á Subscriptions og veldu {app}. Á Mac opnarðu App Store, smellir á nafnið þitt og svo á Account Settings. Þú heldur öllu til loka tímabilsins sem þú hefur greitt fyrir.
+  - q: Ég keypti áskrift en hún birtist ekki
+    a: Gakktu úr skugga um að tækið noti sama Apple-aðgang (Apple Account) og áskriftin var keypt með og að þú notir sama {app}-aðgang. Opnaðu svo áskriftarsíðuna undir Þú og ýttu á Endurheimta kaup. Ef það dugar ekki skaltu skrifa okkur.
+  - q: Hvernig fæ ég endurgreitt?
+    a: Apple sér um allar greiðslur í App Store. Sæktu um á reportaproblem.apple.com og Apple tekur ákvörðun.
+  - q: Hvernig flyt ég allt út eða eyði öllu?
+    a: Inn- og útflutningur vistar allar kafanirnar þínar í skrá. Til að eyða aðganginum og öllu sem við geymum ferðu í Þú, Aðgangur og samstilling, og velur Eyða aðgangi.
+  - q: Tegund vantar eða staðreynd er röng
+    a: Láttu okkur vita með eyðublaðinu hér að ofan eða notaðu Finnurðu það ekki? í dýravalinu í appinu. Mynd hjálpar.
+  more_title: Það sem allir spyrja um
+legal:
+  updated: Síðast uppfært {date}
+  on_page: Á þessari síðu
+privacy:
+  title: Persónuverndarstefna
+  meta_title: Persónuverndarstefna
+  meta_description: Hvað {app} geymir og hvar, hverjir aðrir koma að og hvernig þú skoðar, flytur út eða eyðir gögnunum. Engar auglýsingar, engin rakning og ekkert selt.
+  lede: '{app} er búið til af {developer}, einum einstaklingi í Bretlandi, sem ber ábyrgð á upplýsingunum þínum. Í stuttu máli: loggbókin er þín, hér eru hvorki auglýsingar né rakning og ekkert er nokkurn tíma selt.'
+  sections:
+  - h: Aðgangurinn þinn
+    p:
+    - Þú þarft aðgang svo hægt sé að samstilla loggbókina og endurheimta hana. Þú skráir þig inn með Apple, Google eða netfanginu þínu. Við geymum netfangið þitt, nafnið þitt ef þú gefur það upp og hvaða innskráningu þú notaðir. Við notum þetta til að halda aðganginum þínum gangandi og til að svara þér, aldrei í markaðsskyni.
+  - h: Loggbókin þín
+    p:
+    - Kafanir, staðir, nöfn fólks, athuganir, réttindi, búnaður og stillingar sem þú skráir eru geymd í tækjunum þínum og einnig á netþjónum okkar hjá Cloudflare, svo tækin þín stemmi og ekkert glatist. Gögnin eru send um dulkóðaða tengingu og eru aðeins notuð til að skila þeim aftur til þín.
+    - Neyðar- og heilsufarsupplýsingar fara ekki úr tækinu nema þú kveikir á samstillingu fyrir þær. Myndir sem þú bætir við félaga og fólk sem þú tengir við tengiliðina þína fara ekki úr tækinu.
+  - h: Myndir og myndskeið
+    p:
+    - 'Myndirnar þínar og myndskeiðin verða áfram hjá þér. Þú velur hvort {app} tengir í þau í Apple Photos eða geymir afrit í þínu eigin iCloud. Við fáum þau aldrei, með einni undantekningu: ef þú hakar við myndir þegar þú sendir einhverjum köfun eru lítil afrit geymd á netþjónum okkar svo hægt sé að sækja þau, og þeim eytt eftir 30 daga.'
+    - Litaleiðrétting, lestur á pappírsloggbók, hlustun á raddskráningu, skrif á köfunarsögu og svör við spurningum um loggbókina fara öll fram í tækinu þínu.
+  - h: Að senda köfun
+    p:
+    - Ef þú sendir köfun með hlekk geta allir sem hafa hlekkinn séð helstu upplýsingar um hana (stað, tíma, dýpi, dýrin og myndirnar sem þú hakaðir við) í 30 daga. Minnispunktar þínir, einkunn og undirskriftir fylgja ekki með. Sending í síma í nágrenninu fer beint úr einum síma í annan.
+  - h: Athuganir og köfunarstaðir
+    p:
+    - Til að sýna köfurum hvað er á svæðinu er athugunum deilt án nafns þíns, námunduðum að um 150 km breiðu svæði og að mánuði, og þær birtast aðeins þegar minnst tveir kafarar hafa tilkynnt sömu tegund þar. Heiti og staðsetning nýs köfunarstaðar birtast öðrum þegar tveir kafarar hafa skráð hann. Þú getur slökkt á deilingu undir Þú, Persónuvernd.
+  - h: Snjallleit
+    p:
+    - Þegar þú lýsir dýri með eigin orðum er lýsingin send um netþjón okkar til Anthropic, þar sem Claude-líkanið stingur upp á hvaða tegund þetta gæti verið. Hún er ekki send með nafni þínu, aðgangi eða staðsetningu, og Anthropic notar hana ekki til að þjálfa líkön sín. Venjuleg leit eftir nafni fer fram í tækinu þínu.
+  - h: Staðsetning
+    p:
+    - '{app} biður aðeins um staðsetningu þína til að stinga upp á köfunarstöðum, sýna hvað er í nágrenninu og sækja aðstæður. Ef þú kveikir á áminningu við komu fylgist iPhone með stöðum sem þú hefur kafað á áður, og það fer aldrei úr tækinu. Til að sækja veður, aðstæður í sjó og kort er staðsetning send til Apple Weather, Apple Maps, NASA POWER eða Copernicus Marine Service, án þess að segja hver þú ert.'
+  - h: Health, Wallet og aðrir Apple-eiginleikar
+    p:
+    - Með þínu leyfi les {app} kafanir, dýpi og vatnshita sem Apple Watch skráði úr Apple Health og vistar kafanirnar þínar þar sem æfingar, en aðeins ef þú kveikir á því. Heilsufarsupplýsingar eru aldrei notaðar til neins annars og þeim er aldrei deilt. Þegar þú bætir skírteini við Apple Wallet fara upplýsingarnar á því til netþjóns okkar aðeins nógu lengi til að undirrita skírteinið og eru ekki geymdar.
+  - h: Öryggisafrit í tölvupósti
+    p:
+    - Ef þú kveikir á mánaðarlegum öryggisafritum er afriti af loggbókinni hlaðið upp og þú færð einkahlekk til niðurhals í tölvupósti. Við geymum tíu nýjustu afritin og eyðum þeim öllum ef þú eyðir aðganginum þínum. Allir sem hafa hlekkinn geta sótt það afrit, svo farðu varlega með tölvupóstinn.
+  - h: Greiðslur
+    p:
+    - Apple sér um allar greiðslur. Við fáum staðfestingu á því að áskrift sé virk, hafi verið endurnýjuð eða endurgreidd, en aldrei greiðslukortaupplýsingar þínar, nafn eða heimilisfang.
+  - h: Hrunskýrslur og tölfræði í appinu
+    p:
+    - Ef appið hrynur fer skýrsla til Sentry, innan Evrópusambandsins, með gerð tækisins og því sem appið var að gera. Hún inniheldur ekkert úr loggbókinni þinni.
+    - '{app} telur einnig hvaða eiginleikar eru notaðir, nafnlaust, með okkar eigin þjónustu hjá Cloudflare. Þar er aldrei neitt sem þú skrifaðir, nöfn, staðir eða nokkuð sem auðkennir þig. Þú getur slökkt á þessu undir Þú, Persónuvernd.'
+  - h: Þessi vefur
+    p:
+    - 'Vefurinn notar engar vefkökur og er án auglýsinga og rakningar. Við teljum heimsóknir með sömu eigin þjónustu: síðuna, vefinn sem þú komst frá, landið og gerð tækisins, án þess að nokkuð sé vistað í tækinu þínu og án nokkurs sem auðkennir þig. Villur á síðu eru tilkynntar til Sentry án persónuupplýsinga. Ef þú velur tungumál man vafrinn þinn það. Mynd sem þú prófar í litasýnidæminu fer aldrei úr tækinu þínu.'
+    opt_out: true
+  - h: Skilaboð sem þú sendir okkur
+    p:
+    - Ef þú skrifar okkur notum við skilaboðin og netfangið þitt til að svara þér og geymum samtalið í tölvupóstinum okkar ef þú skyldir skrifa aftur. Biddu um það og við eyðum því.
+  - h: Hverjir aðrir koma að
+    p:
+    - Cloudflare (netþjónar, geymsla og sending tölvupósts), Apple (innskráning, greiðslur, kort, veður), Google (innskráning, ef þú velur hana), Sentry (villuskýrslur) og Anthropic (snjallleit) vinna úr upplýsingum fyrir okkur, eingöngu til að sinna þessum verkefnum. Sum þeirra eru utan Bretlands og Evrópusambandsins og falla þá undir stöðluðu samningsákvæðin um vernd sem lög krefjast.
+  - h: Hve lengi við geymum gögn
+    p:
+    - Loggbókin þín er geymd á meðan þú ert með aðgang, líka eftir að áskrift lýkur, svo þú getir snúið aftur að henni. Köfunum sem hefur verið eytt má endurheimta í 30 daga. Þegar þú eyðir aðganginum er allt sem tengist honum fjarlægt af netþjónum okkar samstundis og úr öryggisafritum gagnagrunnsins innan 30 daga.
+  - h: Réttindi þín
+    p:
+    - Þú getur skoðað og leiðrétt allt í appinu, flutt það allt út undir Inn- og útflutningur og eytt aðganginum undir Aðgangur og samstilling. Þú getur líka beðið okkur um afrit, leiðréttingu eða eyðingu, eða andmælt því hvernig eitthvað er notað, með því að skrifa á {email}. Ef þú sættir þig ekki við svarið geturðu kvartað til persónuverndaryfirvalda þar sem þú býrð, sem í Bretlandi eru Information Commissioner's Office.
+  - h: Börn
+    p:
+    - '{app} er ekki ætlað börnum yngri en 13 ára og við geymum ekki vísvitandi upplýsingar um þau. Ef þú telur að við gerum það skaltu skrifa okkur og við eyðum þeim.'
+  - h: Breytingar
+    p:
+    - Ef þessi stefna breytist breytist líka dagsetningin efst. Ef breyting skiptir máli lætur appið þig vita áður en hún tekur gildi.
+privacy_opt:
+  counted: Heimsóknir úr þessum vafra eru taldar, nafnlaust.
+  not_counted: Heimsóknir úr þessum vafra eru ekki taldar.
+  out: Ekki telja mínar heimsóknir
+  in: Telja mínar heimsóknir aftur
+terms:
+  title: Þjónustuskilmálar
+  meta_title: Þjónustuskilmálar
+  meta_description: 'Skilmálar fyrir notkun á {app}: aðgangurinn þinn, áskrift og ókeypis prufutími, köfunaröryggi, efnið þitt og á hverju hvor um sig ber ábyrgð.'
+  lede: Þetta eru skilmálarnir milli þín og {developer}, sem býr til {app}, um notkun á appinu, þjónustunni að baki því og þessum vef. Með því að nota þetta samþykkir þú skilmálana.
+  sections:
+  - h: Köfun er á þína ábyrgð
+    p:
+    - '{app} er loggbók og hjálpartæki við skipulag. Það er ekki köfunartölva, forrit til að skipuleggja afþrýstistopp, lækningatæki eða neyðarþjónusta. Köfun getur valdið þér meiðslum eða dauða. Kafaðu innan marka þjálfunar þinnar, notaðu köfunartölvu og gildandi töflur, athugaðu gasið þitt og treystu aldrei á {app} við ákvörðun sem varðar öryggi þitt.'
+    - Tími án afþrýstistopps, gastölur, spár, viðvaranir um tegundir, neyðarnúmer og allt annað í appinu getur verið rangt eða úrelt. Staðfestu allt sem skiptir máli annars staðar. Í neyðartilviki skaltu fyrst hringja í neyðarþjónustu á staðnum.
+  - h: Aðgangurinn þinn
+    p:
+    - Þú þarft aðgang og að hafa náð 13 ára aldri. Ef þú hefur ekki náð lögræðisaldri þar sem þú býrð þarf foreldri eða forráðamaður að samþykkja þessa skilmála fyrir þína hönd. Gættu innskráningarinnar vel og láttu okkur vita ef þú telur að einhver annar hafi notað hana.
+  - h: Prufutími og áskrift
+    p:
+    - Með nýjum aðgangi má nota allt í {days} daga án þess að gefa upp greiðsluupplýsingar. Eftir það kostar áskrift {yearly} á ári eða {monthly} á mánuði, eða það verð sem App Store sýnir fyrir landið þitt.
+    - Þú greiðir með Apple-aðganginum þínum (Apple Account) þegar þú staðfestir kaupin. Áskriftin endurnýjast sjálfkrafa í lok hvers tímabils nema þú slökkvir á endurnýjun að minnsta kosti 24 klukkustundum áður, í stillingum Apple-aðgangsins. Reglur Apple um endurgreiðslur gilda, ásamt hverjum þeim rétti til uppsagnar sem lög veita þér.
+    - Án áskriftar er loggbókin aðeins til lestrar. Þú getur áfram skoðað hana alla og flutt hana út. Ef verðið hækkar lætur Apple þig vita fyrir fram og biður um samþykki þitt þar sem lög krefjast þess.
+  - h: Leyfi til að nota appið
+    p:
+    - Þú mátt nota {app} í þeim Apple-tækjum sem þú átt eða ræður yfir, eins og reglur App Store og staðlaður leyfissamningur Apple heimila. Þú mátt ekki afrita appið, selja það eða taka það í sundur, safna gögnum úr þjónustunni með sjálfvirkum hætti eða nota hana þannig að það skaði aðra eða stöðvi hana. Opnum hugbúnaði og gögnum í appinu fylgja eigin leyfi, sem eru talin upp á leyfissíðunni.
+  - h: Það sem þú setur inn
+    p:
+    - Loggbókin þín, myndir og minnispunktar tilheyra þér. Þú veitir okkur leyfi til að geyma þetta og vinna úr því aðeins að því marki sem þarf til að reka þjónustuna fyrir þig. Athuganir og heiti staða sem er deilt nafnlaust, eins og lýst er í persónuverndarstefnunni, má sameina og sýna öðrum köfurum til frambúðar.
+    - Deildu aðeins því sem þú hefur rétt til að deila og sýndu fólkinu sem þar kemur fyrir tillitssemi.
+  - h: Breytingar og aðgengi að þjónustunni
+    p:
+    - Við leggjum hart að okkur við að halda {app} gangandi en getum ekki lofað því að það verði alltaf aðgengilegt eða gallalaust. Eiginleikar geta breyst. Ef við lokum þjónustunni einhvern tíma látum við þig vita með hæfilegum fyrirvara og gefum þér tíma til að flytja út loggbókina.
+  - h: Að hætta
+    p:
+    - Þú getur eytt aðganginum þínum hvenær sem er. Við getum lokað tímabundið aðgangi sem brýtur gegn þessum skilmálum eða stofnar þjónustunni í hættu, og leyfum þér að flytja út loggbókina nema lög komi í veg fyrir það.
+  - h: Á hverju við berum ábyrgð
+    p:
+    - Ekkert í þessum skilmálum takmarkar ábyrgð okkar á dauða eða líkamstjóni af völdum vanrækslu okkar, á svikum eða á nokkru öðru sem lög heimila okkur ekki að takmarka, og réttindi þín sem neytanda skerðast ekki. Að öðru leyti berum við aðeins ábyrgð á tjóni sem var fyrirsjáanleg afleiðing þess að við brutum þessa skilmála, en ekki á rekstrartjóni. Að því marki sem lög leyfa takmarkast heildarábyrgð okkar gagnvart þér við það sem þú hefur greitt fyrir {app} síðustu tólf mánuði.
+  - h: Lög sem gilda
+    p:
+    - Lög Englands og Wales gilda. Ef þú ert neytandi annars staðar heldurðu þeirri vernd sem lög veita þar sem þú býrð og getur höfðað mál fyrir dómstólum þar.
+  - h: Breytingar á þessum skilmálum
+    p:
+    - Við getum uppfært þessa skilmála. Ef breyting skiptir máli látum við þig vita í appinu áður en hún tekur gildi, og ef þú samþykkir hana ekki geturðu hætt að nota {app} og flutt út loggbókina.
+  - h: Hafa samband
+    p:
+    - Skrifaðu á {email}.
+licence:
+  title: Leyfi
+  meta_title: Leyfi
+  meta_description: Leyfið til að nota {app}, og opni hugbúnaðurinn, letrið, ljósmyndirnar og opnu gögnin sem það er gert með.
+  lede: Samningurinn um notkun appsins og þakkir til fólksins sem á verk í því.
+  app_title: Notkun á {app}
+  app_body: 'Þegar þú sækir {app} í App Store samþykkir þú staðlaðan leyfissamning Apple fyrir notendur (End User Licence Agreement) ásamt þessu frá okkur: {terms}. Í stuttu máli máttu nota appið í Apple-tækjum sem þú átt eða ræður yfir, og þú færð leyfi til að nota það en kaupir það ekki.'
+  app_link: Lesa staðlaðan samning Apple
+  software_title: Opinn hugbúnaður
+  software_body: '{app} notar þessi verkefni. Leyfi þeirra krefjast þess að við segjum frá því, og það gerum við með ánægju.'
+  source_offer: libdivecomputer og LibDCSwift eru notuð samkvæmt LGPL. Til að biðja um frumkóða þeirra eins og hann er notaður í appinu, eða það sem þú þarft til að tengja þau aftur (relink), skaltu skrifa á {email}.
+  data_title: Opin gögn
+  photos_title: Ljósmyndir og teikningar
+  photos_body: 'Dýrateikningarnar eru verk {app}, margar byggðar á ljósmyndum sem deilt er með opnum leyfum. Allir eru nafngreindir hér: {credits}. Köfunarljósmyndirnar á þessum vef eru frá Pexels, eftir ljósmyndarana hér að neðan.'
+  items:
+    libdivecomputer: Talar við köfunartölvur
+    libdcswift: Tengir libdivecomputer við Apple-tæki
+    sentry: Tilkynnir hrun
+    font: Letrið í appinu og á þessum vef
+    osm: Köfunarstaðir. © OpenStreetMap contributors
+    worms: Fræðiheiti og flokkun
+    inaturalist: Hvar og hvenær tegundir sjást, og almenn heiti
+    rls: Hvaða tegundir kafarar skrá á rifjum
+    wikidata: Heiti á mörgum tungumálum og verndarstaða
+    wikipedia: Staðreyndir um tegundir, endurskrifaðar og styttar
+    naturalearth: Útlínur heimsálfanna
+    copernicus: Sjávarhiti, öldur og straumar. Unnið með E.U. Copernicus Marine Service Information
+    nasa: Veður fyrir eldri kafanir, frá POWER-verkefni NASA Langley Research Center
+    appleweather: Veður fyrir nýlegar kafanir og spár
+credits:
+  title: Myndaheimildir
+  meta_title: Myndaheimildir
+  meta_description: Ljósmyndararnir sem deildu myndum með opnum leyfum og hjálpuðu {app} að myndskreyta handbókina um sjávarlíf.
+  lede: Dýrateikningarnar í {app} voru gerðar eftir ljósmyndum, og mörgum þeirra deildi örlátt fólk með opnum leyfum. Hér eru ljósmyndararnir og dýrin sem þeir mynduðu.
+  search: Leita að ljósmyndurum eða dýrum
+  count: 'Myndir: {n}'
+  loading: Sæki listann…
+signals:
+  ok:
+    t: OK
+    d: Þumall og vísifingur mynda hring, hinir fingurnir beinir. Notað sem spurning og svarað á sama hátt.
+  okSurface:
+    t: OK á yfirborðinu
+    d: Báðir handleggir mynda hring fyrir ofan höfuðið, eða önnur höndin flöt ofan á höfðinu.
+  up:
+    t: Fara upp
+    d: Þumall vísar upp. Þetta bindur enda á köfunina; það þýðir ekki „gott“.
+  down:
+    t: Fara niður
+    d: Þumall vísar niður.
+  stop:
+    t: Stopp
+    d: Flatri hönd haldið uppi, lófinn fram.
+  slowDown:
+    t: Hægðu á þér
+    d: Flöt hönd, lófinn niður, klappar rólega niður á við.
+  level:
+    t: Haltu þessu dýpi
+    d: Flöt hönd, lófinn niður, færist til hliðanna.
+  lookAtMe:
+    t: Sjáðu
+    d: Tveir fingur vísa á augun þín og síðan á það sem á að horfa á.
+  stayTogether:
+    t: Höldum hópinn
+    d: Báðum vísifingrum haldið hlið við hlið.
+  direction:
+    t: Í þessa átt
+    d: Flöt hönd vísar leiðina, fingurnir saman.
+  safetyStop:
+    t: Öryggisstopp
+    d: 'Flöt hönd, lófinn niður, og þremur fingrum hinnar handarinnar haldið upp undir hana: þrjár mínútur hér.'
+  followMe:
+    t: Fylgdu mér
+    d: Bentu á þig og sveiflaðu svo hendinni fram í áttina sem þú ætlar.
+  turnAround:
+    t: Snúum við
+    d: Vísifingur vísar upp og teiknar hring í vatnið.
+  comeHere:
+    t: Komdu hingað
+    d: Lófinn upp, fingurnir benda þér að koma nær.
+  watchMe:
+    t: Fylgstu með mér
+    d: Tveir fingur vísa á augu félagans og síðan á þín eigin.
+  danger:
+    t: Hætta
+    d: Krepptum hnefa haldið fram, síðan bent á hættuna.
+  checkBuoyancy:
+    t: Athugaðu flotið
+    d: Bentu á inndælinguna á flotvesti félagans og vaggaðu svo flatri hönd, lófinn niður, rólega upp og niður. Merki fyrir þetta eru mismunandi eftir kennurum.
+  armsStill:
+    t: Hættu að nota hendurnar
+    d: Krossleggðu handleggina á brjóstinu og haltu þeim kyrrum, bentu svo á félagann. Merki fyrir þetta eru mismunandi eftir kennurum.
+  checkAir:
+    t: Hvað áttu mikið loft?
+    d: Tveir fingur slá á opinn lófa, eða bentu á þrýstimæli félagans. Svaraðu með þrýstingnum á fingrunum.
+  barLeft:
+    t: Bör eftir
+    d: Hver fingur er 10 bar, svo sjö fingur þýða 70 bar. Yfir 100 bar gerirðu fyrst T-ið fyrir 100 og bætir svo tugunum við.
+  halfTank:
+    t: 100 bar
+    d: 'Önnur flöt hönd lögð þvert á hina svo úr verði T: um hálfur kútur, eða 1.500 psi. Oft er þá kominn tími til að snúa við.'
+  lowAir:
+    t: 50 bar
+    d: 'Hnefa haldið að brjóstinu: komið niður á varaloftið, um 700 psi. Tími til að halda upp með félaganum.'
+  outOfAir:
+    t: Loftlaus
+    d: Flöt hönd sker þvert yfir hálsinn. Farðu í varalunga félagans.
+  shareAir:
+    t: Deila lofti
+    d: 'Fingur slá á munninn: ég þarf að fá varalunga hjá þér.'
+  problem:
+    t: Eitthvað er að
+    d: Flöt hönd vaggar til hliðanna, síðan er bent á vandamálið.
+  ears:
+    t: Vandamál í eyra
+    d: 'Bentu á eyrað og vaggaðu svo flatri hönd: næ ekki að þrýstijafna.'
+  unwell:
+    t: Mér líður ekki vel
+    d: Fingurnir vísa á þig og teikna stóran sporöskjulaga hring fyrir framan höfuð og líkama.
+  cold:
+    t: Mér er kalt
+    d: Handleggir í kross, eins og þú faðmir þig.
+  cramp:
+    t: Krampi
+    d: Gríptu um vöðvann sem krampinn er í og bentu á hann.
+  distressSurface:
+    t: Hjálp (á yfirborðinu)
+    d: Veifaðu öðrum handleggnum frá hlið til hliðar fyrir ofan höfuðið.
+  shark:
+    t: Hákarl
+    d: Flatri hönd haldið uppréttri á enninu, eins og ugga.
+  hammerhead:
+    t: Sleggjuháfur
+    d: Hnefar sitt hvorum megin við höfuðið.
+  ray:
+    t: Mantaskata
+    d: Báðir handleggir út til hliðanna og blaka rólega eins og vængir.
+  stingray:
+    t: Stingskata
+    d: Önnur flöt hönd svífur yfir hinni, eða fingur slær doppur á handarbakið fyrir bládoppótta skötu.
+  turtle:
+    t: Skjaldbaka
+    d: Önnur höndin flöt ofan á hinni, þumlarnir róa eins og hreifar.
+  dolphin:
+    t: Höfrungur
+    d: Vísifingur gengur í bylgjum fram á við, eins og höfrungur á sundi.
+  seal:
+    t: Selur eða sæljón
+    d: Handleggir beint fram, klappað saman.
+  octopus:
+    t: Kolkrabbi
+    d: Fingurnir hanga niður úr hnefanum og iða.
+  squid:
+    t: Smokkfiskur
+    d: Eins og kolkrabbinn, en fingurnir vísa fram, eins og smokkfiskur syndir.
+  moray:
+    t: Múrena
+    d: Höndin opnast og lokast eins og munnur.
+  crab:
+    t: Krabbi
+    d: Báðar hendur snúa á hlið, fingur og þumlar klípa eins og klær.
+  lobster:
+    t: Humar
+    d: Vísifingur og langatöng beggja handa opnast og lokast eins og skæri.
+  shrimp:
+    t: Rækja
+    d: Vísifingur upp sitt hvorum megin við ennið, eins og langir fálmarar.
+  nudibranch:
+    t: Bertálkni
+    d: Tveir fingur standa upp af handarbaki hinnar handarinnar, eins og hornin á honum.
+  seahorse:
+    t: Sæhestur
+    d: Báðar hendur færast upp og niður, eins og á prikhesti.
+  jellyfish:
+    t: Marglytta
+    d: Önnur höndin slær taktfast, fingurnir opnast og lokast eins og þreifarar.
+  lionfish:
+    t: Ljónfiskur
+    d: Fingur beggja handa glenntir og iða, eins og broddarnir á honum.
+  scorpionfish:
+    t: Sporðdrekafiskur
+    d: Eins og ljónfiskurinn, en með hendurnar ofan á höfðinu.
+  stonefish:
+    t: Steinfiskur
+    d: Hnefi lagður í lófa hinnar handarinnar.
+  barracuda:
+    t: Barrakúda
+    d: Önnur flöt hönd heggur eftir hinum handleggnum.
+  pufferfish:
+    t: Kúlufiskur
+    d: Hendurnar mynda skál saman, færast í sundur og aftur saman, eins og fiskur sem blæs sig út.
+  trumpetfish:
+    t: Trompetfiskur
+    d: Fingurnir hreyfast við munninn eins og þú spilir á trompet.
+  napoleonWrasse:
+    t: Napóleonsfiskur
+    d: Hnefi að enninu, eins og hnúðurinn á honum.
+  triggerfish:
+    t: Gikkfiskur
+    d: Vísifingur beygist, eins og þú takir í gikk.
+  angelfish:
+    t: Engilfiskur
+    d: Teiknaðu geislabaug fyrir ofan höfuðið með einum fingri.
+  tuna:
+    t: Túnfiskur
+    d: Önnur höndin snýst á móti hinni, eins og þú opnir dós og takir lokið af.
+  crocodilefish:
+    t: Krókódílafiskur
+    d: Lófarnir saman, opnast og lokast við fingurgómana eins og langir skoltar.
