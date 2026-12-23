@@ -1063,7 +1063,7 @@ privacy:
     - '{app} telt ook, anoniem, welke functies worden gebruikt, met onze eigen dienst op Cloudflare. Daar zit nooit iets bij wat je hebt getypt, geen namen of plaatsen en niets waaraan je te herkennen bent. Je kunt het uitzetten via Jij › Privacy.'
   - h: Deze website
     p:
-    - 'De website plaatst geen cookies en heeft geen advertenties of trackers. We tellen bezoeken met dezelfde eigen dienst: de pagina, de site waar je vandaan kwam, het land en het soort apparaat. Daarbij wordt niets op je apparaat opgeslagen en leggen we niets vast waaraan je te herkennen bent. Fouten op een pagina worden zonder persoonlijke gegevens aan Sentry gemeld. Als je een taal kiest, onthoudt je browser die. Een foto die je in de kleurdemo uitprobeert, verlaat je apparaat nooit.'
+    - 'De website plaatst geen cookies en heeft geen advertenties of trackers. We tellen bezoeken met dezelfde eigen dienst: de pagina, de site waar je vandaan kwam, het land en het soort apparaat. Daarbij wordt niets op je apparaat opgeslagen en leggen we niets vast waaraan je te herkennen bent. Fouten op een pagina worden zonder persoonlijke gegevens aan onze eigen service gemeld. Als je een taal kiest, onthoudt je browser die. Een foto die je in de kleurdemo uitprobeert, verlaat je apparaat nooit.'
     opt_out: true
   - h: Berichten die je ons stuurt
     p:

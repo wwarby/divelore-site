@@ -1063,7 +1063,7 @@ privacy:
     - '{app} teller også hvilke funksjoner som blir brukt, anonymt, med vår egen tjeneste hos Cloudflare. Tellingen omfatter aldri noe du har skrevet, navn, steder eller noe som identifiserer deg. Du kan slå den av i Deg, Personvern.'
   - h: Dette nettstedet
     p:
-    - 'Nettstedet bruker ingen informasjonskapsler og har verken reklame eller sporing. Vi teller besøk med den samme egne tjenesten: siden, nettstedet du kom fra, landet og typen enhet, uten at noe lagres på enheten din, og uten noe som identifiserer deg. Feil på en side rapporteres til Sentry uten personopplysninger. Hvis du velger et språk, husker nettleseren din det. Et bilde du prøver i fargedemoen, forlater aldri enheten din.'
+    - 'Nettstedet bruker ingen informasjonskapsler og har verken reklame eller sporing. Vi teller besøk med den samme egne tjenesten: siden, nettstedet du kom fra, landet og typen enhet, uten at noe lagres på enheten din, og uten noe som identifiserer deg. Feil på en side rapporteres til den samme tjenesten uten personopplysninger. Hvis du velger et språk, husker nettleseren din det. Et bilde du prøver i fargedemoen, forlater aldri enheten din.'
     opt_out: true
   - h: Meldinger du sender oss
     p:

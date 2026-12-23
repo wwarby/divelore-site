@@ -1063,7 +1063,7 @@ privacy:
     - '{app} zlicza też anonimowo, które funkcje są używane, za pomocą naszej własnej usługi w Cloudflare. Nigdy nie obejmuje to wpisanych przez ciebie treści, imion i nazwisk, miejsc ani niczego, co pozwala cię zidentyfikować. Możesz to wyłączyć w sekcji Ty, Prywatność.'
   - h: Ta strona internetowa
     p:
-    - 'Strona nie zapisuje plików cookie i nie ma reklam ani narzędzi śledzących. Odwiedziny zliczamy tą samą własną usługą: stronę, witrynę, z której przychodzisz, kraj i rodzaj urządzenia. Nic nie jest zapisywane na twoim urządzeniu i nic cię nie identyfikuje. Błędy na stronie są zgłaszane do Sentry bez danych osobowych. Jeśli wybierzesz język, przeglądarka go zapamięta. Zdjęcie wypróbowane w pokazie korekcji kolorów nigdy nie opuszcza twojego urządzenia.'
+    - 'Strona nie zapisuje plików cookie i nie ma reklam ani narzędzi śledzących. Odwiedziny zliczamy tą samą własną usługą: stronę, witrynę, z której przychodzisz, kraj i rodzaj urządzenia. Nic nie jest zapisywane na twoim urządzeniu i nic cię nie identyfikuje. Błędy na stronie są zgłaszane do naszej własnej usługi bez danych osobowych. Jeśli wybierzesz język, przeglądarka go zapamięta. Zdjęcie wypróbowane w pokazie korekcji kolorów nigdy nie opuszcza twojego urządzenia.'
     opt_out: true
   - h: Wiadomości od ciebie
     p:

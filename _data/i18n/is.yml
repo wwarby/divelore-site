@@ -1063,7 +1063,7 @@ privacy:
     - '{app} telur einnig hvaða eiginleikar eru notaðir, nafnlaust, með okkar eigin þjónustu hjá Cloudflare. Þar er aldrei neitt sem þú skrifaðir, nöfn, staðir eða nokkuð sem auðkennir þig. Þú getur slökkt á þessu undir Þú, Persónuvernd.'
   - h: Þessi vefur
     p:
-    - 'Vefurinn notar engar vefkökur og er án auglýsinga og rakningar. Við teljum heimsóknir með sömu eigin þjónustu: síðuna, vefinn sem þú komst frá, landið og gerð tækisins, án þess að nokkuð sé vistað í tækinu þínu og án nokkurs sem auðkennir þig. Villur á síðu eru tilkynntar til Sentry án persónuupplýsinga. Ef þú velur tungumál man vafrinn þinn það. Mynd sem þú prófar í litasýnidæminu fer aldrei úr tækinu þínu.'
+    - 'Vefurinn notar engar vefkökur og er án auglýsinga og rakningar. Við teljum heimsóknir með sömu eigin þjónustu: síðuna, vefinn sem þú komst frá, landið og gerð tækisins, án þess að nokkuð sé vistað í tækinu þínu og án nokkurs sem auðkennir þig. Villur á síðu eru tilkynntar til okkar eigin þjónustu án persónuupplýsinga. Ef þú velur tungumál man vafrinn þinn það. Mynd sem þú prófar í litasýnidæminu fer aldrei úr tækinu þínu.'
     opt_out: true
   - h: Skilaboð sem þú sendir okkur
     p:

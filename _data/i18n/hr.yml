@@ -1063,7 +1063,7 @@ privacy:
     - '{app} i anonimno broji koje se značajke upotrebljavaju, s pomoću naše vlastite usluge na Cloudflareu. To nikad ne uključuje ništa što upišeš, imena, mjesta ni išta što te identificira. Možeš to isključiti pod „Ti”, „Privatnost”.'
   - h: Ova web-stranica
     p:
-    - 'Web-stranica ne postavlja kolačiće i nema oglasa ni alata za praćenje. Posjete brojimo istom vlastitom uslugom: stranicu, web-mjesto s kojeg dolaziš, zemlju i vrstu uređaja, pri čemu se ništa ne pohranjuje na tvoj uređaj i ništa te ne identificira. Pogreške na stranici prijavljuju se Sentryju bez osobnih podataka. Ako odabereš jezik, preglednik ga pamti. Fotografija koju isprobaš u prikazu ispravljanja boja nikad ne napušta tvoj uređaj.'
+    - 'Web-stranica ne postavlja kolačiće i nema oglasa ni alata za praćenje. Posjete brojimo istom vlastitom uslugom: stranicu, web-mjesto s kojeg dolaziš, zemlju i vrstu uređaja, pri čemu se ništa ne pohranjuje na tvoj uređaj i ništa te ne identificira. Pogreške na stranici prijavljuju se našoj vlastitoj usluzi bez osobnih podataka. Ako odabereš jezik, preglednik ga pamti. Fotografija koju isprobaš u prikazu ispravljanja boja nikad ne napušta tvoj uređaj.'
     opt_out: true
   - h: Poruke koje nam šalješ
     p:

@@ -1063,7 +1063,7 @@ privacy:
     - '{app} numără și ce funcții sunt folosite, anonim, prin propriul nostru serviciu de la Cloudflare. Nu include niciodată ce ai scris, nume, locuri sau orice te-ar putea identifica. Poți dezactiva această opțiune din Tu, Confidențialitate.'
   - h: Acest site
     p:
-    - 'Site-ul nu setează cookie-uri și nu are reclame sau instrumente de urmărire. Numărăm vizitele cu același serviciu propriu: pagina, site-ul de pe care ai venit, țara și tipul dispozitivului, fără a stoca nimic pe dispozitivul tău și fără nimic care să te identifice. Erorile dintr-o pagină sunt raportate către Sentry fără date personale. Dacă alegi o limbă, browserul o reține. O poză încercată în demonstrația de culoare nu părăsește niciodată dispozitivul tău.'
+    - 'Site-ul nu setează cookie-uri și nu are reclame sau instrumente de urmărire. Numărăm vizitele cu același serviciu propriu: pagina, site-ul de pe care ai venit, țara și tipul dispozitivului, fără a stoca nimic pe dispozitivul tău și fără nimic care să te identifice. Erorile dintr-o pagină sunt raportate aceluiași serviciu fără date personale. Dacă alegi o limbă, browserul o reține. O poză încercată în demonstrația de culoare nu părăsește niciodată dispozitivul tău.'
     opt_out: true
   - h: Mesajele pe care ni le trimiți
     p:

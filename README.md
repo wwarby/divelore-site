@@ -75,8 +75,7 @@ domain in `CNAME`. There's nothing to deploy by hand and no preview deployments:
 | `www.divelore.app` | The same CNAME; GitHub redirects it to `divelore.app` |
 | `divelore.wwarby.com` | 301 redirect to `divelore.app`, a Cloudflare redirect rule on the wwarby.com zone (proxied) |
 
-Visits are counted by our own anonymous statistics and errors by Sentry (project `divelore-site`), both
-cookie-free, so there is no cookie banner.
+Visits and page errors go to our own anonymous statistics, without cookies, so there is no cookie banner.
 
 `divelore.app` stays the marketing site. If Divelore gets a web app, it goes on its own subdomain
 (`app.divelore.app`) and deploys separately.

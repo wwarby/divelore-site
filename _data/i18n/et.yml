@@ -1063,7 +1063,7 @@ privacy:
     - '{app} loendab ka anonüümselt, milliseid funktsioone kasutatakse, meie enda teenusega Cloudflare''is. Selles ei ole kunagi midagi sinu kirjutatut, nimesid, kohti ega muud, mis sind tuvastaks. Selle saad välja lülitada jaotises Sina, Privaatsus.'
   - h: See veebileht
     p:
-    - 'Veebileht ei kasuta küpsiseid ning sellel ei ole reklaame ega jälitajaid. Loendame külastusi sama enda teenusega: leht, sait, kust tulid, riik ja seadme tüüp. Sinu seadmesse ei salvestata midagi ja miski ei tuvasta sind. Lehel tekkinud vigadest teatatakse Sentryle ilma isikuandmeteta. Kui valid keele, jätab brauser selle meelde. Foto, mida proovid värvide näidises, ei lahku kunagi sinu seadmest.'
+    - 'Veebileht ei kasuta küpsiseid ning sellel ei ole reklaame ega jälitajaid. Loendame külastusi sama enda teenusega: leht, sait, kust tulid, riik ja seadme tüüp. Sinu seadmesse ei salvestata midagi ja miski ei tuvasta sind. Lehel tekkinud vigadest teatatakse meie enda teenusele ilma isikuandmeteta. Kui valid keele, jätab brauser selle meelde. Foto, mida proovid värvide näidises, ei lahku kunagi sinu seadmest.'
     opt_out: true
   - h: Sõnumid, mille meile saadad
     p:

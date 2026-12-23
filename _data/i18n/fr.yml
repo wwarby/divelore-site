@@ -1063,7 +1063,7 @@ privacy:
     - '{app} compte aussi les fonctions utilisées, de façon anonyme, au moyen de notre propre service hébergé chez Cloudflare. Cela ne comprend jamais ce que vous avez saisi, ni noms, ni lieux, ni quoi que ce soit qui vous identifie. Vous pouvez le désactiver dans Vous, Confidentialité.'
   - h: Ce site web
     p:
-    - 'Le site ne dépose aucun cookie et ne contient ni publicité ni pisteurs. Nous comptons les visites avec ce même service qui nous appartient : la page, le site d’où vous venez, le pays et le type d’appareil, sans rien stocker sur votre appareil et sans rien qui vous identifie. Les erreurs survenues sur une page sont signalées à Sentry sans données personnelles. Si vous choisissez une langue, votre navigateur s’en souvient. Une photo que vous essayez dans la démonstration des couleurs ne quitte jamais votre appareil.'
+    - 'Le site ne dépose aucun cookie et ne contient ni publicité ni pisteurs. Nous comptons les visites avec ce même service qui nous appartient : la page, le site d’où vous venez, le pays et le type d’appareil, sans rien stocker sur votre appareil et sans rien qui vous identifie. Les erreurs survenues sur une page sont signalées au même service, sans données personnelles. Si vous choisissez une langue, votre navigateur s’en souvient. Une photo que vous essayez dans la démonstration des couleurs ne quitte jamais votre appareil.'
     opt_out: true
   - h: Les messages que vous nous envoyez
     p:

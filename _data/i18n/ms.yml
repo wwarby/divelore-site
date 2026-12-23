@@ -1063,7 +1063,7 @@ privacy:
     - '{app} juga mengira ciri yang digunakan, tanpa nama, menggunakan perkhidmatan kami sendiri di Cloudflare. Ia tidak sekali-kali merangkumi apa-apa yang anda taip, nama, tempat atau apa-apa yang mengenal pasti anda. Anda boleh mematikannya di Anda › Privasi.'
   - h: Laman web ini
     p:
-    - 'Laman web ini tidak menetapkan kuki dan tiada iklan atau penjejak. Kami mengira lawatan dengan perkhidmatan kami sendiri yang sama: halaman, laman asal anda, negara dan jenis peranti, tanpa menyimpan apa-apa pada peranti anda dan tanpa apa-apa yang mengenal pasti anda. Ralat pada halaman dilaporkan kepada Sentry tanpa butiran peribadi. Jika anda memilih bahasa, pelayar anda mengingatinya. Foto yang anda cuba dalam demo warna tidak sekali-kali meninggalkan peranti anda.'
+    - 'Laman web ini tidak menetapkan kuki dan tiada iklan atau penjejak. Kami mengira lawatan dengan perkhidmatan kami sendiri yang sama: halaman, laman asal anda, negara dan jenis peranti, tanpa menyimpan apa-apa pada peranti anda dan tanpa apa-apa yang mengenal pasti anda. Ralat pada halaman dilaporkan kepada perkhidmatan kami sendiri tanpa butiran peribadi. Jika anda memilih bahasa, pelayar anda mengingatinya. Foto yang anda cuba dalam demo warna tidak sekali-kali meninggalkan peranti anda.'
     opt_out: true
   - h: Mesej yang anda hantar kepada kami
     p:

@@ -1063,7 +1063,7 @@ privacy:
     - '{app} cũng đếm xem những tính năng nào được dùng, một cách ẩn danh, bằng dịch vụ của chính chúng tôi trên Cloudflare. Số liệu không bao giờ gồm nội dung bạn đã gõ, tên, địa điểm hay bất cứ thứ gì nhận dạng bạn. Bạn có thể tắt trong Cá nhân, Quyền riêng tư.'
   - h: Trang web này
     p:
-    - 'Trang web không đặt cookie, không có quảng cáo hay trình theo dõi. Chúng tôi đếm lượt truy cập bằng chính dịch vụ nói trên: trang được xem, trang web bạn đến từ đó, quốc gia và loại thiết bị, không lưu gì trên thiết bị của bạn và không có gì nhận dạng bạn. Lỗi trên trang được báo cho Sentry mà không kèm thông tin cá nhân. Nếu bạn chọn ngôn ngữ, trình duyệt sẽ ghi nhớ lựa chọn đó. Ảnh bạn thử trong phần minh họa sửa màu không bao giờ rời khỏi thiết bị.'
+    - 'Trang web không đặt cookie, không có quảng cáo hay trình theo dõi. Chúng tôi đếm lượt truy cập bằng chính dịch vụ nói trên: trang được xem, trang web bạn đến từ đó, quốc gia và loại thiết bị, không lưu gì trên thiết bị của bạn và không có gì nhận dạng bạn. Lỗi trên trang được báo cho dịch vụ riêng của chúng tôi mà không kèm thông tin cá nhân. Nếu bạn chọn ngôn ngữ, trình duyệt sẽ ghi nhớ lựa chọn đó. Ảnh bạn thử trong phần minh họa sửa màu không bao giờ rời khỏi thiết bị.'
     opt_out: true
   - h: Tin nhắn bạn gửi cho chúng tôi
     p:

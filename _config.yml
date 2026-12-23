@@ -42,12 +42,6 @@ api: https://api.divelore.app
 privacy_updated: 2026-12-23
 terms_updated: 2026-12-23
 
-# Error reporting: Sentry project divelore-site. The loader key is the
-# project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
-sentry:
-  project: divelore-site
-  loader_key: 93dfaa165e83f5b4a0eb85b40f743092
-
 # Languages live in _data/languages.yml and their text in _data/i18n/<code>.yml.
 default_lang: en
 

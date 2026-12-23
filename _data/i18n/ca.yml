@@ -1063,7 +1063,7 @@ privacy:
     - '{app} també compta quines funcions es fan servir, de manera anònima, amb un servei propi a Cloudflare. No inclou mai res que hagis escrit, ni noms, ni llocs, ni res que t’identifiqui. Ho pots desactivar a “Tu”, “Privacitat”.'
   - h: Aquest web
     p:
-    - 'El web no instal·la galetes i no té anuncis ni rastrejadors. Comptem les visites amb el mateix servei propi: la pàgina, el lloc web d’on vens, el país i el tipus de dispositiu, sense desar res al teu dispositiu ni res que t’identifiqui. Els errors d’una pàgina es comuniquen a Sentry sense dades personals. Si tries un idioma, el navegador el recorda. Una foto que provis a la demostració de color no surt mai del teu dispositiu.'
+    - 'El web no instal·la galetes i no té anuncis ni rastrejadors. Comptem les visites amb el mateix servei propi: la pàgina, el lloc web d’on vens, el país i el tipus de dispositiu, sense desar res al teu dispositiu ni res que t’identifiqui. Els errors d’una pàgina es comuniquen al nostre propi servei sense dades personals. Si tries un idioma, el navegador el recorda. Una foto que provis a la demostració de color no surt mai del teu dispositiu.'
     opt_out: true
   - h: Missatges que ens envies
     p:

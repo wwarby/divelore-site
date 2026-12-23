@@ -1063,7 +1063,7 @@ privacy:
     - '{app} také anonymně počítá, které funkce se používají, a to pomocí naší vlastní služby na platformě Cloudflare. Nikdy to nezahrnuje nic, co napíšete, jména, místa ani nic, co by vás identifikovalo. Vypnout to můžete v části Profil › Soukromí.'
   - h: Tento web
     p:
-    - 'Web neukládá žádné soubory cookie a nemá reklamy ani sledovací nástroje. Návštěvy počítáme stejnou vlastní službou: stránku, web, ze kterého přicházíte, zemi a typ zařízení. Do vašeho zařízení se přitom nic neukládá a nic vás neidentifikuje. Chyby na stránce se hlásí službě Sentry bez osobních údajů. Pokud si zvolíte jazyk, prohlížeč si ho zapamatuje. Fotka, kterou vyzkoušíte v ukázce opravy barev, nikdy neopustí vaše zařízení.'
+    - 'Web neukládá žádné soubory cookie a nemá reklamy ani sledovací nástroje. Návštěvy počítáme stejnou vlastní službou: stránku, web, ze kterého přicházíte, zemi a typ zařízení. Do vašeho zařízení se přitom nic neukládá a nic vás neidentifikuje. Chyby na stránce se hlásí naší vlastní službě bez osobních údajů. Pokud si zvolíte jazyk, prohlížeč si ho zapamatuje. Fotka, kterou vyzkoušíte v ukázce opravy barev, nikdy neopustí vaše zařízení.'
     opt_out: true
   - h: Zprávy, které nám pošlete
     p:

@@ -1063,7 +1063,7 @@ privacy:
     - '{app} juga menghitung fitur mana yang digunakan, secara anonim, dengan layanan kami sendiri di Cloudflare. Hitungan itu tidak pernah memuat apa pun yang kamu ketik, nama, tempat, atau apa pun yang mengidentifikasimu. Kamu bisa mematikannya di Saya, Privasi.'
   - h: Situs web ini
     p:
-    - 'Situs web ini tidak memasang cookie dan tidak memiliki iklan atau pelacak. Kami menghitung kunjungan dengan layanan kami sendiri yang sama: halaman, situs asalmu, negara, dan jenis perangkat, tanpa menyimpan apa pun di perangkatmu dan tanpa apa pun yang mengidentifikasimu. Kesalahan di halaman dilaporkan ke Sentry tanpa data pribadi. Jika kamu memilih bahasa, browser mengingatnya. Foto yang kamu coba di demo warna tidak pernah keluar dari perangkatmu.'
+    - 'Situs web ini tidak memasang cookie dan tidak memiliki iklan atau pelacak. Kami menghitung kunjungan dengan layanan kami sendiri yang sama: halaman, situs asalmu, negara, dan jenis perangkat, tanpa menyimpan apa pun di perangkatmu dan tanpa apa pun yang mengidentifikasimu. Kesalahan di halaman dilaporkan ke layanan yang sama tanpa data pribadi. Jika kamu memilih bahasa, browser mengingatnya. Foto yang kamu coba di demo warna tidak pernah keluar dari perangkatmu.'
     opt_out: true
   - h: Pesan yang kamu kirim ke kami
     p:

@@ -1063,7 +1063,7 @@ privacy:
     - '{app} conta inoltre quali funzioni vengono usate, in forma anonima, con un nostro servizio su Cloudflare. Non include mai nulla di quello che hai scritto, né nomi, luoghi o altro che ti identifichi. Puoi disattivarlo in Tu, Privacy.'
   - h: Questo sito web
     p:
-    - 'Il sito non imposta cookie e non ha pubblicità né tracker. Contiamo le visite con lo stesso nostro servizio: la pagina, il sito da cui arrivi, il Paese e il tipo di dispositivo, senza memorizzare nulla sul tuo dispositivo e senza nulla che ti identifichi. Gli errori di una pagina vengono segnalati a Sentry senza dati personali. Se scegli una lingua, il tuo browser la ricorda. Una foto che provi nella demo dei colori non lascia mai il tuo dispositivo.'
+    - 'Il sito non imposta cookie e non ha pubblicità né tracker. Contiamo le visite con lo stesso nostro servizio: la pagina, il sito da cui arrivi, il Paese e il tipo di dispositivo, senza memorizzare nulla sul tuo dispositivo e senza nulla che ti identifichi. Gli errori di una pagina vengono segnalati al nostro servizio senza dati personali. Se scegli una lingua, il tuo browser la ricorda. Una foto che provi nella demo dei colori non lascia mai il tuo dispositivo.'
     opt_out: true
   - h: Messaggi che ci invii
     p:

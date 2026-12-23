@@ -1063,7 +1063,7 @@ privacy:
     - O {app} também conta, de forma anónima, que funcionalidades são utilizadas, através de um serviço nosso alojado na Cloudflare. Nunca inclui nada que tenha escrito, nomes, locais ou qualquer elemento que o identifique. Pode desativar esta contagem em Perfil, Privacidade.
   - h: Este site
     p:
-    - 'O site não instala cookies e não tem anúncios nem rastreadores. Contamos as visitas com o mesmo serviço próprio: a página, o site de onde veio, o país e o tipo de dispositivo, sem guardar nada no seu dispositivo e sem nada que o identifique. Os erros numa página são comunicados à Sentry sem dados pessoais. Se escolher um idioma, o seu navegador memoriza-o. Uma fotografia que experimente na demonstração de cor nunca sai do seu dispositivo.'
+    - 'O site não instala cookies e não tem anúncios nem rastreadores. Contamos as visitas com o mesmo serviço próprio: a página, o site de onde veio, o país e o tipo de dispositivo, sem guardar nada no seu dispositivo e sem nada que o identifique. Os erros numa página são comunicados ao mesmo serviço sem dados pessoais. Se escolher um idioma, o seu navegador memoriza-o. Uma fotografia que experimente na demonstração de cor nunca sai do seu dispositivo.'
     opt_out: true
   - h: Mensagens que nos envia
     p:

@@ -1063,7 +1063,7 @@ privacy:
     - '{app} taip pat anonimiškai skaičiuoja, kurios funkcijos naudojamos; tam naudojame savo pačių paslaugą, veikiančią Cloudflare. Į šiuos duomenis niekada neįtraukiama nieko, ką įvedėte, jokių vardų, vietų ar ko nors, kas leistų nustatyti jūsų tapatybę. Tai galite išjungti skiltyje „Jūs“ › „Privatumas“.'
   - h: Ši svetainė
     p:
-    - 'Svetainė nenaudoja slapukų, joje nėra reklamų ar sekiklių. Apsilankymus skaičiuojame ta pačia savo paslauga: puslapį, svetainę, iš kurios atėjote, šalį ir įrenginio tipą. Jūsų įrenginyje niekas neįrašoma, ir nėra nieko, kas leistų nustatyti jūsų tapatybę. Apie puslapio klaidas pranešama Sentry be asmens duomenų. Jei pasirenkate kalbą, ją įsimena jūsų naršyklė. Spalvų taisymo demonstracijoje išbandyta nuotrauka niekada nepalieka jūsų įrenginio.'
+    - 'Svetainė nenaudoja slapukų, joje nėra reklamų ar sekiklių. Apsilankymus skaičiuojame ta pačia savo paslauga: puslapį, svetainę, iš kurios atėjote, šalį ir įrenginio tipą. Jūsų įrenginyje niekas neįrašoma, ir nėra nieko, kas leistų nustatyti jūsų tapatybę. Apie puslapio klaidas pranešama tai pačiai tarnybai be asmens duomenų. Jei pasirenkate kalbą, ją įsimena jūsų naršyklė. Spalvų taisymo demonstracijoje išbandyta nuotrauka niekada nepalieka jūsų įrenginio.'
     opt_out: true
   - h: Mums siunčiamos žinutės
     p:

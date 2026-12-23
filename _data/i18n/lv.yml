@@ -1063,7 +1063,7 @@ privacy:
     - '{app} arī anonīmi skaita, kuras funkcijas tiek izmantotas, ar mūsu pašu pakalpojumu, kas darbojas Cloudflare platformā. Tajā nekad netiek iekļauts nekas tevis rakstīts, ne vārdi, ne vietas, ne cita informācija, kas tevi identificē. To var izslēgt sadaļā Profils, Privātums.'
   - h: Šī vietne
     p:
-    - 'Vietne neizveido sīkfailus, un tajā nav reklāmu vai izsekotāju. Apmeklējumus skaitām ar to pašu savu pakalpojumu: lapu, vietni, no kuras ieradies, valsti un ierīces veidu, neko nesaglabājot tavā ierīcē un neko tādu, kas tevi identificē. Par kļūdām lapā tiek ziņots Sentry bez personas datiem. Ja izvēlies valodu, to atceras tava pārlūkprogramma. Fotoattēls, ko izmēģini krāsu demonstrācijā, nekad nepamet tavu ierīci.'
+    - 'Vietne neizveido sīkfailus, un tajā nav reklāmu vai izsekotāju. Apmeklējumus skaitām ar to pašu savu pakalpojumu: lapu, vietni, no kuras ieradies, valsti un ierīces veidu, neko nesaglabājot tavā ierīcē un neko tādu, kas tevi identificē. Par kļūdām lapā tiek ziņots mūsu pašu pakalpojumam bez personas datiem. Ja izvēlies valodu, to atceras tava pārlūkprogramma. Fotoattēls, ko izmēģini krāsu demonstrācijā, nekad nepamet tavu ierīci.'
     opt_out: true
   - h: Ziņas, ko mums sūti
     p:

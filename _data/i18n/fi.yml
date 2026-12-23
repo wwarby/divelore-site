@@ -1063,7 +1063,7 @@ privacy:
     - '{app} laskee myös nimettömästi, mitä ominaisuuksia käytetään, omalla palvelullamme Cloudflaressa. Tiedoissa ei ole koskaan mitään kirjoittamaasi, nimiä, paikkoja eikä mitään, mistä sinut voisi tunnistaa. Voit poistaa tämän käytöstä kohdassa Sinä, Tietosuoja.'
   - h: Tämä verkkosivusto
     p:
-    - 'Sivusto ei aseta evästeitä, eikä siinä ole mainoksia tai seurantaa. Laskemme käynnit samalla omalla palvelullamme: sivun, sivuston, jolta tulit, maan ja laitteen tyypin. Laitteellesi ei tallenneta mitään, eikä sinua voi tunnistaa tiedoista. Sivun virheistä lähetetään raportti Sentrylle ilman henkilötietoja. Jos valitset kielen, selaimesi muistaa sen. Kuva, jota kokeilet värienkorjauksen esittelyssä, ei koskaan poistu laitteeltasi.'
+    - 'Sivusto ei aseta evästeitä, eikä siinä ole mainoksia tai seurantaa. Laskemme käynnit samalla omalla palvelullamme: sivun, sivuston, jolta tulit, maan ja laitteen tyypin. Laitteellesi ei tallenneta mitään, eikä sinua voi tunnistaa tiedoista. Sivun virheistä lähetetään raportti samaan palveluun ilman henkilötietoja. Jos valitset kielen, selaimesi muistaa sen. Kuva, jota kokeilet värienkorjauksen esittelyssä, ei koskaan poistu laitteeltasi.'
     opt_out: true
   - h: Meille lähettämäsi viestit
     p:

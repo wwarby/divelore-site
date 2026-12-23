@@ -1063,7 +1063,7 @@ privacy:
     - '{app} zählt außerdem anonym, welche Funktionen genutzt werden, über unseren eigenen Dienst bei Cloudflare. Das umfasst niemals etwas, das du eingegeben hast, Namen, Orte oder irgendetwas, das dich identifiziert. Du kannst es unter „Du“ › „Datenschutz“ ausschalten.'
   - h: Diese Website
     p:
-    - 'Die Website setzt keine Cookies und enthält weder Werbung noch Tracker. Wir zählen Besuche mit demselben eigenen Dienst: die Seite, die Website, von der du kommst, das Land und die Art des Geräts. Dabei wird nichts auf deinem Gerät gespeichert und nichts erfasst, was dich identifiziert. Fehler auf einer Seite werden ohne personenbezogene Angaben an Sentry gemeldet. Wenn du eine Sprache auswählst, merkt sich dein Browser diese Wahl. Ein Foto, das du in der Farbdemo ausprobierst, verlässt nie dein Gerät.'
+    - 'Die Website setzt keine Cookies und enthält weder Werbung noch Tracker. Wir zählen Besuche mit demselben eigenen Dienst: die Seite, die Website, von der du kommst, das Land und die Art des Geräts. Dabei wird nichts auf deinem Gerät gespeichert und nichts erfasst, was dich identifiziert. Fehler auf einer Seite werden ohne personenbezogene Angaben an denselben Dienst gemeldet. Wenn du eine Sprache auswählst, merkt sich dein Browser diese Wahl. Ein Foto, das du in der Farbdemo ausprobierst, verlässt nie dein Gerät.'
     opt_out: true
   - h: Nachrichten an uns
     p:

@@ -1063,7 +1063,7 @@ privacy:
     - '{app} z našo lastno storitvijo pri ponudniku Cloudflare tudi anonimno šteje, katere funkcije se uporabljajo. Štetje nikoli ne vključuje ničesar, kar ste napisali, imen, krajev ali česar koli, kar bi vas določalo. Izklopite ga lahko v razdelku Vi › Zasebnost.'
   - h: To spletno mesto
     p:
-    - 'Spletno mesto ne nastavlja piškotkov ter nima oglasov in sledilnikov. Obiske štejemo z isto lastno storitvijo: stran, spletno mesto, s katerega ste prišli, državo in vrsto naprave. Pri tem se na vašo napravo ne shrani nič in nič vas ne določa. Napake na strani se sporočijo storitvi Sentry brez osebnih podatkov. Če izberete jezik, si ga zapomni vaš brskalnik. Fotografija, ki jo preizkusite v predstavitvi popravljanja barv, nikoli ne zapusti vaše naprave.'
+    - 'Spletno mesto ne nastavlja piškotkov ter nima oglasov in sledilnikov. Obiske štejemo z isto lastno storitvijo: stran, spletno mesto, s katerega ste prišli, državo in vrsto naprave. Pri tem se na vašo napravo ne shrani nič in nič vas ne določa. Napake na strani se sporočijo isti storitvi brez osebnih podatkov. Če izberete jezik, si ga zapomni vaš brskalnik. Fotografija, ki jo preizkusite v predstavitvi popravljanja barv, nikoli ne zapusti vaše naprave.'
     opt_out: true
   - h: Sporočila, ki nam jih pošljete
     p:

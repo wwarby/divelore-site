@@ -1063,7 +1063,7 @@ privacy:
     - '{app} räknar också vilka funktioner som används, anonymt, med vår egen tjänst hos Cloudflare. Där ingår aldrig något du har skrivit, namn, platser eller något som identifierar dig. Du kan stänga av det i Du, Integritet.'
   - h: Den här webbplatsen
     p:
-    - 'Webbplatsen använder inga kakor och har ingen reklam och inga spårare. Vi räknar besök med samma egna tjänst: sidan, webbplatsen du kom från, landet och typen av enhet, utan att något lagras på din enhet och utan något som identifierar dig. Fel på en sida rapporteras till Sentry utan personuppgifter. Om du väljer språk kommer din webbläsare ihåg det. En bild som du provar i färgdemon lämnar aldrig din enhet.'
+    - 'Webbplatsen använder inga kakor och har ingen reklam och inga spårare. Vi räknar besök med samma egna tjänst: sidan, webbplatsen du kom från, landet och typen av enhet, utan att något lagras på din enhet och utan något som identifierar dig. Fel på en sida rapporteras till vår egen tjänst utan personuppgifter. Om du väljer språk kommer din webbläsare ihåg det. En bild som du provar i färgdemon lämnar aldrig din enhet.'
     opt_out: true
   - h: Meddelanden du skickar till oss
     p:

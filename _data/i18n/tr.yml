@@ -1063,7 +1063,7 @@ privacy:
     - '{app} ayrıca hangi özelliklerin kullanıldığını Cloudflare üzerindeki kendi hizmetimizle anonim olarak sayar. Bu sayım yazdığın hiçbir şeyi, adları, yerleri ya da seni tanımlayan herhangi bir şeyi asla içermez. Sen › Gizlilik bölümünden kapatabilirsin.'
   - h: Bu web sitesi
     p:
-    - 'Web sitesi çerez kullanmaz, reklam ya da takip aracı içermez. Ziyaretleri yine kendi hizmetimizle sayarız: sayfa, geldiğin site, ülke ve aygıtın türü. Aygıtında hiçbir şey saklanmaz ve seni tanımlayan hiçbir şey kaydedilmez. Sayfadaki hatalar Sentry’ye kişisel bilgi olmadan bildirilir. Bir dil seçersen tarayıcın bunu hatırlar. Renk denemesinde kullandığın fotoğraf aygıtından asla çıkmaz.'
+    - 'Web sitesi çerez kullanmaz, reklam ya da takip aracı içermez. Ziyaretleri yine kendi hizmetimizle sayarız: sayfa, geldiğin site, ülke ve aygıtın türü. Aygıtında hiçbir şey saklanmaz ve seni tanımlayan hiçbir şey kaydedilmez. Sayfadaki hatalar kişisel bilgi olmadan kendi hizmetimize bildirilir. Bir dil seçersen tarayıcın bunu hatırlar. Renk denemesinde kullandığın fotoğraf aygıtından asla çıkmaz.'
     opt_out: true
   - h: Bize gönderdiğin mesajlar
     p:

@@ -12,6 +12,7 @@ layout: null
 <html lang="{{ lang.hreflang }}" dir="{{ lang.dir | default: 'ltr' }}" data-locale="{{ t.meta.locale | replace: '_', '-' }}">
 <head>
   <meta charset="utf-8">
+  <script>window.usageErrors=[];addEventListener('error',function(e){usageErrors.push(e)},true);addEventListener('unhandledrejection',function(e){usageErrors.push(e)})</script>
   <script>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{% if page.key == 'home' %}{{ page_title }}{% else %}{{ page_title }} · {app}{% endif %}</title>
@@ -49,10 +50,9 @@ layout: null
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
   {% include structured-data.html %}
-  {% include sentry.html %}
   {%- if jekyll.environment == 'production' %}
   <!-- Anonymous usage statistics (William's own Worker, wwarby/usage-analytics): no cookies, nothing stored, opt-out on the privacy page. -->
-  <script defer src="https://i.wwarby.com/s.js" data-site="divelore-site"></script>
+  <script defer src="https://i.wwarby.com/s.js" data-site="divelore-site" data-errors data-version="{{ site.time | date: '%Y%m%d' }}"></script>
   {%- endif %}
   {%- if page.key == '404' %}
   <meta name="analytics-page" content="not_found">{% endif %}

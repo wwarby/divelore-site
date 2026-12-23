@@ -1063,7 +1063,7 @@ privacy:
     - A {app} azt is számolja, névtelenül, hogy mely funkciókat használják, a saját, Cloudflare-en futó szolgáltatásunkkal. Ebben soha nincs benne semmi, amit beírtál, sem nevek, helyek vagy bármi, ami azonosítana téged. Az Én › Adatvédelem oldalon kikapcsolhatod.
   - h: Ez a webhely
     p:
-    - 'A webhely nem helyez el cookie-kat, és nincsenek rajta reklámok vagy nyomkövetők. A látogatásokat ugyanazzal a saját szolgáltatásunkkal számoljuk: az oldalt, a webhelyet, ahonnan jöttél, az országot és az eszköz típusát. Az eszközödön semmit sem tárolunk ehhez, és semmi sem azonosít téged. Az oldalak hibáit személyes adatok nélkül jelentjük a Sentrynek. Ha nyelvet választasz, a böngésződ megjegyzi. A színjavítás bemutatójában kipróbált fotó soha nem hagyja el az eszközödet.'
+    - 'A webhely nem helyez el cookie-kat, és nincsenek rajta reklámok vagy nyomkövetők. A látogatásokat ugyanazzal a saját szolgáltatásunkkal számoljuk: az oldalt, a webhelyet, ahonnan jöttél, az országot és az eszköz típusát. Az eszközödön semmit sem tárolunk ehhez, és semmi sem azonosít téged. Az oldalak hibáit személyes adatok nélkül ugyanennek a szolgáltatásnak jelentjük. Ha nyelvet választasz, a böngésződ megjegyzi. A színjavítás bemutatójában kipróbált fotó soha nem hagyja el az eszközödet.'
     opt_out: true
   - h: Az üzenetek, amelyeket küldesz
     p:

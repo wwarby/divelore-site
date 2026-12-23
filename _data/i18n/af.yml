@@ -1063,7 +1063,7 @@ privacy:
     - '{app} tel ook anoniem watter funksies gebruik word, met ons eie diens op Cloudflare. Dit sluit nooit iets in wat jy getik het, name, plekke of enigiets wat jou identifiseer nie. Jy kan dit afskakel onder Jy, Privaatheid.'
   - h: Hierdie webwerf
     p:
-    - 'Die webwerf plaas geen koekies nie en het geen advertensies of spoorsnyers nie. Ons tel besoeke met dieselfde eie diens: die bladsy, die webwerf waarvandaan jy gekom het, die land en die soort toestel, met niks wat op jou toestel gestoor word nie en niks wat jou identifiseer nie. Foute op ’n bladsy word sonder persoonlike besonderhede aan Sentry gerapporteer. As jy ’n taal kies, onthou jou blaaier dit. ’n Foto wat jy in die kleurdemonstrasie probeer, verlaat nooit jou toestel nie.'
+    - 'Die webwerf plaas geen koekies nie en het geen advertensies of spoorsnyers nie. Ons tel besoeke met dieselfde eie diens: die bladsy, die webwerf waarvandaan jy gekom het, die land en die soort toestel, met niks wat op jou toestel gestoor word nie en niks wat jou identifiseer nie. Foute op ’n bladsy word sonder persoonlike besonderhede aan ons eie diens gerapporteer. As jy ’n taal kies, onthou jou blaaier dit. ’n Foto wat jy in die kleurdemonstrasie probeer, verlaat nooit jou toestel nie.'
     opt_out: true
   - h: Boodskappe wat jy vir ons stuur
     p:
