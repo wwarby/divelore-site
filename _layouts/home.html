@@ -259,7 +259,7 @@ scripts: [catalogue, home]
   <div class="wrap wrap--mid copy">
     <h2 class="h2 ink">{{ t.faq.title }}</h2>
     {%- for item in t.faq.items %}
-    <details class="qa"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }}</p></details>
+    <details class="qa"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }} {% if item.link %}<a href="{{ base }}/{{ item.link }}">{{ t.computers.link }}</a>{% endif %}</p></details>
     {%- endfor %}
     <p class="after"><a class="btn btn--ink" href="{{ base }}/support/">{{ t.faq.more }}{% include icon.html name="chev" size=18 stroke=2.8 %}</a></p>
   </div>

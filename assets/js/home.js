@@ -191,10 +191,12 @@
 
   /* 5. The torch. What it rests on is found. */
   (function () {
-    var box = $('[data-torch]'), all = $$('[data-dark]', box), score = $('[data-torch-score]'), medal = $('[data-medal]'), beam = [0.62, 0.46], to = beam.slice(), on = false, touched = false, t = 0;
+    var box = $('[data-torch]'), all = $$('[data-dark]', box), score = $('[data-torch-score]'), medal = $('[data-medal]'), beam = [0.62, 0.46], to = beam.slice(), on = false, touched = false, mouse = null, t = 0;
     all.forEach(function (li, i) { li.style.setProperty('--i', i); li.held = 0; });
     var tell = function () { var n = $$('.is-lit', box).length; score.textContent = box.dataset.found.replace('{n}', n).replace('{x}', all.length); if (n === all.length && medal.hidden) { medal.hidden = false; tried('torch_all'); } };
     var aim = function (e) { var r = box.getBoundingClientRect(); to = [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; touched = true; };
+    // A mouse carries the light with it, over the edge and while the page scrolls under it. A finger puts it down.
+    addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse') mouse = e; }, { passive: true });
     box.addEventListener('pointermove', aim, { passive: true }); box.addEventListener('pointerdown', aim, { passive: true });
     box.addEventListener('touchmove', function (e) { aim(e.touches[0]); }, { passive: true });
     $('[data-torch-all]').onclick = function () { all.forEach(function (li) { li.classList.add('is-lit'); }); tell(); };
@@ -203,9 +205,10 @@
     function step(now) {
       if (!on) return; var dt = Math.min(0.05, (now - last) / 1000); last = now; t += dt;
       var r = box.getBoundingClientRect(), reach = clamp(r.width * 0.17, 170, 290) * 0.62;
-      if (!touched && !calm) to = [0.5 + Math.sin(t * 0.42) * 0.36, clamp((innerHeight * 0.55 - r.top) / r.height + Math.sin(t * 0.77) * 0.16, 0.12, 0.94)];
+      if (mouse && on) { to = [(mouse.clientX - r.left) / r.width, clamp((mouse.clientY - r.top) / r.height, -240 / r.height, 1 + 240 / r.height)]; if (mouse.clientY > r.top && mouse.clientY < r.bottom) touched = true; }
+      if (!touched && !mouse && !calm) to = [0.5 + Math.sin(t * 0.42) * 0.36, clamp((innerHeight * 0.55 - r.top) / r.height + Math.sin(t * 0.77) * 0.16, 0.12, 0.94)];
       beam[0] += (to[0] - beam[0]) * Math.min(1, dt * 7); beam[1] += (to[1] - beam[1]) * Math.min(1, dt * 7);
-      box.style.setProperty('--mx', (beam[0] * 100).toFixed(2) + '%'); box.style.setProperty('--my', (beam[1] * 100).toFixed(2) + '%');
+      box.style.setProperty('--mx', (beam[0] * 100).toFixed(2) + '%'); box.style.setProperty('--my', (beam[1] * r.height).toFixed(1) + 'px');
       all.forEach(function (li) {
         if (li.classList.contains('is-lit')) return; var w = li.offsetWidth / 2, h = li.offsetHeight / 2, d = Math.hypot(beam[0] * r.width - li.offsetLeft - w, beam[1] * r.height - li.offsetTop - h), hit = d < reach + Math.min(w, h) * 0.8;
         li.classList.toggle('is-near', hit); li.held = hit ? li.held + dt : 0; if (li.held > (touched ? 0.38 : 0.7) && (touched || $$('.is-lit', box).length < 3)) { li.classList.add('is-lit'); if (touched) tried('torch'); tell(); }

@@ -2,23 +2,32 @@
    people describe animals ("yellow and blue fish"). Shared by the home page and /sea-life/. */
 window.catalogue = (function () {
   'use strict';
-  var data = null, loading = null, index = null;
+  var data = null, loading = null, index = null, vocab = {};
   var words = {}, kinds = {};
   try { var c = JSON.parse(document.getElementById('sealife-words').textContent); words = c.colours; kinds = c.kinds; } catch (e) { /* English below */ }
   var plain = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, ''); };
   /* Row fields. */
   var ID = 0, NAME = 1, SCI = 2, FAMILY = 3, GROUP = 4, HASH = 5, SHAPE = 6, COLOURS = 7, SIZE = 8, DEPTH = 9, DANGER = 10, NAMES = 11;
-  var ALSO = { gray: 'grey', silver: 'grey', gold: 'yellow', golden: 'yellow', violet: 'purple', lilac: 'purple', navy: 'blue', turquoise: 'blue', tan: 'brown' };
-  var SHAPES = { fish: ['fish'], shark: ['shark_ray'], ray: ['shark_ray'], slug: ['nudibranch'], nudi: ['nudibranch'], nudibranch: ['nudibranch'], crab: ['crustacean'], shrimp: ['crustacean'], lobster: ['crustacean'], octopus: ['octopus_squid'], squid: ['octopus_squid'], cuttlefish: ['octopus_squid'], jellyfish: ['cnidarian'], jelly: ['cnidarian'], coral: ['cnidarian'], anemone: ['cnidarian', 'fish'], starfish: ['echinoderm'], star: ['echinoderm', 'fish'], urchin: ['echinoderm'], snail: ['snail'], shell: ['snail', 'bivalve'], clam: ['bivalve'], worm: ['worm'], sponge: ['sponge', 'fish'], turtle: ['reptile'], whale: ['mammal', 'shark_ray'], dolphin: ['mammal', 'fish'], seal: ['mammal'] };
-  var SKIP = /^(a|an|and|the|with|of|on|in|it|i|saw|like|little|small|big|large|tiny|some|that|was|had|has|its|very|lots|legs|thing|animal|creature|body|striped?s?|spots?)$/;
+  var ALSO = { gray: 'grey', silver: 'grey', silvery: 'grey', gold: 'yellow', golden: 'yellow', violet: 'purple', lilac: 'purple', magenta: 'pink', navy: 'blue', turquoise: 'blue', teal: 'blue', tan: 'brown', beige: 'brown', crimson: 'red', scarlet: 'red', dark: 'black' };
+  /* Words for a kind of animal, and the groups it may be in. */
+  var KIND = { fish: ['fish'], shark: ['shark_ray'], ray: ['shark_ray'], slug: ['nudibranch'], nudi: ['nudibranch'], nudibranch: ['nudibranch'], crab: ['crustacean'], shrimp: ['crustacean'], prawn: ['crustacean'], lobster: ['crustacean'], octopus: ['octopus_squid'], squid: ['octopus_squid'], cuttlefish: ['octopus_squid'], jellyfish: ['cnidarian'], jelly: ['cnidarian'], coral: ['cnidarian'], anemone: ['cnidarian', 'fish'], starfish: ['echinoderm'], star: ['echinoderm', 'fish'], urchin: ['echinoderm'], snail: ['snail'], shell: ['snail', 'bivalve'], clam: ['bivalve'], worm: ['worm'], sponge: ['sponge', 'fish'], turtle: ['reptile'], snake: ['reptile', 'fish'], whale: ['mammal', 'shark_ray'], dolphin: ['mammal', 'fish'], seal: ['mammal'] };
+  /* Parts and looks: they push likely animals up the list and never rule one out. */
+  var PART = { leg: ['crustacean', 'echinoderm'], claw: ['crustacean'], pincer: ['crustacean'], antenna: ['crustacean'], tentacle: ['octopus_squid', 'cnidarian'], arm: ['octopus_squid', 'echinoderm'], sucker: ['octopus_squid'], spine: ['echinoderm'], wing: ['shark_ray'], fin: ['fish'], scale: ['fish'], squishy: ['nudibranch', 'cnidarian'], slimy: ['nudibranch'], frilly: ['nudibranch', 'flatworm'], see: ['cnidarian', 'comb_jelly'], transparent: ['cnidarian', 'comb_jelly', 'crustacean'], clear: ['cnidarian', 'comb_jelly'] };
+  var MARK = { stripe: /strip|band|barred|\bbar\b|tiger|zebra|lined|sergeant|convict|clownfish|anemonefish/, stripy: /strip|band|lined|zebra|clownfish|anemonefish/, striped: /strip|band|barred|zebra|lined|sergeant|convict|clownfish|anemonefish/, line: /lined?\b|strip/, band: /band|strip/, spot: /spot|dot|leopard|pox|freckl/, spotted: /spot|dot|leopard|freckl/, spotty: /spot|dot|leopard|freckl/, dot: /spot|dot/, dotted: /spot|dot/, spiky: /urchin|spin|porcupine/, spiny: /urchin|spin|porcupine/, spike: /urchin|spin|porcupine/, flat: /flounder|\bsole\b|flathead|flat|halibut|turbot|\bray\b/ };
+  /* Longest length in cm: [at least, at most]. */
+  var SIZED = { tiny: [0, 6], minute: [0, 6], little: [0, 16], small: [0, 16], big: [60, 1e6], large: [60, 1e6], huge: [180, 1e6], massive: [180, 1e6], giant: [150, 1e6], enormous: [180, 1e6] };
+  var FORMED = { long: [3.2, 99], thin: [3.2, 99], slender: [3.2, 99], skinny: [3.2, 99], round: [0, 1.45], fat: [0, 1.6], tall: [0, 1.2] };
+  var SKIP = /^(a|an|and|the|with|of|on|in|it|i|we|saw|seen|like|looks?|looking|some|that|this|was|were|had|has|have|its|is|very|really|lots?|many|thing|things|animal|creature|critter|body|all|over|about|cm|at|by|to|my|one|bit|kind|sort|swimming|hiding|sitting|sand|reef|bright|colou?red|colou?rful|pattern(ed)?|something|or|maybe|but|head|tail|face|eyes?|mouth|nose|back|belly|ball|shaped?)$/;
+  var one = function (t) { return t.length > 3 ? t.replace(/(sh|ch|x)es$/, '$1').replace(/([^s])s$/, '$1') : t; };
 
   function load() {
     return loading || (loading = fetch('/assets/data/species.json').then(function (r) { if (!r.ok) throw new Error('species ' + r.status); return r.json(); }).then(function (d) {
       data = d;
       index = d.rows.map(function (r) {
-        var name = plain(r[NAME]), bits = parseInt(r[COLOURS] || '0', 16);
-        return { row: r, name: name, all: ' ' + [name, plain(r[SCI]), plain(r[FAMILY] || ''), plain((r[NAMES] || []).join(' ')).replace(/-/g, ' ')].join(' ').replace(/-/g, ' '), bits: bits, group: d.groups[r[GROUP]] };
+        var name = plain(r[NAME]);
+        return { row: r, name: name, all: ' ' + [name, plain(r[SCI]), plain(r[FAMILY] || ''), plain((r[NAMES] || []).join(' ')).replace(/-/g, ' ')].join(' ').replace(/-/g, ' '), colours: String(r[COLOURS] || '').split('').map(function (c) { return parseInt(c, 16); }), group: d.groups[r[GROUP]] };
       });
+      index.forEach(function (e) { e.all.split(' ').forEach(function (w) { if (w.length > 3) vocab[w] = 1; }); });
       return d;
     }));
   }
@@ -26,30 +35,72 @@ window.catalogue = (function () {
     for (var i = 0; i < data.colours.length; i++) { var c = data.colours[i]; if (word === c || word === plain(words[c] || c) || ALSO[word] === c) return i; }
     return -1;
   }
-  /* f: { text, group, colours: [index] } → rows, best first (the file's order is most seen first). */
+  /* One slip of the finger, or two in a long word: the nearest word the guide knows. */
+  function near(word) {
+    var best = null, most = word.length > 7 ? 2 : 1, a, b, row, prev, i, j, least;
+    if (word.length < 5 || vocab[word]) return word;
+    for (b in vocab) {
+      if (Math.abs(b.length - word.length) > most) continue;
+      a = word; prev = []; for (j = 0; j <= b.length; j++) prev[j] = j;
+      for (i = 1; i <= a.length; i++) { row = [i]; least = i; for (j = 1; j <= b.length; j++) { row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (row[j] < least) least = row[j]; } prev = row; if (least > most) break; }
+      if (least <= most && prev[b.length] <= most && (!best || prev[b.length] < best[0])) best = [prev[b.length], b];
+    }
+    return best ? best[1] : word;
+  }
+  var within = function (v, range) { return v >= range[0] && v <= range[1]; };
+  /* f: { text, group, colours: [index] } → rows, best first (the file's order is most seen first).
+     Buttons rule animals out. Typed words are weighed, and only the animals that miss the fewest stay. */
   function search(f) {
     var tokens = plain(f.text || '').replace(/[^\p{L}\p{N} ]/gu, ' ').split(/\s+/).filter(Boolean), kept = tokens.filter(function (t) { return !SKIP.test(t); });
     if (!kept.length) kept = tokens;
-    var need = (f.colours || []).slice(), rest = [];
-    kept.forEach(function (t) { var c = colourOf(t.replace(/ish$/, '')); if (c >= 0) need.push(c); else rest.push(t); });
-    var whole = plain(f.text || '').trim(), out = [];
+    var must = f.colours || [], need = [], rest = [], soft = [];
+    kept.forEach(function (t) {
+      var c = colourOf(t.replace(/ish$/, '')), w = one(t);
+      if (c >= 0) { if (need.indexOf(c) < 0) need.push(c); }
+      else if (MARK[t] || MARK[w]) soft.push({ mark: MARK[t] || MARK[w] }); else if (SIZED[t]) soft.push({ size: SIZED[t], word: t }); else if (FORMED[t]) soft.push({ form: FORMED[t], word: t }); else if (PART[w]) soft.push({ part: PART[w], word: w });
+      else rest.push(t);
+    });
+    rest = rest.map(function (t) {
+      var w = one(t), hit = KIND[w] || index.some(function (e) { return e.all.indexOf(w) >= 0; });
+      return hit ? t : near(t);
+    });
+    var whole = plain(f.text || '').trim(), out = [], fewest = 1e9, asked = rest.length + need.length;
     index.forEach(function (e, at) {
       if (f.group && e.group !== f.group) return;
-      var score = 0, i;
+      var i, score = 0, missed = 0, r = e.row;
+      for (i = 0; i < must.length; i++) { if (e.colours.indexOf(must[i]) < 0) return; score -= e.colours.indexOf(must[i]) * 1.5; }
       if (whole && e.name === whole) score += 60; else if (whole.length > 2 && e.name.indexOf(whole) >= 0) score += 26; else if (whole.length > 2 && e.all.indexOf(whole) >= 0) score += 18;
-      for (i = 0; i < need.length; i++) { if (e.bits >> need[i] & 1) score += 6; else if ((' ' + e.name).indexOf(' ' + data.colours[need[i]]) >= 0) score += 6; else return; }
-      for (i = 0; i < rest.length; i++) {
-        var t = rest[i], one = t.length > 3 ? t.replace(/s$/, '') : t, shape = SHAPES[one];
-        if ((' ' + e.name).indexOf(' ' + t) >= 0) score += 14; else if (e.name.indexOf(one) >= 0) score += 10;
-        else if (e.all.indexOf(' ' + one) >= 0) score += 7; else if (one.length > 3 && e.all.indexOf(one) >= 0) score += 3;
-        else if (!shape) return;
-        if (shape) { if (shape.indexOf(e.group) >= 0) score += 9; else if (score < 7) return; if (shape[0] !== e.group) score -= 5; }
+      for (i = 0; i < need.length; i++) {
+        var seen = e.colours.indexOf(need[i]), named = (' ' + e.name).indexOf(' ' + data.colours[need[i]]) >= 0;
+        // The colour that covers most of the animal is the one people say first.
+        if (seen >= 0) score += Math.max(3, 10 - seen * 3 - (seen > i ? 1 : 0)); else if (named) score += 4; else missed++;
       }
-      // Of two that fit, the one with fewer other colours is the likelier.
-      if (need.length) { var n = 0, b = e.bits; while (b) { n += b & 1; b >>= 1; } score -= Math.max(0, n - need.length) * 1.2; }
-      out.push([score - at / index.length * 5, e.row]);
+      for (i = 0; i < rest.length; i++) {
+        var t = rest[i], w = one(t), kind = KIND[w], got = 0;
+        if ((' ' + e.name + ' ').indexOf(' ' + w) >= 0) got = 14; else if (e.name.indexOf(w) >= 0) got = 10;
+        else if (e.all.indexOf(' ' + w) >= 0) got = 7; else if (w.length > 3 && e.all.indexOf(w) >= 0) got = 3;
+        if (kind) got = kind.indexOf(e.group) < 0 ? got - 5 : kind[0] === e.group ? 9 + (w === 'fish' ? 0 : Math.min(got, 7)) : got && got + 4;
+        if (got > 0) score += got; else missed++;
+      }
+      for (i = 0; i < soft.length; i++) {
+        var s = soft[i];
+        if (s.word && (' ' + e.name).indexOf(' ' + s.word) >= 0) score += 8;
+        else if (s.mark) score += s.mark.test(e.all) ? 7 : 0;
+        else if (s.part) score += s.part.indexOf(e.group) >= 0 ? 9 : 0;
+        else if (s.size) score += !r[SIZE] ? -3 : within(r[SIZE], s.size) ? 9 : -12;
+        else if (s.form) score += within(r[SHAPE], s.form) ? 7 : -5;
+      }
+      if (need.length) score -= Math.max(0, e.colours.length - need.length) * 1.2;
+      if (missed < fewest) fewest = missed;
+      out.push([score - at / index.length * 6, r, missed]);
     });
-    if (tokens.length || need.length) out.sort(function (a, b) { return b[0] - a[0]; });
+    // Nothing they typed fits anything: say so, rather than list everything.
+    if (asked && fewest >= asked) return [];
+    // A description that fits only a few also lists the nearly right ones, after them.
+    var spare = need.length + soft.length && out.filter(function (o) { return o[2] === fewest; }).length < 8 && fewest + 1 < asked ? fewest + 1 : -1;
+    if (asked) out = out.filter(function (o) { return o[2] === fewest || o[2] === spare; });
+    if (tokens.length || must.length) out.sort(function (a, b) { return a[2] - b[2] || b[0] - a[0]; });
+    if (!asked && soft.length) out = out.slice(0, 400);
     return out.map(function (o) { return o[1]; });
   }
   return {

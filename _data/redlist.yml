@@ -1,0 +1,8 @@
+# The IUCN Red List's scale, safest first, for the animal window on /sea-life/.
+- { code: LC, colour: "#0B7A52", text: "#fff" }
+- { code: NT, colour: "#5C7A00", text: "#fff" }
+- { code: VU, colour: "#FFC93D", text: "#06213F" }
+- { code: EN, colour: "#F0862B", text: "#06213F" }
+- { code: CR, colour: "#C9302A", text: "#fff" }
+- { code: EW, colour: "#6B2A5B", text: "#fff" }
+- { code: EX, colour: "#1D1D1D", text: "#fff" }

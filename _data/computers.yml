@@ -1,0 +1,46 @@
+# Every dive computer the app reads, by maker. Bluetooth models are the app's own list: `supportedModels` in
+# LibDCSwift 1.24.0 (the version pinned in the app). `by` is how the rest come in.
+- maker: "Apeks"
+  models: ["DSX"]
+- maker: "Apple"
+  by: apple
+  models: ["Watch Ultra"]
+- maker: "Aqualung"
+  models: ["i200C", "i300C", "i330R", "i330R Console", "i470TC", "i550C", "i770R"]
+- maker: "Cressi"
+  models: ["Cartesio", "Donatello", "Goa", "Leonardo 2.0"]
+- maker: "Deep Six"
+  models: ["Excursion"]
+- maker: "Deepblu"
+  models: ["Cosmiq+"]
+- maker: "Divesoft"
+  models: ["Freedom", "Liberty"]
+- maker: "DiveSystem"
+  models: ["iDive Deep", "iDive Easy", "iDive Free"]
+- maker: "Garmin"
+  by: garmin
+  models: ["Descent G1", "Descent G2", "Descent Mk1", "Descent Mk2", "Descent Mk2S", "Descent Mk3", "Descent Mk3i", "Descent X50i"]
+- maker: "Halcyon"
+  models: ["Symbios Handset", "Symbios HUD"]
+- maker: "Heinrichs Weikamp"
+  models: ["OSTC 2", "OSTC 2 TR", "OSTC 3", "OSTC 4", "OSTC Plus", "OSTC Sport"]
+- maker: "Mares"
+  models: ["Genius", "Icon HD", "Puck 4", "Puck Pro", "Quad", "Quad Air", "Smart", "Smart Air"]
+- maker: "McLean"
+  models: ["Extreme"]
+- maker: "Oceanic"
+  models: ["Atom 3.1", "Geo 4.0", "Geo Air", "Pro Plus 4", "Veo 4.0"]
+- maker: "Oceans"
+  models: ["S1"]
+- maker: "Ratio"
+  models: ["iDive 2 Deep", "iDive 2 Easy", "iDive 2 Free", "iDive Color Deep", "iDive Color Easy", "iDive Color Free"]
+- maker: "Scubapro"
+  models: ["Aladin A1", "Aladin A2", "G2", "G2 Console", "G2 HUD", "G2 TEK", "G3", "Luna 2.0", "Luna 2.0 AI"]
+- maker: "Seac"
+  models: ["Tablet"]
+- maker: "Shearwater"
+  models: ["NERD 2", "Perdix", "Perdix 2", "Perdix 3", "Perdix AI", "Peregrine", "Peregrine TX", "Petrel", "Petrel 2", "Petrel 3", "Teric", "Tern"]
+- maker: "Sherwood"
+  models: ["Sage", "Wisdom 3"]
+- maker: "Suunto"
+  models: ["D5", "EON Core", "EON Steel", "EON Steel Black", "Nautic", "Ocean"]

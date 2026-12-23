@@ -80,7 +80,7 @@ layout: null
   </header>
 
   {%- comment -%} The shotline: the marker sits at the depth you've reached. Decoration only. {%- endcomment %}
-  <div class="rope" aria-hidden="true"><span class="rope__line"></span>{% for m in (0..3) %}<span class="rope__mark" style="--at:{{ m }}">{{ m | times: 10 }}</span>{% endfor %}<span class="rope__float" data-float><b data-depth>0</b> {{ t.nav.depth_unit }}</span></div>
+  <div class="rope" aria-hidden="true"><span class="rope__line"></span><span class="rope__float" data-float><b data-depth>0</b> {{ t.nav.depth_unit }}</span></div>
 
   <main id="main">
 {{ content }}

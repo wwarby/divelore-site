@@ -101,7 +101,8 @@ def main():
                  for source in (s.get("local") or {}, s["names"]) for k, v in source.items() if v and k != "en"}
         detail = {
             "dim": size.get("dim"), "temp": facts.get("temp"), "hab": facts.get("habitat"), "diet": facts.get("diet"),
-            "status": facts.get("status"), "regions": facts.get("regions"), "danger": facts.get("danger"),
+            "status": facts.get("status"), "assessed": facts.get("assessed"), "life": facts.get("life"), "wiki": facts.get("wiki"),
+            "regions": facts.get("regions"), "danger": facts.get("danger"),
             "by": photo.get("author"), "lic": photo.get("licence"), "page": photo.get("page"),
             "names": names,
             "dots": range_dots(s.get("cells", "")),

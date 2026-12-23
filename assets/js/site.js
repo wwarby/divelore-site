@@ -22,10 +22,18 @@
   addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('is-open')) { show(false); open.focus(); } });
   document.addEventListener('click', function (e) { if (!e.target.closest('[data-nav]')) show(false); });
 
+  /* Links within the page glide. Only these: smooth scrolling for the whole page fights the mouse wheel. */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]:not(.skip)'), to = a && a.hash.length > 1 && document.getElementById(a.hash.slice(1));
+    if (!to || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault(); history.pushState(null, '', a.hash); to.scrollIntoView({ behavior: 'smooth' });
+  });
+
   /* How deep you are. */
   var float = document.querySelector('[data-float]'), shown = -1;
   if (window.sea) window.sea.onDepth.push(function (d, progress) {
-    float.parentNode.style.setProperty('--d', Math.min(1, d / 32));
+    // The marker goes down the rope with the page; only its number follows the dive up again.
+    float.parentNode.style.setProperty('--d', Math.min(1, progress));
     float.parentNode.classList.toggle('is-light', d < 6.2 && progress > 0.4);
     var m = Math.round(d); if (m === shown) return; shown = m;
     each('[data-depth]', function (el) { el.textContent = m; });

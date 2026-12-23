@@ -147,7 +147,7 @@ plan:
   more: "Everything for planning a trip"
 
 devices:
-  title: "One logbook. *Every screen* you own."
+  title: "One logbook. *Every Apple device*."
   lede: "Not a phone app stretched to fit. The iPad has room to lay a dive out flat, the Mac has a proper desk, and Apple Watch Ultra brings its dives home by itself."
   pick: "Show me"
   views: ["A dive", "A species", "Your stats"]
@@ -207,6 +207,7 @@ faq:
       a: "No. It's a logbook. It records dives after they happen and helps you plan the next one, but it never replaces your dive computer, your training or your judgement."
     - q: "Will my dive computer work with it?"
       a: "Very likely. {app} downloads over Bluetooth from many models by Shearwater, Suunto, Scubapro, Mares, Heinrichs Weikamp, Divesoft, Oceanic, Aqualung, Cressi and others. Garmin watches come in as files, and Apple Watch Ultra dives come in by themselves."
+      link: "features/dive-computers/#models"
     - q: "Can I bring my old logbook with me?"
       a: "Yes. Import UDDF, Subsurface, FIT and spreadsheet (CSV) files, or photograph the pages of a paper logbook and check what it read before saving."
     - q: "Does it work with no signal?"
@@ -423,20 +424,32 @@ features:
   privacy-first: { t: "No adverts, no trackers", d: "Nothing is sold and nobody follows you about. The usage statistics are anonymous, and you can switch them off." }
   big-logbooks: { t: "Built for big logbooks", d: "Tested with 5,000 dives, on older devices." }
 
+computers:
+  title: "Is yours *on the list*?"
+  lede: "{app} reads {n} dive computers from {m} makers. If yours isn't here, any computer whose app can export UDDF, FIT or CSV files still works."
+  search: "Find your dive computer"
+  placeholder: "Perdix, Descent, OSTC…"
+  count: "{n} dive computers"
+  none: "Not on the list yet. Export a UDDF, FIT or CSV file from its own app, or write to support and ask for it."
+  bluetooth: "Over Bluetooth"
+  garmin: "From the files Garmin Connect exports"
+  apple: "From Apple Health, by itself"
+  link: "See every dive computer it works with"
+
 sealife:
   meta_title: "Sea life explorer: 2,280 marine animals"
   meta_description: "Search 2,280 illustrated marine animals by name, colour or description. See each one's size, depth, range, diet and names in other languages."
   title: "Meet the *locals*."
   lede: "Tap an animal and watch it swim. This is a taste of the guide inside {app}, which knows more than 13,000 species."
   search: "Search by name or description"
-  placeholder: "Orange fish, eagle ray, Dragón azul…"
+  placeholder: "Tiny orange fish, eagle ray, long thin fish…"
   colours: "Colours"
   groups_label: "Kind"
   all: "Everything"
   sort: "Sort"
   sorts: ["Most often seen", "A to Z", "Biggest first", "Smallest first"]
   count: "{n} animals"
-  none: "No animals match all of that."
+  none: "Nothing here matches that. In the app you can describe it in a sentence and AI works out what it was."
   reset: "Start again"
   surprise: "Surprise me"
   close: "Close"
@@ -450,11 +463,20 @@ sealife:
   water: "Water"
   range: "Recorded around the world"
   habitat: "Lives in"
+  life: "Lives for"
+  life_years: "Up to {n} years"
+  seen: "Most often seen"
+  seen_rank: "Number {n} of 2,280"
+  care: "Take care"
+  assessed: "Assessed in {y}."
+  wiki: "Read more on Wikipedia"
+  ai_title: "In the app, just describe it."
+  ai: "“Flat brown thing with blue spots that buried itself in the sand.” {app} uses AI to work out what you saw from a sentence like that. This page searches by name, colour, size and kind."
   diet: "Eats"
   looks: "Its other looks"
   names: "In other languages"
   names_more: "Show all {n}"
-  status: "Conservation"
+  status: "How it's doing"
   photo: "Illustration based on a photo by {x}"
   drawing: "Illustration by {app}"
   in_app: "Seen one? Log it in {app}."
@@ -484,7 +506,8 @@ sealife:
   hab: { coral_reef: "Coral reef", rocky_reef: "Rocky reef", sand: "Sand", intertidal: "The shore", open_water: "Open water", estuary: "Estuaries", seagrass: "Seagrass", rubble: "Rubble", mud: "Mud", mangrove: "Mangroves", wall: "Walls", kelp: "Kelp", cave: "Caves", wreck: "Wrecks", deep_water: "Deep water" }
   diets: { invertebrates: "Small invertebrates", fish: "Fish", algae: "Algae", plankton: "Plankton", detritus: "Leftovers", filter_feeder: "Whatever drifts by", sponges: "Sponges", coral: "Coral", omnivore: "Almost anything", seagrass: "Seagrass", carrion: "Carrion", jellyfish: "Jellyfish", parasites: "Parasites" }
   danger: { territorial: "Territorial", venomous_spines: "Venomous spines", may_bite: "May bite", stings: "Stings", sharp_spines: "Sharp spines", venomous_barb: "Venomous barb", venomous_bite: "Venomous bite", large_shark: "Give it room", venomous_dart: "Venomous dart", stinging_bristles: "Stinging bristles" }
-  iucn: { LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered", DD: "Not enough data" }
+  iucn: { LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered", DD: "Not enough data", EW: "Extinct in the wild", EX: "Extinct" }
+  iucn_note: { LC: "Widespread, and in no trouble for now.", NT: "Close to being threatened.", VU: "At high risk of dying out in the wild.", EN: "At very high risk of dying out in the wild.", CR: "At extremely high risk of dying out in the wild.", DD: "Nobody has counted enough of them to say.", EW: "None are left in the wild.", EX: "None are left." }
   look: { male: "Male", female: "Female", juvenile: "Juvenile" }
 
 signalpage:

@@ -37,7 +37,7 @@
   C.load().then(function (d) {
     d.rows.forEach(function (r) { byId[r[ID]] = r; });
     d.colours.forEach(function (c, i) {
-      var b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', HEX[c]); b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', W.colours[c] || c); b.title = W.colours[c] || c;
+      var b = document.createElement('button'); b.type = 'button'; b.style.setProperty('--c', HEX[c]); if (/white|yellow|pink|orange|grey|green/.test(c)) b.style.setProperty('--on', '#06213F'); b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', W.colours[c] || c); b.title = W.colours[c] || c;
       b.onclick = function () { var at = colours.indexOf(i); if (at < 0) colours.push(i); else colours.splice(at, 1); b.setAttribute('aria-pressed', at < 0); changed(); };
       dots.append(b);
     });
@@ -62,7 +62,7 @@
   function leave() { doc.style.overflow = ''; now = null; if (byId[location.hash.slice(1)]) history.replaceState(null, '', location.pathname + location.search); if (from && from.focus) from.focus({ preventScroll: true }); }
   fish.addEventListener('close', leave);
   fish.addEventListener('click', function (e) { if (e.target === fish) fish.close(); });
-  $('[data-close]').onclick = function () { fish.close(); };
+  $('[data-close]', fish).onclick = function () { fish.close(); };
   function step(by) { var at = list.indexOf(now); var r = list[(at + by + list.length) % list.length] || list[0]; if (r) { came = by; history.replaceState(null, '', '#' + r[ID]); fill(r); } }
   $('[data-next]').onclick = function () { step(1); }; $('[data-prev]').onclick = function () { step(-1); };
   fish.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
@@ -72,7 +72,21 @@
     var a = new Image(), b = new Image(), who = now; a.onload = function () { if (who === now && !(pic && pic.big)) pic = { img: a }; }; pic = null; enter = 0; a.src = small;
     b.onload = function () { if (who === now) pic = { img: b, big: true }; }; b.src = 'https://api.divelore.app/v1/species/cutouts/' + big;
   }
-  function row(dl, k, v) { if (!v) return; var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = k; dd.textContent = v; dl.append(dt, dd); }
+  /* The fact tiles: each shows only when it has something to say. */
+  var LIMIT = 40, HOTTEST = 35;
+  function fact(name, words) { var el = $('[data-tile=' + name + ']'), p = $('p', el); el.hidden = !words; if (words) p.textContent = p.dataset.text ? p.dataset.text.replace('{n}', words) : words; return el; }
+  function gauge(depth) {
+    var el = fact('depth', depth && num(depth[0]) + '–' + num(depth[1]) + ' m'); if (!depth) return;
+    var box = $('[data-gauge]'), to = depth[1], floor = Math.max(LIMIT, to), step = [10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000].filter(function (s) { return floor / s <= 4.2; })[0] || 2500, bar = $('b', box) || document.createElement('b');
+    box.textContent = ''; for (var m = step; m <= floor; m += step) { var i = document.createElement('i'); i.dataset.m = num(m); i.style.setProperty('--at', m / floor * 100); box.append(i); }
+    bar.style.setProperty('--from', depth[0] / floor * 100); bar.style.setProperty('--to', to / floor * 100); box.append(bar);
+  }
+  function warmth(temp) { fact('water', temp && temp[0] + '–' + temp[1] + ' °C'); if (temp) { var b = $('[data-warm] b'); b.style.setProperty('--from', 100 - Math.min(HOTTEST, temp[1]) / HOTTEST * 100); b.style.setProperty('--to', 100 - Math.max(0, temp[0]) / HOTTEST * 100); } }
+  function redlist(code, year) {
+    fact('status', code && W.iucn[code]); if (!code) return;
+    [].forEach.call($('[data-redlist]').children, function (s) { s.classList.toggle('is-on', s.dataset.code === code); });
+    var note = $('[data-status-note]'); $('[data-status-name]').textContent = W.iucn[code]; note.textContent = (W.note[code] || '') + (year ? ' ' + note.dataset.assessed.replace('{y}', year) : '');
+  }
   var tag = function (t, kind) { var s = document.createElement('span'); s.textContent = t; s.className = kind || ''; return s; };
   var said = function (keys, words) { return (keys || []).map(function (k) { return words[k]; }).filter(Boolean).join(', '); };
 
@@ -89,17 +103,17 @@
       var shape = r[SHAPE] || 1.5, w = shape >= 1 ? cm : cm * shape, h = w / shape, oW = hand ? 16 : 190, oH = hand ? 18 : 63, k = Math.min((wide - 26) / (w + oW), 190 / Math.max(h, oH)), old = scale.querySelector(hand ? '.scale__hand' : '.scale__diver');
       $('[data-size]').textContent = len(cm); scale.dataset.with = hand ? 'hand' : 'diver'; old.style.width = oW * k + 'px'; sp.src = C.picture(r); sp.style.width = Math.max(4, w * k) + 'px'; words.textContent = hand ? words.dataset.hand : words.dataset.diver;
     }
-    var dl = $('[data-list]'); dl.textContent = ''; if (r[DEPTH]) row(dl, W.labels.depth, num(r[DEPTH][0]) + '–' + num(r[DEPTH][1]) + ' m');
+    gauge(r[DEPTH] && r[DEPTH].length ? r[DEPTH] : null); fact('seen', num(C.data().rows.indexOf(r) + 1)); ['habitat', 'diet', 'life', 'danger', 'status', 'water'].forEach(function (k) { fact(k); });
+    var look = $('[data-look]'), wiki = $('[data-wiki]'); look.hidden = wiki.hidden = true;
     var looks = $('[data-looks]'); looks.textContent = ''; $('[data-range-row]').hidden = $('[data-names-row]').hidden = true; $('[data-credit]').textContent = '';
     C.detail(r[ID]).then(function (d) {
       if (now !== r) return;
-      if (d.temp) row(dl, W.labels.water, d.temp[0] + '–' + d.temp[1] + ' °C');
-      row(dl, W.labels.habitat, said(d.hab, W.hab)); row(dl, W.labels.diet, said(d.diet, W.diets));
-      if (d.status && W.iucn[d.status]) { tags.append(tag(W.iucn[d.status], /VU|EN|CR|NT/.test(d.status) ? 'is-rare' : '')); }
-      (d.danger || []).forEach(function (k) { if (W.danger[k]) tags.append(tag(W.danger[k], 'is-care')); });
+      warmth(d.temp); fact('habitat', said(d.hab, W.hab)); fact('diet', said(d.diet, W.diets)); fact('danger', said(d.danger, W.danger)); fact('life', d.life && num(d.life)); $('[data-tile=seen]').classList.toggle('is-wide', !d.life);
+      redlist(W.iucn[d.status] && d.status, d.assessed);
+      if (d.wiki) { wiki.hidden = false; wiki.href = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(d.wiki); }
       if (d.looks && d.looks.length) {
-        var pick = function (label, small, big) { var b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = label; b.setAttribute('aria-pressed', !looks.children.length); b.onclick = function () { [].forEach.call(looks.children, function (o) { o.setAttribute('aria-pressed', o === b); }); show(small, big); }; looks.append(b); };
-        pick(r[NAME], C.picture(r), file); d.looks.forEach(function (l) { pick(W.look[l[0]] || l[0], 'https://api.divelore.app/v1/species/cutouts/' + l[1], l[1]); });
+        var pick = function (label, small, big, words) { var b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = label; b.setAttribute('aria-pressed', !looks.children.length); b.onclick = function () { [].forEach.call(looks.children, function (o) { o.setAttribute('aria-pressed', o === b); }); show(small, big); look.hidden = !words || locale.slice(0, 2) !== 'en'; look.textContent = words || ''; }; looks.append(b); };
+        pick(r[NAME], C.picture(r), file); d.looks.forEach(function (l) { pick(W.look[l[0]] || l[0], 'https://api.divelore.app/v1/species/cutouts/' + l[1], l[1], l[2]); });
       }
       if (d.dots && d.dots.length) { $('[data-range-row]').hidden = false; range(d.dots); }
       var codes = Object.keys(d.names || {}).filter(function (c, i, a) { return c !== 'zh' || a.indexOf('zh-hans') < 0; }); $('[data-names-row]').hidden = !codes.length;

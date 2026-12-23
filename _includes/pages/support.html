@@ -31,9 +31,9 @@
 
 <h2>{{ t.support.topics_title }}</h2>
 {%- for item in t.support.topics %}
-<details class="qa qa--doc"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }}</p></details>
+<details class="qa qa--doc"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }} {% if item.link %}<a href="{{ base }}/{{ item.link }}">{{ t.computers.link }}</a>{% endif %}</p></details>
 {%- endfor %}
 <h2>{{ t.support.more_title }}</h2>
 {%- for item in t.faq.items %}
-<details class="qa qa--doc"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }}</p></details>
+<details class="qa qa--doc"><summary>{{ item.q }}<i aria-hidden="true"></i></summary><p>{{ item.a }} {% if item.link %}<a href="{{ base }}/{{ item.link }}">{{ t.computers.link }}</a>{% endif %}</p></details>
 {%- endfor %}
