@@ -8,7 +8,7 @@
   {%- comment -%} The real (native) menu lies invisibly over the pill, so the pill fits the chosen name, not the longest one. {%- endcomment %}
   <select data-lang-menu aria-label="{{ t.store.language }}">
     {%- for l in enabled_langs %}
-    <option value="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}" data-code="{{ l.code }}" lang="{{ l.hreflang }}"{% if l.code == page.lang %} selected{% endif %}>{{ l.name }}</option>
+    <option value="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ there }}" data-code="{{ l.code }}" lang="{{ l.hreflang }}"{% if l.code == page.lang %} selected{% endif %}>{{ l.name }}</option>
     {%- endfor %}
   </select>
 </label>

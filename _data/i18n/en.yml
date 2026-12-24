@@ -3,8 +3,8 @@
 # drawn in yellow. Other languages have exactly these keys (scripts/check-i18n.py).
 meta:
   locale: en_GB
-  title: "{app}: dive log and sea life guide for iPhone"
-  description: "A dive log with a field guide inside. Log dives in seconds, name what swam past from 13,000 species, and relive it all on iPhone, iPad, Mac and Apple Watch."
+  title: "{app}: scuba dive log and sea life guide for iPhone"
+  description: "A scuba dive log with a field guide inside. Log dives in seconds, name what swam past from 13,000 species, and relive it all on iPhone, iPad, Mac and Apple Watch."
   og_title: "{app}. Every dive. Everything you saw."
   og_description: "The dive log with a field guide to 13,000 species inside. For iPhone, iPad, Mac and Apple Watch."
   og_image_alt: "A green sea turtle swimming beneath the surface beside the words Every dive. Everything you saw."
@@ -46,6 +46,7 @@ find:
   tries: ["orange fish", "blue and yellow fish", "spotted ray", "turtle", "pink slug", "hammerhead"]
   count: "{n} animals match"
   count_one: "1 animal matches"
+  offline: "That couldn't load. Check your connection and try again."
   none: "Nothing by that name here. The app's guide knows many more."
   note: "These are the app's own illustrations: {n} on this site, and more than 13,000 species in the app."
   more: "Open the sea life explorer"

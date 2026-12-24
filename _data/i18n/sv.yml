@@ -45,6 +45,7 @@ find:
   - hammarhaj
   count: '{n} djur matchar'
   count_one: 1 djur matchar
+  offline: Det gick inte att ladda. Kontrollera anslutningen och försök igen.
   none: Inget med det namnet här. Guiden i appen kan många fler.
   note: 'Det här är appens egna illustrationer: {n} här på webbplatsen och över 13 000 arter i appen.'
   more: Utforska havslivet

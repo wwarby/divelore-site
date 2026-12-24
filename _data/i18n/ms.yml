@@ -45,6 +45,7 @@ find:
   - jerung tukul
   count: '{n} haiwan sepadan'
   count_one: 1 haiwan sepadan
+  offline: Ia tidak dapat dimuatkan. Semak sambungan anda dan cuba lagi.
   none: Tiada yang bernama begitu di sini. Panduan dalam app kenal lebih banyak lagi.
   note: 'Semua ini ilustrasi app sendiri: {n} di laman ini, dan lebih 13,000 spesies dalam app.'
   more: Buka peneroka hidupan laut

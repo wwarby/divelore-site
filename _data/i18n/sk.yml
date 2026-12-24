@@ -45,6 +45,7 @@ find:
   - kladivohlav
   count: 'Nájdené živočíchy: {n}'
   count_one: Našiel sa 1 živočích
+  offline: Nepodarilo sa to načítať. Skontrolujte pripojenie a skúste to znova.
   none: Nič také tu nemáme. Atlas v apke ich pozná oveľa viac.
   note: Sú to vlastné ilustrácie apky. Na tomto webe ich je {n}, v apke nájdete vyše 13 000 druhov.
   more: Otvoriť prehliadač morského života

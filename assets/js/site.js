@@ -30,20 +30,24 @@
   });
 
   /* How deep you are. */
-  var float = document.querySelector('[data-float]'), shown = -1;
+  var rope = document.querySelector('[data-float]').parentNode, metres = -1, at = -1;
   if (window.sea) window.sea.onDepth.push(function (d, progress) {
     // The marker goes down the rope with the page; only its number follows the dive up again.
-    float.parentNode.style.setProperty('--d', Math.min(1, progress));
-    float.parentNode.classList.toggle('is-light', d < 6.2 && progress > 0.4);
-    var m = Math.round(d); if (m === shown) return; shown = m;
+    // The sea says it on every frame, so only a change is written: each write restyles the rope.
+    var down = Math.round(Math.min(1, Math.max(0, progress)) * 2000) / 2000;
+    if (down !== at) { at = down; rope.style.setProperty('--d', down); }
+    rope.classList.toggle('is-light', d < 6.2 && progress > 0.4);
+    var m = Math.round(d); if (m === metres) return; metres = m;
     each('[data-depth]', function (el) { el.textContent = m; });
   });
 
-  /* The language menus. The choice is remembered. */
+  /* The language menu, and the list at the bottom. The choice is remembered. */
+  var speak = function (code) { try { localStorage.setItem('lang', code); } catch (e) { /* private window */ } };
+  each('.tongues a', function (a) { a.addEventListener('click', function () { speak(a.dataset.code); }); });
   each('[data-lang-menu]', function (sel) {
     sel.addEventListener('change', function () {
       var o = sel.options[sel.selectedIndex];
-      try { localStorage.setItem('lang', o.dataset.code); } catch (e) { /* private window */ }
+      speak(o.dataset.code);
       location.href = o.value + location.hash;
     });
   });
@@ -64,6 +68,7 @@
       e.preventDefault();
       var data = new FormData(form);
       var message = String(data.get('message') || '').trim(), email = String(data.get('email') || '').trim();
+      if (!message && status.classList.contains('is-ok')) return; // The second half of a double click, after a quick reply
       if (message.length < 3) { say('too_short', 'error'); form.message.focus(); return; }
       if (email && !/^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[^\s@<>()",;:]{2,}$/.test(email)) { say('bad_email', 'error'); form.email.focus(); return; }
       send.disabled = true; say('sending');
@@ -91,19 +96,19 @@
   var opt = document.querySelector('[data-opt]');
   if (opt) {
     var optOut = opt.querySelector('[data-analytics-opt-out]'), optIn = opt.querySelector('[data-analytics-opt-in]');
-    var shown = function (out) {
+    var tell = function (out) {
       opt.querySelector('[data-opt-status]').textContent = opt.getAttribute(out ? 'data-not-counted' : 'data-counted');
       optOut.hidden = out; optIn.hidden = !out;
     };
     var isOut = function () { try { return localStorage.getItem('usage-analytics-opt-out') === '1'; } catch (e) { return false; } };
-    shown(isOut());
+    tell(isOut());
     [optOut, optIn].forEach(function (link) {
       link.addEventListener('click', function (e) {
         e.preventDefault();
         var out = link === optOut;
         if (window.usage) { if (out) window.usage.optOut(); else window.usage.optIn(); }
         else { try { if (out) localStorage.setItem('usage-analytics-opt-out', '1'); else localStorage.removeItem('usage-analytics-opt-out'); } catch (err) {} }
-        shown(out);
+        tell(out);
       });
     });
   }

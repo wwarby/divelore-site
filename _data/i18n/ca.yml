@@ -45,6 +45,7 @@ find:
   - tauró martell
   count: 'Animals trobats: {n}'
   count_one: 1 animal trobat
+  offline: No s'ha pogut carregar. Comprova la connexió i torna-ho a provar.
   none: Aquí no hi ha res amb aquest nom. La guia de l’app en coneix molts més.
   note: 'Són les il·lustracions de la mateixa app: {n} en aquest web i més de 13.000 espècies a l’app.'
   more: Obrir l’explorador de vida marina

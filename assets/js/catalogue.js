@@ -2,21 +2,22 @@
    people describe animals ("yellow and blue fish"). Shared by the home page and /sea-life/. */
 window.catalogue = (function () {
   'use strict';
-  var data = null, loading = null, index = null, vocab = {};
-  var words = {}, kinds = {}, local = {}, lexicon = {}, phrases = [];
+  var data = null, loading = null, index = null, vocab = Object.create(null);
+  var words = {}, kinds = {}, local = {}, lexicon = Object.create(null), phrases = [];
   try { var c = JSON.parse(document.getElementById('sealife-words').textContent); words = c.colours; kinds = c.kinds; local = c; } catch (e) { /* English below */ }
   var plain = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'\u200c\u200d]/g, ''); };
   /* Row fields. */
   var ID = 0, NAME = 1, SCI = 2, FAMILY = 3, GROUP = 4, HASH = 5, SHAPE = 6, COLOURS = 7, SIZE = 8, DEPTH = 9, DANGER = 10, NAMES = 11;
-  var ALSO = { gray: 'grey', silver: 'grey', silvery: 'grey', gold: 'yellow', golden: 'yellow', violet: 'purple', lilac: 'purple', magenta: 'pink', navy: 'blue', turquoise: 'blue', teal: 'blue', tan: 'brown', beige: 'brown', crimson: 'red', scarlet: 'red', dark: 'black' };
+  /* Typed words are looked up in these, so none of them may know "constructor". */
+  var ALSO = { __proto__: null, gray: 'grey', silver: 'grey', silvery: 'grey', gold: 'yellow', golden: 'yellow', violet: 'purple', lilac: 'purple', magenta: 'pink', navy: 'blue', turquoise: 'blue', teal: 'blue', tan: 'brown', beige: 'brown', crimson: 'red', scarlet: 'red', dark: 'black' };
   /* Words for a kind of animal, and the groups it may be in. */
-  var KIND = { fish: ['fish'], shark: ['shark_ray'], ray: ['shark_ray'], slug: ['nudibranch'], nudi: ['nudibranch'], nudibranch: ['nudibranch'], crab: ['crustacean'], shrimp: ['crustacean'], prawn: ['crustacean'], lobster: ['crustacean'], octopus: ['octopus_squid'], squid: ['octopus_squid'], cuttlefish: ['octopus_squid'], jellyfish: ['cnidarian'], jelly: ['cnidarian'], coral: ['cnidarian'], anemone: ['cnidarian', 'fish'], starfish: ['echinoderm'], star: ['echinoderm', 'fish'], urchin: ['echinoderm'], snail: ['snail'], shell: ['snail', 'bivalve'], clam: ['bivalve'], worm: ['worm'], sponge: ['sponge', 'fish'], turtle: ['reptile'], snake: ['reptile', 'fish'], whale: ['mammal', 'shark_ray'], dolphin: ['mammal', 'fish'], seal: ['mammal'] };
+  var KIND = { __proto__: null, fish: ['fish'], shark: ['shark_ray'], ray: ['shark_ray'], slug: ['nudibranch'], nudi: ['nudibranch'], nudibranch: ['nudibranch'], crab: ['crustacean'], shrimp: ['crustacean'], prawn: ['crustacean'], lobster: ['crustacean'], octopus: ['octopus_squid'], squid: ['octopus_squid'], cuttlefish: ['octopus_squid'], jellyfish: ['cnidarian'], jelly: ['cnidarian'], coral: ['cnidarian'], anemone: ['cnidarian', 'fish'], starfish: ['echinoderm'], star: ['echinoderm', 'fish'], urchin: ['echinoderm'], snail: ['snail'], shell: ['snail', 'bivalve'], clam: ['bivalve'], worm: ['worm'], sponge: ['sponge', 'fish'], turtle: ['reptile'], snake: ['reptile', 'fish'], whale: ['mammal', 'shark_ray'], dolphin: ['mammal', 'fish'], seal: ['mammal'] };
   /* Parts and looks: they push likely animals up the list and never rule one out. */
-  var PART = { leg: ['crustacean', 'echinoderm'], claw: ['crustacean'], pincer: ['crustacean'], antenna: ['crustacean'], tentacle: ['octopus_squid', 'cnidarian'], arm: ['octopus_squid', 'echinoderm'], sucker: ['octopus_squid'], spine: ['echinoderm'], wing: ['shark_ray'], fin: ['fish'], scale: ['fish'], squishy: ['nudibranch', 'cnidarian'], slimy: ['nudibranch'], frilly: ['nudibranch', 'flatworm'], see: ['cnidarian', 'comb_jelly'], transparent: ['cnidarian', 'comb_jelly', 'crustacean'], clear: ['cnidarian', 'comb_jelly'] };
-  var MARK = { stripe: /strip|band|barred|\bbar\b|tiger|zebra|lined|sergeant|convict|clownfish|anemonefish/, stripy: /strip|band|lined|zebra|clownfish|anemonefish/, striped: /strip|band|barred|zebra|lined|sergeant|convict|clownfish|anemonefish/, line: /lined?\b|strip/, band: /band|strip/, spot: /spot|dot|leopard|pox|freckl/, spotted: /spot|dot|leopard|freckl/, spotty: /spot|dot|leopard|freckl/, dot: /spot|dot/, dotted: /spot|dot/, spiky: /urchin|spin|porcupine/, spiny: /urchin|spin|porcupine/, spike: /urchin|spin|porcupine/, flat: /flounder|\bsole\b|flathead|flat|halibut|turbot|\bray\b/ };
+  var PART = { __proto__: null, leg: ['crustacean', 'echinoderm'], claw: ['crustacean'], pincer: ['crustacean'], antenna: ['crustacean'], tentacle: ['octopus_squid', 'cnidarian'], arm: ['octopus_squid', 'echinoderm'], sucker: ['octopus_squid'], spine: ['echinoderm'], wing: ['shark_ray'], fin: ['fish'], scale: ['fish'], squishy: ['nudibranch', 'cnidarian'], slimy: ['nudibranch'], frilly: ['nudibranch', 'flatworm'], see: ['cnidarian', 'comb_jelly'], transparent: ['cnidarian', 'comb_jelly', 'crustacean'], clear: ['cnidarian', 'comb_jelly'] };
+  var MARK = { __proto__: null, stripe: /strip|band|barred|\bbar\b|tiger|zebra|lined|sergeant|convict|clownfish|anemonefish/, stripy: /strip|band|lined|zebra|clownfish|anemonefish/, striped: /strip|band|barred|zebra|lined|sergeant|convict|clownfish|anemonefish/, line: /lined?\b|strip/, band: /band|strip/, spot: /spot|dot|leopard|pox|freckl/, spotted: /spot|dot|leopard|freckl/, spotty: /spot|dot|leopard|freckl/, dot: /spot|dot/, dotted: /spot|dot/, spiky: /urchin|spin|porcupine/, spiny: /urchin|spin|porcupine/, spike: /urchin|spin|porcupine/, flat: /flounder|\bsole\b|flathead|flat|halibut|turbot|\bray\b/ };
   /* Longest length in cm: [at least, at most]. */
-  var SIZED = { tiny: [0, 6], minute: [0, 6], little: [0, 16], small: [0, 16], big: [60, 1e6], large: [60, 1e6], huge: [180, 1e6], massive: [180, 1e6], giant: [150, 1e6], enormous: [180, 1e6] };
-  var FORMED = { long: [3.2, 99], thin: [3.2, 99], slender: [3.2, 99], skinny: [3.2, 99], round: [0, 1.45], fat: [0, 1.6], tall: [0, 1.2] };
+  var SIZED = { __proto__: null, tiny: [0, 6], minute: [0, 6], little: [0, 16], small: [0, 16], big: [60, 1e6], large: [60, 1e6], huge: [180, 1e6], massive: [180, 1e6], giant: [150, 1e6], enormous: [180, 1e6] };
+  var FORMED = { __proto__: null, long: [3.2, 99], thin: [3.2, 99], slender: [3.2, 99], skinny: [3.2, 99], round: [0, 1.45], fat: [0, 1.6], tall: [0, 1.2] };
   var SKIP = /^(a|an|and|the|with|of|on|in|it|i|we|saw|seen|like|looks?|looking|some|that|this|was|were|had|has|have|its|is|very|really|lots?|many|thing|things|animal|creature|critter|body|all|over|about|cm|at|by|to|my|one|bit|kind|sort|swimming|hiding|sitting|sand|reef|bright|colou?red|colou?rful|pattern(ed)?|something|or|maybe|but|head|tail|face|eyes?|mouth|nose|back|belly|ball|shaped?)$/;
   var one = function (t) { return t.length > 3 ? t.replace(/(sh|ch|x)es$/, '$1').replace(/([^s])s$/, '$1') : t; };
 
@@ -30,7 +31,7 @@ window.catalogue = (function () {
   phrases.sort(function (a, b) { return b[0].length - a[0].length; });
   /* The words typed, each as { w: the word to weigh, raw: as typed }. */
   function read(text) {
-    var out = [], held = []; text = ' ' + plain(text) + ' ';
+    var out = [], held = []; text = ' ' + plain(text).replace(/\u0001/g, ' ') + ' ';
     phrases.forEach(function (p) { var spaced = !UNSPACED.test(p[0]), at = spaced ? ' ' + p[0] + ' ' : p[0]; while (text.indexOf(at) >= 0) { text = text.replace(at, ' \u0001' + held.length + ' '); held.push(p); } });
     text.replace(/[^\p{L}\p{M}\p{N}\u0001 ]/gu, ' ').split(/\s+/).filter(Boolean).forEach(function (t) {
       if (t[0] === '\u0001') { var p = held[+t.slice(1)]; out.push({ w: p[1], raw: p[0] }); } else out.push({ w: lexicon[t] || t, raw: t });
@@ -50,7 +51,7 @@ window.catalogue = (function () {
       });
       index.forEach(function (e) { e.all.split(' ').forEach(function (w) { if (w.length > 3) vocab[w] = 1; }); });
       return d;
-    }));
+    }, function (e) { loading = null; throw e; })); // Asked again next time, when the signal may be back
   }
   function colourOf(word) {
     for (var i = 0; i < data.colours.length; i++) { var c = data.colours[i]; if (word === c || word === plain(words[c] || c) || ALSO[word] === c) return i; }
@@ -129,6 +130,6 @@ window.catalogue = (function () {
   return {
     load: load, search: search, data: function () { return data; }, kinds: kinds,
     picture: function (r) { return '/assets/sealife/' + r[ID] + '-' + r[HASH] + '.webp'; },
-    detail: function (id) { return fetch('/assets/data/s/' + (id % 64) + '.json').then(function (r) { return r.json(); }).then(function (d) { return d[id] || {}; }); }
+    detail: function (id) { return fetch('/assets/data/s/' + (id % 64) + '.json').then(function (r) { if (!r.ok) throw new Error('details ' + r.status); return r.json(); }).then(function (d) { return d[id] || {}; }); }
   };
 })();

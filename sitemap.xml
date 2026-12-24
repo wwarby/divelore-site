@@ -9,7 +9,7 @@ layout: null
 {%- for l in langs -%}{%- for path in suffixes %}
   <url>
     <loc>{{ site.url }}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ path }}</loc>
-    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    <lastmod>{{ site.updated }}</lastmod>
     {%- for a in langs %}
     <xhtml:link rel="alternate" hreflang="{{ a.hreflang }}" href="{{ site.url }}{% if a.slug != '' %}/{{ a.slug }}{% endif %}/{{ path }}"/>
     {%- endfor %}

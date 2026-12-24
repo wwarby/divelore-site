@@ -14,7 +14,7 @@ layout: base
   </div>
   <div class="duet">
     {%- for s in chap.shots %}{% assign kind = s | split: "-" | first %}{% assign dk = kind %}{% if s contains "-tall" %}{% assign dk = "ipad-tall" %}{% endif %}
-    {% capture alt %}{app}, {{ t.devices.names[kind] }}: {{ cw.name }}{% endcapture %}{% include device.html kind=dk shot=s alt=alt sizes="(min-width: 1000px) 60vw, 90vw" %}
+    {% capture alt %}{app}, {{ t.devices.names[kind] }}: {{ cw.name }}{% endcapture %}{% assign wide = "(min-width: 1000px) 60vw, 92vw" %}{% if dk == "iphone" %}{% assign wide = "(min-width: 1000px) 21vw, 46vw" %}{% elsif dk == "ipad-tall" %}{% assign wide = "(min-width: 1000px) 520px, 68vw" %}{% endif %}{% include device.html kind=dk shot=s alt=alt sizes=wide eager=true %}
     {%- endfor %}
   </div>
 </section>

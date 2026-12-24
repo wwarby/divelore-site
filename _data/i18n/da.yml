@@ -45,6 +45,7 @@ find:
   - hammerhaj
   count: '{n} dyr matcher'
   count_one: 1 dyr matcher
+  offline: Det kunne ikke indlæses. Tjek din forbindelse, og prøv igen.
   none: Her er ikke noget med det navn. Guiden i appen kender mange flere.
   note: 'Det er appens egne illustrationer: {n} her på siden og over 13.000 arter i appen.'
   more: Gå på opdagelse blandt havdyrene

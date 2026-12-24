@@ -45,6 +45,7 @@ find:
   - requin-marteau
   count: '{n} animaux correspondent'
   count_one: 1 animal correspond
+  offline: Le chargement a échoué. Vérifiez votre connexion et réessayez.
   none: Rien à ce nom ici. Le guide de l’app en connaît beaucoup d’autres.
   note: 'Ce sont les illustrations de l’app : {n} sur ce site, et plus de 13 000 espèces dans l’app.'
   more: Explorer la vie marine

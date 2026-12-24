@@ -45,6 +45,7 @@ find:
   - çekiç başlı
   count: '{n} canlı eşleşiyor'
   count_one: 1 canlı eşleşiyor
+  offline: Yüklenemedi. Bağlantını kontrol edip tekrar dene.
   none: Burada bu adla bir şey yok. Uygulamadaki rehber çok daha fazlasını biliyor.
   note: 'Bunlar uygulamanın kendi çizimleri: bu sitede {n}, uygulamada 13.000’den fazla tür var.'
   more: Deniz Canlılarını Keşfet

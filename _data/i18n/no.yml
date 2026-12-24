@@ -45,6 +45,7 @@ find:
   - hammerhai
   count: '{n} dyr passer'
   count_one: 1 dyr passer
+  offline: Det kunne ikke lastes inn. Sjekk tilkoblingen og prøv igjen.
   none: Ingenting med det navnet her. Guiden i appen kan mange flere.
   note: 'Dette er appens egne illustrasjoner: {n} på dette nettstedet, og over 13 000 arter i appen.'
   more: Utforsk dyrelivet

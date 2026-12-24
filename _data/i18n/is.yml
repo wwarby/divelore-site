@@ -45,6 +45,7 @@ find:
   - sleggjuháfur
   count: 'Dýr sem passa við: {n}'
   count_one: 1 dýr passar við
+  offline: Ekki tókst að hlaða þessu. Athugaðu tenginguna og reyndu aftur.
   none: Ekkert með því nafni hér. Handbókin í appinu þekkir miklu fleiri.
   note: 'Þetta eru teikningar úr appinu sjálfu: {n} á þessum vef og yfir 13.000 tegundir í appinu.'
   more: Skoða allt sjávarlífið

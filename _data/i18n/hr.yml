@@ -45,6 +45,7 @@ find:
   - čekićar
   count: 'Pronađene životinje: {n}'
   count_one: Pronađena je 1 životinja
+  offline: To se nije moglo učitati. Provjeri vezu i pokušaj ponovno.
   none: Pod tim imenom ovdje nema ničega. Vodič u aplikaciji zna ih mnogo više.
   note: Ovo su ilustracije iz same aplikacije. Na ovoj ih je stranici {n}, a u aplikaciji te čeka više od 13.000 vrsta.
   more: Istraži morski život

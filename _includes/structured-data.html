@@ -15,7 +15,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"{app}","item":"{{ site.url }}{{ base }}/"}{% if page.chapter %},{"@type":"ListItem","position":2,"name":{{ t.nav.features | jsonify }},"item":"{{ site.url }}{{ base }}/features/"},{"@type":"ListItem","position":3,"name":{{ page_title | jsonify }},"item":"{{ site.url }}{{ base }}/{{ page.path_suffix }}"}{% else %},{"@type":"ListItem","position":2,"name":{{ page_title | jsonify }},"item":"{{ site.url }}{{ base }}/{{ page.path_suffix }}"}{% endif %}]}
 {%- if page.key == 'support' %},{"@type":"FAQPage","mainEntity":[{% for item in t.support.topics %}{"@type":"Question","name":{{ item.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% endif %}
-{%- if page.key == 'hand-signals' %}{% for s in site.data.signals %},{"@type":"VideoObject","name":{{ t.signals[s.id].t | jsonify }},"description":{{ t.signals[s.id].d | jsonify }},"thumbnailUrl":"{{ site.url }}/assets/signals/{{ s.id }}.webp","contentUrl":"{{ site.url }}/assets/signals/{{ s.id }}.mp4","uploadDate":"2026-12-23"}{% endfor %}{% endif %}
+{%- if page.key == 'hand-signals' %}{% for s in site.data.signals %},{"@type":"VideoObject","name":{{ t.signals[s.id].t | jsonify }},"description":{{ t.signals[s.id].d | jsonify }},"thumbnailUrl":"{{ site.url }}/assets/signals/{{ s.id }}.webp","contentUrl":"{{ site.url }}/assets/signals/{{ s.id }}.mp4","uploadDate":"2026-12-23T00:00:00Z"}{% endfor %}{% endif %}
 ]}
 </script>
 {%- endif %}

@@ -45,6 +45,7 @@ find:
   - hiu martil
   count: '{n} hewan cocok'
   count_one: 1 hewan cocok
+  offline: Gagal dimuat. Periksa koneksimu dan coba lagi.
   none: Tidak ada yang bernama itu di sini. Panduan di app kenal jauh lebih banyak.
   note: 'Semua ini ilustrasi dari app: {n} di situs ini, dan lebih dari 13.000 spesies di app.'
   more: Buka penjelajah biota laut

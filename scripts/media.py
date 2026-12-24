@@ -8,6 +8,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import yaml
 from PIL import Image
+from small import halves
 
 repo, cuts, shots, sheet = (Path(a) for a in sys.argv[1:5])
 root = Path(__file__).resolve().parent.parent
@@ -55,4 +56,5 @@ if __name__ == "__main__":
         for kind, key, (w, h) in pool.map(job, rows):
             sizes.setdefault(kind, {})[key] = {"w": w, "h": h}
     (root / "_data/sizes.json").write_text(json.dumps(sizes, indent=0, sort_keys=True) + "\n")
+    halves()
     print({k: len(v) for k, v in sizes.items()})

@@ -22,6 +22,8 @@
 {%- else -%}{%- assign page_title = page_words.meta_title | default: page_words.title -%}{%- assign page_desc = page_words.meta_description -%}{%- endif -%}
 {%- assign feature_count = 0 -%}{%- for ch in site.data.features -%}{%- assign feature_count = feature_count | plus: ch.items.size -%}{%- endfor -%}
 {%- assign animal_count = "2,280" -%}
+{%- comment -%} This page's address in another language. The missing page has only one, so its languages lead home. {%- endcomment -%}
+{%- assign there = page.path_suffix -%}{%- if page.key == '404' -%}{%- assign there = '' -%}{%- endif -%}
 {%- comment -%} Placeholder tokens. Liquid can't have a "}" inside {{ }}, so they're assigned here. {%- endcomment -%}
 {%- assign ph_app = '{app}' -%}{%- assign ph_dev = '{developer}' -%}{%- assign ph_email = '{email}' -%}
 {%- assign ph_year = '{year}' -%}{%- assign ph_yearly = '{yearly}' -%}{%- assign ph_monthly = '{monthly}' -%}

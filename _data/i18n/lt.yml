@@ -45,6 +45,7 @@ find:
   - kūjagalvis
   count: 'Tinkamų gyvūnų: {n}'
   count_one: Tinka 1 gyvūnas
+  offline: Nepavyko įkelti. Patikrinkite ryšį ir bandykite dar kartą.
   none: Tokio čia nėra. Programos žinynas pažįsta kur kas daugiau gyvūnų.
   note: Tai pačios programos iliustracijos. Šioje svetainėje jų {n}, o programoje – daugiau kaip 13 000 rūšių.
   more: Atverti jūros gyvūnų naršyklę

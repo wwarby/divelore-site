@@ -45,6 +45,7 @@ find:
   - pez martillo
   count: '{n} animales coinciden'
   count_one: 1 animal coincide
+  offline: No se ha podido cargar. Comprueba tu conexión y vuelve a intentarlo.
   none: Aquí no hay nada con ese nombre. La guía de la app conoce muchos más.
   note: 'Son las ilustraciones de la propia app: {n} en esta web y más de 13.000 especies en la app.'
   more: Abrir el explorador de vida marina

@@ -45,6 +45,7 @@ find:
   - rekin młot
   count: 'Pasujące zwierzęta: {n}'
   count_one: Pasuje 1 zwierzę
+  offline: Nie udało się tego wczytać. Sprawdź połączenie i spróbuj ponownie.
   none: Nic takiego tu nie pływa. Atlas w aplikacji zna o wiele więcej gatunków.
   note: To ilustracje z naszej aplikacji. Na tej stronie jest ich {n}, a w aplikacji czeka ponad 13 000 gatunków.
   more: Otwórz atlas życia morskiego

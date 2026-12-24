@@ -45,6 +45,7 @@ find:
   - tubarão-martelo
   count: '{n} animais encontrados'
   count_one: 1 animal encontrado
+  offline: Não foi possível carregar. Verifique sua conexão e tente de novo.
   none: Nada com esse nome por aqui. O guia do app conhece muitos outros.
   note: 'Estas são ilustrações do próprio app: {n} neste site e mais de 13.000 espécies no app.'
   more: Explorar a vida marinha

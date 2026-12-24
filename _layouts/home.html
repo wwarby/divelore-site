@@ -32,7 +32,7 @@ scripts: [catalogue, home]
       <input id="find-q" name="q" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="{{ t.find.placeholder }}">
     </form>
     <div class="chips" data-find-tries>{% for x in t.find.tries %}<button type="button" class="chip">{{ x }}</button>{% endfor %}</div>
-    <p class="find__count" data-find-count role="status" aria-live="polite" data-many="{{ t.find.count }}" data-one="{{ t.find.count_one }}" data-none="{{ t.find.none }}"></p>
+    <p class="find__count" data-find-count role="status" aria-live="polite" data-many="{{ t.find.count }}" data-one="{{ t.find.count_one }}" data-none="{{ t.find.none }}" data-offline="{{ t.find.offline }}"></p>
     <ul class="shoal" data-find-out data-page="{{ base }}/sea-life/">
       {%- assign first = "219683,220001,137206,159559,278400,210788,278243,220297,273264,1026118,220083,212237" | split: "," -%}
       {%- for id in first %}{% assign sp = site.data.first[id] %}
@@ -161,7 +161,7 @@ scripts: [catalogue, home]
   <ul class="torch__life copy">
     {%- assign dark = "lions-mane,octopus,reef-squid,mantis-shrimp,ribbon-eel,cuttlefish,frogfish,moray,leafy-seadragon,blue-dragon" | split: "," -%}
     {%- for k in dark %}{% assign z = site.data.sizes.swim[k] %}{% assign m = site.data.media.swim[k] %}{% assign idk = m.id | append: "" %}
-    <li class="d{{ forloop.index }}" data-dark><img src="/assets/swim/{{ k }}.webp" alt="" width="{{ z.w }}" height="{{ z.h }}" loading="lazy"><span>{{ t.animals[idk] }}</span></li>
+    <li class="d{{ forloop.index }}" data-dark><img src="/assets/swim/{{ k }}.webp" srcset="/assets/swim/{{ k }}-s.webp {{ z.w | divided_by: 2.0 | round }}w, /assets/swim/{{ k }}.webp {{ z.w }}w" sizes="(min-width: 1000px) 24vw, 46vw" alt="" width="{{ z.w }}" height="{{ z.h }}" loading="lazy"><span>{{ t.animals[idk] }}</span></li>
     {%- endfor %}
   </ul>
   <div class="medal copy" data-medal hidden><img src="/assets/img/medal-night.svg" alt="" width="64" height="64"><p><b>{{ t.torch.all }}</b><span>{{ t.torch.medal_note }}</span></p></div>

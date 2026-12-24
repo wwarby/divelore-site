@@ -45,6 +45,7 @@ find:
   - kladivoun
   count: 'Nalezení živočichové: {n}'
   count_one: Nalezen 1 živočich
+  offline: Nepodařilo se to načíst. Zkontrolujte připojení a zkuste to znovu.
   none: Nic takového tu není. Atlas v aplikaci jich zná mnohem víc.
   note: 'Tohle jsou vlastní ilustrace aplikace: na webu jich je {n}, v aplikaci najdete přes 13 000 druhů.'
   more: Otevřít průzkumníka mořského života

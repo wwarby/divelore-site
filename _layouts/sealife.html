@@ -11,7 +11,7 @@ scripts: [catalogue, sealife]
     <p class="hinted">{% include icon.html name="sparkle" size=34 stroke=2 %}<span><b>{{ sw.ai_title }}</b>{{ sw.ai }}</span></p>
   </div>
 </section>
-<section class="tank" data-water style="--w1:#0B4F94;--w2:#0A3F80;--depth:12" data-sealife data-count="{{ sw.count }}" data-none="{{ sw.none }}">
+<section class="tank" data-water style="--w1:#0B4F94;--w2:#0A3F80;--depth:12" data-sealife data-count="{{ sw.count }}" data-none="{{ sw.none }}" data-offline="{{ t.find.offline }}">
   <div class="tank__bar copy" data-bar><div class="wrap">
     <div class="ask">{% include icon.html name="search" size=24 stroke=2.4 %}<label class="visually-hidden" for="sq">{{ sw.search }}</label><input id="sq" type="search" autocomplete="off" spellcheck="false" placeholder="{{ sw.placeholder }}" data-q><button type="button" class="btn btn--sun btn--sm" data-surprise aria-label="{{ sw.surprise }}">{% include icon.html name="sparkle" size=18 %}<span>{{ sw.surprise }}</span></button></div>
     <div class="tank__row"><div class="dots" role="group" aria-label="{{ sw.colours }}" data-colours></div>
@@ -46,7 +46,7 @@ scripts: [catalogue, sealife]
     </div>
     <div data-range-row><h3>{{ sw.range }}</h3><canvas class="fish__map" data-map width="960" height="430" role="img" aria-label="{{ sw.range }}"></canvas></div>
     <div data-names-row><h3>{{ sw.names }}</h3><ul class="fish__names" data-names></ul><button type="button" class="link" data-names-more>{{ sw.names_more }}</button></div>
-    <p><a class="link" data-wiki rel="noopener" hidden>{{ sw.wiki }}</a></p>
+    <p><a class="link" href="{{ base }}/sea-life/" data-wiki rel="noopener" hidden>{{ sw.wiki }}</a></p>
     <p class="fish__in">{{ sw.in_app }}</p>
     <div class="fish__foot"><a class="btn btn--sun btn--sm" data-placement="sealife" href="{% include store-url.html placement="sealife" %}" rel="noopener">{{ t.store.get }}</a><button type="button" class="btn btn--sm btn--tint" data-link data-copied="{{ sw.copied }}">{{ sw.link }}</button></div>
     <p class="fish__credit" data-credit data-photo="{{ sw.photo }}" data-drawing="{{ sw.drawing }}"></p>

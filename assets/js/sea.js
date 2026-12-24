@@ -153,7 +153,7 @@
   function stills() {
     swimmers.forEach(function (s) {
       if (s.fish || s.el.firstChild) return;
-      var im = new Image(); im.alt = ''; im.loading = 'lazy'; im.src = '/assets/swim/' + s.slug + '.webp'; im.width = kinds[s.slug].w; im.height = kinds[s.slug].h;
+      var im = new Image(); im.alt = ''; im.loading = 'lazy'; im.sizes = s.el.offsetWidth + 'px'; im.srcset = '/assets/swim/' + s.slug + '-s.webp ' + Math.round(kinds[s.slug].w / 2) + 'w, /assets/swim/' + s.slug + '.webp ' + kinds[s.slug].w + 'w'; im.src = '/assets/swim/' + s.slug + '.webp'; im.width = kinds[s.slug].w; im.height = kinds[s.slug].h;
       if (s.face > 0) im.style.transform = 'scaleX(-1)';
       im.style.opacity = 1 - s.haze * 0.6; s.el.appendChild(im);
     });
@@ -169,40 +169,52 @@
   }
 
   var waterEl = document.getElementById('water'), lifeEl = document.getElementById('life');
-  var wgl = !still && waterEl && waterEl.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power' });
-  var prog = wgl && program(wgl, 'attribute vec2 a;void main(){gl_Position=vec4(a*2.-1.,0.,1.);}', WATER);
+  // A machine that would draw this without a graphics card gets the still sea: moving water would only slow its page.
+  var wgl = !still && waterEl && waterEl.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power', failIfMajorPerformanceCaveat: true });
+  // Some browsers don't admit to it, but the name of what draws does.
+  if (wgl) { var named = wgl.getExtension('WEBGL_debug_renderer_info'); if (/swiftshader|llvmpipe|softpipe|software|basic render/i.test(wgl.getParameter(named ? named.UNMASKED_RENDERER_WEBGL : wgl.RENDERER))) wgl = null; }
+  var lgl = null, prog = null, life = null, count = 0, tex = {}, running = false, loop = 0;
+  var scale = 0.5, px = 1, H = 0, now = 0, last = 0, slow = 0, frames = 0, t0 = performance.now();
   addEventListener('resize', function () { measure(); size(); tellDepth(); });
   addEventListener('load', function () { measure(); tellDepth(); });
   if (window.ResizeObserver) new ResizeObserver(function () { if (Math.abs(doc.scrollHeight - pageH) > 2) measure(); }).observe(document.body);
+  addEventListener('scroll', function () { if (!running) tellDepth(); }, { passive: true });
 
-  if (!prog) {
-    measure(); stills(); tellDepth();
-    addEventListener('scroll', tellDepth, { passive: true });
-    return;
+  /* Everything the graphics card holds, made at the start and again if it ever loses it. */
+  function begin() {
+    prog = wgl && program(wgl, 'attribute vec2 a;void main(){gl_Position=vec4(a*2.-1.,0.,1.);}', WATER);
+    if (!prog) return false;
+    wgl.bindBuffer(wgl.ARRAY_BUFFER, wgl.createBuffer());
+    wgl.bufferData(wgl.ARRAY_BUFFER, new Float32Array([0, 0, 3, 0, 0, 3]), wgl.STATIC_DRAW);
+    wgl.enableVertexAttribArray(0); wgl.vertexAttribPointer(0, 2, wgl.FLOAT, false, 0, 0); wgl.useProgram(prog.p);
+    // The animals' canvas: a bendable mesh, drawn once per animal.
+    lgl = lgl || (swimmers.length && lifeEl.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true }));
+    life = lgl && program(lgl, LIFE_V, LIFE_F); tex = {};
+    if (life) {
+      var NX = 36, NY = 14, v = [], ix = [];
+      for (var yy = 0; yy <= NY; yy++) for (var xx = 0; xx <= NX; xx++) v.push(xx / NX, yy / NY);
+      for (yy = 0; yy < NY; yy++) for (xx = 0; xx < NX; xx++) { var o = yy * (NX + 1) + xx; ix.push(o, o + 1, o + NX + 1, o + 1, o + NX + 2, o + NX + 1); }
+      lgl.bindBuffer(lgl.ARRAY_BUFFER, lgl.createBuffer()); lgl.bufferData(lgl.ARRAY_BUFFER, new Float32Array(v), lgl.STATIC_DRAW);
+      lgl.bindBuffer(lgl.ELEMENT_ARRAY_BUFFER, lgl.createBuffer()); lgl.bufferData(lgl.ELEMENT_ARRAY_BUFFER, new Uint16Array(ix), lgl.STATIC_DRAW);
+      lgl.enableVertexAttribArray(0); lgl.vertexAttribPointer(0, 2, lgl.FLOAT, false, 0, 0); count = ix.length;
+      lgl.useProgram(life.p); lgl.enable(lgl.BLEND); lgl.blendFunc(lgl.ONE, lgl.ONE_MINUS_SRC_ALPHA);
+    } else stills();
+    doc.classList.add('gl'); doc.classList.toggle('swims', !!life);
+    waterEl.width = lifeEl.width = 0; size();
+    return true;
   }
-  doc.classList.add('gl');
-  var buf = wgl.createBuffer(); wgl.bindBuffer(wgl.ARRAY_BUFFER, buf);
-  wgl.bufferData(wgl.ARRAY_BUFFER, new Float32Array([0, 0, 3, 0, 0, 3]), wgl.STATIC_DRAW);
-  wgl.enableVertexAttribArray(0); wgl.vertexAttribPointer(0, 2, wgl.FLOAT, false, 0, 0); wgl.useProgram(prog.p);
-
-  /* Life canvas: a bendable mesh, drawn once per animal. */
-  var lgl = swimmers.length && lifeEl.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true });
-  var life = lgl && program(lgl, LIFE_V, LIFE_F), count = 0, tex = {};
-  if (life) {
-    doc.classList.add('swims');
-    var NX = 36, NY = 14, v = [], ix = [];
-    for (var yy = 0; yy <= NY; yy++) for (var xx = 0; xx <= NX; xx++) v.push(xx / NX, yy / NY);
-    for (yy = 0; yy < NY; yy++) for (xx = 0; xx < NX; xx++) { var o = yy * (NX + 1) + xx; ix.push(o, o + 1, o + NX + 1, o + 1, o + NX + 2, o + NX + 1); }
-    lgl.bindBuffer(lgl.ARRAY_BUFFER, lgl.createBuffer()); lgl.bufferData(lgl.ARRAY_BUFFER, new Float32Array(v), lgl.STATIC_DRAW);
-    lgl.bindBuffer(lgl.ELEMENT_ARRAY_BUFFER, lgl.createBuffer()); lgl.bufferData(lgl.ELEMENT_ARRAY_BUFFER, new Uint16Array(ix), lgl.STATIC_DRAW);
-    lgl.enableVertexAttribArray(0); lgl.vertexAttribPointer(0, 2, lgl.FLOAT, false, 0, 0); count = ix.length;
-    lgl.useProgram(life.p); lgl.enable(lgl.BLEND); lgl.blendFunc(lgl.ONE, lgl.ONE_MINUS_SRC_ALPHA);
-  } else stills();
+  function plain() { running = false; doc.classList.remove('gl', 'swims'); stills(); }
+  /* A phone takes the graphics card back from a page left in the background. Until it returns, the still sea stands in. */
+  var lost = function (e) { e.preventDefault(); plain(); };
+  var back = function () { if (running || wgl.isContextLost() || lgl && lgl.isContextLost()) return; if (begin()) start(); };
+  if (wgl) [waterEl, lifeEl].forEach(function (c) { c.addEventListener('webglcontextlost', lost); c.addEventListener('webglcontextrestored', back); });
+  function start() { running = true; last = (performance.now() - t0) / 1000; cancelAnimationFrame(loop); loop = requestAnimationFrame(draw); }
   function texture(slug) {
     if (tex[slug]) return tex[slug];
     var e = tex[slug] = { at: 0 }, im = new Image();
     im.onload = function () {
       var go = function (src) {
+        if (tex[slug] !== e) return; // The card was lost while this loaded
         e.t = lgl.createTexture(); lgl.bindTexture(lgl.TEXTURE_2D, e.t);
         lgl.pixelStorei(lgl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
         lgl.texImage2D(lgl.TEXTURE_2D, 0, lgl.RGBA, lgl.RGBA, lgl.UNSIGNED_BYTE, src);
@@ -213,27 +225,29 @@
       };
       if (im.decode) im.decode().then(function () { go(im); }, function () { go(im); }); else go(im);
     };
-    im.src = '/assets/swim/' + slug + '.webp';
+    // The widest this animal is anywhere on the page decides which copy to fetch.
+    var wide = Math.max.apply(null, swimmers.map(function (s) { return s.slug === slug ? s.fish ? 0 : s.w * px : 0; }));
+    im.src = '/assets/swim/' + slug + (wide <= kinds[slug].w / 2 * 1.1 ? '-s' : '') + '.webp';
     return e;
   }
 
-  var scale = 0.5, px = 1, H = 0;
+  /* Setting a canvas's size wipes it, and a phone says its window changed whenever its toolbar moves: only a real change counts. */
+  function fit(c, w, h) { if (c.width === w && c.height === h) return false; c.width = w; c.height = h; return true; }
   function size() {
     if (!prog) return;
     // The tallest the phone's window gets, so the toolbar sliding away never shows a gap.
     H = Math.max(vh, waterEl.clientHeight || vh);
     var d = Math.min(devicePixelRatio || 1, 2);
-    waterEl.width = Math.round(vw * scale * Math.min(d, 1.5)); waterEl.height = Math.round(H * scale * Math.min(d, 1.5));
-    wgl.viewport(0, 0, waterEl.width, waterEl.height);
-    if (life) { px = d; lifeEl.width = Math.round(vw * d); lifeEl.height = Math.round(H * d); lgl.viewport(0, 0, lifeEl.width, lifeEl.height); }
+    if (fit(waterEl, Math.round(vw * scale * Math.min(d, 1.5)), Math.round(H * scale * Math.min(d, 1.5)))) wgl.viewport(0, 0, waterEl.width, waterEl.height);
+    if (life) { px = d; if (fit(lifeEl, Math.round(vw * d), Math.round(H * d))) lgl.viewport(0, 0, lifeEl.width, lifeEl.height); }
   }
   addEventListener('pointermove', function (e) { sea.pointer = [e.clientX, e.clientY]; }, { passive: true });
   addEventListener('pointerleave', function () { sea.pointer = [-1e4, -1e4]; });
   addEventListener('touchend', function () { sea.pointer = [-1e4, -1e4]; }, { passive: true });
 
-  var now = 0, last = 0, slow = 0, frames = 0, t0 = performance.now();
   function draw(time) {
-    requestAnimationFrame(draw);
+    if (!running) return;
+    loop = requestAnimationFrame(draw);
     if (document.hidden) return;
     now = (time - t0) / 1000; var dt = Math.min(0.05, now - last); last = now;
     // A slow machine gets coarser water rather than a slower page.
@@ -309,7 +323,7 @@
       put(s, s.x + f.x, top + f.y, size * f.z, f.yaw, clamp(f.vy / (Math.abs(f.vx) + 40), -0.6, 0.6) * (f.vx > 0 ? 1 : -1), f.p, clamp(s.haze + (1 - f.z) * 0.6, 0, 0.8), fade);
     }
   }
-  measure(); size(); tellDepth();
+  measure(); tellDepth();
   // The words come first: the sea starts once the page has painted.
-  requestAnimationFrame(function () { requestAnimationFrame(draw); });
+  if (begin()) requestAnimationFrame(start); else plain();
 })();

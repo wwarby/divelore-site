@@ -45,6 +45,7 @@ find:
   - kladvenica
   count: 'Najdene živali: {n}'
   count_one: Najdena je 1 žival
+  offline: Tega ni bilo mogoče naložiti. Preverite povezavo in poskusite znova.
   none: Pod tem imenom tu ni ničesar. Vodnik v aplikaciji jih pozna še veliko več.
   note: To so ilustracije iz same aplikacije. Na tem spletnem mestu jih je {n}, v aplikaciji pa vas čaka več kot 13.000 vrst.
   more: Razišči morsko življenje

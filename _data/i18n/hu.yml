@@ -45,6 +45,7 @@ find:
   - pörölycápa
   count: '{n} állat illik rá'
   count_one: 1 állat illik rá
+  offline: Ezt nem sikerült betölteni. Ellenőrizd a kapcsolatot, és próbáld újra.
   none: Ilyen nevű itt nincs. Az app határozója sokkal többet ismer.
   note: 'Ezek az app saját illusztrációi: ezen az oldalon {n}, az appban több mint 13 000 faj.'
   more: Irány a tengeri élővilág

@@ -45,6 +45,7 @@ find:
   - rechin ciocan
   count: 'Viețuitoare găsite: {n}'
   count_one: O viețuitoare găsită
+  offline: Nu s-a putut încărca. Verifică conexiunea și încearcă din nou.
   none: Nimic cu numele ăsta aici. Ghidul din aplicație știe mult mai multe.
   note: 'Acestea sunt chiar ilustrațiile din aplicație. Pe acest site: {n}. În aplicație: peste 13.000 de specii.'
   more: Explorează viața marină

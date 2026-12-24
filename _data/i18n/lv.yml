@@ -45,6 +45,7 @@ find:
   - āmurhaizivs
   count: 'Atbilstoši dzīvnieki: {n}'
   count_one: Atbilst 1 dzīvnieks
+  offline: To neizdevās ielādēt. Pārbaudi savienojumu un mēģini vēlreiz.
   none: Neviena ar tādu vārdu te nav. Lietotnes ceļvedis pazīst krietni vairāk.
   note: Šīs ir lietotnes pašas ilustrācijas. Šajā vietnē to skaits ir {n}, bet lietotnē ir vairāk nekā 13 000 sugu.
   more: Atvērt jūras iemītnieku ceļvedi

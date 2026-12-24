@@ -46,9 +46,9 @@
         <a href="{{ base }}/credits/">{{ t.footer.credits }}</a>
       </nav>
     </div>
+    <div class="wrap">{% include lang-list.html %}</div>
     <div class="wrap beach__legal">
       <p>{%- capture dev_link -%}<a href="{{ site.app.developer_url }}/?utm_source=divelore.app&amp;utm_medium=website&amp;utm_campaign=footer">{{ site.app.developer }}</a>{%- endcapture -%}{{ t.footer.copyright | replace: ph_year, year | replace: ph_dev, dev_link }}. {{ t.footer.trademark }}</p>
-      {% include lang-menu.html %}
     </div>
   </div>
 </footer>

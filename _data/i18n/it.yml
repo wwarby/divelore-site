@@ -45,6 +45,7 @@ find:
   - squalo martello
   count: 'Animali trovati: {n}'
   count_one: 1 animale trovato
+  offline: Caricamento non riuscito. Controlla la connessione e riprova.
   none: Qui non c'è nessuno con quel nome. La guida nell'app ne conosce molti di più.
   note: 'Sono le illustrazioni originali dell''app: {n} su questo sito e più di 13.000 specie nell''app.'
   more: Esplora la vita marina

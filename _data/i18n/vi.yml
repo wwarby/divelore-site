@@ -45,6 +45,7 @@ find:
   - cá mập đầu búa
   count: '{n} loài khớp'
   count_one: 1 loài khớp
+  offline: Không tải được. Hãy kiểm tra kết nối và thử lại.
   none: Ở đây không có con nào tên như vậy. Cẩm nang trong ứng dụng biết nhiều hơn hẳn.
   note: 'Đây là tranh minh họa của chính ứng dụng: {n} hình trên trang này, và hơn 13.000 loài trong ứng dụng.'
   more: Mở trang khám phá sinh vật biển

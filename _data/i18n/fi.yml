@@ -45,6 +45,7 @@ find:
   - vasarahai
   count: '{n} eläintä löytyi'
   count_one: 1 eläin löytyi
+  offline: Lataaminen ei onnistunut. Tarkista yhteytesi ja yritä uudelleen.
   none: Sillä nimellä ei löydy täältä mitään. Sovelluksen opas tuntee monta lajia lisää.
   note: Kuvat ovat sovelluksen omia piirroksia. Tällä sivustolla niitä on {n}, ja sovelluksessa on yli 13 000 lajia.
   more: Avaa merieläinhaku

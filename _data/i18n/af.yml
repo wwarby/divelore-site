@@ -45,6 +45,7 @@ find:
   - hamerkop
   count: '{n} diere pas'
   count_one: 1 dier pas
+  offline: Dit kon nie laai nie. Gaan jou verbinding na en probeer weer.
   none: Niks met daardie naam hier nie. Die app se gids ken baie meer.
   note: 'Dit is die app se eie illustrasies: {n} op hierdie webwerf, en meer as 13 000 spesies in die app.'
   more: Verken die seelewe

@@ -1,0 +1,7 @@
+{%- comment -%}
+  This page in every language, as plain links: search engines follow them and they work without JavaScript.
+  site.js remembers the one chosen.
+{%- endcomment -%}
+<details class="tongues"><summary>{% include icon.html name="globe" size=20 stroke=2 %}<span class="visually-hidden">{{ t.store.language }}:</span> {{ lang.name }}{% include icon.html name="chev" size=16 stroke=2.8 %}</summary>
+  <ul>{% for l in site.data.languages %}{% if l.enabled %}<li><a href="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ there }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}" dir="{{ l.dir }}" data-code="{{ l.code }}"{% if l.code == page.lang %} aria-current="page"{% endif %}>{{ l.name }}</a></li>{% endif %}{% endfor %}</ul>
+</details>

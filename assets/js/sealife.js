@@ -6,7 +6,7 @@
   var W = JSON.parse($('#sealife-words').textContent), C = window.catalogue, box = $('[data-sealife]'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var grid = $('[data-grid]'), more = $('[data-more]'), count = $('[data-n]'), reset = $('[data-reset]'), q = $('[data-q]'), group = $('[data-group]'), sort = $('[data-sort]'), dots = $('[data-colours]');
   var ID = 0, NAME = 1, SCI = 2, FAMILY = 3, GROUP = 4, SHAPE = 6, SIZE = 8, DEPTH = 9, DANGER = 10, NAMES = 11, PAGE = 48;
-  var list = [], drawn = 0, colours = [], byId = {}, tried = false;
+  var list = [], drawn = 0, colours = [], byId = Object.create(null), tried = false;
   var HEX = { black: '#0B1220', white: '#fff', grey: '#9AA7B4', yellow: '#FFD23F', orange: '#FF8A2B', red: '#E0362F', pink: '#FF8FB8', purple: '#8A4FD0', blue: '#2E7BFF', green: '#2FB36B', brown: '#8A5A34' };
   // Sightings count beach walks too: shells picked up on the sand wait behind animals met underwater.
   var SHELLS = { bivalve: 9, snail: 4, chiton: 6 };
@@ -49,7 +49,7 @@
     $('[data-surprise]').onclick = function () { use(); location.hash = d.rows[Math.floor(Math.random() * Math.min(900, d.rows.length))][ID]; };
     new IntersectionObserver(function (l) { if (l[0].isIntersecting && drawn && drawn < list.length) { draw(); this.unobserve(more); this.observe(more); } }, { rootMargin: '900px' }).observe(more);
     addEventListener('hashchange', route);
-  }).catch(function () { count.textContent = ''; });
+  }).catch(function () { count.textContent = box.dataset.offline; });
 
   /* One animal's window. */
   var fish = $('[data-fish]'), cv = $('[data-aquarium]'), g = cv.getContext('2d'), stage = $('[data-stage]'), facts = $('[data-facts]'), map = $('[data-map]'), land = null, now = null, pic = null, came = false, from = null, enter = 0;
@@ -106,8 +106,8 @@
     gauge(r[DEPTH] && r[DEPTH].length ? r[DEPTH] : null); fact('seen', num(C.data().rows.indexOf(r) + 1)); ['habitat', 'diet', 'life', 'danger', 'status', 'water'].forEach(function (k) { fact(k); });
     var look = $('[data-look]'), wiki = $('[data-wiki]'); look.hidden = wiki.hidden = true;
     var looks = $('[data-looks]'); looks.textContent = ''; $('[data-range-row]').hidden = $('[data-names-row]').hidden = true; $('[data-credit]').textContent = '';
-    C.detail(r[ID]).then(function (d) {
-      if (now !== r) return;
+    C.detail(r[ID]).catch(function () { return null; }).then(function (d) {
+      if (now !== r || !d) return; // Without a signal, what the list knows is enough
       warmth(d.temp); fact('habitat', said(d.hab, W.hab)); fact('diet', said(d.diet, W.diets)); fact('danger', said(d.danger, W.danger)); fact('life', d.life && num(d.life)); $('[data-tile=seen]').classList.toggle('is-wide', !d.life);
       redlist(W.iucn[d.status] && d.status, d.assessed);
       if (d.wiki) { wiki.hidden = false; wiki.href = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(d.wiki); }
@@ -122,7 +122,7 @@
         try { lang = new Intl.DisplayNames([locale], { type: 'language' }); } catch (e) { lang = null; }
         var big = ['ja', 'es', 'fr', 'de', 'zh-hans', 'zh', 'it', 'pt', 'id', 'th', 'ko', 'ar', 'nl', 'hi']; codes.sort(function (a, b) { var i = big.indexOf(a), j = big.indexOf(b); return (i < 0 ? 99 : i) - (j < 0 ? 99 : j) || (a < b ? -1 : 1); });
         codes.forEach(function (c, i) { var li = document.createElement('li'), b = document.createElement('b'), s = document.createElement('span'), n = c; try { n = lang.of(c); } catch (e) { /* the code will do */ } b.textContent = d.names[c]; b.lang = c; b.dir = 'auto'; s.textContent = n; li.append(b, s); li.hidden = i > 5; ul.append(li); });
-        all.hidden = codes.length <= 6; all.textContent = all.dataset.text = (all.dataset.text || all.textContent).replace(/{n}|\d+/, num(codes.length)); all.onclick = function () { [].forEach.call(ul.children, function (li) { li.hidden = false; }); all.hidden = true; };
+        all.hidden = codes.length <= 6; all.dataset.text = all.dataset.text || all.textContent; all.textContent = all.dataset.text.replace('{n}', num(codes.length)); all.onclick = function () { [].forEach.call(ul.children, function (li) { li.hidden = false; }); all.hidden = true; };
       }
       var cr = $('[data-credit]'); cr.textContent = '';
       if (d.by) { var parts = cr.dataset.photo.split('{x}'), a = document.createElement('a'); a.href = d.page; a.rel = 'noopener'; a.textContent = d.by + ', ' + d.lic; cr.append(parts[0], a, parts[1] || ''); } else cr.textContent = cr.dataset.drawing;
@@ -135,9 +135,17 @@
       cells.forEach(function (c) { var x = (c % 120 * 3 + 1.5) * k, y = (top - (90 - Math.floor(c / 120) * 3 - 1.5)) * k; m.fillStyle = 'rgba(10,111,173,.2)'; m.beginPath(); m.arc(x, y, 9, 0, 7); m.fill(); m.fillStyle = '#0A6FAD'; m.beginPath(); m.arc(x, y, 4.2, 0, 7); m.fill(); });
     };
     if (land) return paint(); var who = now;
-    fetch('/assets/data/globe.json').then(function (r) { return r.json(); }).then(function (d) { land = d.land; if (who === now) paint(); });
+    fetch('/assets/data/globe.json').then(function (r) { return r.json(); }).then(function (d) { land = d.land; if (who === now) paint(); }).catch(function () { if (who === now) $('[data-range-row]').hidden = true; });
   }
-  $('[data-link]').onclick = function () { var b = this, was = b.dataset.was || (b.dataset.was = b.textContent); navigator.clipboard.writeText(location.href.split('?')[0].split('#')[0] + '#' + now[ID]).then(function () { b.textContent = b.dataset.copied; setTimeout(function () { b.textContent = was; }, 1800); }); };
+  /* The clipboard, or the old way for a browser that hasn't one or won't let us. */
+  function copy(text, near) {
+    var old = function () {
+      var t = document.createElement('textarea'); t.value = text; t.readOnly = true; t.className = 'visually-hidden';
+      near.after(t); t.select(); document.execCommand('copy'); t.remove(); near.focus({ preventScroll: true });
+    };
+    return navigator.clipboard ? navigator.clipboard.writeText(text).catch(old) : Promise.resolve().then(old);
+  }
+  $('[data-link]').onclick = function () { var b = this, was = b.dataset.was || (b.dataset.was = b.textContent); copy(location.href.split('?')[0].split('#')[0] + '#' + now[ID], b).then(function () { b.textContent = b.dataset.copied; setTimeout(function () { b.textContent = was; }, 1800); }); };
 
   /* Swimming: the picture is cut into upright strips and a wave runs down them, wider towards the tail
      (the head is on the left). Animals that sit still just rise and fall. */

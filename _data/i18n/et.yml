@@ -45,6 +45,7 @@ find:
   - vasarhai
   count: 'Sobivaid loomi: {n}'
   count_one: Sobib 1 loom
+  offline: Seda ei õnnestunud laadida. Kontrolli ühendust ja proovi uuesti.
   none: Sellise nimega siin kedagi pole. Äpi teejuht tunneb palju rohkem loomi.
   note: 'Need on äpi enda joonistused: sellel lehel {n}, äpis üle 13 000 liigi.'
   more: Ava mereelu avastaja

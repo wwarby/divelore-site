@@ -45,6 +45,7 @@ find:
   - Hammerhai
   count: '{n} Treffer'
   count_one: 1 Treffer
+  offline: Das konnte nicht geladen werden. Prüf deine Verbindung und versuch es noch einmal.
   none: Unter diesem Namen ist hier nichts zu finden. Das Bestimmungsbuch in der App kennt noch viel mehr.
   note: 'Das sind die eigenen Illustrationen der App: {n} auf dieser Website und mehr als 13.000 Arten in der App.'
   more: Alle Meerestiere entdecken

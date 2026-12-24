@@ -48,6 +48,13 @@ layout: null
   <meta property="og:image:alt" content="{{ t.meta.og_image_alt }}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {%- comment -%} Letters outside plain Latin, for the languages whose first words need them. {%- endcomment -%}
+  {%- assign wide = "cs,hr,hu,lt,lv,pl,ro,sk,sl,tr" | split: "," %}
+  {%- if page.lang == 'vi' %}
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+  {%- elsif wide contains page.lang %}
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  {%- endif %}
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
   {% include structured-data.html %}
   {%- if jekyll.environment == 'production' %}

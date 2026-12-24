@@ -40,10 +40,10 @@
           a.append(im, s); li.append(a); out.append(li);
         });
         tried('search');
-      }).catch(function () { count.textContent = count.dataset.none; });
+      }).catch(function () { if (input.value.trim() === q) count.textContent = count.dataset.offline; });
     }
     input.addEventListener('input', function () { clearTimeout(wait); wait = setTimeout(run, 160); });
-    input.addEventListener('focus', function () { window.catalogue.load(); }, { once: true });
+    input.addEventListener('focus', function () { window.catalogue.load().catch(function () { /* said when they search */ }); }, { once: true });
     form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(wait); run(); if (small) input.blur(); });
     $$('[data-find-tries] button').forEach(function (b) { b.addEventListener('click', function () { input.value = b.textContent; run(); }); });
   })();
@@ -128,8 +128,9 @@
   (function () {
     var box = $('[data-fix]'), out = $('[data-fix-matrix]'), pics = $$('[data-fix-img]'), strength = $('[data-fix-strength]'), cut = $('[data-fix-cut]'), full = null, url;
     var apply = function () { if (!full) return; var s = strength.value / 100; out.setAttribute('values', full.map(function (row, i) { return row.map(function (v, j) { var id = i === j ? 1 : 0; return (id + (v - id) * s).toFixed(4); }).join(' '); }).join(' ') + ' 0 0 0 1 0'); };
-    var use = function (src) {
+    var use = function (src, done) {
       var im = new Image(); im.onload = function () {
+        if (done) done();
         var c = document.createElement('canvas'), k = 256 / Math.max(im.naturalWidth, im.naturalHeight); c.width = Math.max(1, Math.round(im.naturalWidth * k)); c.height = Math.max(1, Math.round(im.naturalHeight * k));
         var x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, c.width, c.height); full = colourFix(x.getImageData(0, 0, c.width, c.height).data);
         pics.forEach(function (p) { p.src = src; }); box.style.aspectRatio = clamp(im.naturalWidth / im.naturalHeight, 0.8, 1.6); apply();
@@ -138,7 +139,9 @@
     cut.addEventListener('input', function () { box.style.setProperty('--cut', cut.value + '%'); tried('colour'); });
     strength.addEventListener('input', apply);
     $$('[data-fix-photo]').forEach(function (b) { b.onclick = function () { $$('[data-fix-photo]').forEach(function (o) { o.setAttribute('aria-pressed', o === b); }); use(b.dataset.fixPhoto); tried('colour'); }; });
-    $('[data-fix-own]').addEventListener('change', function (e) { var f = e.target.files[0]; if (!f) return; if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(f); $$('[data-fix-photo]').forEach(function (o) { o.setAttribute('aria-pressed', 'false'); }); use(url); tried('own_photo'); });
+    $('[data-fix-own]').addEventListener('change', function (e) { var f = e.target.files[0]; if (!f) return; var next = URL.createObjectURL(f);
+      // A file the browser can't show as a picture changes nothing.
+      use(next, function () { if (url) URL.revokeObjectURL(url); url = next; $$('[data-fix-photo]').forEach(function (o) { o.setAttribute('aria-pressed', 'false'); }); tried('own_photo'); }); });
     near(box, function () { use($('[data-fix-photo]').dataset.fixPhoto); });
   })();
 
@@ -181,11 +184,12 @@
       draw(t); requestAnimationFrame(step);
     }
     var stop = function () { playing = 0; label.textContent = btn.dataset.play; };
-    btn.onclick = function () { if (playing) return stop(); playing = 0.01; dives = 0; label.textContent = btn.dataset.stop; tried('journey'); };
+    btn.onclick = function () { if (playing) return stop(); playing = 0.01; dives = 0; label.textContent = btn.dataset.stop; tried('journey');
+      cv.scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); }; // On a phone it may still be below the button
     cv.addEventListener('pointerdown', function (e) { cv.setPointerCapture(e.pointerId); held = [e.clientX, e.clientY]; stop(); });
     cv.addEventListener('pointermove', function (e) { if (!held) return; var k = 100 / size, dx = (e.clientX - held[0]) * k; lon -= dx; lat = clamp(lat + (e.clientY - held[1]) * k, -70, 70); spin = clamp(-dx * 40, -160, 160); held = [e.clientX, e.clientY]; });
     ['pointerup', 'pointercancel'].forEach(function (n) { cv.addEventListener(n, function () { held = null; tilt = lat; }); });
-    near(cv, function () { fetch('/assets/data/globe.json').then(function (r) { return r.json(); }).then(function (d) { for (var i = 0; i < d.land.length; i += 2) land.push(ball(d.land[i + 1], d.land[i])); for (i = 0; i < d.sites.length; i += 2) sites.push(ball(d.sites[i + 1] / 10, d.sites[i] / 10)); fit(); }); });
+    near(cv, function () { fetch('/assets/data/globe.json').then(function (r) { return r.json(); }).catch(function () { return { land: [], sites: [] }; }).then(function (d) { for (var i = 0; i < d.land.length; i += 2) land.push(ball(d.land[i + 1], d.land[i])); for (i = 0; i < d.sites.length; i += 2) sites.push(ball(d.sites[i + 1] / 10, d.sites[i] / 10)); fit(); }); });
     addEventListener('resize', fit); watch(cv, function (v) { if (v && !on) { on = true; last = 0; requestAnimationFrame(step); } on = v; });
   })();
 
@@ -256,7 +260,14 @@
   (function () {
     var out = $('[data-ask-out]'), qs = $$('[data-ask] button'), timer; if (qs[0]) qs[0].classList.add('is-on');
     qs.forEach(function (b) { b.onclick = function () { qs.forEach(function (o) { o.classList.toggle('is-on', o === b); }); clearInterval(timer); var s = b.dataset.a, n = 0; tried('ask'); if (calm) { out.textContent = s; return; } out.textContent = ''; timer = setInterval(function () { n += 2; out.textContent = s.slice(0, n); if (n >= s.length) clearInterval(timer); }, 22); }; });
-    var fan = $('[data-fan]'), cards = $$('.cert', fan); var lay = function () { cards.forEach(function (c, i) { c.style.setProperty('--k', i); c.style.setProperty('--o', Math.min(i, 3)); c.style.opacity = i > 3 ? 0 : ''; c.tabIndex = i ? -1 : 0; }); };
-    cards.forEach(function (c) { c.onclick = function () { var f = cards.shift(); f.classList.add('is-out'); tried('cards'); setTimeout(function () { cards.push(f); f.classList.remove('is-out'); lay(); }, calm ? 0 : 320); cards.forEach(function (o, i) { o.style.setProperty('--k', i); o.style.setProperty('--o', Math.min(i, 3)); o.style.opacity = i > 3 ? 0 : ''; }); }; }); lay();
+    var fan = $('[data-fan]'), cards = $$('.cert', fan);
+    var lay = function (away) { cards.forEach(function (c, i) { c.tabIndex = i ? -1 : 0; if (c === away) return; c.style.setProperty('--k', i); c.style.setProperty('--o', Math.min(i, 3)); c.style.opacity = i > 3 ? 0 : ''; }); };
+    /* The front card flies off and lands at the back. Its place in the pile changes at once, so quick clicks never lose one. */
+    cards.forEach(function (c) { c.onclick = function () {
+      var f = cards.shift(), held = document.activeElement === f; cards.push(f); f.classList.add('is-out'); tried('cards'); lay(f);
+      if (held) cards[0].focus({ preventScroll: true });
+      setTimeout(function () { f.classList.remove('is-out'); lay(); }, calm ? 0 : 320);
+    }; });
+    lay();
   })();
 })();

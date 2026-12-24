@@ -1,7 +1,7 @@
 {%- include i18n.html -%}
 <p class="doc__lede">{{ t.credits.lede }}</p>
 <label class="field"><span>{{ t.credits.search }}</span><input type="search" data-credits-q autocomplete="off"></label>
-<p class="doc__date" data-credits-n data-text="{{ t.credits.count }}" role="status">{{ t.credits.loading }}</p>
+<p class="doc__date" data-credits-n data-text="{{ t.credits.count }}" data-offline="{{ t.find.offline }}" role="status">{{ t.credits.loading }}</p>
 <ul class="creditlist" data-credits data-page="{{ base }}/sea-life/"></ul>
 <noscript><p><a href="/assets/data/credits.json">credits.json</a></p></noscript>
 <script src="/assets/js/credits.js" defer></script>

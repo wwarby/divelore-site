@@ -45,6 +45,7 @@ find:
   - hamerhaai
   count: '{n} dieren gevonden'
   count_one: 1 dier gevonden
+  offline: Dat kon niet worden geladen. Controleer je verbinding en probeer het opnieuw.
   none: Hier zwemt niets met die naam. De gids in de app kent er nog veel meer.
   note: 'Dit zijn de illustraties uit de app zelf: {n} op deze site, en meer dan 13.000 soorten in de app.'
   more: Ga op ontdekking in het zeeleven
