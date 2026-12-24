@@ -1,0 +1,16 @@
+{
+  "name": "divelore-site-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "unit": "node --test 'unit/*.test.mjs'",
+    "browser": "playwright test -c browser/playwright.config.mjs",
+    "live": "LIVE=1 playwright test -c browser/playwright.config.mjs --grep @live"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.66.1",
+    "js-yaml": "^4.1.0",
+    "node-html-parser": "^9.0.23"
+  }
+}
