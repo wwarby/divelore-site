@@ -1060,7 +1060,7 @@ privacy:
     - Kõiki makseid haldab Apple. Meie saame kinnituse, et tellimus on aktiivne, uuendatud või tagasi makstud, kuid mitte kunagi sinu kaardiandmeid, nime ega aadressi.
   - h: Krahhiaruanded ja statistika äpis
     p:
-    - Kui äpp jookseb kokku, saadetakse Euroopa Liidus asuvasse Sentrysse aruanne, milles on seadme tüüp ja see, mida äpp parajasti tegi. Selles ei ole midagi sinu logiraamatust.
+    - Kui äpp jookseb kokku, saadetakse meie enda Cloudflare'i peal asuvasse teenusesse aruanne, milles on seadme tüüp ja see, mida äpp parajasti tegi. Selles ei ole midagi sinu logiraamatust.
     - '{app} loendab ka anonüümselt, milliseid funktsioone kasutatakse, meie enda teenusega Cloudflare''is. Selles ei ole kunagi midagi sinu kirjutatut, nimesid, kohti ega muud, mis sind tuvastaks. Selle saad välja lülitada jaotises Sina, Privaatsus.'
   - h: See veebileht
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Kui kirjutad meile, kasutame sinu sõnumit ja e-posti aadressi sulle vastamiseks ning hoiame kirjavahetust oma postkastis juhuks, kui kirjutad uuesti. Kui palud, kustutame selle.
   - h: Kes veel on kaasatud
     p:
-    - Meie jaoks töötlevad andmeid Cloudflare (serverid, salvestusruum ja e-kirjade saatmine), Apple (sisselogimine, maksed, kaardid, ilm), Google (sisselogimine, kui selle valid), Sentry (veaaruanded) ja Anthropic (nutiotsing), ja ainult nende ülesannete täitmiseks. Mõned neist asuvad väljaspool Ühendkuningriiki ja Euroopa Liitu; siis kehtivad seadusega nõutud standardsed lepingulised kaitsemeetmed.
+    - Meie jaoks töötlevad andmeid Cloudflare (serverid, salvestusruum ja e-kirjade saatmine), Apple (sisselogimine, maksed, kaardid, ilm), Google (sisselogimine, kui selle valid) ja Anthropic (nutiotsing), ja ainult nende ülesannete täitmiseks. Mõned neist asuvad väljaspool Ühendkuningriiki ja Euroopa Liitu; siis kehtivad seadusega nõutud standardsed lepingulised kaitsemeetmed.
   - h: Kui kaua andmeid säilitame
     p:
     - Sinu logiraamatut säilitatakse seni, kuni sul on konto, ka pärast tellimuse lõppu, et saaksid selle juurde tagasi tulla. Kustutatud sukeldumisi saab taastada 30 päeva jooksul. Kui kustutad oma konto, eemaldatakse kõik sellega seotu meie serveritest kohe ja andmebaasi varukoopiatest 30 päeva jooksul.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Suhtleb sukeldumisarvutitega
     libdcswift: Ühendab libdivecomputeri Apple'i seadmetega
-    sentry: Teatab krahhidest
     font: Äpis ja sellel saidil kasutatav kirjatüüp
     osm: Sukeldumiskohad. © OpenStreetMapi kaastöölised
     worms: Teaduslikud nimed ja klassifikatsioon

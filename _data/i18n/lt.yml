@@ -1060,7 +1060,7 @@ privacy:
     - Visus mokėjimus tvarko Apple. Gauname patvirtinimą, kad prenumerata galioja, pratęsta arba kad už ją grąžinti pinigai, bet niekada negauname jūsų mokėjimo kortelės duomenų, vardo ar adreso.
   - h: Strigčių ataskaitos ir statistika programoje
     p:
-    - Jei programa užstringa, Europos Sąjungoje veikiančiai tarnybai Sentry siunčiama ataskaita, kurioje nurodytas įrenginio tipas ir ką programa tuo metu darė. Joje nėra jokių jūsų žurnalo duomenų.
+    - Jei programa užstringa, Cloudflare platformoje veikiančiai mūsų pačių tarnybai siunčiama ataskaita, kurioje nurodytas įrenginio tipas ir ką programa tuo metu darė. Joje nėra jokių jūsų žurnalo duomenų.
     - '{app} taip pat anonimiškai skaičiuoja, kurios funkcijos naudojamos; tam naudojame savo pačių paslaugą, veikiančią Cloudflare. Į šiuos duomenis niekada neįtraukiama nieko, ką įvedėte, jokių vardų, vietų ar ko nors, kas leistų nustatyti jūsų tapatybę. Tai galite išjungti skiltyje „Jūs“ › „Privatumas“.'
   - h: Ši svetainė
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Jei mums parašote, jūsų žinutę ir el. pašto adresą naudojame jums atsakyti ir saugome susirašinėjimą savo el. pašte, jei parašytumėte dar kartą. Paprašykite, ir jį ištrinsime.
   - h: Kas dar dalyvauja
     p:
-    - Cloudflare (serveriai, saugykla ir el. laiškų siuntimas), Apple (prisijungimas, mokėjimai, žemėlapiai, orai), Google (prisijungimas, jei jį pasirenkate), Sentry (klaidų ataskaitos) ir Anthropic (išmanioji paieška) tvarko informaciją mūsų pavedimu ir tik šiems darbams atlikti. Kai kurios iš šių bendrovių yra už Jungtinės Karalystės ir Europos Sąjungos ribų; joms taikomos įstatymų reikalaujamos standartinės sutartinės apsaugos priemonės.
+    - Cloudflare (serveriai, saugykla ir el. laiškų siuntimas), Apple (prisijungimas, mokėjimai, žemėlapiai, orai), Google (prisijungimas, jei jį pasirenkate) ir Anthropic (išmanioji paieška) tvarko informaciją mūsų pavedimu ir tik šiems darbams atlikti. Kai kurios iš šių bendrovių yra už Jungtinės Karalystės ir Europos Sąjungos ribų; joms taikomos įstatymų reikalaujamos standartinės sutartinės apsaugos priemonės.
   - h: Kiek laiko saugome duomenis
     p:
     - Jūsų žurnalas saugomas tol, kol turite paskyrą, taip pat ir pasibaigus prenumeratai, kad galėtumėte prie jo grįžti. Ištrintus nėrimus galima atkurti 30 dienų. Kai ištrinate paskyrą, viskas, kas su ja susieta, iš mūsų serverių pašalinama iš karto, o iš duomenų bazės atsarginių kopijų – per 30 dienų.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Bendrauja su nardymo kompiuteriais
     libdcswift: Susieja libdivecomputer su Apple įrenginiais
-    sentry: Praneša apie strigtis
     font: Programoje ir šioje svetainėje naudojamas šriftas
     osm: Nardymo vietos. © OpenStreetMap talkininkai
     worms: Moksliniai pavadinimai ir klasifikacija

@@ -1060,7 +1060,7 @@ privacy:
     - Apple gestiona todos los pagos. Recibimos la confirmación de que una suscripción está activa, se ha renovado o se ha reembolsado, pero nunca los datos de tu tarjeta, tu nombre ni tu dirección.
   - h: Informes de errores y estadísticas en la app
     p:
-    - Si la app se cierra por un fallo, se envía un informe a Sentry, en la Unión Europea, con el tipo de dispositivo y lo que estaba haciendo la app. No contiene nada de tu diario.
+    - Si la app se cierra por un fallo, se envía un informe a nuestro propio servicio en Cloudflare, con el tipo de dispositivo y lo que estaba haciendo la app. No contiene nada de tu diario.
     - '{app} también cuenta qué funciones se usan, de forma anónima, con nuestro propio servicio en Cloudflare. Nunca incluye nada que hayas escrito, nombres, lugares ni nada que te identifique. Puedes desactivarlo en «Tú > Privacidad».'
   - h: Este sitio web
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Si nos escribes, usamos tu mensaje y tu dirección de correo para responderte y conservamos la conversación en nuestro correo por si vuelves a escribir. Pídenoslo y la eliminaremos.
   - h: Quién más interviene
     p:
-    - Cloudflare (servidores, almacenamiento y envío de correos), Apple (inicio de sesión, pagos, mapas, tiempo), Google (inicio de sesión, si lo eliges), Sentry (informes de errores) y Anthropic (búsqueda inteligente) tratan información por encargo nuestro, solo para realizar esas tareas. Algunas de estas empresas están fuera del Reino Unido y de la Unión Europea, con las garantías contractuales estándar que exige la ley.
+    - Cloudflare (servidores, almacenamiento y envío de correos), Apple (inicio de sesión, pagos, mapas, tiempo), Google (inicio de sesión, si lo eliges) y Anthropic (búsqueda inteligente) tratan información por encargo nuestro, solo para realizar esas tareas. Algunas de estas empresas están fuera del Reino Unido y de la Unión Europea, con las garantías contractuales estándar que exige la ley.
   - h: Cuánto tiempo conservamos los datos
     p:
     - Tu diario se conserva mientras tengas una cuenta, incluso después de que termine una suscripción, para que puedas volver a él. Las inmersiones eliminadas se pueden recuperar durante 30 días. Cuando eliminas tu cuenta, todo lo vinculado a ella se elimina de nuestros servidores de inmediato y de las copias de seguridad de la base de datos en un plazo de 30 días.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Se comunica con los ordenadores de buceo
     libdcswift: Conecta libdivecomputer con los dispositivos Apple
-    sentry: Informa de los fallos
     font: La tipografía de la app y de este sitio
     osm: Puntos de inmersión. © colaboradores de OpenStreetMap
     worms: Nombres científicos y clasificación

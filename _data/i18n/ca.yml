@@ -1060,7 +1060,7 @@ privacy:
     - Apple gestiona tots els pagaments. Rebem la confirmació que una subscripció està activa, s’ha renovat o s’ha reemborsat, però mai les dades de la targeta de pagament, el nom ni l’adreça.
   - h: Informes d’error i estadístiques a l’app
     p:
-    - Si l’app es tanca inesperadament, s’envia un informe a Sentry, a la Unió Europea, amb el tipus de dispositiu i què estava fent l’app. No conté res del teu quadern.
+    - Si l’app es tanca inesperadament, s’envia un informe al nostre propi servei a Cloudflare, amb el tipus de dispositiu i què estava fent l’app. No conté res del teu quadern.
     - '{app} també compta quines funcions es fan servir, de manera anònima, amb un servei propi a Cloudflare. No inclou mai res que hagis escrit, ni noms, ni llocs, ni res que t’identifiqui. Ho pots desactivar a “Tu”, “Privacitat”.'
   - h: Aquest web
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Si ens escrius, fem servir el missatge i l’adreça de correu per respondre’t, i conservem la conversa al nostre correu per si tornes a escriure. Demana-ho i l’eliminarem.
   - h: Qui més hi intervé
     p:
-    - Cloudflare (servidors, emmagatzematge i enviament de correus), Apple (inici de sessió, pagaments, mapes, temps), Google (inici de sessió, si el tries), Sentry (informes d’error) i Anthropic (cerca intel·ligent) tracten informació per a nosaltres, només per fer aquestes tasques. Alguns són fora del Regne Unit i de la Unió Europea, amb les proteccions contractuals estàndard que exigeix la llei.
+    - Cloudflare (servidors, emmagatzematge i enviament de correus), Apple (inici de sessió, pagaments, mapes, temps), Google (inici de sessió, si el tries) i Anthropic (cerca intel·ligent) tracten informació per a nosaltres, només per fer aquestes tasques. Alguns són fora del Regne Unit i de la Unió Europea, amb les proteccions contractuals estàndard que exigeix la llei.
   - h: Quant de temps conservem les coses
     p:
     - El quadern es conserva mentre tens un compte, també després que s’acabi una subscripció, perquè hi puguis tornar. Les immersions eliminades es poden recuperar durant 30 dies. Quan elimines el compte, tot el que hi està vinculat s’esborra dels nostres servidors de seguida, i de les còpies de seguretat de la base de dades en un termini de 30 dies.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Es comunica amb els ordinadors de busseig
     libdcswift: Connecta libdivecomputer amb els dispositius Apple
-    sentry: Informes d’errors
     font: El tipus de lletra de l’app i d’aquest web
     osm: Punts d’immersió. © col·laboradors d’OpenStreetMap
     worms: Noms científics i classificació

@@ -1060,7 +1060,7 @@ privacy:
     - Všechny platby vyřizuje Apple. My dostáváme potvrzení, že je předplatné aktivní, že se obnovilo nebo že za něj byly vráceny peníze, ale nikdy údaje o vaší kartě, vaše jméno ani adresu.
   - h: Hlášení o pádech a statistiky v aplikaci
     p:
-    - Pokud aplikace spadne, odešle se hlášení službě Sentry v Evropské unii s typem zařízení a informací, co aplikace právě dělala. Neobsahuje nic z vašeho logbooku.
+    - Pokud aplikace spadne, odešle se hlášení do naší vlastní služby na Cloudflare, s typem zařízení a informací, co aplikace právě dělala. Neobsahuje nic z vašeho logbooku.
     - '{app} také anonymně počítá, které funkce se používají, a to pomocí naší vlastní služby na platformě Cloudflare. Nikdy to nezahrnuje nic, co napíšete, jména, místa ani nic, co by vás identifikovalo. Vypnout to můžete v části Profil › Soukromí.'
   - h: Tento web
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Když nám napíšete, použijeme vaši zprávu a e-mailovou adresu k odpovědi a konverzaci si ponecháme v e-mailu pro případ, že napíšete znovu. Požádejte a smažeme ji.
   - h: Kdo další se podílí
     p:
-    - Cloudflare (servery, úložiště a odesílání e-mailů), Apple (přihlášení, platby, mapy, počasí), Google (přihlášení, pokud si ho zvolíte), Sentry (hlášení chyb) a Anthropic (chytré hledání) pro nás zpracovávají údaje, a to pouze za těmito účely. Některé z nich sídlí mimo Spojené království a Evropskou unii a vztahují se na ně standardní smluvní záruky, které vyžaduje zákon.
+    - Cloudflare (servery, úložiště a odesílání e-mailů), Apple (přihlášení, platby, mapy, počasí), Google (přihlášení, pokud si ho zvolíte) a Anthropic (chytré hledání) pro nás zpracovávají údaje, a to pouze za těmito účely. Některé z nich sídlí mimo Spojené království a Evropskou unii a vztahují se na ně standardní smluvní záruky, které vyžaduje zákon.
   - h: Jak dlouho údaje uchováváme
     p:
     - Logbook uchováváme po dobu, kdy máte účet, i po skončení předplatného, pro případ, že se k němu budete chtít vrátit. Smazané ponory lze obnovit po dobu 30 dní. Když smažete účet, všechno, co je s ním spojené, se z našich serverů odstraní okamžitě a ze záloh databáze do 30 dnů.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Komunikuje s potápěčskými počítači
     libdcswift: Propojuje libdivecomputer se zařízeními Apple
-    sentry: Hlásí pády aplikace
     font: Písmo použité v aplikaci a na tomto webu
     osm: Potápěčské lokality. © přispěvatelé OpenStreetMap
     worms: Vědecké názvy a klasifikace

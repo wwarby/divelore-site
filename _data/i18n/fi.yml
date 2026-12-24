@@ -1060,7 +1060,7 @@ privacy:
     - Apple hoitaa kaikki maksut. Saamme vahvistuksen siitä, että tilaus on voimassa, uusittu tai hyvitetty, mutta emme koskaan korttitietojasi, nimeäsi tai osoitettasi.
   - h: Sovelluksen kaatumisraportit ja tilastot
     p:
-    - Jos sovellus kaatuu, Sentrylle Euroopan unioniin lähetetään raportti, joka kertoo laitteen tyypin ja sen, mitä sovellus oli tekemässä. Raportti ei sisällä mitään lokikirjastasi.
+    - Jos sovellus kaatuu, omaan palveluumme Cloudflareen lähetetään raportti, joka kertoo laitteen tyypin ja sen, mitä sovellus oli tekemässä. Raportti ei sisällä mitään lokikirjastasi.
     - '{app} laskee myös nimettömästi, mitä ominaisuuksia käytetään, omalla palvelullamme Cloudflaressa. Tiedoissa ei ole koskaan mitään kirjoittamaasi, nimiä, paikkoja eikä mitään, mistä sinut voisi tunnistaa. Voit poistaa tämän käytöstä kohdassa Sinä, Tietosuoja.'
   - h: Tämä verkkosivusto
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Jos kirjoitat meille, käytämme viestiäsi ja sähköpostiosoitettasi vastaamiseen ja säilytämme keskustelun sähköpostissamme siltä varalta, että kirjoitat uudelleen. Poistamme sen pyynnöstäsi.
   - h: Ketkä muut ovat mukana
     p:
-    - Cloudflare (palvelimet, tallennus ja sähköpostien lähetys), Apple (kirjautuminen, maksut, kartat, sää), Google (kirjautuminen, jos valitset sen), Sentry (virheraportit) ja Anthropic (älyhaku) käsittelevät tietoja puolestamme vain näiden tehtävien hoitamiseksi. Osa niistä toimii Yhdistyneen kuningaskunnan ja Euroopan unionin ulkopuolella, jolloin käytössä ovat lain edellyttämät vakiomuotoiset sopimussuojat.
+    - Cloudflare (palvelimet, tallennus ja sähköpostien lähetys), Apple (kirjautuminen, maksut, kartat, sää), Google (kirjautuminen, jos valitset sen) ja Anthropic (älyhaku) käsittelevät tietoja puolestamme vain näiden tehtävien hoitamiseksi. Osa niistä toimii Yhdistyneen kuningaskunnan ja Euroopan unionin ulkopuolella, jolloin käytössä ovat lain edellyttämät vakiomuotoiset sopimussuojat.
   - h: Kuinka kauan säilytämme tietoja
     p:
     - Lokikirjasi säilytetään niin kauan kuin sinulla on tili, myös tilauksen päätyttyä, jotta voit palata sen pariin. Poistetut sukellukset voi palauttaa 30 päivän ajan. Kun poistat tilisi, kaikki siihen liittyvä poistetaan palvelimiltamme heti ja tietokannan varmuuskopioista 30 päivän kuluessa.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Keskustelee sukellustietokoneiden kanssa
     libdcswift: Yhdistää libdivecomputerin Applen laitteisiin
-    sentry: Raportoi kaatumiset
     font: Sovelluksen ja tämän sivuston kirjasintyyppi
     osm: Sukelluskohteet. © OpenStreetMapin tekijät
     worms: Tieteelliset nimet ja luokittelu

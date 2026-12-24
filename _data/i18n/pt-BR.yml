@@ -1060,7 +1060,7 @@ privacy:
     - A Apple processa todos os pagamentos. Recebemos a confirmação de que uma assinatura paga está ativa, foi renovada ou reembolsada, mas nunca os dados do seu cartão de pagamento, seu nome ou seu endereço.
   - h: Relatórios de falhas e estatísticas no app
     p:
-    - Se o app falhar, um relatório é enviado ao Sentry, na União Europeia, com o tipo de dispositivo e o que o app estava fazendo. Ele não contém nada do seu logbook.
+    - Se o app falhar, um relatório é enviado ao nosso próprio serviço na Cloudflare, com o tipo de dispositivo e o que o app estava fazendo. Ele não contém nada do seu logbook.
     - O {app} também conta, de forma anônima, quais recursos são usados, por meio de um serviço nosso na Cloudflare. Essa contagem nunca inclui nada que você digitou, nomes, lugares ou qualquer coisa que identifique você. Você pode desativá-la em Você, Privacidade.
   - h: Este site
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Se você escrever para nós, usamos sua mensagem e seu endereço de e-mail para responder e guardamos a conversa no nosso e-mail, caso você escreva de novo. Se você pedir, nós a apagamos.
   - h: Quem mais participa
     p:
-    - Cloudflare (servidores, armazenamento e envio de e-mails), Apple (acesso à conta, pagamentos, mapas, tempo), Google (acesso à conta, se você o escolher), Sentry (relatórios de erros) e Anthropic (busca inteligente) processam informações para nós, apenas para realizar essas tarefas. Alguns ficam fora do Reino Unido e da União Europeia, sob as proteções contratuais padrão que a lei exige.
+    - Cloudflare (servidores, armazenamento e envio de e-mails), Apple (acesso à conta, pagamentos, mapas, tempo), Google (acesso à conta, se você o escolher) e Anthropic (busca inteligente) processam informações para nós, apenas para realizar essas tarefas. Alguns ficam fora do Reino Unido e da União Europeia, sob as proteções contratuais padrão que a lei exige.
   - h: Por quanto tempo guardamos os dados
     p:
     - Seu logbook é mantido enquanto você tiver uma conta, inclusive depois que uma assinatura paga terminar, para que você possa voltar a ele. Mergulhos apagados podem ser recuperados por 30 dias. Quando você apaga sua conta, tudo o que está vinculado a ela é removido dos nossos servidores imediatamente e dos backups do banco de dados em até 30 dias.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Comunica-se com os computadores de mergulho
     libdcswift: Conecta a libdivecomputer aos dispositivos Apple
-    sentry: Informa falhas do app
     font: A fonte usada no app e neste site
     osm: Pontos de mergulho. © colaboradores do OpenStreetMap
     worms: Nomes científicos e classificação

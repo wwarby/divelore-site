@@ -1060,7 +1060,7 @@ privacy:
     - Apple håndterer alle betalinger. Vi får bekræftet at et abonnement er aktivt, fornyet eller refunderet, men får aldrig dine betalingskortoplysninger, dit navn eller din adresse.
   - h: Fejlrapporter og statistik i appen
     p:
-    - Hvis appen går ned, sendes en rapport til Sentry i EU med enhedstypen, og hvad appen var i gang med. Den indeholder intet fra din logbog.
+    - Hvis appen går ned, sendes en rapport til vores egen tjeneste på Cloudflare med enhedstypen og hvad appen var i gang med. Den indeholder intet fra din logbog.
     - '{app} tæller også hvilke funktioner der bliver brugt, anonymt og med vores egen tjeneste hos Cloudflare. Det omfatter aldrig noget du har skrevet, navne, steder eller andet der kan identificere dig. Du kan slå det fra under Dig, Privatliv.'
   - h: Dette websted
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Hvis du skriver til os, bruger vi din besked og din mailadresse til at svare dig og gemmer samtalen i vores mail i tilfælde af at du skriver igen. Bed os om det, så sletter vi den.
   - h: Hvem der ellers er involveret
     p:
-    - Cloudflare (servere, lagring og afsendelse af mails), Apple (login, betalinger, kort, vejr), Google (login, hvis du vælger det), Sentry (fejlrapporter) og Anthropic (smart søgning) behandler oplysninger for os, udelukkende for at udføre de opgaver. Nogle af dem er uden for Storbritannien og EU og er omfattet af de standardkontraktbestemmelser om beskyttelse som loven kræver.
+    - Cloudflare (servere, lagring og afsendelse af mails), Apple (login, betalinger, kort, vejr), Google (login, hvis du vælger det) og Anthropic (smart søgning) behandler oplysninger for os, udelukkende for at udføre de opgaver. Nogle af dem er uden for Storbritannien og EU og er omfattet af de standardkontraktbestemmelser om beskyttelse som loven kræver.
   - h: Hvor længe vi gemmer ting
     p:
     - Din logbog gemmes så længe du har en konto, også efter et abonnement er slut, så du kan vende tilbage til den. Slettede dyk kan gendannes i 30 dage. Når du sletter din konto, fjernes alt der er knyttet til den, fra vores servere med det samme og fra sikkerhedskopier af databasen inden for 30 dage.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Taler med dykkercomputere
     libdcswift: Forbinder libdivecomputer med Apple-enheder
-    sentry: Rapporterer nedbrud
     font: Skrifttypen i appen og på dette websted
     osm: Dykkersteder. © OpenStreetMaps bidragydere
     worms: Videnskabelige navne og klassifikation

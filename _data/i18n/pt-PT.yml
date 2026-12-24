@@ -1060,7 +1060,7 @@ privacy:
     - Todos os pagamentos são tratados pela Apple. Recebemos a confirmação de que uma subscrição está ativa, foi renovada ou foi reembolsada, mas nunca os dados do seu cartão, o seu nome ou a sua morada.
   - h: Relatórios de falhas e estatísticas na app
     p:
-    - Se a app falhar, é enviado um relatório para a Sentry, na União Europeia, com o tipo de dispositivo e o que a app estava a fazer. Não contém nada da sua caderneta.
+    - Se a app falhar, é enviado um relatório para o nosso próprio serviço na Cloudflare, com o tipo de dispositivo e o que a app estava a fazer. Não contém nada da sua caderneta.
     - O {app} também conta, de forma anónima, que funcionalidades são utilizadas, através de um serviço nosso alojado na Cloudflare. Nunca inclui nada que tenha escrito, nomes, locais ou qualquer elemento que o identifique. Pode desativar esta contagem em Perfil, Privacidade.
   - h: Este site
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Se nos escrever, utilizamos a sua mensagem e o seu endereço de e-mail para lhe responder e guardamos a conversa no nosso e-mail para o caso de voltar a escrever. Se o pedir, apagamo-la.
   - h: Quem mais intervém
     p:
-    - A Cloudflare (servidores, armazenamento e envio de e-mails), a Apple (início de sessão, pagamentos, mapas, meteorologia), a Google (início de sessão, se o escolher), a Sentry (relatórios de erros) e a Anthropic (pesquisa inteligente) tratam dados por nossa conta, apenas para realizar essas tarefas. Algumas estão fora do Reino Unido e da União Europeia, ao abrigo das cláusulas contratuais-tipo de proteção exigidas por lei.
+    - A Cloudflare (servidores, armazenamento e envio de e-mails), a Apple (início de sessão, pagamentos, mapas, meteorologia), a Google (início de sessão, se o escolher) e a Anthropic (pesquisa inteligente) tratam dados por nossa conta, apenas para realizar essas tarefas. Algumas estão fora do Reino Unido e da União Europeia, ao abrigo das cláusulas contratuais-tipo de proteção exigidas por lei.
   - h: Durante quanto tempo guardamos os dados
     p:
     - A sua caderneta é guardada enquanto tiver conta, mesmo depois de terminar uma subscrição, para que possa voltar a ela. Os mergulhos apagados podem ser recuperados durante 30 dias. Quando apaga a sua conta, tudo o que lhe está associado é removido imediatamente dos nossos servidores e, no prazo de 30 dias, das cópias de segurança da base de dados.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Comunica com os computadores de mergulho
     libdcswift: Liga o libdivecomputer aos dispositivos Apple
-    sentry: Comunica as falhas
     font: O tipo de letra utilizado na app e neste site
     osm: Locais de mergulho. © contribuidores do OpenStreetMap
     worms: Nomes científicos e classificação

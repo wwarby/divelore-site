@@ -1060,7 +1060,7 @@ privacy:
     - Apple håndterer alle betalinger. Vi får bekreftelse på at et abonnement er aktivt, fornyet eller refundert, men aldri kortopplysningene, navnet eller adressen din.
   - h: Krasjrapporter og statistikk i appen
     p:
-    - Hvis appen krasjer, sendes en rapport til Sentry, i EU, med hva slags enhet det gjelder og hva appen holdt på med. Den inneholder ingenting fra loggboken din.
+    - Hvis appen krasjer, sendes en rapport til vår egen tjeneste på Cloudflare, med hva slags enhet det gjelder og hva appen holdt på med. Den inneholder ingenting fra loggboken din.
     - '{app} teller også hvilke funksjoner som blir brukt, anonymt, med vår egen tjeneste hos Cloudflare. Tellingen omfatter aldri noe du har skrevet, navn, steder eller noe som identifiserer deg. Du kan slå den av i Deg, Personvern.'
   - h: Dette nettstedet
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Hvis du skriver til oss, bruker vi meldingen og e-postadressen din til å svare deg, og beholder samtalen i e-posten vår i tilfelle du skriver igjen. Be oss om det, så sletter vi den.
   - h: Hvem andre som er involvert
     p:
-    - Cloudflare (servere, lagring og utsending av e-post), Apple (pålogging, betalinger, kart, vær), Google (pålogging, hvis du velger det), Sentry (feilrapporter) og Anthropic (smart søk) behandler opplysninger for oss, bare for å gjøre disse oppgavene. Noen av dem er utenfor Storbritannia og EU, under de standard kontraktsvilkårene for vern av opplysninger som loven krever.
+    - Cloudflare (servere, lagring og utsending av e-post), Apple (pålogging, betalinger, kart, vær), Google (pålogging, hvis du velger det) og Anthropic (smart søk) behandler opplysninger for oss, bare for å gjøre disse oppgavene. Noen av dem er utenfor Storbritannia og EU, under de standard kontraktsvilkårene for vern av opplysninger som loven krever.
   - h: Hvor lenge vi beholder ting
     p:
     - Loggboken din beholdes så lenge du har en konto, også etter at et abonnement er avsluttet, slik at du kan komme tilbake til den. Slettede dykk kan gjenopprettes i 30 dager. Når du sletter kontoen din, fjernes alt som er knyttet til den, fra serverne våre med en gang, og fra sikkerhetskopier av databasen innen 30 dager.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Snakker med dykkecomputere
     libdcswift: Kobler libdivecomputer til Apple-enheter
-    sentry: Rapporterer krasj
     font: Skriften som brukes i appen og på dette nettstedet
     osm: Dykkesteder. © OpenStreetMaps bidragsytere
     worms: Vitenskapelige navn og klassifisering

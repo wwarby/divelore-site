@@ -1060,7 +1060,7 @@ privacy:
     - Visus maksājumus apstrādā Apple. Mēs saņemam apstiprinājumu, ka abonements ir aktīvs, atjaunots vai tā maksa ir atmaksāta, bet nekad nesaņemam tavas bankas kartes datus, vārdu vai adresi.
   - h: Avāriju ziņojumi un statistika lietotnē
     p:
-    - Ja lietotne avarē, uzņēmumam Sentry Eiropas Savienībā tiek nosūtīts ziņojums par ierīces veidu un to, ko lietotne tobrīd darīja. Tajā nav nekā no tava žurnāla.
+    - Ja lietotne avarē, mūsu pašu pakalpojumam Cloudflare tiek nosūtīts ziņojums par ierīces veidu un to, ko lietotne tobrīd darīja. Tajā nav nekā no tava žurnāla.
     - '{app} arī anonīmi skaita, kuras funkcijas tiek izmantotas, ar mūsu pašu pakalpojumu, kas darbojas Cloudflare platformā. Tajā nekad netiek iekļauts nekas tevis rakstīts, ne vārdi, ne vietas, ne cita informācija, kas tevi identificē. To var izslēgt sadaļā Profils, Privātums.'
   - h: Šī vietne
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Ja mums raksti, tavu ziņu un e-pasta adresi izmantojam, lai tev atbildētu, un saglabājam saraksti savā e-pastā gadījumam, ja rakstīsi vēlreiz. Palūdz, un mēs to izdzēsīsim.
   - h: Kas vēl ir iesaistīts
     p:
-    - Cloudflare (serveri, glabāšana un e-pasta sūtīšana), Apple (pierakstīšanās, maksājumi, kartes, laikapstākļi), Google (pierakstīšanās, ja to izvēlies), Sentry (kļūdu ziņojumi) un Anthropic (viedā meklēšana) apstrādā informāciju mūsu uzdevumā un tikai šo darbu veikšanai. Daži no tiem atrodas ārpus Apvienotās Karalistes un Eiropas Savienības, un uz tiem attiecas likumā prasītās līguma standartklauzulas par datu aizsardzību.
+    - Cloudflare (serveri, glabāšana un e-pasta sūtīšana), Apple (pierakstīšanās, maksājumi, kartes, laikapstākļi), Google (pierakstīšanās, ja to izvēlies) un Anthropic (viedā meklēšana) apstrādā informāciju mūsu uzdevumā un tikai šo darbu veikšanai. Daži no tiem atrodas ārpus Apvienotās Karalistes un Eiropas Savienības, un uz tiem attiecas likumā prasītās līguma standartklauzulas par datu aizsardzību.
   - h: Cik ilgi glabājam datus
     p:
     - Tavs žurnāls tiek glabāts, kamēr tev ir konts, arī pēc abonementa beigām, lai vari pie tā atgriezties. Izdzēstus nirienus var atgūt 30 dienas. Kad izdzēs savu kontu, viss ar to saistītais tiek nekavējoties izdzēsts no mūsu serveriem, bet no datubāzes dublējumiem 30 dienu laikā.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Sazinās ar niršanas datoriem
     libdcswift: Savieno libdivecomputer ar Apple ierīcēm
-    sentry: Ziņo par avārijām
     font: Lietotnē un šajā vietnē izmantotais fonts
     osm: Niršanas vietas. © OpenStreetMap autori
     worms: Zinātniskie nosaukumi un klasifikācija

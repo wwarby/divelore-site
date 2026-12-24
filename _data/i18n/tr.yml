@@ -1060,7 +1060,7 @@ privacy:
     - Bütün ödemeleri Apple yürütür. Bize bir aboneliğin etkin olduğu, yenilendiği ya da iade edildiği bildirilir; kart bilgilerin, adın ya da adresin asla iletilmez.
   - h: Uygulamadaki çökme raporları ve istatistikler
     p:
-    - Uygulama çökerse Avrupa Birliği’ndeki Sentry’ye, aygıtın türünü ve uygulamanın o sırada ne yaptığını içeren bir rapor gider. Raporda kayıt defterinden hiçbir şey bulunmaz.
+    - Uygulama çökerse Cloudflare üzerindeki kendi hizmetimize, aygıtın türünü ve uygulamanın o sırada ne yaptığını içeren bir rapor gider. Raporda kayıt defterinden hiçbir şey bulunmaz.
     - '{app} ayrıca hangi özelliklerin kullanıldığını Cloudflare üzerindeki kendi hizmetimizle anonim olarak sayar. Bu sayım yazdığın hiçbir şeyi, adları, yerleri ya da seni tanımlayan herhangi bir şeyi asla içermez. Sen › Gizlilik bölümünden kapatabilirsin.'
   - h: Bu web sitesi
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Bize yazarsan mesajını ve e-posta adresini sana yanıt vermek için kullanırız, yeniden yazarsın diye yazışmayı e-postamızda saklarız. İstersen sileriz.
   - h: Başka kimler dahil
     p:
-    - Cloudflare (sunucular, depolama ve e-posta gönderimi), Apple (giriş, ödemeler, haritalar, hava durumu), Google (seçersen giriş), Sentry (hata raporları) ve Anthropic (akıllı arama) bilgileri bizim adımıza, yalnızca bu işleri yapmak için işler. Bazıları Birleşik Krallık’ın ve Avrupa Birliği’nin dışındadır ve yasanın gerektirdiği standart sözleşme güvencelerine tabidir.
+    - Cloudflare (sunucular, depolama ve e-posta gönderimi), Apple (giriş, ödemeler, haritalar, hava durumu), Google (seçersen giriş) ve Anthropic (akıllı arama) bilgileri bizim adımıza, yalnızca bu işleri yapmak için işler. Bazıları Birleşik Krallık’ın ve Avrupa Birliği’nin dışındadır ve yasanın gerektirdiği standart sözleşme güvencelerine tabidir.
   - h: Bilgileri ne kadar saklarız
     p:
     - Kayıt defterin, hesabın olduğu sürece saklanır; geri dönebilmen için abonelik bittikten sonra da buna devam edilir. Silinen dalışlar 30 gün boyunca kurtarılabilir. Hesabını sildiğinde ona bağlı her şey sunucularımızdan hemen, veritabanı yedeklerinden ise 30 gün içinde kaldırılır.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Dalış bilgisayarlarıyla konuşur
     libdcswift: libdivecomputer’ı Apple aygıtlarına bağlar
-    sentry: Çökmeleri bildirir
     font: Uygulamada ve bu sitede kullanılan yazı tipi
     osm: Dalış noktaları. © OpenStreetMap katkıda bulunanları
     worms: Bilimsel adlar ve sınıflandırma

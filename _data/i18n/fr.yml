@@ -1060,7 +1060,7 @@ privacy:
     - Apple gère tous les paiements. Nous recevons la confirmation qu’un abonnement est actif, renouvelé ou remboursé, mais jamais vos coordonnées bancaires, votre nom ni votre adresse.
   - h: Rapports de plantage et statistiques dans l’app
     p:
-    - Si l’app plante, un rapport est envoyé à Sentry, dans l’Union européenne, avec le type d’appareil et ce que l’app était en train de faire. Il ne contient rien de votre carnet.
+    - Si l’app plante, un rapport est envoyé à notre propre service sur Cloudflare, avec le type d’appareil et ce que l’app était en train de faire. Il ne contient rien de votre carnet.
     - '{app} compte aussi les fonctions utilisées, de façon anonyme, au moyen de notre propre service hébergé chez Cloudflare. Cela ne comprend jamais ce que vous avez saisi, ni noms, ni lieux, ni quoi que ce soit qui vous identifie. Vous pouvez le désactiver dans Vous, Confidentialité.'
   - h: Ce site web
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Si vous nous écrivez, nous utilisons votre message et votre adresse e-mail pour vous répondre, et gardons la conversation dans notre messagerie au cas où vous nous réécririez. Demandez-le et nous la supprimerons.
   - h: Qui d’autre intervient
     p:
-    - Cloudflare (serveurs, stockage et envoi des e-mails), Apple (connexion, paiements, cartes, météo), Google (connexion, si vous la choisissez), Sentry (rapports d’erreur) et Anthropic (recherche intelligente) traitent des informations pour notre compte, uniquement pour accomplir ces tâches. Certains se trouvent hors du Royaume-Uni et de l’Union européenne, sous les garanties contractuelles types exigées par la loi.
+    - Cloudflare (serveurs, stockage et envoi des e-mails), Apple (connexion, paiements, cartes, météo), Google (connexion, si vous la choisissez) et Anthropic (recherche intelligente) traitent des informations pour notre compte, uniquement pour accomplir ces tâches. Certains se trouvent hors du Royaume-Uni et de l’Union européenne, sous les garanties contractuelles types exigées par la loi.
   - h: Durée de conservation
     p:
     - Votre carnet est conservé tant que vous avez un compte, y compris après la fin d’un abonnement, pour que vous puissiez y revenir. Les plongées supprimées peuvent être récupérées pendant 30 jours. Quand vous supprimez votre compte, tout ce qui y est lié est retiré immédiatement de nos serveurs, et des sauvegardes de la base de données dans un délai de 30 jours.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Dialogue avec les ordinateurs de plongée
     libdcswift: Relie libdivecomputer aux appareils Apple
-    sentry: Signale les plantages
     font: La police utilisée dans l’app et sur ce site
     osm: Sites de plongée. © les contributeurs d’OpenStreetMap
     worms: Noms scientifiques et classification

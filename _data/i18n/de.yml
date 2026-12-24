@@ -1060,7 +1060,7 @@ privacy:
     - Alle Zahlungen wickelt Apple ab. Wir erhalten eine Bestätigung, dass ein Abonnement aktiv ist, verlängert oder erstattet wurde, aber niemals deine Kartendaten, deinen Namen oder deine Adresse.
   - h: Absturzberichte und Statistik in der App
     p:
-    - Wenn die App abstürzt, geht ein Bericht an Sentry in der Europäischen Union, mit der Art des Geräts und dem, was die App gerade getan hat. Er enthält nichts aus deinem Logbuch.
+    - Wenn die App abstürzt, geht ein Bericht an unseren eigenen Dienst auf Cloudflare, mit der Art des Geräts und dem, was die App gerade getan hat. Er enthält nichts aus deinem Logbuch.
     - '{app} zählt außerdem anonym, welche Funktionen genutzt werden, über unseren eigenen Dienst bei Cloudflare. Das umfasst niemals etwas, das du eingegeben hast, Namen, Orte oder irgendetwas, das dich identifiziert. Du kannst es unter „Du“ › „Datenschutz“ ausschalten.'
   - h: Diese Website
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Wenn du uns schreibst, verwenden wir deine Nachricht und deine E-Mail-Adresse, um dir zu antworten, und bewahren den Austausch in unserem E-Mail-Postfach auf, falls du noch einmal schreibst. Wenn du uns darum bittest, löschen wir ihn.
   - h: Wer noch beteiligt ist
     p:
-    - Cloudflare (Server, Speicherung und E-Mail-Versand), Apple (Anmeldung, Zahlungen, Karten, Wetter), Google (Anmeldung, wenn du sie wählst), Sentry (Fehlerberichte) und Anthropic (intelligente Suche) verarbeiten Daten für uns, und zwar nur, um diese Aufgaben zu erfüllen. Einige davon befinden sich außerhalb des Vereinigten Königreichs und der Europäischen Union; dafür gelten die gesetzlich vorgeschriebenen Standardvertragsklauseln.
+    - Cloudflare (Server, Speicherung und E-Mail-Versand), Apple (Anmeldung, Zahlungen, Karten, Wetter), Google (Anmeldung, wenn du sie wählst) und Anthropic (intelligente Suche) verarbeiten Daten für uns, und zwar nur, um diese Aufgaben zu erfüllen. Einige davon befinden sich außerhalb des Vereinigten Königreichs und der Europäischen Union; dafür gelten die gesetzlich vorgeschriebenen Standardvertragsklauseln.
   - h: Wie lange wir Daten aufbewahren
     p:
     - Dein Logbuch bleibt gespeichert, solange du einen Account hast, auch nach dem Ende eines Abonnements, damit du zurückkommen kannst. Gelöschte Tauchgänge lassen sich 30 Tage lang wiederherstellen. Wenn du deinen Account löschst, wird alles, was damit verknüpft ist, sofort von unseren Servern entfernt und innerhalb von 30 Tagen auch aus den Backups der Datenbank.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Spricht mit Tauchcomputern
     libdcswift: Verbindet libdivecomputer mit Apple-Geräten
-    sentry: Meldet Abstürze
     font: Die Schrift in der App und auf dieser Website
     osm: Tauchplätze. © OpenStreetMap-Mitwirkende
     worms: Wissenschaftliche Namen und Systematik

@@ -1060,7 +1060,7 @@ privacy:
     - Apple mengendalikan semua pembayaran. Kami menerima pengesahan bahawa langganan aktif, diperbaharui atau dibayar balik, tetapi tidak sekali-kali menerima butiran kad pembayaran, nama atau alamat anda.
   - h: Laporan ranap dan statistik dalam app
     p:
-    - Jika app ranap, satu laporan dihantar kepada Sentry, di Kesatuan Eropah, dengan jenis peranti dan apa yang sedang dilakukan oleh app. Laporan itu tidak mengandungi apa-apa daripada buku log anda.
+    - Jika app ranap, satu laporan dihantar kepada perkhidmatan kami sendiri di Cloudflare, dengan jenis peranti dan apa yang sedang dilakukan oleh app. Laporan itu tidak mengandungi apa-apa daripada buku log anda.
     - '{app} juga mengira ciri yang digunakan, tanpa nama, menggunakan perkhidmatan kami sendiri di Cloudflare. Ia tidak sekali-kali merangkumi apa-apa yang anda taip, nama, tempat atau apa-apa yang mengenal pasti anda. Anda boleh mematikannya di Anda › Privasi.'
   - h: Laman web ini
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Jika anda menulis kepada kami, kami menggunakan mesej dan alamat e-mel anda untuk menjawab anda, dan menyimpan perbualan itu dalam e-mel kami sekiranya anda menulis lagi. Minta sahaja dan kami akan memadamnya.
   - h: Siapa lagi yang terlibat
     p:
-    - Cloudflare (pelayan, storan dan penghantaran e-mel), Apple (daftar masuk, pembayaran, peta, cuaca), Google (daftar masuk, jika anda memilihnya), Sentry (laporan ralat) dan Anthropic (carian pintar) memproses maklumat bagi pihak kami, hanya untuk melakukan tugas tersebut. Sebahagiannya berada di luar United Kingdom dan Kesatuan Eropah, di bawah perlindungan kontrak standard yang dikehendaki oleh undang-undang.
+    - Cloudflare (pelayan, storan dan penghantaran e-mel), Apple (daftar masuk, pembayaran, peta, cuaca), Google (daftar masuk, jika anda memilihnya) dan Anthropic (carian pintar) memproses maklumat bagi pihak kami, hanya untuk melakukan tugas tersebut. Sebahagiannya berada di luar United Kingdom dan Kesatuan Eropah, di bawah perlindungan kontrak standard yang dikehendaki oleh undang-undang.
   - h: Berapa lama kami menyimpan maklumat
     p:
     - Buku log anda disimpan selagi anda mempunyai akaun, termasuk selepas langganan tamat, supaya anda boleh kembali kepadanya. Selaman yang dipadam boleh dipulihkan selama 30 hari. Apabila anda memadam akaun anda, semua yang dipautkan kepadanya dibuang daripada pelayan kami serta-merta, dan daripada sandaran pangkalan data dalam masa 30 hari.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Berkomunikasi dengan komputer selam
     libdcswift: Menghubungkan libdivecomputer dengan peranti Apple
-    sentry: Melaporkan ranap
     font: Muka taip yang digunakan dalam app dan di laman ini
     osm: Tapak selaman. © penyumbang OpenStreetMap
     worms: Nama saintifik dan pengelasan

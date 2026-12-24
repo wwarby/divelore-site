@@ -2,7 +2,6 @@
 software:
   - { id: libdivecomputer, name: libdivecomputer, licence: LGPL 2.1, url: "https://www.libdivecomputer.org" }
   - { id: libdcswift, name: LibDCSwift, licence: LGPL 2.1, url: "https://github.com/deepsealabs/libdc-swift" }
-  - { id: sentry, name: Sentry SDK for Apple, licence: MIT, url: "https://github.com/getsentry/sentry-cocoa" }
   - { id: font, name: Plus Jakarta Sans, licence: SIL Open Font Licence 1.1, url: "https://github.com/tokotype/PlusJakartaSans" }
 data:
   - { id: osm, name: OpenStreetMap, licence: ODbL 1.0, url: "https://www.openstreetmap.org/copyright" }

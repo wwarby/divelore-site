@@ -1060,7 +1060,7 @@ privacy:
     - Apple menangani semua pembayaran. Kami menerima konfirmasi bahwa langganan aktif, diperpanjang, atau dikembalikan dananya, tetapi tidak pernah menerima detail kartu pembayaran, nama, atau alamatmu.
   - h: Laporan crash dan statistik di app
     p:
-    - Jika app mengalami crash, laporan dikirim ke Sentry, di Uni Eropa, berisi jenis perangkat dan apa yang sedang dilakukan app. Laporan itu tidak memuat isi buku logmu.
+    - Jika app mengalami crash, laporan dikirim ke layanan kami sendiri di Cloudflare, berisi jenis perangkat dan apa yang sedang dilakukan app. Laporan itu tidak memuat isi buku logmu.
     - '{app} juga menghitung fitur mana yang digunakan, secara anonim, dengan layanan kami sendiri di Cloudflare. Hitungan itu tidak pernah memuat apa pun yang kamu ketik, nama, tempat, atau apa pun yang mengidentifikasimu. Kamu bisa mematikannya di Saya, Privasi.'
   - h: Situs web ini
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Jika kamu menulis kepada kami, kami menggunakan pesan dan alamat emailmu untuk menjawabmu, dan menyimpan percakapannya di email kami kalau-kalau kamu menulis lagi. Minta saja dan kami akan menghapusnya.
   - h: Siapa lagi yang terlibat
     p:
-    - Cloudflare (server, penyimpanan, dan pengiriman email), Apple (masuk, pembayaran, peta, cuaca), Google (masuk, jika kamu memilihnya), Sentry (laporan kesalahan), dan Anthropic (pencarian cerdas) memproses informasi untuk kami, hanya untuk melakukan tugas tersebut. Sebagian berada di luar Britania Raya dan Uni Eropa, dengan perlindungan kontrak standar yang diwajibkan hukum.
+    - Cloudflare (server, penyimpanan, dan pengiriman email), Apple (masuk, pembayaran, peta, cuaca), Google (masuk, jika kamu memilihnya), dan Anthropic (pencarian cerdas) memproses informasi untuk kami, hanya untuk melakukan tugas tersebut. Sebagian berada di luar Britania Raya dan Uni Eropa, dengan perlindungan kontrak standar yang diwajibkan hukum.
   - h: Berapa lama kami menyimpannya
     p:
     - Buku logmu disimpan selama kamu memiliki akun, termasuk setelah langganan berakhir, agar kamu bisa kembali membukanya. Penyelaman yang dihapus bisa dipulihkan selama 30 hari. Saat kamu menghapus akunmu, semua yang tertaut dengannya langsung dihapus dari server kami, dan dari cadangan database dalam 30 hari.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Berkomunikasi dengan komputer selam
     libdcswift: Menghubungkan libdivecomputer ke perangkat Apple
-    sentry: Melaporkan crash
     font: Huruf yang digunakan di app dan di situs ini
     osm: Lokasi penyelaman. © kontributor OpenStreetMap
     worms: Nama ilmiah dan klasifikasi

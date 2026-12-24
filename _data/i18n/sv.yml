@@ -1060,7 +1060,7 @@ privacy:
     - Apple hanterar alla betalningar. Vi får bekräftelse på att en prenumeration är aktiv, förnyad eller återbetald, men aldrig dina kortuppgifter, ditt namn eller din adress.
   - h: Kraschrapporter och statistik i appen
     p:
-    - Om appen kraschar skickas en rapport till Sentry, inom Europeiska unionen, med vilken typ av enhet det gäller och vad appen höll på med. Den innehåller inget från din loggbok.
+    - Om appen kraschar skickas en rapport till vår egen tjänst på Cloudflare, med vilken typ av enhet det gäller och vad appen höll på med. Den innehåller inget från din loggbok.
     - '{app} räknar också vilka funktioner som används, anonymt, med vår egen tjänst hos Cloudflare. Där ingår aldrig något du har skrivit, namn, platser eller något som identifierar dig. Du kan stänga av det i Du, Integritet.'
   - h: Den här webbplatsen
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Om du skriver till oss använder vi ditt meddelande och din e-postadress för att svara dig, och sparar konversationen i vår e-post ifall du skriver igen. Säg till, så raderar vi den.
   - h: Vilka andra som är inblandade
     p:
-    - Cloudflare (servrar, lagring och utskick av e-post), Apple (inloggning, betalningar, kartor, väder), Google (inloggning, om du väljer det), Sentry (felrapporter) och Anthropic (smart sökning) behandlar uppgifter åt oss, bara för att utföra dessa uppdrag. Vissa finns utanför Storbritannien och Europeiska unionen och omfattas då av de standardavtalsskydd som lagen kräver.
+    - Cloudflare (servrar, lagring och utskick av e-post), Apple (inloggning, betalningar, kartor, väder), Google (inloggning, om du väljer det) och Anthropic (smart sökning) behandlar uppgifter åt oss, bara för att utföra dessa uppdrag. Vissa finns utanför Storbritannien och Europeiska unionen och omfattas då av de standardavtalsskydd som lagen kräver.
   - h: Hur länge vi sparar uppgifter
     p:
     - Loggboken sparas så länge du har ett konto, även efter att en prenumeration har upphört, så att du kan komma tillbaka till den. Raderade dyk kan återställas i 30 dagar. När du raderar ditt konto tas allt som är kopplat till det bort från våra servrar omedelbart, och från säkerhetskopior av databasen inom 30 dagar.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Pratar med dykdatorer
     libdcswift: Kopplar libdivecomputer till Apple-enheter
-    sentry: Rapporterar krascher
     font: Typsnittet i appen och på den här webbplatsen
     osm: Dykplatser. © OpenStreetMaps bidragsgivare
     worms: Vetenskapliga namn och klassificering

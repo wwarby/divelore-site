@@ -1060,7 +1060,7 @@ privacy:
     - Apple verwerkt alle betalingen. Wij krijgen een bevestiging dat een abonnement actief, verlengd of terugbetaald is, maar nooit de gegevens van je betaalkaart, je naam of je adres.
   - h: Crashrapporten en statistieken in de app
     p:
-    - Als de app crasht, gaat er een rapport naar Sentry, in de Europese Unie, met het soort apparaat en wat de app aan het doen was. Er staat niets uit je logboek in.
+    - Als de app crasht, gaat er een rapport naar onze eigen service op Cloudflare, met het soort apparaat en wat de app aan het doen was. Er staat niets uit je logboek in.
     - '{app} telt ook, anoniem, welke functies worden gebruikt, met onze eigen dienst op Cloudflare. Daar zit nooit iets bij wat je hebt getypt, geen namen of plaatsen en niets waaraan je te herkennen bent. Je kunt het uitzetten via Jij › Privacy.'
   - h: Deze website
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Als je ons schrijft, gebruiken we je bericht en e-mailadres om je te antwoorden, en bewaren we het gesprek in onze mailbox voor het geval je nog eens schrijft. Vraag erom en we verwijderen het.
   - h: Wie er nog meer bij betrokken is
     p:
-    - Cloudflare (servers, opslag en het versturen van e-mails), Apple (inloggen, betalingen, kaarten, weer), Google (inloggen, als je daarvoor kiest), Sentry (foutrapporten) en Anthropic (slim zoeken) verwerken gegevens voor ons, alleen om die taken uit te voeren. Sommige zijn gevestigd buiten het Verenigd Koninkrijk en de Europese Unie. Daarvoor gelden de contractuele standaardwaarborgen die de wet vereist.
+    - Cloudflare (servers, opslag en het versturen van e-mails), Apple (inloggen, betalingen, kaarten, weer), Google (inloggen, als je daarvoor kiest) en Anthropic (slim zoeken) verwerken gegevens voor ons, alleen om die taken uit te voeren. Sommige zijn gevestigd buiten het Verenigd Koninkrijk en de Europese Unie. Daarvoor gelden de contractuele standaardwaarborgen die de wet vereist.
   - h: Hoelang we gegevens bewaren
     p:
     - Je logboek wordt bewaard zolang je een account hebt, ook nadat een abonnement is afgelopen, zodat je ernaar kunt terugkeren. Verwijderde duiken kun je 30 dagen lang herstellen. Als je je account verwijdert, wordt alles wat eraan gekoppeld is direct van onze servers verwijderd, en binnen 30 dagen uit de reservekopieën van de database.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Communiceert met duikcomputers
     libdcswift: Verbindt libdivecomputer met Apple-apparaten
-    sentry: Meldt crashes
     font: Het lettertype in de app en op deze site
     osm: Duikstekken. © OpenStreetMap-bijdragers
     worms: Wetenschappelijke namen en classificatie

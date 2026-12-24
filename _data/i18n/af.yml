@@ -1060,7 +1060,7 @@ privacy:
     - Apple hanteer alle betalings. Ons ontvang bevestiging dat ’n intekening aktief is, hernu is of terugbetaal is, maar nooit jou bankkaartbesonderhede, naam of adres nie.
   - h: Foutverslae en statistiek in die app
     p:
-    - As die app omval, gaan ’n verslag na Sentry, in die Europese Unie, met die soort toestel en waarmee die app besig was. Dit bevat niks uit jou logboek nie.
+    - As die app omval, gaan ’n verslag na ons eie diens op Cloudflare, met die soort toestel en waarmee die app besig was. Dit bevat niks uit jou logboek nie.
     - '{app} tel ook anoniem watter funksies gebruik word, met ons eie diens op Cloudflare. Dit sluit nooit iets in wat jy getik het, name, plekke of enigiets wat jou identifiseer nie. Jy kan dit afskakel onder Jy, Privaatheid.'
   - h: Hierdie webwerf
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - As jy vir ons skryf, gebruik ons jou boodskap en e-posadres om jou te antwoord, en hou ons die gesprek in ons e-pos ingeval jy weer skryf. Vra ons, en ons skrap dit.
   - h: Wie nog betrokke is
     p:
-    - Cloudflare (bedieners, berging en die stuur van e-posse), Apple (aanmelding, betalings, kaarte, weer), Google (aanmelding, as jy dit kies), Sentry (foutverslae) en Anthropic (slim soektog) verwerk inligting vir ons, net om daardie take te doen. Party is buite die Verenigde Koninkryk en die Europese Unie, onder die standaard kontraktuele beskerming wat die wet vereis.
+    - Cloudflare (bedieners, berging en die stuur van e-posse), Apple (aanmelding, betalings, kaarte, weer), Google (aanmelding, as jy dit kies) en Anthropic (slim soektog) verwerk inligting vir ons, net om daardie take te doen. Party is buite die Verenigde Koninkryk en die Europese Unie, onder die standaard kontraktuele beskerming wat die wet vereis.
   - h: Hoe lank ons dinge hou
     p:
     - Jou logboek word gehou solank jy ’n rekening het, ook nadat ’n intekening eindig, sodat jy daarna kan terugkom. Geskrapte duike kan 30 dae lank herwin word. Wanneer jy jou rekening skrap, word alles wat daaraan gekoppel is dadelik van ons bedieners verwyder, en binne 30 dae uit rugsteune van die databasis.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Praat met duikrekenaars
     libdcswift: Koppel libdivecomputer aan Apple-toestelle
-    sentry: Rapporteer wanneer die app omval
     font: Die lettertipe in die app en op hierdie webwerf
     osm: Duikplekke. © OpenStreetMap-bydraers
     worms: Wetenskaplike name en klassifikasie

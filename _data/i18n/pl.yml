@@ -1060,7 +1060,7 @@ privacy:
     - Wszystkie płatności obsługuje Apple. Otrzymujemy potwierdzenie, że subskrypcja jest aktywna, została odnowiona lub zwrócono za nią pieniądze, ale nigdy dane twojej karty, imię i nazwisko ani adres.
   - h: Raporty o awariach i statystyki w aplikacji
     p:
-    - Jeśli aplikacja ulegnie awarii, do Sentry w Unii Europejskiej trafia raport z rodzajem urządzenia i informacją o tym, co robiła aplikacja. Nie zawiera niczego z twojego logbooka.
+    - Jeśli aplikacja ulegnie awarii, do naszej własnej usługi na Cloudflare trafia raport z rodzajem urządzenia i informacją o tym, co robiła aplikacja. Nie zawiera niczego z twojego logbooka.
     - '{app} zlicza też anonimowo, które funkcje są używane, za pomocą naszej własnej usługi w Cloudflare. Nigdy nie obejmuje to wpisanych przez ciebie treści, imion i nazwisk, miejsc ani niczego, co pozwala cię zidentyfikować. Możesz to wyłączyć w sekcji Ty, Prywatność.'
   - h: Ta strona internetowa
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Jeśli do nas napiszesz, użyjemy twojej wiadomości i adresu e-mail, aby ci odpowiedzieć, i zachowamy korespondencję w naszej poczcie na wypadek, gdyby była potrzebna przy kolejnej wiadomości. Usuniemy ją na twoją prośbę.
   - h: Kto jeszcze bierze w tym udział
     p:
-    - Cloudflare (serwery, przechowywanie danych i wysyłanie e-maili), Apple (logowanie, płatności, mapy, pogoda), Google (logowanie, jeśli je wybierzesz), Sentry (raporty o błędach) i Anthropic (inteligentne wyszukiwanie) przetwarzają dane w naszym imieniu, wyłącznie do tych celów. Niektóre z tych firm działają poza Wielką Brytanią i Unią Europejską, na podstawie standardowych zabezpieczeń umownych wymaganych przez prawo.
+    - Cloudflare (serwery, przechowywanie danych i wysyłanie e-maili), Apple (logowanie, płatności, mapy, pogoda), Google (logowanie, jeśli je wybierzesz) i Anthropic (inteligentne wyszukiwanie) przetwarzają dane w naszym imieniu, wyłącznie do tych celów. Niektóre z tych firm działają poza Wielką Brytanią i Unią Europejską, na podstawie standardowych zabezpieczeń umownych wymaganych przez prawo.
   - h: Jak długo przechowujemy dane
     p:
     - Twój logbook jest przechowywany, dopóki masz konto, także po zakończeniu subskrypcji, aby można było do niego wrócić. Usunięte nurkowania można odzyskać przez 30 dni. Gdy usuniesz konto, wszystko, co jest z nim powiązane, jest natychmiast usuwane z naszych serwerów, a z kopii zapasowych bazy danych w ciągu 30 dni.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Komunikuje się z komputerami nurkowymi
     libdcswift: Łączy libdivecomputer z urządzeniami Apple
-    sentry: Zgłasza awarie
     font: Krój pisma używany w aplikacji i na tej stronie
     osm: Miejsca nurkowe. © autorzy OpenStreetMap
     worms: Nazwy naukowe i klasyfikacja

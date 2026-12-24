@@ -1060,7 +1060,7 @@ privacy:
     - Apple se ocupă de toate plățile. Primim confirmarea că un abonament este activ, reînnoit sau rambursat, dar niciodată datele cardului, numele sau adresa ta.
   - h: Rapoarte de blocare și statistici în aplicație
     p:
-    - Dacă aplicația se blochează, un raport este trimis către Sentry, în Uniunea Europeană, cu tipul dispozitivului și ce făcea aplicația. Nu conține nimic din jurnalul tău.
+    - Dacă aplicația se blochează, un raport este trimis către serviciul nostru propriu de pe Cloudflare, cu tipul dispozitivului și ce făcea aplicația. Nu conține nimic din jurnalul tău.
     - '{app} numără și ce funcții sunt folosite, anonim, prin propriul nostru serviciu de la Cloudflare. Nu include niciodată ce ai scris, nume, locuri sau orice te-ar putea identifica. Poți dezactiva această opțiune din Tu, Confidențialitate.'
   - h: Acest site
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Dacă ne scrii, folosim mesajul și adresa ta de e-mail ca să îți răspundem și păstrăm conversația în e-mailul nostru, pentru cazul în care ne scrii din nou. Dacă ne ceri, o ștergem.
   - h: Cine mai este implicat
     p:
-    - Cloudflare (servere, stocare și trimiterea e-mailurilor), Apple (autentificare, plăți, hărți, vreme), Google (autentificare, dacă o alegi), Sentry (rapoarte de erori) și Anthropic (căutarea inteligentă) prelucrează informații pentru noi, numai pentru a îndeplini aceste sarcini. Unele se află în afara Regatului Unit și a Uniunii Europene, cu garanțiile contractuale standard cerute de lege.
+    - Cloudflare (servere, stocare și trimiterea e-mailurilor), Apple (autentificare, plăți, hărți, vreme), Google (autentificare, dacă o alegi) și Anthropic (căutarea inteligentă) prelucrează informații pentru noi, numai pentru a îndeplini aceste sarcini. Unele se află în afara Regatului Unit și a Uniunii Europene, cu garanțiile contractuale standard cerute de lege.
   - h: Cât timp păstrăm datele
     p:
     - Jurnalul este păstrat cât timp ai un cont, inclusiv după încheierea abonamentului, ca să poți reveni la el. Scufundările șterse pot fi recuperate timp de 30 de zile. Când îți ștergi contul, tot ce este legat de el este eliminat imediat de pe serverele noastre și, în cel mult 30 de zile, din backupurile bazei de date.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Comunică cu computerele de scufundare
     libdcswift: Leagă libdivecomputer de dispozitivele Apple
-    sentry: Raportează blocările aplicației
     font: Fontul folosit în aplicație și pe acest site
     osm: Locuri de scufundare. © contribuitorii OpenStreetMap
     worms: Nume științifice și clasificare

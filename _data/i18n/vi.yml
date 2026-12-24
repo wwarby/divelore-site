@@ -1060,7 +1060,7 @@ privacy:
     - Apple xử lý mọi khoản thanh toán. Chúng tôi nhận được xác nhận rằng gói đăng ký đang hoạt động, đã gia hạn hoặc đã hoàn tiền, nhưng không bao giờ nhận được thông tin thẻ thanh toán, tên hay địa chỉ của bạn.
   - h: Báo cáo sự cố và số liệu thống kê trong ứng dụng
     p:
-    - Nếu ứng dụng gặp sự cố và thoát, một báo cáo được gửi đến Sentry, tại Liên minh Châu Âu, gồm loại thiết bị và việc ứng dụng đang làm. Báo cáo không chứa bất kỳ nội dung nào trong nhật ký của bạn.
+    - Nếu ứng dụng gặp sự cố và thoát, một báo cáo được gửi đến dịch vụ riêng của chúng tôi trên Cloudflare, gồm loại thiết bị và việc ứng dụng đang làm. Báo cáo không chứa bất kỳ nội dung nào trong nhật ký của bạn.
     - '{app} cũng đếm xem những tính năng nào được dùng, một cách ẩn danh, bằng dịch vụ của chính chúng tôi trên Cloudflare. Số liệu không bao giờ gồm nội dung bạn đã gõ, tên, địa điểm hay bất cứ thứ gì nhận dạng bạn. Bạn có thể tắt trong Cá nhân, Quyền riêng tư.'
   - h: Trang web này
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Nếu bạn viết cho chúng tôi, chúng tôi dùng tin nhắn và địa chỉ email để trả lời bạn, và giữ cuộc trao đổi trong hộp thư phòng khi bạn viết lại. Nếu bạn yêu cầu, chúng tôi sẽ xóa.
   - h: Các bên khác tham gia
     p:
-    - Cloudflare (máy chủ, lưu trữ và gửi email), Apple (đăng nhập, thanh toán, bản đồ, thời tiết), Google (đăng nhập, nếu bạn chọn), Sentry (báo cáo lỗi) và Anthropic (tìm kiếm thông minh) xử lý thông tin thay mặt chúng tôi, chỉ để làm những việc đó. Một số bên nằm ngoài Vương quốc Anh và Liên minh Châu Âu, theo các biện pháp bảo vệ tiêu chuẩn bằng hợp đồng mà pháp luật yêu cầu.
+    - Cloudflare (máy chủ, lưu trữ và gửi email), Apple (đăng nhập, thanh toán, bản đồ, thời tiết), Google (đăng nhập, nếu bạn chọn) và Anthropic (tìm kiếm thông minh) xử lý thông tin thay mặt chúng tôi, chỉ để làm những việc đó. Một số bên nằm ngoài Vương quốc Anh và Liên minh Châu Âu, theo các biện pháp bảo vệ tiêu chuẩn bằng hợp đồng mà pháp luật yêu cầu.
   - h: Thời gian lưu giữ
     p:
     - Nhật ký của bạn được lưu chừng nào bạn còn tài khoản, kể cả sau khi gói đăng ký kết thúc, để bạn có thể quay lại. Lần lặn đã xóa có thể khôi phục trong 30 ngày. Khi bạn xóa tài khoản, mọi thứ gắn với tài khoản được gỡ khỏi máy chủ của chúng tôi ngay lập tức, và khỏi các bản sao lưu cơ sở dữ liệu trong vòng 30 ngày.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Giao tiếp với máy tính lặn
     libdcswift: Kết nối libdivecomputer với thiết bị Apple
-    sentry: Báo cáo sự cố
     font: Kiểu chữ dùng trong ứng dụng và trên trang web này
     osm: Điểm lặn. © những người đóng góp cho OpenStreetMap
     worms: Tên khoa học và phân loại

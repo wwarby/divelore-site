@@ -1060,7 +1060,7 @@ privacy:
     - Sva plaćanja vodi Apple. Primamo potvrdu da je pretplata aktivna, obnovljena ili da je novac vraćen, ali nikad podatke o tvojoj kartici, ime ni adresu.
   - h: Izvješća o rušenju i statistika u aplikaciji
     p:
-    - Ako se aplikacija sruši, izvješće odlazi Sentryju, u Europskoj uniji, s vrstom uređaja i onime što je aplikacija radila. Ne sadržava ništa iz tvojeg dnevnika.
+    - Ako se aplikacija sruši, izvješće odlazi našoj vlastitoj usluzi na Cloudflareu, s vrstom uređaja i onime što je aplikacija radila. Ne sadržava ništa iz tvojeg dnevnika.
     - '{app} i anonimno broji koje se značajke upotrebljavaju, s pomoću naše vlastite usluge na Cloudflareu. To nikad ne uključuje ništa što upišeš, imena, mjesta ni išta što te identificira. Možeš to isključiti pod „Ti”, „Privatnost”.'
   - h: Ova web-stranica
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Ako nam pišeš, tvoju poruku i adresu e-pošte upotrebljavamo da ti odgovorimo, a razgovor čuvamo u svojoj e-pošti za slučaj da nam opet pišeš. Zatraži i obrisat ćemo ga.
   - h: Tko još sudjeluje
     p:
-    - Cloudflare (poslužitelji, pohrana i slanje e-pošte), Apple (prijava, plaćanja, karte, vrijeme), Google (prijava, ako je odabereš), Sentry (izvješća o pogreškama) i Anthropic (pametno pretraživanje) obrađuju podatke za nas, i to samo radi obavljanja tih poslova. Neki su izvan Ujedinjene Kraljevine i Europske unije, uz standardne ugovorne zaštite koje zakon zahtijeva.
+    - Cloudflare (poslužitelji, pohrana i slanje e-pošte), Apple (prijava, plaćanja, karte, vrijeme), Google (prijava, ako je odabereš) i Anthropic (pametno pretraživanje) obrađuju podatke za nas, i to samo radi obavljanja tih poslova. Neki su izvan Ujedinjene Kraljevine i Europske unije, uz standardne ugovorne zaštite koje zakon zahtijeva.
   - h: Koliko dugo čuvamo podatke
     p:
     - Dnevnik se čuva dok imaš račun, i nakon isteka pretplate, da mu se možeš vratiti. Obrisani zaroni mogu se vratiti 30 dana. Kad obrišeš račun, sve povezano s njim odmah se uklanja s naših poslužitelja, a iz sigurnosnih kopija baze podataka u roku od 30 dana.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Komunicira s ronilačkim računalima
     libdcswift: Povezuje libdivecomputer s Appleovim uređajima
-    sentry: Prijavljuje rušenja
     font: Pismo upotrijebljeno u aplikaciji i na ovoj web-stranici
     osm: Ronilačke lokacije. © suradnici OpenStreetMapa
     worms: Znanstveni nazivi i klasifikacija

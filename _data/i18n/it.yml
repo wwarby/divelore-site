@@ -1060,7 +1060,7 @@ privacy:
     - Tutti i pagamenti sono gestiti da Apple. Noi riceviamo la conferma che un abbonamento è attivo, rinnovato o rimborsato, ma mai i dati della tua carta, il tuo nome o il tuo indirizzo.
   - h: Segnalazioni di arresto anomalo e statistiche nell'app
     p:
-    - Se l'app si arresta in modo anomalo, una segnalazione viene inviata a Sentry, nell'Unione europea, con il tipo di dispositivo e quello che l'app stava facendo. Non contiene nulla del tuo logbook.
+    - Se l'app si arresta in modo anomalo, una segnalazione viene inviata al nostro servizio su Cloudflare, con il tipo di dispositivo e quello che l'app stava facendo. Non contiene nulla del tuo logbook.
     - '{app} conta inoltre quali funzioni vengono usate, in forma anonima, con un nostro servizio su Cloudflare. Non include mai nulla di quello che hai scritto, né nomi, luoghi o altro che ti identifichi. Puoi disattivarlo in Tu, Privacy.'
   - h: Questo sito web
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Se ci scrivi, usiamo il tuo messaggio e il tuo indirizzo email per risponderti e conserviamo la conversazione nella nostra posta, nel caso tu scriva di nuovo. Se ce lo chiedi, la eliminiamo.
   - h: Chi altro è coinvolto
     p:
-    - Cloudflare (server, archiviazione e invio delle email), Apple (accesso, pagamenti, mappe, meteo), Google (accesso, se lo scegli), Sentry (segnalazioni di errore) e Anthropic (ricerca intelligente) trattano informazioni per nostro conto, solo per svolgere questi compiti. Alcuni si trovano fuori dal Regno Unito e dall'Unione europea, con le tutele contrattuali standard richieste dalla legge.
+    - Cloudflare (server, archiviazione e invio delle email), Apple (accesso, pagamenti, mappe, meteo), Google (accesso, se lo scegli) e Anthropic (ricerca intelligente) trattano informazioni per nostro conto, solo per svolgere questi compiti. Alcuni si trovano fuori dal Regno Unito e dall'Unione europea, con le tutele contrattuali standard richieste dalla legge.
   - h: Per quanto tempo conserviamo i dati
     p:
     - Il tuo logbook viene conservato finché hai un account, anche dopo la fine di un abbonamento, così puoi ritrovarlo. Le immersioni eliminate si possono recuperare per 30 giorni. Quando elimini il tuo account, tutto ciò che vi è collegato viene rimosso subito dai nostri server, ed entro 30 giorni dai backup del database.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Dialoga con i computer subacquei
     libdcswift: Collega libdivecomputer ai dispositivi Apple
-    sentry: Segnala gli arresti anomali
     font: Il carattere usato nell'app e su questo sito
     osm: Siti d'immersione. © contributori di OpenStreetMap
     worms: Nomi scientifici e classificazione

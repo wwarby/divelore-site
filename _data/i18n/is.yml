@@ -1060,7 +1060,7 @@ privacy:
     - Apple sér um allar greiðslur. Við fáum staðfestingu á því að áskrift sé virk, hafi verið endurnýjuð eða endurgreidd, en aldrei greiðslukortaupplýsingar þínar, nafn eða heimilisfang.
   - h: Hrunskýrslur og tölfræði í appinu
     p:
-    - Ef appið hrynur fer skýrsla til Sentry, innan Evrópusambandsins, með gerð tækisins og því sem appið var að gera. Hún inniheldur ekkert úr loggbókinni þinni.
+    - Ef appið hrynur fer skýrsla til okkar eigin þjónustu á Cloudflare, með gerð tækisins og því sem appið var að gera. Hún inniheldur ekkert úr loggbókinni þinni.
     - '{app} telur einnig hvaða eiginleikar eru notaðir, nafnlaust, með okkar eigin þjónustu hjá Cloudflare. Þar er aldrei neitt sem þú skrifaðir, nöfn, staðir eða nokkuð sem auðkennir þig. Þú getur slökkt á þessu undir Þú, Persónuvernd.'
   - h: Þessi vefur
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Ef þú skrifar okkur notum við skilaboðin og netfangið þitt til að svara þér og geymum samtalið í tölvupóstinum okkar ef þú skyldir skrifa aftur. Biddu um það og við eyðum því.
   - h: Hverjir aðrir koma að
     p:
-    - Cloudflare (netþjónar, geymsla og sending tölvupósts), Apple (innskráning, greiðslur, kort, veður), Google (innskráning, ef þú velur hana), Sentry (villuskýrslur) og Anthropic (snjallleit) vinna úr upplýsingum fyrir okkur, eingöngu til að sinna þessum verkefnum. Sum þeirra eru utan Bretlands og Evrópusambandsins og falla þá undir stöðluðu samningsákvæðin um vernd sem lög krefjast.
+    - Cloudflare (netþjónar, geymsla og sending tölvupósts), Apple (innskráning, greiðslur, kort, veður), Google (innskráning, ef þú velur hana) og Anthropic (snjallleit) vinna úr upplýsingum fyrir okkur, eingöngu til að sinna þessum verkefnum. Sum þeirra eru utan Bretlands og Evrópusambandsins og falla þá undir stöðluðu samningsákvæðin um vernd sem lög krefjast.
   - h: Hve lengi við geymum gögn
     p:
     - Loggbókin þín er geymd á meðan þú ert með aðgang, líka eftir að áskrift lýkur, svo þú getir snúið aftur að henni. Köfunum sem hefur verið eytt má endurheimta í 30 daga. Þegar þú eyðir aðganginum er allt sem tengist honum fjarlægt af netþjónum okkar samstundis og úr öryggisafritum gagnagrunnsins innan 30 daga.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Talar við köfunartölvur
     libdcswift: Tengir libdivecomputer við Apple-tæki
-    sentry: Tilkynnir hrun
     font: Letrið í appinu og á þessum vef
     osm: Köfunarstaðir. © OpenStreetMap contributors
     worms: Fræðiheiti og flokkun

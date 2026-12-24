@@ -1060,7 +1060,7 @@ privacy:
     - Minden fizetést az Apple kezel. Mi csak visszaigazolást kapunk arról, hogy egy előfizetés aktív, megújult vagy visszatérítették, de a kártyaadataidat, a nevedet és a címedet soha.
   - h: Hibajelentések és statisztika az appban
     p:
-    - Ha az app összeomlik, jelentést küld az Európai Unióban működő Sentrynek az eszköz típusáról és arról, mit csinált éppen az app. A jelentés semmit sem tartalmaz a naplódból.
+    - Ha az app összeomlik, jelentést küld a saját szolgáltatásunknak a Cloudflare-en az eszköz típusáról és arról, mit csinált éppen az app. A jelentés semmit sem tartalmaz a naplódból.
     - A {app} azt is számolja, névtelenül, hogy mely funkciókat használják, a saját, Cloudflare-en futó szolgáltatásunkkal. Ebben soha nincs benne semmi, amit beírtál, sem nevek, helyek vagy bármi, ami azonosítana téged. Az Én › Adatvédelem oldalon kikapcsolhatod.
   - h: Ez a webhely
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Ha írsz nekünk, az üzenetedet és az e-mail-címedet a válaszhoz használjuk, a levelezést pedig megőrizzük a postafiókunkban, arra az esetre, ha újra írnál. Kérésedre töröljük.
   - h: Kik vesznek még részt benne
     p:
-    - A Cloudflare (szerverek, tárolás és e-mailek küldése), az Apple (bejelentkezés, fizetés, térképek, időjárás), a Google (bejelentkezés, ha ezt választod), a Sentry (hibajelentések) és az Anthropic (okoskeresés) dolgoz fel adatokat a megbízásunkból, kizárólag ezekhez a feladatokhoz. Némelyikük az Egyesült Királyságon és az Európai Unión kívül van, a jogszabályok által előírt általános szerződési garanciák mellett.
+    - A Cloudflare (szerverek, tárolás és e-mailek küldése), az Apple (bejelentkezés, fizetés, térképek, időjárás), a Google (bejelentkezés, ha ezt választod) és az Anthropic (okoskeresés) dolgoz fel adatokat a megbízásunkból, kizárólag ezekhez a feladatokhoz. Némelyikük az Egyesült Királyságon és az Európai Unión kívül van, a jogszabályok által előírt általános szerződési garanciák mellett.
   - h: Meddig őrizzük meg az adatokat
     p:
     - A naplódat addig őrizzük, amíg van fiókod, az előfizetés lejárta után is, hogy visszatérhess hozzá. A törölt merülések 30 napig állíthatók vissza. Ha törlöd a fiókodat, minden hozzá kapcsolódó adatot azonnal eltávolítunk a szervereinkről, az adatbázis biztonsági mentéseiből pedig 30 napon belül.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Kommunikál a búvárkomputerekkel
     libdcswift: Összeköti a libdivecomputert az Apple-eszközökkel
-    sentry: Jelenti az összeomlásokat
     font: Az appban és ezen a webhelyen használt betűtípus
     osm: Merülőhelyek. © az OpenStreetMap közreműködői
     worms: Tudományos nevek és rendszertani besorolás

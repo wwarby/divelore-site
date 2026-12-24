@@ -1060,7 +1060,7 @@ privacy:
     - Vsa plačila ureja Apple. Prejmemo potrditev, da je naročnina aktivna, podaljšana ali povrnjena, nikoli pa podatkov o vaši kartici, imena ali naslova.
   - h: Poročila o sesutjih in statistika v aplikaciji
     p:
-    - Če se aplikacija sesuje, se poročilo pošlje storitvi Sentry v Evropski uniji, z vrsto naprave in podatkom o tem, kaj je aplikacija počela. Ne vsebuje ničesar iz vašega dnevnika.
+    - Če se aplikacija sesuje, se poročilo pošlje v našo lastno storitev na Cloudflare, z vrsto naprave in podatkom o tem, kaj je aplikacija počela. Ne vsebuje ničesar iz vašega dnevnika.
     - '{app} z našo lastno storitvijo pri ponudniku Cloudflare tudi anonimno šteje, katere funkcije se uporabljajo. Štetje nikoli ne vključuje ničesar, kar ste napisali, imen, krajev ali česar koli, kar bi vas določalo. Izklopite ga lahko v razdelku Vi › Zasebnost.'
   - h: To spletno mesto
     p:
@@ -1071,7 +1071,7 @@ privacy:
     - Če nam pišete, vaše sporočilo in e-poštni naslov uporabimo, da vam odgovorimo, pogovor pa ohranimo v svoji e-pošti, če bi nam še kdaj pisali. Na vašo prošnjo ga izbrišemo.
   - h: Kdo še sodeluje
     p:
-    - Podatke za nas obdelujejo Cloudflare (strežniki, shranjevanje in pošiljanje e-pošte), Apple (prijava, plačila, zemljevidi, vreme), Google (prijava, če jo izberete), Sentry (poročila o napakah) in Anthropic (pametno iskanje), in sicer samo za opravljanje teh nalog. Nekateri so zunaj Združenega kraljestva in Evropske unije, pri čemer veljajo standardna pogodbena varovala, ki jih zahteva zakon.
+    - Podatke za nas obdelujejo Cloudflare (strežniki, shranjevanje in pošiljanje e-pošte), Apple (prijava, plačila, zemljevidi, vreme), Google (prijava, če jo izberete) in Anthropic (pametno iskanje), in sicer samo za opravljanje teh nalog. Nekateri so zunaj Združenega kraljestva in Evropske unije, pri čemer veljajo standardna pogodbena varovala, ki jih zahteva zakon.
   - h: Kako dolgo hranimo podatke
     p:
     - Vaš dnevnik hranimo, dokler imate račun, tudi po koncu naročnine, da se lahko vrnete k njemu. Izbrisane potope lahko obnovite 30 dni. Ko izbrišete račun, se vse, kar je povezano z njim, takoj odstrani z naših strežnikov, iz varnostnih kopij podatkovne zbirke pa v 30 dneh.
@@ -1149,7 +1149,6 @@ licence:
   items:
     libdivecomputer: Komunicira s potapljaškimi računalniki
     libdcswift: Povezuje libdivecomputer z napravami Apple
-    sentry: Poroča o sesutjih
     font: Pisava v aplikaciji in na tem spletnem mestu
     osm: Potapljaške lokacije. © sodelavci OpenStreetMap
     worms: Znanstvena imena in razvrstitev
