@@ -28,6 +28,8 @@ function touching() {
     // The words after them start below the last device.
     const end = Math.max(...devices.map((e) => box(e).b)); if (end > box(group).b + 1) faults.push(`${group.className} is too short for its devices`);
   }
+  const face = document.querySelector(".stage .wface");
+  if (face && face.scrollWidth > face.clientWidth + 1) faults.push("the Watch's face is cut off at the side");
   return faults;
 }
 

@@ -260,7 +260,7 @@ html:not(.gl) .light+.end,html:not(.gl) .beach{background-color:#F3DEB0}html:not
   .reel{padding:0}.reel__stage{aspect-ratio:4/5;border-radius:0;max-height:none}.reel__shot figcaption{inset-inline-end:22px;bottom:104px}.reel__now{inset-inline-start:16px;inset-inline-end:16px}.reel__now div{flex:1;min-width:0;padding:8px 14px}.reel__now dd{font-size:20px}.reel__chart{margin:34px 20px 0}.reel__pins img{width:46px;height:46px;border-radius:14px}
   .compare{margin-inline:calc(var(--gut)*-1);border-radius:0}.thumbs button img{width:72px;height:58px}.world__globe{width:118%;margin-inline-start:-9%}.world__globe .small{padding-inline:9%}
   .plan__grid,.devnotes{grid-template-columns:1fr}.devnotes{gap:20px}.quiz video{aspect-ratio:4/3}
-  .stage{aspect-ratio:1/1.4}.stage .dev--mac{width:92%;left:4%}.stage .dev--ipad{width:50%;left:4%;top:40.4%;bottom:auto}.stage .dev--iphone{width:38%;right:4%;top:40.4%;bottom:auto}.stage>.dev--watch{width:72px;left:calc(29% - 36px);right:auto;bottom:7.4%}.wface{zoom:.53}.seg--water{display:flex}.seg--water button{flex:1;padding-inline:8px}
+  .stage{aspect-ratio:1/1.4}.stage .dev--mac{width:92%;left:4%}.stage .dev--ipad{width:50%;left:4%;top:40.4%;bottom:auto}.stage .dev--iphone{width:38%;right:4%;top:40.4%;bottom:auto}.stage>.dev--watch{width:72px;left:calc(29% - 36px);right:auto;bottom:7.4%}.wface{zoom:.435}.seg--water{display:flex}.seg--water button{flex:1;padding-inline:8px}
   .bento{gap:14px}.tile,.tile--ask,.tile--cards{grid-column:1/-1;min-height:210px;padding:24px;border-radius:30px}.tile--share{min-height:420px}.tile--widgets{min-height:0}.wall:not(.wall--row){flex-wrap:wrap}.wall:not(.wall--row) img{flex:1 1 40%}.wall:not(.wall--row) img:last-child{flex-basis:100%}
   .torch{min-height:1430px}.d1{--w:42vw;inset-inline-start:54%;top:39%}.d2{--w:48vw;inset-inline-start:3%;top:48%}.d3{--w:36vw;inset-inline-start:5%;top:66%}.d4{--w:42vw;inset-inline-start:5%;top:76%}.d5{--w:54vw;inset-inline-start:3%;top:94%}.d6{--w:40vw;inset-inline-start:5%;top:38%}.d7{--w:30vw;inset-inline-start:62%;top:72.5%}.d8{--w:48vw;inset-inline-start:4%;top:87%}.d9{--w:33vw;inset-inline-start:62%;top:85%}.d10{--w:26vw;inset-inline-start:64%;top:64%}.torch__life span{font-size:13px;padding:3px 10px}
   .price__in{grid-template-columns:minmax(0,1fr)}.end .btn{width:100%}.end .get{text-align:center;justify-content:center}.beach__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 20px}.beach nav a{padding:9px 0}
@@ -380,8 +380,8 @@ html:not(.gl) .light+.end,html:not(.gl) .beach{background-color:#F3DEB0}html:not
   .s-top{width:44vw;margin-block:-10px max(30px,8vw)}.s-doc{width:30vw;margin-block:-10px max(24px,6vw)}.s-chap{width:44vw;margin-block:max(44px,9vw) max(34px,9vw)}
   .torch__score .link{margin-inline-start:0}
 }
-@media(max-width:359px){.logger__form{grid-template-columns:84px 1fr;gap:8px;padding:8px}.logger__rest{padding-inline-end:0}.picks{gap:6px}.picks button{padding-inline:2px}.picks span{font-size:12px}.stage>.dev--watch{width:60px;left:calc(29% - 30px)}.wface{zoom:.44}}
-@media(min-width:480px) and (max-width:699px){.stage>.dev--watch{width:92px;left:calc(29% - 46px)}.wface{zoom:.68}}
+@media(max-width:359px){.logger__form{grid-template-columns:84px 1fr;gap:8px;padding:8px}.logger__rest{padding-inline-end:0}.picks{gap:6px}.picks button{padding-inline:2px}.picks span{font-size:12px}.stage>.dev--watch{width:60px;left:calc(29% - 30px)}.wface{zoom:.365}}
+@media(min-width:480px) and (max-width:699px){.stage>.dev--watch{width:92px;left:calc(29% - 46px)}.wface{zoom:.6}}
 /* The same phone on its side */
 @media(min-width:700px) and (max-height:480px){
   .swim{display:none}
