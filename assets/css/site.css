@@ -108,6 +108,10 @@ input[type=range]::-moz-range-thumb{width:32px;height:32px;border:0;border-radiu
 .hero__title>span{display:block}.hero__sky{height:var(--line);display:flex!important;align-items:flex-end;color:var(--ink)}.hero__sky span{padding-bottom:.13em}
 .hero__line{height:0}.hero__sea{padding-top:.2em;max-width:6.4em;text-shadow:0 2px 30px rgba(3,40,86,.35)}
 .hero__copy{max-width:600px}.hero__copy .lede{margin-top:26px;text-shadow:0 1px 14px rgba(3,40,86,.45)}
+/* The sea at the surface is a film (scripts/waves), hung so that its waterline meets the words, fading into the water below. */
+.surface{position:absolute;--w:1.7778;--at:.5;--h:max(calc(100vw/var(--w)),calc(var(--line)/var(--at)));width:calc(var(--h)*var(--w));height:var(--h);left:calc(50vw - var(--h)*var(--w)/2);top:calc(var(--line) - var(--h)*var(--at));pointer-events:none;-webkit-mask:linear-gradient(#000 74%,transparent 98%);mask:linear-gradient(#000 74%,transparent 98%)}
+@media(max-aspect-ratio:1/1){.surface{--w:.5625;--at:.45}}
+.surface img,.surface video{position:absolute;inset:0;width:100%;height:100%;max-width:none}
 html:not(.gl) .hero{background:linear-gradient(#BFEAF8,#EAFBFD var(--line),#1B86CC var(--line),#1268AF)}
 .hero__phone{position:absolute;inset-inline-end:max(var(--gut),7vw);top:calc(var(--line) - 180px);width:clamp(230px,23vw,340px)}
 .hero__phone .dev{transform:rotate(7deg)}

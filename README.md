@@ -49,6 +49,7 @@ The browsers come from `npx --prefix tests playwright install`. A fixed bug gets
 | Support, privacy, terms, licence, credits | `_includes/pages/*.html` in `_layouts/doc.html` |
 | Head, bar, depth rope | `_layouts/base.html`; the beach footer is `_includes/beach.html` |
 | The living sea (water and swimming animals, WebGL 2) | `assets/js/sea.js` |
+| The sea's surface at the top of the home page (a looping film) | `assets/sea`, played by `assets/js/surface.js`, made by `scripts/waves` |
 | App Store links with campaign and UTM tags | `_includes/store-url.html` |
 
 ### The sea
@@ -60,6 +61,15 @@ CSS places it. `sea.js` can bend the picture so it swims, but that is switched o
 It also draws a few slow bubbles. Reduce Motion stops everything.
 On a phone there's no room beside the words, so each animal is in the flow of the page with a stretch of open water of its own
 (end of `site.css`): a new one needs a phone width there, and `phone.spec.mjs` fails if anything touches it.
+
+### The surface
+
+The top of the home page is a film, not live drawing: 12 seconds of a lens half under water, traced by
+`scripts/waves/render.sh` on a Mac (Metal; about 15 minutes). `wide` is for screens wider than tall, `tall` for phones
+and upright tablets, each as HEVC (`-hevc`, small and 10-bit) and H.264 (for browsers without it), with a still of the
+first frame. The still shows first and stays for Reduce Motion, data saving, slow connections and Low Power Mode.
+`.surface` in the CSS hangs it so the film's waterline is at the hero's `--line`; the film runs a second past its loop
+so two players can cross over without the hiccup browsers make when they loop a video.
 
 ### Pictures
 

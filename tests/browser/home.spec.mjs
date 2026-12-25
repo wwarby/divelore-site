@@ -167,3 +167,26 @@ test.describe("with less motion asked for", () => {
     await expect.poll(() => page.evaluate(() => document.getAnimations().filter((a) => a.playState === "running").length)).toBe(0);
   });
 });
+
+test("surface: the still of the sea is there and its waterline meets the words", async ({ page }) => {
+  const still = page.locator("[data-surface] img");
+  await expect.poll(() => still.evaluate((i) => i.complete && i.naturalWidth)).toBeGreaterThan(1000);
+  const [box, line, tall] = [await still.boundingBox(), await page.locator("[data-waterline]").boundingBox(), await page.evaluate(() => matchMedia("(max-aspect-ratio: 1/1)").matches)];
+  expect(Math.abs(box.y + box.height * (tall ? 0.45 : 0.5) - line.y)).toBeLessThan(2);
+  const width = await page.evaluate(() => document.documentElement.clientWidth);
+  expect(box.x).toBeLessThanOrEqual(1); expect(box.x + box.width).toBeGreaterThanOrEqual(width - 1); expect(box.y).toBeLessThanOrEqual(1);
+});
+
+test.describe("with less motion", () => {
+  test.use({ contextOptions: { reducedMotion: "reduce" } });
+  test("surface: stays a still", async ({ page }) => {
+    await page.waitForTimeout(1500); await expect(page.locator("[data-surface] video")).toHaveCount(0); await expect(page.locator("[data-surface] img")).toBeVisible();
+  });
+});
+
+test.describe("with the film out of reach", () => {
+  test.use({ broken: /assets\/sea\/.*mp4/ });
+  test("surface: the still stays and nothing breaks", async ({ page }) => {
+    await page.waitForTimeout(1500); await expect(page.locator("[data-surface] img")).toBeVisible();
+  });
+});

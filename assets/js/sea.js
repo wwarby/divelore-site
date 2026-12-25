@@ -17,7 +17,7 @@
   var smooth = function (t) { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
 
   /* ---- Where the water is, by place on the page ---- */
-  var stops = [], depths = [], lineY = -1e4, pageH = 1, vw = innerWidth, vh = innerHeight;
+  var filmed = !!document.querySelector('[data-surface]'), stops = [], depths = [], lineY = -1e4, pageH = 1, vw = innerWidth, vh = innerHeight;
   function rgb(hex) { var n = parseInt(hex.trim().slice(1), 16); return [(n >> 16 & 255) / 255, (n >> 8 & 255) / 255, (n & 255) / 255]; }
   function measure() {
     vw = innerWidth; vh = innerHeight; pageH = doc.scrollHeight;
@@ -268,7 +268,7 @@
     var y = scrollY;
     tellDepth();
     var u = prog.u, g = wgl, a = along(stops, y, true), m = along(stops, y + H / 2, true), b = along(stops, y + H, true);
-    g.uniform2f(u.R, waterEl.width, waterEl.height); g.uniform1f(u.T, now + 20); g.uniform1f(u.L, (lineY - y) / H);
+    g.uniform2f(u.R, waterEl.width, waterEl.height); g.uniform1f(u.T, now + 20); g.uniform1f(u.L, filmed ? -1e4 : (lineY - y) / H);
     g.uniform1f(u.D, sea.depth); g.uniform1f(u.Y, y / H);
     g.uniform3fv(u.A, a); g.uniform3fv(u.M, m); g.uniform3fv(u.C, b);
     g.drawArrays(g.TRIANGLES, 0, 3);

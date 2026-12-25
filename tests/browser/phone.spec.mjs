@@ -9,7 +9,7 @@ function touching() {
   const meet = (a, b) => a.l < b.r - 1 && b.l < a.r - 1 && a.t < b.b - 1 && b.t < a.b - 1;
   const name = (e) => `${e.tagName.toLowerCase()}.${e.className} ${(e.textContent || "").trim().slice(0, 30)}`;
   const seen = (e) => { const r = e.getBoundingClientRect(); return r.width > 2 && r.height > 2 && e.checkVisibility({ visibilityProperty: true, opacityProperty: true }); };
-  const things = [...document.querySelectorAll("main :is(h1,h2,h3,p,a,button,input,label,img,video,canvas,.dev,.card,.tile)")].filter((e) => !e.closest(".swim") && seen(e));
+  const things = [...document.querySelectorAll("main :is(h1,h2,h3,p,a,button,input,label,img,video,canvas,.dev,.card,.tile)")].filter((e) => !e.closest(".swim, [data-surface]") && seen(e)); // The film of the sea is water: animals swim in front of it
   const faults = [], animals = [...document.querySelectorAll(".swim")].filter((e) => e.getBoundingClientRect().width);
   if (!animals.length) faults.push("no animals at all");
   for (const a of animals) {
