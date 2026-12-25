@@ -111,9 +111,8 @@
     ' sh=1.-.55*dz+.10*(.5-y);vec2 o=(P+p.xy)/R*2.-1.;gl_Position=vec4(o.x,-o.y,0.,1.);}'
   ].join('\n');
   var LIFE_F = [
-    'precision highp float;varying vec2 q;varying float sh;uniform sampler2D X;uniform vec3 haze;uniform float hz,al,sun,t;uniform vec4 H;uniform float hr;uniform vec2 R;uniform float px;',
+    'precision highp float;varying vec2 q;varying float sh;uniform sampler2D X;uniform vec3 haze;uniform float hz,al,sun,t;',
     'void main(){',
-    ' if(H.z>0.){vec2 f=vec2(gl_FragCoord.x,R.y*px-gl_FragCoord.y)/px;vec2 d=abs(f-H.xy-H.zw*.5)-H.zw*.5+hr;if(length(max(d,0.))+min(max(d.x,d.y),0.)<hr)discard;}',
     ' vec4 c=texture2D(X,q);float g=sin(q.x*17.+t*.7+sin(q.y*9.+t))*sin(q.x*9.-t*.5+q.y*14.);',
     ' c.rgb*=clamp(sh,.55,1.35)+sun*.22*max(0.,g)*(1.-q.y);',
     ' c.rgb=mix(c.rgb,haze*c.a,hz);gl_FragColor=c*al;}'
@@ -133,9 +132,6 @@
   var WINGS = { manta: [0.42, 0.52, 0.55, 1.1], 'eagle-ray': [0.45, 0.5, 0.3, 1.2], turtle: [0.5, 0.35, 0.15, 1.1] };
 
   /* ---- The animals ---- */
-  // Off: until 25 Dec 2026 a fault in the program that bends them kept them still pictures in every browser, and that's the
-  // site as approved. The fault is mended; turning this on makes them swim, which needs a look at every page first.
-  var SWIM = false;
   var kinds = {};
   try { kinds = JSON.parse(document.getElementById('swim-kinds').textContent); } catch (e) { /* none on this page */ }
   var swimmers = [];
@@ -145,7 +141,7 @@
     var s = {
       el: el, slug: slug, mode: MODES[k.mode], rate: RATE[k.mode] * (0.9 + (i * 37 % 20) / 100), ratio: k.h / k.w,
       path: el.dataset.path || 'hover', face: el.dataset.face === 'r' ? 1 : -1, haze: parseFloat(el.dataset.haze) || 0,
-      speed: parseFloat(el.dataset.speed) || 40, behind: el.dataset.behind, tilt: parseFloat(el.dataset.tilt) || 0,
+      speed: parseFloat(el.dataset.speed) || 40, tilt: parseFloat(el.dataset.tilt) || 0,
       seed: i * 1.7 + 0.4, off: [0, 0], vel: [0, 0], yaw: 0, near: false, fish: null
     };
     s.yaw = s.face > 0 ? Math.PI : 0;
@@ -159,7 +155,9 @@
   function place(s) {
     var r = s.el.getBoundingClientRect();
     s.w = r.width; s.h = s.fish ? r.height : r.width * s.ratio; s.x = r.left + r.width / 2; s.y = r.top + scrollY + r.height / 2; s.on = r.width > 0;
-    if (s.behind) { var b = document.querySelector(s.behind); b = b && b.getBoundingClientRect(); s.hole = b && b.width ? [b.left, b.top + scrollY, b.width, b.height, parseFloat(getComputedStyle(document.querySelector(s.behind)).borderTopLeftRadius) || 0] : null; }
+    // The small print it may pass behind.
+    s.words = [];
+    if (s.on) s.el.closest('section').querySelectorAll('p, .hero__down, .crumb').forEach(function (e) { var b = e.getBoundingClientRect(); if (b.width) s.words.push([b.left, b.right, b.top + scrollY, b.bottom + scrollY]); });
   }
   function stills() {
     swimmers.forEach(function (s) {
@@ -200,7 +198,7 @@
     wgl.enableVertexAttribArray(0); wgl.vertexAttribPointer(0, 2, wgl.FLOAT, false, 0, 0); wgl.useProgram(prog.p);
     // The animals' canvas: a bendable mesh, drawn once per animal.
     lgl = lgl || lifeEl.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true });
-    life = lgl && SWIM && program(lgl, LIFE_V, LIFE_F); tex = {};
+    life = lgl && program(lgl, LIFE_V, LIFE_F); tex = {};
     rising = lgl && program(lgl, BUBBLE_V, BUBBLE_F);
     if (lgl) {
       var NX = 36, NY = 14, v = [], ix = [];
@@ -292,26 +290,35 @@
       g.drawElements(g.TRIANGLES, count, g.UNSIGNED_SHORT, 0);
     }
   }
+  /* Behind small print an animal is far off in the blue, so the words stay easy to read: 0 clear of them, 1 behind them. */
+  function behindWords(s, x, yy) {
+    var k = 0, w = s.w * 0.5, h = s.h * 0.6;
+    s.words.forEach(function (b) {
+      var dx = Math.max(b[0] - x - w, x - w - b[1], 0), dy = Math.max(b[2] - yy - h, yy - h - b[3], 0);
+      k = Math.max(k, smooth(1 - dx / 140) * smooth(1 - dy / 30));
+    });
+    return k;
+  }
   function swim(dt, y, water) {
     var g = lgl, u = life.u, P = sea.pointer, sun = Math.exp(-sea.depth * 0.08);
-    g.useProgram(life.p); g.uniform2f(u.R, vw, H); g.uniform1f(u.px, px); g.uniform1f(u.sun, sun); g.uniform3fv(u.haze, water);
+    g.useProgram(life.p); g.uniform2f(u.R, vw, H); g.uniform1f(u.sun, sun); g.uniform3fv(u.haze, water);
     swimmers.forEach(function (s) {
       if (!s.on) return;
       var top = s.y - y, reach = Math.max(s.h, s.w) * 0.8 + 160;
       if (top < -reach - H * 0.6 || top > H * 1.6 + reach) return;
       var e = texture(s.slug); if (!e.t || top < -reach || top > H + reach) return;
-      var fade = Math.min(1, (now - e.at) * 1.4), amp = 1, w = WINGS[s.slug] || [0.5, 0.45, 0.2, 1.1];
+      var fade = Math.min(1, (now - e.at) * 1.4), calm = vw < 700 || vh <= 480, amp = calm && s.mode === 2 ? 0.45 : 1, w = WINGS[s.slug] || [0.5, 0.45, 0.2, 1.1];
       g.bindTexture(g.TEXTURE_2D, e.t); g.uniform1f(u.mode, s.mode); g.uniform4f(u.W, w[0], w[1], w[2], w[3]); g.uniform1f(u.amp, amp);
-      if (s.hole) { g.uniform4f(u.H, s.hole[0], s.hole[1] - y, s.hole[2], s.hole[3]); g.uniform1f(u.hr, s.hole[4]); } else g.uniform4f(u.H, 0, 0, 0, 0);
       if (s.fish) return school(s, dt, top, fade);
+      // On a phone an animal has only its own strip of water: smaller wingbeats and less rise and fall keep it inside.
       var t = now * 0.35 + s.seed * 9, x = s.x, yy = top, yaw = s.yaw, roll = s.tilt, haste = 1;
       if (s.path === 'cross') {
         // Out of one side of the window, a turn out of sight, and back.
-        var span = vw + s.w * 2.4, trip = span / s.speed, leg = (now + s.seed * 13) / trip % 2, back = leg >= 1, f = back ? leg - 1 : leg;
-        if (s.start == null) { s.start = clamp((s.x + s.w * 1.2) / span, 0, 1); }
+        var span = vw + s.w * 1.5, trip = span / s.speed, leg = (now + s.seed * 13) / trip % 2, back = leg >= 1, f = back ? leg - 1 : leg;
+        if (s.start == null) { s.start = clamp((s.x + s.w * 0.75) / span, 0, 1); }
         f = f + s.start; leg = (Math.floor(f) + (back ? 1 : 0)) % 2; f = f % 1; back = leg === 1;
         var right = (s.face > 0) !== back; f = right ? f : 1 - f;
-        x = -s.w * 1.2 + f * span; yaw = right ? Math.PI : 0; yy += Math.sin(now * 0.3 + s.seed) * s.h * 0.18; roll += Math.cos(now * 0.3 + s.seed) * 0.05 * (right ? 1 : -1);
+        x = -s.w * 0.75 + f * span; yaw = right ? Math.PI : 0; yy += Math.sin(now * 0.3 + s.seed) * s.h * (calm ? 0.08 : 0.18); roll += Math.cos(now * 0.3 + s.seed) * 0.05 * (right ? 1 : -1);
       } else {
         var sway = s.mode === 3 ? 0.5 : 1;
         x += Math.sin(t) * s.w * 0.09 * sway; yy += Math.sin(t * 1.63 + 1) * s.w * 0.05; yaw += Math.sin(t * 0.8) * 0.28; roll += Math.cos(t * 1.63 + 1) * 0.045 * -s.face;
@@ -323,7 +330,7 @@
       s.vel[0] *= Math.exp(-dt * 2.6); s.vel[1] *= Math.exp(-dt * 2.6); s.off[0] += s.vel[0] * dt; s.off[1] += s.vel[1] * dt;
       haste = 1 + Math.min(2.2, Math.hypot(s.vel[0], s.vel[1]) / 120);
       s.phase = (s.phase || s.seed * 5) + dt * s.rate * haste;
-      put(s, x + s.off[0], yy + s.off[1], s.w, yaw, roll, s.phase, s.haze, fade);
+      put(s, x + s.off[0], yy + s.off[1], s.w, yaw, roll, s.phase, calm ? s.haze : mix(s.haze, Math.max(s.haze, 0.8), behindWords(s, x + s.off[0], yy + s.off[1] + y)), fade);
     });
   }
   /* A school: each fish keeps with its neighbours, circles its patch of water, and scatters. */

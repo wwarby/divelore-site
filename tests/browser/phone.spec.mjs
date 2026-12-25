@@ -50,3 +50,45 @@ test("every page's animals keep clear on this device's own window", async ({ pag
   test.skip(!isMobile || viewport.width > 699, "phones only");
   for (const path of PAGES) { await page.goto(`/${path}`); expect(await page.evaluate(touching), path).toEqual([]); }
 });
+
+// What the graphics card really draws, wings, fins and all, over a few minutes of swimming run at speed.
+for (const path of ["", "features/", "features/devices/", "features/logbook/"]) test(`no animal swims into anything on a phone, at /${path} @sea`, async ({ page }, info) => {
+  test.skip(info.project.name !== "sea", "needs the moving sea");
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 393, height: 760 });
+  await page.addInitScript(() => {
+    const get = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (kind, options) { return get.call(this, kind, kind === "webgl2" ? { ...options, preserveDrawingBuffer: true } : options); };
+    // Leave the bubbles out: they may drift behind anything.
+    const { useProgram, drawElements } = WebGL2RenderingContext.prototype; let bubble = false;
+    WebGL2RenderingContext.prototype.useProgram = function (p) { bubble = !this.getUniformLocation(p, "yaw"); useProgram.call(this, p); };
+    WebGL2RenderingContext.prototype.drawElements = function (...a) { if (!bubble) drawElements.apply(this, a); };
+    let clock = 1000; performance.now = () => clock;
+    const raf = requestAnimationFrame.bind(window); window.requestAnimationFrame = (f) => raf(() => { clock += 350; f(clock); });
+  });
+  await page.goto(`/${path}`);
+  await expect(page.locator("html")).toHaveClass(/swims/);
+  const faults = await page.evaluate(async () => {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms)), life = document.getElementById("life"), found = [], reach = 190;
+    const shot = document.createElement("canvas"); shot.width = innerWidth; shot.height = reach * 2;
+    const ink = shot.getContext("2d", { willReadFrequently: true });
+    for (const animal of document.querySelectorAll(".swim")) {
+      if (!animal.getBoundingClientRect().width) continue;
+      scrollTo(0, animal.getBoundingClientRect().top + scrollY - 300); await wait(600);
+      const b = animal.getBoundingClientRect(), mid = b.top + b.height / 2; let up = 0, down = 0, seen = 0;
+      for (let i = 0; i < 80; i++) {
+        await wait(20); ink.clearRect(0, 0, shot.width, shot.height); ink.drawImage(life, 0, mid - reach, innerWidth, reach * 2, 0, 0, innerWidth, reach * 2);
+        const d = ink.getImageData(0, 0, shot.width, shot.height).data; let any = 0;
+        for (let y = 0; y < reach * 2; y += 2) for (let x = 0; x < shot.width; x += 3) if (d[(y * shot.width + x) * 4 + 3] > 40) { any = 1; up = Math.min(up, y - reach); down = Math.max(down, y - reach); }
+        seen += any;
+      }
+      if (seen < 10) found.push(`${animal.className} hardly ever swims by`);
+      for (const e of document.querySelectorAll("main :is(h1,h2,h3,p,a,button,input,.dev,.card,.chip)")) {
+        const r = e.getBoundingClientRect(); if (!r.width || !e.checkVisibility()) continue;
+        if (r.bottom - mid > up && r.top - mid < down) found.push(`${animal.className} reaches ${up} to ${down} and touches ${e.tagName} ${e.textContent.trim().slice(0, 30)}`);
+      }
+    }
+    return found;
+  });
+  expect(faults).toEqual([]);
+});

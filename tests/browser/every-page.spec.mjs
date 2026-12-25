@@ -119,22 +119,24 @@ test.describe("the sea @sea", () => {
 
   test("every program it draws with starts, and only a few bubbles rise", async ({ page }) => {
     await page.addInitScript(() => {
-      window.__failed = []; window.__drawn = 0; window.__most = 0; window.__frames = 0;
+      window.__failed = []; window.__drawn = 0; window.__most = 0;
       for (const kind of [WebGLRenderingContext, WebGL2RenderingContext]) {
         const link = kind.prototype.linkProgram;
         kind.prototype.linkProgram = function (p) { link.call(this, p); if (!this.getProgramParameter(p, this.LINK_STATUS)) window.__failed.push(this.getProgramInfoLog(p)); };
       }
-      const { clear, drawElements } = WebGL2RenderingContext.prototype;
-      WebGL2RenderingContext.prototype.clear = function (b) { window.__most = Math.max(window.__most, window.__drawn); window.__drawn = 0; window.__frames++; clear.call(this, b); };
-      WebGL2RenderingContext.prototype.drawElements = function (...a) { window.__drawn++; drawElements.apply(this, a); };
+      const { clear, drawElements, useProgram } = WebGL2RenderingContext.prototype; let bubble = false;
+      WebGL2RenderingContext.prototype.useProgram = function (p) { bubble = !this.getUniformLocation(p, "yaw"); useProgram.call(this, p); };
+      WebGL2RenderingContext.prototype.clear = function (b) { window.__most = Math.max(window.__most, window.__drawn); window.__drawn = 0; clear.call(this, b); };
+      WebGL2RenderingContext.prototype.drawElements = function (...a) { if (bubble) window.__drawn++; drawElements.apply(this, a); };
     });
     await page.goto("/");
     if (test.info().project.name === "sea") await expect.poll(() => drawn(page)).toBe(true); else test.skip(!(await drawn(page)), "no graphics card here");
     await page.locator("#world").scrollIntoViewIfNeeded();
-    await expect.poll(() => page.evaluate(() => window.__frames)).toBeGreaterThan(5);
+    // Fewer at the top of the page, where most of the window is sky.
+    await expect.poll(() => page.evaluate(() => window.__most)).toBeGreaterThan(2);
+    await page.waitForTimeout(500);
     expect(await page.evaluate(() => window.__failed)).toEqual([]);
-    const most = await page.evaluate(() => window.__most);
-    expect(most).toBeGreaterThan(2); expect(most).toBeLessThan(13);
+    expect(await page.evaluate(() => window.__most)).toBeLessThan(13);
   });
 
   test("stays still for people who ask for less motion", async ({ page }) => {
