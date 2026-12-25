@@ -6,12 +6,12 @@ layout: base
 {%- if next_i >= site.data.features.size -%}{%- assign next_i = 0 -%}{%- endif -%}{%- assign next_ch = site.data.features[next_i] -%}
 {%- assign ws = chap.water | split: "," -%}
 <section class="top top--chapter" data-water style="--w1:#0D5CA6;--w2:{{ ws[0] }};--depth:4">
-  {% include swim.html name=chap.swim class="s-chap" path="cross" haze="0.2" speed="34" %}
   <div class="wrap copy">
     <p class="crumb"><a href="{{ base }}/features/">{% include icon.html name="back" size=18 stroke=2.8 %}{{ t.nav.features }}</a></p>
     <h1 class="h1" {% include fit.html text=cw.title %}>{% include stars.html text=cw.title %}</h1>
     <p class="lede">{{ cw.lede }}</p>
   </div>
+  {% include swim.html name=chap.swim class="s-chap" path="cross" haze="0.2" speed="34" %}
   <div class="duet">
     {%- for s in chap.shots %}{% assign kind = s | split: "-" | first %}{% assign dk = kind %}{% if s contains "-tall" %}{% assign dk = "ipad-tall" %}{% endif %}
     {% capture alt %}{app}, {{ t.devices.names[kind] }}: {{ cw.name }}{% endcapture %}{% assign wide = "(min-width: 1000px) 60vw, 92vw" %}{% if dk == "iphone" %}{% assign wide = "(min-width: 1000px) 21vw, 46vw" %}{% elsif dk == "ipad-tall" %}{% assign wide = "(min-width: 1000px) 520px, 68vw" %}{% endif %}{% include device.html kind=dk shot=s alt=alt sizes=wide eager=true %}

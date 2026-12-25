@@ -10,7 +10,8 @@ test("the menu opens, closes and lets go of the keyboard", async ({ page }) => {
   await expect(menu).toBeVisible(); await expect(button).toHaveAttribute("aria-expanded", "true"); await expect(button).toHaveAccessibleName("Close");
   await page.keyboard.press("Escape");
   await expect(menu).toBeHidden(); await expect(button).toBeFocused();
-  await button.click(); await page.locator("h1").click({ position: { x: 5, y: 5 }, force: true });
+  await button.click(); await expect(menu).toBeVisible();
+  const panel = await menu.boundingBox(); await page.mouse.click(5, panel.y + panel.height + 20); // Anywhere outside it
   await expect(menu).toBeHidden();
   await button.click(); await menu.getByRole("link", { name: "Hand signals" }).click();
   await expect(page).toHaveURL("https://divelore.app/hand-signals/");

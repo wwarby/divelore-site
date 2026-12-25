@@ -31,7 +31,8 @@ test("an animal opens, shows its facts, and Escape, Back and the cross close it"
   await page.keyboard.press("Escape"); await expect(fish(page)).toBeHidden(); await expect(page).not.toHaveURL(/#\d/);
   await tiles(page).nth(1).locator("a").click(); await expect(fish(page)).toBeVisible(); await page.goBack(); await expect(fish(page)).toBeHidden();
   await tiles(page).nth(2).locator("a").click(); await expect(fish(page)).toBeVisible(); await page.locator(".fish__close").click(); await expect(fish(page)).toBeHidden();
-  expect(await page.evaluate(() => document.documentElement.style.overflow)).toBe("");
+  // The page is let go by the dialog's close event, which comes just after it hides.
+  await expect.poll(() => page.evaluate(() => document.documentElement.style.overflow)).toBe("");
 });
 
 test("an animal can be linked to, and the arrows go round", async ({ page }) => {

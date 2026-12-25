@@ -15,6 +15,7 @@ scripts: [catalogue, home]
       <p class="lede">{{ t.hero.lede }}</p>
       {% include store.html placement="hero" %}
     </div>
+    {% include swim.html name="turtle" class="s-lane" face="r" speed="26" path="cross" %}
     <div class="hero__phone">{% include device.html kind="iphone" shot="iphone-species" id="hero-phone" alt=t.hero.phone_alt sizes="(min-width: 1000px) 330px, 62vw" eager=true %}</div>
   </div>
   <a class="hero__down copy" href="#find"><span>{{ t.hero.down }}</span>{% include icon.html name="down" size=20 stroke=2.6 %}</a>

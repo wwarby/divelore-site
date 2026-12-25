@@ -6,7 +6,7 @@
     shown.slice(done, done + 60).forEach(function (r) {
       var li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('a'), s = document.createElement('span');
       a.href = list.dataset.page + '#' + r[0]; a.textContent = r[1]; b.textContent = r[2]; if (/^https:/.test(r[4])) { b.href = r[4]; b.rel = 'noopener'; } s.textContent = r[3];
-      li.append(a, b, s); list.append(li);
+      li.append(a, ' · ', b, ' · ', s); list.append(li);
     }); done += 60;
   }
   function run() {

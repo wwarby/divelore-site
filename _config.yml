@@ -43,7 +43,7 @@ privacy_updated: 2026-12-23
 terms_updated: 2026-12-23
 
 # When the pages last really changed, for search engines, which stop believing a date that moves with every build.
-updated: 2026-12-24
+updated: 2026-12-25
 
 # Languages live in _data/languages.yml and their text in _data/i18n/<code>.yml.
 default_lang: en

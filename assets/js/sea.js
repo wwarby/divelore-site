@@ -1,7 +1,7 @@
 /* The living sea behind every page: one canvas of water and one of animals.
    - Water: each section names its water in CSS (--w1 at its top, --w2 at its bottom, --depth in
      metres). The shader blends them down the page and adds the surface, sun rays, light on the
-     surface, drifting specks and the odd small bubble.
+     surface, drifting specks and a few slow bubbles.
    - Animals: an empty <i data-swim="turtle"> in the page is where one swims; its CSS size and
      place are the animal's. The app's own illustrations are bent with a mesh, so they swim.
    Without WebGL, or with Reduce Motion on, the sections paint their own water and the animals are
@@ -63,7 +63,7 @@
     // Light rippling on the surface.
     'float web(vec2 p){float c=1.,k=.006;vec2 i=p;for(int q=0;q<3;q++){float t=T*.55*(1.-3./float(q+4));i=p+vec2(cos(t-i.x)+sin(t+i.y),sin(t-i.y)+cos(t+i.x));c+=1./length(vec2(p.x/(sin(i.x+t)/k),p.y/(cos(i.y+t)/k)));}c/=3.;c=1.17-pow(c,1.4);return min(1.,pow(abs(c),8.));}',
     'float specks(vec2 p,float s,float z){p=p*s+vec2(T*.02*z,-T*.05*z+Y*s*z);vec2 i=floor(p),f=fract(p)-.5;float r=h(i+z);vec2 o=(vec2(r,fract(r*17.3))-.5)*.7;return smoothstep(.055*r+.012,0.,length(f-o))*step(.62,fract(r*31.7));}',
-    'float bubble(vec2 p,float s,float v){p=p*s;p.y+=T*v+Y*s;vec2 i=floor(p);float r=h(i+s);vec2 f=fract(p)-.5;f.x+=sin(T*2.+r*40.)*.09-(r-.5)*.5;float d=length(f),q=.05+.09*fract(r*7.);return step(.982,r)*(smoothstep(q,q-.025,d)*(.22+.78*smoothstep(q*.55,q,d))+smoothstep(q*.35,0.,length(f+q*.35)));}',
+    'float bubble(vec2 p,float s,float v,float few){p=p*s;p.y+=T*v+Y*s;vec2 i=floor(p);float r=h(i+s);vec2 f=fract(p)-.5;f.x+=sin(T*.9+r*40.)*.09-(r-.5)*.5;float d=length(f),q=.05+.09*fract(r*7.);return step(few,r)*(smoothstep(q,q-.025,d)*(.22+.78*smoothstep(q*.55,q,d))+smoothstep(q*.35,0.,length(f+q*.35)));}',
     'void main(){',
     ' vec2 f=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y);float v=f.y/R.y,asp=R.x/R.y;vec2 u=f/R.y;',
     ' float a=min(1.,.55+asp*.3);',
@@ -78,7 +78,7 @@
     ' c+=vec3(.75,.97,1.)*ray*sun*.5*smoothstep(1.5,.1,length(s)-.2)*smoothstep(0.,.12,under)*(1.-lum*.6);',
     // Specks in the water: bright in the dark, faint in the sun.
     ' float dk=.10+.30*(1.-sun);c+=(specks(u,9.,.5)+.8*specks(u+3.,16.,.8)+.6*specks(u+7.,26.,1.2))*dk*smoothstep(0.,.1,under);',
-    ' c+=vec3(.8,.96,1.)*bubble(u,15.,.4)*.12*smoothstep(0.,.05,under);',
+    ' c+=vec3(.8,.96,1.)*(bubble(u,9.,.2,.945)*.3+bubble(u+5.,17.,.28,.968)*.26)*smoothstep(0.,.05,under);',
     // Above the surface: sky, sun and the sea running away to the horizon.
     ' if(v<w+.02){',
     '  float hr=w-.075;vec3 sky=mix(vec3(.46,.79,.96),vec3(.88,.97,.99),smoothstep(L-.62,L-.06,v));',
