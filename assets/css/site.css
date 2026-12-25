@@ -26,7 +26,7 @@ a{color:inherit}button,input,textarea,select{font:inherit;color:inherit}button{c
 
 /* The sea */
 #water,#life{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;pointer-events:none;display:none}
-.gl #water{display:block;z-index:-1}.gl #life{display:block;z-index:2}
+.gl #water{display:block;z-index:-1}.gl #life{display:block;z-index:-1}.swims #life{z-index:2}
 [data-water]{position:relative;overflow-x:clip;background:linear-gradient(var(--w1),var(--w2))}
 .gl [data-water]{background:none}
 .copy{position:relative;z-index:3}

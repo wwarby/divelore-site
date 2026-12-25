@@ -56,7 +56,8 @@ The browsers come from `npx --prefix tests playwright install`. A fixed bug gets
 A section says what the water behind it looks like: `data-water style="--w1:#top;--w2:#bottom;--depth:18"`.
 `sea.js` blends those as you scroll and draws light, surface and particles to match. Without WebGL 2,
 or without a graphics card, the same two colours are a plain gradient and the animals are pictures. An animal is `{% include swim.html name="manta" class="s-top" %}`:
-CSS places it, `sea.js` bends the picture so it swims. Reduce Motion stops everything.
+CSS places it. `sea.js` can bend the picture so it swims, but that is switched off (`SWIM`): the animals are still pictures.
+It also draws a few slow bubbles. Reduce Motion stops everything.
 On a phone there's no room beside the words, so each animal is in the flow of the page with a stretch of open water of its own
 (end of `site.css`): a new one needs a phone width there, and `phone.spec.mjs` fails if anything touches it.
 

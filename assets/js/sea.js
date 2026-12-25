@@ -1,7 +1,8 @@
 /* The living sea behind every page: one canvas of water and one of animals.
    - Water: each section names its water in CSS (--w1 at its top, --w2 at its bottom, --depth in
      metres). The shader blends them down the page and adds the surface, sun rays, light on the
-     surface, drifting specks and a few slow bubbles.
+     surface and drifting specks.
+   - Bubbles: a few, on the animals' canvas because the water's is too coarse for a thin bright edge.
    - Animals: an empty <i data-swim="turtle"> in the page is where one swims; its CSS size and
      place are the animal's. The app's own illustrations are bent with a mesh, so they swim.
    Without WebGL, or with Reduce Motion on, the sections paint their own water and the animals are
@@ -63,7 +64,6 @@
     // Light rippling on the surface.
     'float web(vec2 p){float c=1.,k=.006;vec2 i=p;for(int q=0;q<3;q++){float t=T*.55*(1.-3./float(q+4));i=p+vec2(cos(t-i.x)+sin(t+i.y),sin(t-i.y)+cos(t+i.x));c+=1./length(vec2(p.x/(sin(i.x+t)/k),p.y/(cos(i.y+t)/k)));}c/=3.;c=1.17-pow(c,1.4);return min(1.,pow(abs(c),8.));}',
     'float specks(vec2 p,float s,float z){p=p*s+vec2(T*.02*z,-T*.05*z+Y*s*z);vec2 i=floor(p),f=fract(p)-.5;float r=h(i+z);vec2 o=(vec2(r,fract(r*17.3))-.5)*.7;return smoothstep(.055*r+.012,0.,length(f-o))*step(.62,fract(r*31.7));}',
-    'float bubble(vec2 p,float s,float v,float few){p=p*s;p.y+=T*v+Y*s;vec2 i=floor(p);float r=h(i+s);vec2 f=fract(p)-.5;f.x+=sin(T*.9+r*40.)*.09-(r-.5)*.5;float d=length(f),q=.05+.09*fract(r*7.);return step(few,r)*(smoothstep(q,q-.025,d)*(.22+.78*smoothstep(q*.55,q,d))+smoothstep(q*.35,0.,length(f+q*.35)));}',
     'void main(){',
     ' vec2 f=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y);float v=f.y/R.y,asp=R.x/R.y;vec2 u=f/R.y;',
     ' float a=min(1.,.55+asp*.3);',
@@ -78,7 +78,6 @@
     ' c+=vec3(.75,.97,1.)*ray*sun*.5*smoothstep(1.5,.1,length(s)-.2)*smoothstep(0.,.12,under)*(1.-lum*.6);',
     // Specks in the water: bright in the dark, faint in the sun.
     ' float dk=.10+.30*(1.-sun);c+=(specks(u,9.,.5)+.8*specks(u+3.,16.,.8)+.6*specks(u+7.,26.,1.2))*dk*smoothstep(0.,.1,under);',
-    ' c+=vec3(.8,.96,1.)*(bubble(u,9.,.2,.945)*.3+bubble(u+5.,17.,.28,.968)*.26)*smoothstep(0.,.05,under);',
     // Above the surface: sky, sun and the sea running away to the horizon.
     ' if(v<w+.02){',
     '  float hr=w-.075;vec3 sky=mix(vec3(.46,.79,.96),vec3(.88,.97,.99),smoothstep(L-.62,L-.06,v));',
@@ -112,12 +111,21 @@
     ' sh=1.-.55*dz+.10*(.5-y);vec2 o=(P+p.xy)/R*2.-1.;gl_Position=vec4(o.x,-o.y,0.,1.);}'
   ].join('\n');
   var LIFE_F = [
-    'precision mediump float;varying vec2 q;varying float sh;uniform sampler2D X;uniform vec3 haze;uniform float hz,al,sun,t;uniform vec4 H;uniform float hr;uniform vec2 R;uniform float px;',
+    'precision highp float;varying vec2 q;varying float sh;uniform sampler2D X;uniform vec3 haze;uniform float hz,al,sun,t;uniform vec4 H;uniform float hr;uniform vec2 R;uniform float px;',
     'void main(){',
     ' if(H.z>0.){vec2 f=vec2(gl_FragCoord.x,R.y*px-gl_FragCoord.y)/px;vec2 d=abs(f-H.xy-H.zw*.5)-H.zw*.5+hr;if(length(max(d,0.))+min(max(d.x,d.y),0.)<hr)discard;}',
     ' vec4 c=texture2D(X,q);float g=sin(q.x*17.+t*.7+sin(q.y*9.+t))*sin(q.x*9.-t*.5+q.y*14.);',
     ' c.rgb*=clamp(sh,.55,1.35)+sun*.22*max(0.,g)*(1.-q.y);',
     ' c.rgb=mix(c.rgb,haze*c.a,hz);gl_FragColor=c*al;}'
+  ].join('\n');
+  /* One bubble: a clear middle, a thin edge brightest towards the sun, and a glint. Nothing round inside it. */
+  var BUBBLE_V = 'attribute vec2 a;uniform vec2 R,P,S;varying vec2 q;void main(){q=a*2.-1.;vec2 o=(P+q*S)/R*2.-1.;gl_Position=vec4(o.x,-o.y,0.,1.);}';
+  var BUBBLE_F = [
+    'precision mediump float;varying vec2 q;uniform float al,e;',
+    'void main(){float d=length(q)*(1.+e),up=dot(q/max(length(q),.001),vec2(-.55,-.835));',
+    ' float body=1.-smoothstep(1.-e,1.+e,d),edge=smoothstep(.70,1.,d);edge*=edge;',
+    ' float glint=smoothstep(.80,.97,up)*smoothstep(.58,.70,d)*(1.-smoothstep(.76,.88,d));',
+    ' float k=body*(.05+edge*(.50+.22*up)+.75*glint)*al;gl_FragColor=vec4(vec3(.86,.97,1.)*k,k);}'
   ].join('\n');
   var MODES = { fish: 0, shark: 1, flap: 2, jelly: 3, octopus: 4, eel: 5, whale: 6, hover: 7 };
   var RATE = { fish: 5.2, shark: 2.6, flap: 1.5, jelly: 1.7, octopus: 1.4, eel: 2.6, whale: 2.4, hover: 1.2 };
@@ -125,6 +133,9 @@
   var WINGS = { manta: [0.42, 0.52, 0.55, 1.1], 'eagle-ray': [0.45, 0.5, 0.3, 1.2], turtle: [0.5, 0.35, 0.15, 1.1] };
 
   /* ---- The animals ---- */
+  // Off: until 25 Dec 2026 a fault in the program that bends them kept them still pictures in every browser, and that's the
+  // site as approved. The fault is mended; turning this on makes them swim, which needs a look at every page first.
+  var SWIM = false;
   var kinds = {};
   try { kinds = JSON.parse(document.getElementById('swim-kinds').textContent); } catch (e) { /* none on this page */ }
   var swimmers = [];
@@ -173,7 +184,7 @@
   var wgl = !still && waterEl && waterEl.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power', failIfMajorPerformanceCaveat: true });
   // Some browsers don't admit to it, but the name of what draws does.
   if (wgl) { var named = wgl.getExtension('WEBGL_debug_renderer_info'); if (/swiftshader|llvmpipe|softpipe|software|basic render/i.test(wgl.getParameter(named ? named.UNMASKED_RENDERER_WEBGL : wgl.RENDERER))) wgl = null; }
-  var lgl = null, prog = null, life = null, count = 0, tex = {}, running = false, loop = 0;
+  var lgl = null, prog = null, life = null, rising = null, count = 0, tex = {}, running = false, loop = 0;
   var scale = 0.5, px = 1, H = 0, now = 0, last = 0, slow = 0, frames = 0, t0 = performance.now();
   addEventListener('resize', function () { measure(); size(); tellDepth(); });
   addEventListener('load', function () { measure(); tellDepth(); });
@@ -188,17 +199,19 @@
     wgl.bufferData(wgl.ARRAY_BUFFER, new Float32Array([0, 0, 3, 0, 0, 3]), wgl.STATIC_DRAW);
     wgl.enableVertexAttribArray(0); wgl.vertexAttribPointer(0, 2, wgl.FLOAT, false, 0, 0); wgl.useProgram(prog.p);
     // The animals' canvas: a bendable mesh, drawn once per animal.
-    lgl = lgl || (swimmers.length && lifeEl.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true }));
-    life = lgl && program(lgl, LIFE_V, LIFE_F); tex = {};
-    if (life) {
+    lgl = lgl || lifeEl.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true });
+    life = lgl && SWIM && program(lgl, LIFE_V, LIFE_F); tex = {};
+    rising = lgl && program(lgl, BUBBLE_V, BUBBLE_F);
+    if (lgl) {
       var NX = 36, NY = 14, v = [], ix = [];
       for (var yy = 0; yy <= NY; yy++) for (var xx = 0; xx <= NX; xx++) v.push(xx / NX, yy / NY);
       for (yy = 0; yy < NY; yy++) for (xx = 0; xx < NX; xx++) { var o = yy * (NX + 1) + xx; ix.push(o, o + 1, o + NX + 1, o + 1, o + NX + 2, o + NX + 1); }
       lgl.bindBuffer(lgl.ARRAY_BUFFER, lgl.createBuffer()); lgl.bufferData(lgl.ARRAY_BUFFER, new Float32Array(v), lgl.STATIC_DRAW);
       lgl.bindBuffer(lgl.ELEMENT_ARRAY_BUFFER, lgl.createBuffer()); lgl.bufferData(lgl.ELEMENT_ARRAY_BUFFER, new Uint16Array(ix), lgl.STATIC_DRAW);
       lgl.enableVertexAttribArray(0); lgl.vertexAttribPointer(0, 2, lgl.FLOAT, false, 0, 0); count = ix.length;
-      lgl.useProgram(life.p); lgl.enable(lgl.BLEND); lgl.blendFunc(lgl.ONE, lgl.ONE_MINUS_SRC_ALPHA);
-    } else stills();
+      lgl.enable(lgl.BLEND); lgl.blendFunc(lgl.ONE, lgl.ONE_MINUS_SRC_ALPHA);
+    }
+    if (!life) stills();
     doc.classList.add('gl'); doc.classList.toggle('swims', !!life);
     waterEl.width = lifeEl.width = 0; size();
     return true;
@@ -239,7 +252,7 @@
     H = Math.max(vh, waterEl.clientHeight || vh);
     var d = Math.min(devicePixelRatio || 1, 2);
     if (fit(waterEl, Math.round(vw * scale * Math.min(d, 1.5)), Math.round(H * scale * Math.min(d, 1.5)))) wgl.viewport(0, 0, waterEl.width, waterEl.height);
-    if (life) { px = d; if (fit(lifeEl, Math.round(vw * d), Math.round(H * d))) lgl.viewport(0, 0, lifeEl.width, lifeEl.height); }
+    if (lgl) { px = d; if (fit(lifeEl, Math.round(vw * d), Math.round(H * d))) lgl.viewport(0, 0, lifeEl.width, lifeEl.height); }
   }
   addEventListener('pointermove', function (e) { sea.pointer = [e.clientX, e.clientY]; }, { passive: true });
   addEventListener('pointerleave', function () { sea.pointer = [-1e4, -1e4]; });
@@ -259,15 +272,29 @@
     g.uniform1f(u.D, sea.depth); g.uniform1f(u.Y, y / H);
     g.uniform3fv(u.A, a); g.uniform3fv(u.M, m); g.uniform3fv(u.C, b);
     g.drawArrays(g.TRIANGLES, 0, 3);
+    if (lgl) { lgl.clearColor(0, 0, 0, 0); lgl.clear(lgl.COLOR_BUFFER_BIT); if (rising) bubbles(y); }
     if (life) swim(dt, y, m);
   }
   function put(s, x, y, w, yaw, roll, phase, haze, alpha) {
     var u = life.u; lgl.uniform2f(u.P, x, y); lgl.uniform2f(u.S, w, w * s.ratio); lgl.uniform1f(u.yaw, yaw); lgl.uniform1f(u.roll, roll);
     lgl.uniform1f(u.t, phase); lgl.uniform1f(u.hz, haze); lgl.uniform1f(u.al, alpha); lgl.drawElements(lgl.TRIANGLES, count, lgl.UNSIGNED_SHORT, 0);
   }
+  /* A few bubbles going up slowly. Each keeps to its own strip of the window, so no two ever meet, and moves with the page. */
+  function bubbles(y) {
+    var g = lgl, u = rising.u, n = Math.round(3 + vw / 200), strip = vw / n, line = lineY - y;
+    g.useProgram(rising.p); g.uniform2f(u.R, vw, H);
+    for (var i = 0; i < n; i++) {
+      var a = i * 0.618 % 1, b = (i * 0.755 + 0.31) % 1, r = 4 + 8 * a * a, tall = H + 160;
+      var x = (i + 0.3 + 0.4 * b) * strip + Math.sin(now * 0.4 + i * 2.1) * 4;
+      var at = ((b * 7.3 + a) * tall - now * (13 + 9 * a) - y) % tall; if (at < 0) at += tall; at -= 80;
+      var al = 0.8 * clamp((at - line - r) / 50, 0, 1); if (!al) continue;
+      var e = 0.75 / (r * px); g.uniform2f(u.P, x, at); g.uniform2f(u.S, r * (1 + e), r * (1 + e)); g.uniform1f(u.e, e); g.uniform1f(u.al, al);
+      g.drawElements(g.TRIANGLES, count, g.UNSIGNED_SHORT, 0);
+    }
+  }
   function swim(dt, y, water) {
     var g = lgl, u = life.u, P = sea.pointer, sun = Math.exp(-sea.depth * 0.08);
-    g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); g.uniform2f(u.R, vw, H); g.uniform1f(u.px, px); g.uniform1f(u.sun, sun); g.uniform3fv(u.haze, water);
+    g.useProgram(life.p); g.uniform2f(u.R, vw, H); g.uniform1f(u.px, px); g.uniform1f(u.sun, sun); g.uniform3fv(u.haze, water);
     swimmers.forEach(function (s) {
       if (!s.on) return;
       var top = s.y - y, reach = Math.max(s.h, s.w) * 0.8 + 160;
