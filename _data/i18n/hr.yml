@@ -950,6 +950,8 @@ sealife:
     male: Mužjak
     female: Ženka
     juvenile: Mlada jedinka
+    initial_phase: "Početna faza"
+    terminal_phase: "Završna faza"
 signalpage:
   meta_title: 'Ronilački ručni znakovi: 57 na videu'
   meta_description: 'Nauči 57 ronilačkih znakova uz kratke podvodne videozapise: U redu, problem, malo zraka, sigurnosni zastoj te znakovi za morske pse, raže i kornjače.'

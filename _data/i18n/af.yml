@@ -950,6 +950,8 @@ sealife:
     male: Mannetjie
     female: Wyfie
     juvenile: Kleintjie
+    initial_phase: "Aanvangsfase"
+    terminal_phase: "Eindfase"
 signalpage:
   meta_title: 'Handseine vir skubaduikers: 57 op video'
   meta_description: 'Leer 57 handseine vir skubaduik met kort onderwatervideo’s: OK, probleem, lug min, veiligheidstop, en seine vir haaie, rogge, skilpaaie en meer.'

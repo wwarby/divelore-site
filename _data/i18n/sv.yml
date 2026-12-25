@@ -950,6 +950,8 @@ sealife:
     male: Hane
     female: Hona
     juvenile: Ungdjur
+    initial_phase: "Initialfas"
+    terminal_phase: "Terminalfas"
 signalpage:
   meta_title: 'Handtecken för dykare: 57 på video'
   meta_description: 'Lär dig 57 handtecken för dykning med korta undervattensvideor: OK, något är fel, lite luft kvar, säkerhetsstopp, haj, rocka, sköldpadda med flera.'

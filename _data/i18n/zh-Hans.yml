@@ -950,6 +950,8 @@ sealife:
     male: 雄性
     female: 雌性
     juvenile: 幼体
+    initial_phase: "初始相"
+    terminal_phase: "终末相"
 signalpage:
   meta_title: 潜水手势大全：57 个手势视频
   meta_description: 看水下短视频，学会 57 个水肺潜水手势：OK、有问题、气量不足、安全停留，还有鲨鱼、鳐鱼、海龟等海洋生物的手势。

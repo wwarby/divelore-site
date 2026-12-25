@@ -950,6 +950,8 @@ sealife:
     male: ወንድ
     female: ሴት
     juvenile: ግልገል
+    initial_phase: "የመጀመሪያ ደረጃ"
+    terminal_phase: "የመጨረሻ ደረጃ"
 signalpage:
   meta_title: የስኩባ የእጅ ምልክቶች፦ 57 በቪዲዮ
   meta_description: 57 የስኩባ ጠለቃ የእጅ ምልክቶችን ከአጫጭር የውሃ ውስጥ ቪዲዮዎች ይማሩ፦ OK፣ ችግር አለ፣ አየር እያለቀ ነው፣ የደህንነት ቆይታ፣ ሻርክ፣ ሬይ፣ ኤሊና ሌሎችም።

@@ -950,6 +950,8 @@ sealife:
     male: זכר
     female: נקבה
     juvenile: צעיר
+    initial_phase: "שלב התחלתי"
+    terminal_phase: "שלב סופי"
 signalpage:
   meta_title: 'סימני ידיים בצלילה: 57 סימנים בווידאו'
   meta_description: '57 סימני ידיים לצוללים בסרטונים קצרים מתחת למים: OK, בעיה, מעט אוויר, עצירת בטיחות, וגם סימנים לכריש, לטריגון, לצב ועוד.'

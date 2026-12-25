@@ -950,6 +950,8 @@ sealife:
     male: Maschio
     female: Femmina
     juvenile: Giovane
+    initial_phase: "Fase iniziale"
+    terminal_phase: "Fase terminale"
 signalpage:
   meta_title: 'Segnali subacquei: 57 gesti in video'
   meta_description: 'Impara 57 segnali subacquei con brevi video girati sott''acqua: OK, problema, poca aria, sosta di sicurezza e i gesti per squali, mante, tartarughe e altro.'

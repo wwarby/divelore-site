@@ -950,6 +950,8 @@ sealife:
     male: Mâle
     female: Femelle
     juvenile: Juvénile
+    initial_phase: "Phase initiale"
+    terminal_phase: "Phase terminale"
 signalpage:
   meta_title: 'Signes de plongée : 57 signes en vidéo'
   meta_description: 'Apprenez 57 signes de plongée grâce à de courtes vidéos sous-marines : OK, problème, réserve, palier de sécurité, requin, raie, tortue et bien d’autres.'

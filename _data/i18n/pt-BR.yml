@@ -950,6 +950,8 @@ sealife:
     male: Macho
     female: Fêmea
     juvenile: Juvenil
+    initial_phase: "Fase inicial"
+    terminal_phase: "Fase terminal"
 signalpage:
   meta_title: 'Sinais de mão do mergulho: 57 em vídeo'
   meta_description: 'Aprenda 57 sinais de mão do mergulho em vídeos curtos debaixo d’água: OK, problema, pouco ar, parada de segurança, tubarão, raia, tartaruga e mais.'

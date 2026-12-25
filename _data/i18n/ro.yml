@@ -950,6 +950,8 @@ sealife:
     male: Mascul
     female: Femelă
     juvenile: Juvenil
+    initial_phase: "Fază inițială"
+    terminal_phase: "Fază terminală"
 signalpage:
   meta_title: 'Semnale manuale în scufundări: 57 video'
   meta_description: 'Învață 57 de semnale manuale pentru scufundări din clipuri filmate sub apă: OK, problemă, puțin aer, oprire de siguranță, rechin, țestoasă și altele.'

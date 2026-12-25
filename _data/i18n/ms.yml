@@ -950,6 +950,8 @@ sealife:
     male: Jantan
     female: Betina
     juvenile: Juvenil
+    initial_phase: "Fasa awal"
+    terminal_phase: "Fasa akhir"
 signalpage:
   meta_title: 'Isyarat tangan selam skuba: 57 dalam video'
   meta_description: 'Pelajari 57 isyarat tangan selam skuba daripada video pendek bawah air: OK, masalah, udara tinggal sedikit, hentian keselamatan, jerung, pari dan penyu.'

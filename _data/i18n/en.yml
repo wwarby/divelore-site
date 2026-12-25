@@ -604,7 +604,7 @@ sealife:
   danger: { territorial: "Territorial", venomous_spines: "Venomous spines", may_bite: "May bite", stings: "Stings", sharp_spines: "Sharp spines", venomous_barb: "Venomous barb", venomous_bite: "Venomous bite", large_shark: "Give it room", venomous_dart: "Venomous dart", stinging_bristles: "Stinging bristles" }
   iucn: { LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered", DD: "Not enough data", EW: "Extinct in the wild", EX: "Extinct" }
   iucn_note: { LC: "Widespread, and in no trouble for now.", NT: "Close to being threatened.", VU: "At high risk of dying out in the wild.", EN: "At very high risk of dying out in the wild.", CR: "At extremely high risk of dying out in the wild.", DD: "Nobody has counted enough of them to say.", EW: "None are left in the wild.", EX: "None are left." }
-  look: { male: "Male", female: "Female", juvenile: "Juvenile" }
+  look: { male: "Male", female: "Female", juvenile: "Juvenile", initial_phase: "Initial phase", terminal_phase: "Terminal phase" }
 
 signalpage:
   meta_title: "Scuba hand signals: 57 on video"

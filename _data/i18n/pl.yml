@@ -950,6 +950,8 @@ sealife:
     male: Samiec
     female: Samica
     juvenile: Młode
+    initial_phase: "Faza początkowa"
+    terminal_phase: "Faza końcowa"
 signalpage:
   meta_title: 'Znaki nurkowe: 57 znaków na wideo'
   meta_description: 'Naucz się 57 znaków nurkowych z krótkich filmów pod wodą: OK, problem, mało powietrza, przystanek bezpieczeństwa oraz rekin, płaszczka, żółw i inne.'

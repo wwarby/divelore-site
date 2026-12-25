@@ -950,6 +950,8 @@ sealife:
     male: Jantan
     female: Betina
     juvenile: Juvenil
+    initial_phase: "Fase awal"
+    terminal_phase: "Fase terminal"
 signalpage:
   meta_title: 'Isyarat tangan selam scuba: 57 video'
   meta_description: 'Pelajari 57 isyarat tangan menyelam dari video pendek bawah air: OK, ada masalah, udara menipis, safety stop, serta isyarat hiu, pari, penyu, dan lainnya.'

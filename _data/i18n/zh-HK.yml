@@ -950,6 +950,8 @@ sealife:
     male: 雄性
     female: 雌性
     juvenile: 幼體
+    initial_phase: "初期相"
+    terminal_phase: "終期相"
 signalpage:
   meta_title: 潛水手勢教學：57 個手勢影片
   meta_description: 用水下短片學會 57 個水肺潛水手勢：OK、有問題、氣量不足、安全停留，還有鯊魚、魔鬼魚、海龜等海洋生物的手勢。

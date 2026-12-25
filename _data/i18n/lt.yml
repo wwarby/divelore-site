@@ -950,6 +950,8 @@ sealife:
     male: Patinas
     female: Patelė
     juvenile: Jauniklis
+    initial_phase: "Pradinė fazė"
+    terminal_phase: "Galutinė fazė"
 signalpage:
   meta_title: 'Narų rankų signalai: 57 vaizdo įrašai'
   meta_description: 'Išmokite 57 narų rankų signalus iš trumpų povandeninių vaizdo įrašų: OK, kažkas negerai, mažai oro, saugumo sustojimas, ryklys, raja, vėžlys ir kiti.'

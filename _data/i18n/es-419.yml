@@ -950,6 +950,8 @@ sealife:
     male: Macho
     female: Hembra
     juvenile: Juvenil
+    initial_phase: "Fase inicial"
+    terminal_phase: "Fase terminal"
 signalpage:
   meta_title: 'Señales de buceo: 57 señales manuales en video'
   meta_description: 'Aprende 57 señales manuales de buceo con videos cortos bajo el agua: OK, problema, poco aire, parada de seguridad, tiburón, raya, tortuga y más.'

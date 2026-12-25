@@ -950,6 +950,8 @@ sealife:
     male: Con đực
     female: Con cái
     juvenile: Con non
+    initial_phase: "Giai đoạn đầu"
+    terminal_phase: "Giai đoạn cuối"
 signalpage:
   meta_title: 'Tín hiệu tay khi lặn biển: 57 video'
   meta_description: 'Học 57 tín hiệu tay khi lặn biển qua video ngắn quay dưới nước: OK, có vấn đề, sắp hết khí, dừng an toàn, cá mập, cá đuối, rùa và nhiều hơn nữa.'

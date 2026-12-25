@@ -1,4 +1,6 @@
 // The sea life explorer: the search, the buttons, and an animal's window.
+import { readdirSync, readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { expect, test, words } from "./site.mjs";
 const t = words("en"), CLOWN = "278400", TURTLE = "137206";
 const count = (page) => page.locator("[data-n]"), tiles = (page) => page.locator("[data-grid] li"), fish = (page) => page.locator("[data-fish]");
@@ -53,6 +55,20 @@ test("other looks, other names and the credit", async ({ page }) => {
   await more.click(); await expect(page.locator("[data-names] li:visible")).toHaveCount(all); await expect(more).toBeHidden();
   await expect(page.locator("[data-credit]")).not.toBeEmpty(); await expect(page.locator("[data-wiki]")).toHaveAttribute("href", /^https:\/\/en\.wikipedia\.org\/wiki\/\S+$/);
   await page.locator("[data-next]").click(); await expect(page.locator("[data-name]")).not.toBeEmpty();
+});
+
+// Labels once showed as their codes: "terminal_phase" for a wrasse's look, "arz" for a language.
+const DETAILS = fileURLToPath(new URL("../../assets/data/s/", import.meta.url)), forms = new Map(); // One animal with each look
+for (const f of readdirSync(DETAILS)) for (const [id, a] of Object.entries(JSON.parse(readFileSync(DETAILS + f, "utf8")))) for (const [form] of a.looks ?? []) if (!forms.has(form)) forms.set(form, id);
+for (const code of ["en", "es", "ur", "ja"]) test(`an animal's looks and languages are named, never coded, in ${code}`, async ({ page }) => {
+  const w = words(code).sealife.look; expect(forms.size).toBeGreaterThan(1);
+  for (const [form, id] of [...forms, ["", TURTLE]]) {
+    await page.goto("about:blank"); await page.goto(`${code === "en" ? "" : `/${code}`}/sea-life/#${id}`); await expect(page.locator("[data-credit]")).not.toBeEmpty();
+    if (form) await expect(page.locator("[data-looks]").getByText(w[form], { exact: true })).toHaveCount(1);
+    const seen = await page.locator("[data-looks] button, [data-tags] *, [data-tile] p, [data-names] li span").allTextContents();
+    expect(seen.filter((s) => /[a-z]_[a-z]/.test(s) || /^[a-z]{2,3}(-[a-z]+)?$/.test(s))).toEqual([]);
+  }
+  expect(await page.locator("[data-names] li span").count()).toBeGreaterThan(10);
 });
 
 // These languages write their own numerals, which once left the last animal's count behind.

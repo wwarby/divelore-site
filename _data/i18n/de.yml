@@ -950,6 +950,8 @@ sealife:
     male: Männchen
     female: Weibchen
     juvenile: Jungtier
+    initial_phase: "Initialphase"
+    terminal_phase: "Terminalphase"
 signalpage:
   meta_title: 'Handzeichen beim Tauchen: 57 Zeichen als Video'
   meta_description: 'Lerne 57 Handzeichen fürs Tauchen mit kurzen Unterwasservideos: OK, Problem, wenig Luft, Sicherheitsstopp und Zeichen für Hai, Rochen, Schildkröte & Co.'

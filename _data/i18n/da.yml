@@ -950,6 +950,8 @@ sealife:
     male: Han
     female: Hun
     juvenile: Unge
+    initial_phase: "Initialfase"
+    terminal_phase: "Terminalfase"
 signalpage:
   meta_title: 'Håndsignaler til dykning: 57 på video'
   meta_description: 'Lær 57 håndsignaler til dykning fra korte undervandsvideoer: OK, noget er galt, lidt luft tilbage, sikkerhedsstop og tegn for hajer, rokker og skildpadder.'

@@ -950,6 +950,8 @@ sealife:
     male: 수컷
     female: 암컷
     juvenile: 어린 개체
+    initial_phase: "초기 단계"
+    terminal_phase: "최종 단계"
 signalpage:
   meta_title: 스쿠버 다이빙 수신호 57가지, 영상으로 배우기
   meta_description: 스쿠버 다이빙 수신호 57가지를 짧은 수중 영상으로 배워요. OK, 문제 있음, 공기 부족, 안전 정지부터 상어, 가오리, 거북을 알리는 수신호까지.

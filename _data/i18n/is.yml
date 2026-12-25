@@ -950,6 +950,8 @@ sealife:
     male: Karldýr
     female: Kvendýr
     juvenile: Ungviði
+    initial_phase: "Upphafsfasi"
+    terminal_phase: "Lokafasi"
 signalpage:
   meta_title: 'Handmerki í köfun: 57 merki á myndskeiðum'
   meta_description: 'Lærðu 57 handmerki kafara af stuttum neðansjávarmyndskeiðum: OK, vandamál, lítið loft, öryggisstopp og merki fyrir hákarla, skötur, skjaldbökur og fleira.'

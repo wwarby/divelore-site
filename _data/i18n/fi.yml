@@ -950,6 +950,8 @@ sealife:
     male: Koiras
     female: Naaras
     juvenile: Nuori
+    initial_phase: "Alkuvaihe"
+    terminal_phase: "Loppuvaihe"
 signalpage:
   meta_title: 'Sukelluksen käsimerkit: 57 merkkiä videoina'
   meta_description: 'Opi 57 sukelluksen käsimerkkiä lyhyistä vedenalaisista videoista: OK, ongelma, ilma vähissä, turvapysähdys sekä hait, rauskut, kilpikonnat ja muut.'

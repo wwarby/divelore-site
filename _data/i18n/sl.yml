@@ -950,6 +950,8 @@ sealife:
     male: Samec
     female: Samica
     juvenile: Mladič
+    initial_phase: "Začetna faza"
+    terminal_phase: "Končna faza"
 signalpage:
   meta_title: 'Potapljaški znaki z rokami: 57 znakov na videu'
   meta_description: 'Naučite se 57 potapljaških znakov s kratkimi podvodnimi videi: V redu, težava, malo zraka, varnostni postanek ter znaki za morske pse, skate in želve.'

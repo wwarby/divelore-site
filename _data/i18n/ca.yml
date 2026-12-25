@@ -950,6 +950,8 @@ sealife:
     male: Mascle
     female: Femella
     juvenile: Juvenil
+    initial_phase: "Fase inicial"
+    terminal_phase: "Fase terminal"
 signalpage:
   meta_title: 'Senyals manuals de busseig: 57 en vídeo'
   meta_description: 'Aprèn 57 senyals de busseig amb vídeos curts sota l’aigua: D’acord, problema, poc aire, parada de seguretat, i també tauró, ratjada, tortuga i més.'

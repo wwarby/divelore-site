@@ -950,6 +950,8 @@ sealife:
     male: Isane
     female: Emane
     juvenile: Noorloom
+    initial_phase: "Algfaas"
+    terminal_phase: "Lõppfaas"
 signalpage:
   meta_title: 'Sukeldujate käemärgid: 57 märki videos'
   meta_description: 'Õpi lühikestest veealustest videotest 57 sukeldujate käemärki: OK, probleem, õhku on vähe, ohutuspeatus, hai, rai, kilpkonn ja palju muud.'

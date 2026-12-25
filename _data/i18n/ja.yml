@@ -950,6 +950,8 @@ sealife:
     male: オス
     female: メス
     juvenile: 幼体
+    initial_phase: "初期相"
+    terminal_phase: "終期相"
 signalpage:
   meta_title: ダイビングのハンドシグナル57種類を動画で
   meta_description: スキューバダイビングのハンドシグナル（水中サイン）57種類を短い水中動画で。OK、何かおかしい、エアが少ない、安全停止、サメ、エイ、カメなどの生きものも。

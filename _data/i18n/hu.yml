@@ -950,6 +950,8 @@ sealife:
     male: Hím
     female: Nőstény
     juvenile: Fiatal
+    initial_phase: "Kezdeti fázis"
+    terminal_phase: "Végső fázis"
 signalpage:
   meta_title: 'Búvár kézjelek: 57 jel videón'
   meta_description: 'Tanuld meg a búvárok 57 kézjelét rövid víz alatti videókból: OK, baj van, kevés a levegőm, biztonsági megálló, és jelek cápára, rájára, teknősre és másra.'

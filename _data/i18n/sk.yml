@@ -950,6 +950,8 @@ sealife:
     male: Samec
     female: Samica
     juvenile: Mláďa
+    initial_phase: "Iniciálna fáza"
+    terminal_phase: "Terminálna fáza"
 signalpage:
   meta_title: 'Potápačské signály rukou: 57 na videu'
   meta_description: 'Naučte sa 57 potápačských signálov z krátkych videí spod vody: OK, problém, málo vzduchu, bezpečnostná zastávka aj signály pre žraloky, raje a korytnačky.'

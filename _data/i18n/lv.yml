@@ -950,6 +950,8 @@ sealife:
     male: Tēviņš
     female: Mātīte
     juvenile: Mazulis
+    initial_phase: "Sākuma fāze"
+    terminal_phase: "Beigu fāze"
 signalpage:
   meta_title: 'Niršanas rokas signāli: 57 video'
   meta_description: 'Apgūsti 57 niršanas rokas signālus īsos zemūdens video: OK, problēma, maz gaisa, drošības pietura, kā arī haizivs, raja, bruņurupucis un citi.'

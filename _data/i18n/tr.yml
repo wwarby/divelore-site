@@ -950,6 +950,8 @@ sealife:
     male: Erkek
     female: Dişi
     juvenile: Yavru
+    initial_phase: "Başlangıç evresi"
+    terminal_phase: "Son evre"
 signalpage:
   meta_title: 'Dalış el işaretleri: 57 işaret, videolu'
   meta_description: '57 dalış el işaretini kısa su altı videolarıyla öğren: tamam, sorun var, havam azaldı, emniyet beklemesi, köpek balığı, vatoz, kaplumbağa ve dahası.'
